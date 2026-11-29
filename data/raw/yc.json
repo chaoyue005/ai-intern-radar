@@ -44,28 +44,5 @@
     "round": "YC Winter 2018"
    }
   }
- },
- {
-  "company": "Posh",
-  "title": "Social Media Marketing Intern",
-  "apply_url": "https://www.ycombinator.com/companies/posh/jobs/Nft43pe-social-media-marketing-intern",
-  "apply_method": "yc",
-  "source": "yc",
-  "location": "Hayward, CA, US",
-  "description": "",
-  "visa": "US citizen/visa only",
-  "pay_text": "$2K - $3K / monthly",
-  "posted_ago": "over 3 years",
-  "employment_type": "intern",
-  "company_meta": {
-   "site": "https://www.poshenergy.com",
-   "one_liner": "Turning power into AI compute at speed with modular data centers at…",
-   "batch": "Winter 2022",
-   "team_size": 10,
-   "funding": {
-    "status": "yc_only",
-    "round": "YC Winter 2022"
-   }
-  }
  }
 ]

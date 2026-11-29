@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T05:41:33+00:00",
+ "at": "2026-11-29T04:45:40+00:00",
  "items": [
   {
    "key": "ats_raw",
@@ -11,7 +11,7 @@
   },
   {
    "key": "yc_raw",
-   "value": 3
+   "value": 2
   },
   {
    "key": "hn_story",
@@ -23,7 +23,7 @@
   },
   {
    "key": "shixiseng_candidates",
-   "value": 375
+   "value": 376
   },
   {
    "key": "shixiseng_raw",
@@ -44,13 +44,13 @@
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-11-28T05:41:33+00:00",
-    "total": 80,
+    "updated_at": "2026-11-29T04:45:40+00:00",
+    "total": 81,
     "remote": 26,
-    "china_onsite": 54,
+    "china_onsite": 55,
     "added_today": 7,
-    "removed_7d": 17,
-    "companies": 45,
+    "removed_7d": 18,
+    "companies": 46,
     "sources": [
      "ashby",
      "eleduck",
@@ -67,7 +67,7 @@
   },
   {
    "key": "seconds",
-   "value": 730
+   "value": 612
   }
  ]
 }
