@@ -44,7 +44,7 @@
 
 | 方式 | 渠道 | 频率 |
 |---|---|---|
-| 程序自动抓取 | Ashby / Greenhouse / Lever 等官方招聘接口、YC Work at a Startup、Hacker News「Who is hiring」、实习僧、电鸭社区、融资新闻 RSS | 每天 08:00（北京时间） |
+| 程序自动抓取 | Ashby / Greenhouse / Lever 等官方招聘接口、YC Work at a Startup、Hacker News「Who is hiring」、实习僧、电鸭社区、融资新闻 RSS | 每天早上 8 点前（北京时间） |
 | 浏览器人工巡检 | Boss 直聘、LinkedIn、X、JobsDB、即刻、牛客、Wellfound、脉脉、小红书 | 每天，人工审核后收录 |
 | 社区投稿 | 任何人都可以 [提交岗位](https://github.com/chaoyue005/ai-intern-radar/issues/new?template=submit-job.yml) | 审核后收录 |
 

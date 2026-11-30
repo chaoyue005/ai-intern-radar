@@ -2,7 +2,8 @@ name: 每日更新
 
 on:
   schedule:
-    - cron: "0 0 * * *"      # 北京时间 08:00
+    # 北京时间 03:47 触发。GitHub 定时任务常延迟数小时（整点最拥挤，所以避开整点），提前触发保证 8 点前更新完
+    - cron: "47 19 * * *"
   workflow_dispatch: {}       # 也可以在 Actions 页面手动点「Run workflow」
   push:
     branches: [main]
