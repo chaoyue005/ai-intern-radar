@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from scripts.common import classify, company_index  # noqa: E402
-from scripts.pipeline import _company, _lane, freshness_status  # noqa: E402
+from scripts.pipeline import _company, _lane, company_reject, freshness_status  # noqa: E402
 
 
 def job(title, desc="", loc="", company="X", **kw):
@@ -31,6 +31,21 @@ class FilterOut(unittest.TestCase):
         idx = company_index()
         for name in ["冰创未来", "LockedIn AI"]:
             self.assertTrue(_company(job("运营实习", company=name), idx)["blocked"], name)
+
+    def test_big_tech_excluded(self):
+        idx = company_index()
+        for name in ["字节跳动", "百度", "小红书"]:
+            self.assertIn("big_tech", company_reject(_company(job("运营实习", company=name), idx)), name)
+        self.assertEqual(company_reject(_company(job("运营实习", company="FORMAS.AI"), idx)), [])
+
+    def test_part_time_not_intern(self):
+        c = classify(job("月薪3000起｜招聘海外短视频运营的兼职伙伴（AI短剧·远程兼职）", "在校生可", "远程"))
+        self.assertFalse(c["keep"])
+        self.assertTrue(classify(job("AI 内容运营实习生（可兼职）", "远程", "远程"))["keep"])
+
+    def test_eleduck_anonymous_skipped(self):
+        from scripts.fetchers.eleduck import ANON, _poster
+        self.assertEqual(_poster({"user": {"nickname": "138****1234"}}), ANON)
 
     def test_rally_zombie(self):
         self.assertEqual(freshness_status("2020-01-01", None, None, "2020-01-01"), "zombie")

@@ -19,6 +19,10 @@ BASE = "https://www.shixiseng.com"
 logging.getLogger("fontTools").setLevel(logging.ERROR)
 
 
+class NotFound(Exception):
+    """单个岗位页 404（岗位已删除），跳过即可，不算渠道失败。"""
+
+
 class Blocked(Exception):
     pass
 
@@ -35,6 +39,8 @@ def _decode(s: requests.Session, text: str) -> str:
 
 def _get(s: requests.Session, url: str, **kw) -> str:
     r = s.get(url, headers=UA, timeout=20, **kw)
+    if r.status_code in (404, 410):
+        raise NotFound(url)
     if r.status_code != 200 or "captcha" in r.url:
         raise Blocked(f"{r.status_code} {r.url}")
     return _decode(s, r.text)
@@ -112,8 +118,13 @@ def fetch_all(log) -> list[dict]:
                     break
         out = []
         for iid, it in list(seen.items())[: cfg.get("max_details", 150)]:
-            d = detail(s, iid)
-            time.sleep(cfg.get("delay_seconds", 2.5))
+            try:
+                d = detail(s, iid)
+            except NotFound:
+                log("shixiseng_skipped_404", iid)
+                continue
+            finally:
+                time.sleep(cfg.get("delay_seconds", 2.5))
             if d["offline"]:
                 continue
             # AI 相关性：标题/公司名/公司简介直接命中，或描述里至少出现 2 次 AI 信号

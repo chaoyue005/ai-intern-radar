@@ -138,6 +138,16 @@ def freshness_status(posted_at, first_seen, deadline, last_verified_at) -> str:
     return "open"
 
 
+def company_reject(comp: dict) -> list[str]:
+    """公司层面的排除：声誉风险公司、大厂（平台只收 AI 初创公司）。"""
+    out = []
+    if comp.get("blocked"):
+        out.append("blocked_company")
+    if comp.get("big_tech") and criteria().get("exclude_big_tech", True):
+        out.append("big_tech")
+    return out
+
+
 def _score(j: dict) -> float:
     w = criteria()["ranking"]
     s = 0.0
@@ -193,8 +203,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
             continue
         cls = classify(j)
         comp = _company(j, idx)
-        if comp["blocked"]:
-            cls["reasons"].append("blocked_company")
+        bad = company_reject(comp)
+        if bad:
+            cls["reasons"] += bad
             cls["keep"] = False
         soft = {"overseas_onsite", "region_limited"}  # 这两项可能被 AI 改判
         if cls["keep"] or set(cls["reasons"]) <= soft:
@@ -313,7 +324,10 @@ def main():
             continue
         try:
             got = mod.fetch_all(log)
-            if not got and load_json(cache, []):
+            # 渠道正常返回了帖子、只是全被规则筛掉时，0 条是真实结果，不算失败
+            seen = sum(i["value"] for i in log.items
+                       if i["key"] in (f"{name}_seen", f"{name}_candidates") and isinstance(i["value"], int))
+            if not got and not seen and load_json(cache, []):
                 # 抓到 0 条但上次有数据：大概率是被拦或改版，沿用旧数据，交给 health 报警
                 log(f"{name}_failed", "本次抓到 0 条，已沿用上次数据")
                 raw.extend(load_json(cache, []))

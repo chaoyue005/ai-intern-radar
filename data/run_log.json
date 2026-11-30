@@ -1,73 +1,32 @@
 {
- "at": "2026-11-30T05:16:10+00:00",
+ "at": "2026-11-30T14:17:25+00:00",
  "items": [
   {
-   "key": "ats_raw",
-   "value": 91
-  },
-  {
-   "key": "yc_companies",
-   "value": 868
-  },
-  {
-   "key": "yc_raw",
-   "value": 2
-  },
-  {
-   "key": "hn_story",
-   "value": "Ask HN: Who is hiring? (November 2026)"
-  },
-  {
-   "key": "hn_raw",
-   "value": 5
-  },
-  {
-   "key": "shixiseng_candidates",
-   "value": 372
-  },
-  {
-   "key": "shixiseng_raw",
-   "value": 97
+   "key": "eleduck_seen",
+   "value": 75
   },
   {
    "key": "eleduck_raw",
-   "value": 2
-  },
-  {
-   "key": "funding_leads",
-   "value": 2
-  },
-  {
-   "key": "enrich_skipped",
-   "value": "134 条（未设置 ANTHROPIC_API_KEY）"
+   "value": 0
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-11-30T05:16:10+00:00",
-    "total": 81,
-    "remote": 27,
-    "china_onsite": 54,
+    "updated_at": "2026-11-30T14:17:25+00:00",
+    "total": 40,
+    "remote": 24,
+    "china_onsite": 16,
     "added_today": 9,
-    "removed_7d": 22,
-    "companies": 45,
+    "removed_7d": 23,
+    "companies": 29,
     "sources": [
-     "ashby",
-     "eleduck",
-     "greenhouse",
-     "hn",
-     "lever",
-     "recruitee",
-     "shixiseng",
-     "smartrecruiters",
-     "workable",
-     "yc"
+     "eleduck"
     ]
    }
   },
   {
    "key": "seconds",
-   "value": 687
+   "value": 11
   }
  ]
 }

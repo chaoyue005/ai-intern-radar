@@ -1,3 +1,6 @@
+# 平台只收 AI 初创公司：大厂（companies.yaml 里 big_tech: true）一律排除
+exclude_big_tech: true
+
 # 筛选规则。想调整收录口径时，只改这个文件。
 # 所有正则大小写不敏感。
 
@@ -5,7 +8,7 @@ intern:
   # 必须命中其一（单词边界，避免误匹配 international）
   include: '\bintern(ship)?s?\b|实习|\bin[- ]residence\b|\bfellow(ship)?\b|\bambassador\b|\bco-?op\b'
   # 命中即排除（全职、高级职位）
-  exclude_title: '\b(senior|sr\.?|staff|principal|lead|head|director|manager|vp|chief(?! of staff intern))\b|全职|正式员工|社招|经理(?!助理)|总监|负责人'
+  exclude_title: '\b(senior|sr\.?|staff|principal|lead|head|director|manager|vp|chief(?! of staff intern))\b|全职|正式员工|社招|经理(?!助理)|总监|负责人|^(?!.*(实习|intern)).*兼职'
 
 technical:
   # 标题命中即视为技术岗（排除）
@@ -60,4 +63,4 @@ ranking:
   tier: {A: 30, B: 15, C: 0}
   deadline_within_14d: 20
   has_pay: 5
-  big_tech_penalty: 25   # 大厂不优先
+  big_tech_penalty: 25   # 仅在 exclude_big_tech 关闭时生效
