@@ -1,46 +1,132 @@
 {
- "at": "2026-12-01T19:42:38+00:00",
+ "at": "2026-12-01T21:55:56+00:00",
  "items": [
   {
+   "key": "ats_error",
+   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
+  },
+  {
+   "key": "ats_raw",
+   "value": 124
+  },
+  {
+   "key": "yc_companies",
+   "value": 872
+  },
+  {
+   "key": "yc_raw",
+   "value": 2
+  },
+  {
+   "key": "hn_story",
+   "value": "Ask HN: Who is hiring? (December 2026)"
+  },
+  {
+   "key": "hn_raw",
+   "value": 2
+  },
+  {
+   "key": "shixiseng_candidates",
+   "value": 1333
+  },
+  {
+   "key": "shixiseng_details_opened",
+   "value": 600
+  },
+  {
+   "key": "shixiseng_raw",
+   "value": 598
+  },
+  {
+   "key": "eleduck_seen",
+   "value": 150
+  },
+  {
+   "key": "eleduck_raw",
+   "value": 3
+  },
+  {
+   "key": "web3career_seen",
+   "value": 56
+  },
+  {
+   "key": "web3career_got",
+   "value": 16
+  },
+  {
+   "key": "dejob_seen",
+   "value": 250
+  },
+  {
+   "key": "dejob_got",
+   "value": 250
+  },
+  {
+   "key": "web3_raw",
+   "value": 266
+  },
+  {
+   "key": "funding_leads",
+   "value": 7
+  },
+  {
    "key": "enrich_skipped",
-   "value": "131 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "672 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-01T19:42:38+00:00",
-    "total": 74,
-    "crawled_at": null,
-    "remote": 24,
-    "china_onsite": 50,
-    "ai_list": 74,
-    "web3_list": 0,
+    "updated_at": "2026-12-01T21:55:56+00:00",
+    "total": 395,
+    "crawled_at": "2026-12-01T21:55:56+00:00",
+    "remote": 71,
+    "china_onsite": 324,
+    "ai_list": 365,
+    "web3_list": 30,
     "top_picks": [
-     "d2839bca5cd1",
+     "55665c772a09",
      "7ceedb9cf719",
-     "b7c2502c48eb",
      "a879d3305b62",
-     "bef304412290",
+     "47ad391a49b5",
      "693820e383f7",
-     "5b65653e1bda"
+     "2f068421f451",
+     "d9c97bcc2829"
     ],
-    "added_today_ai": 38,
-    "added_today_web3": 0,
-    "posted_7d": 24,
+    "added_today_ai": 351,
+    "added_today_web3": 30,
+    "posted_7d": 149,
     "by_source": {
-     "shixiseng": 68,
+     "shixiseng": 358,
+     "dejob": 24,
      "seed": 5,
-     "ashby": 1
+     "web3career": 4,
+     "ashby": 1,
+     "greenhouse": 1,
+     "lever": 1,
+     "eleduck": 1
     },
-    "added_today": 43,
-    "removed_7d": 26,
-    "companies": 42,
-    "sources": []
+    "added_today": 444,
+    "removed_7d": 77,
+    "companies": 200,
+    "sources": [
+     "ashby",
+     "dejob",
+     "eleduck",
+     "greenhouse",
+     "hn",
+     "lever",
+     "recruitee",
+     "shixiseng",
+     "smartrecruiters",
+     "web3career",
+     "workable",
+     "yc"
+    ]
    }
   },
   {
    "key": "seconds",
-   "value": 2
+   "value": 2185
   }
  ]
 }

@@ -48,16 +48,6 @@
   ]
  },
  {
-  "company": "OpenArt",
-  "title": "Strategy & Market Intelligence Intern (MBA)",
-  "url": "https://jobs.ashbyhq.com/openart/b71c3048-5216-49b1-aabf-d5b605da53bd",
-  "source": "ashby",
-  "reasons": [
-   "mba_only",
-   "overseas_onsite"
-  ]
- },
- {
   "company": "OpusClip",
   "title": "AI Research Intern",
   "url": "https://jobs.ashbyhq.com/opusclip/1966160d-8b4a-40f8-96c5-39a6d81122c2",
@@ -389,7 +379,7 @@
  {
   "company": "Scale AI",
   "title": "Software Engineering Intern (Summer 2027) ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
   "source": "greenhouse",
   "reasons": [
    "technical",
@@ -399,7 +389,7 @@
  {
   "company": "Scale AI",
   "title": "Software Engineering Intern (Summer 2027) ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
   "source": "greenhouse",
   "reasons": [
    "technical",
@@ -536,6 +526,132 @@
   ]
  },
  {
+  "company": "Bybit",
+  "title": "Big Data Development Engineer Intern",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "Bybit",
+  "title": "Mobile Development Engineer Intern",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016935101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "Bybit",
+  "title": "Test Development Engineer Intern",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971569101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "Bybit",
+  "title": "Test Development Engineer Intern",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971542101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Analytics Engineer Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Forward Deployed Engineer Intern (HR Technology)",
+  "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Machine Learning Engineer Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Security Engineer Intern",
+  "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Software Engineer Intern",
+  "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Software Engineer Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Ledger",
+  "title": "Products Analytics Engineer - Internship",
+  "url": "https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2",
+  "source": "ashby",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Bitpanda",
+  "title": "Intern, Data Engineering",
+  "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Bitpanda",
+  "title": "Intern, Engineering",
+  "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+  "source": "greenhouse",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "Veryfi, Inc.",
   "title": "Content Marketing Intern",
   "url": "https://www.ycombinator.com/companies/veryfi-inc/jobs/spmg6Ek-content-marketing-intern",
@@ -556,99 +672,2441 @@
   ]
  },
  {
-  "company": "Capix",
-  "title": "Social Media & Growth Intern",
-  "url": "https://www.ycombinator.com/companies/capix/jobs/N7aREz2-social-media-growth-intern",
-  "source": "yc",
-  "reasons": [
-   "us_only",
-   "region_limited"
-  ]
- },
- {
-  "company": "Roforco",
-  "title": "UGC content creator",
-  "url": "https://www.ycombinator.com/companies/roforco/jobs/vmYsJa5-ugc-content-creator",
-  "source": "yc",
-  "reasons": [
-   "us_only",
-   "region_limited"
-  ]
- },
- {
-  "company": "Landeed",
-  "title": "EIR: Entrepreneur In Residence",
-  "url": "https://www.ycombinator.com/companies/landeed/jobs/Xt8mnKh-eir-entrepreneur-in-residence",
-  "source": "yc",
-  "reasons": [
-   "overseas_onsite",
-   "us_only"
-  ]
- },
- {
-  "company": "Ohm",
-  "title": "Founding GTM Intern",
-  "url": "https://www.ycombinator.com/companies/ohm-2/jobs/gJ5Oglm-founding-gtm-intern",
-  "source": "yc",
-  "reasons": [
-   "overseas_onsite",
-   "us_only"
-  ]
- },
- {
-  "company": "loopfour",
-  "title": "Social Media Intern",
-  "url": "https://www.ycombinator.com/companies/loopfour/jobs/j8cWw7Z-social-media-intern",
-  "source": "yc",
-  "reasons": [
-   "us_only",
-   "region_limited"
-  ]
- },
- {
-  "company": "United Risk",
-  "title": "United Risk | Early-Career AI Engineers – Full-Stack, Data Science, Infrastructure/DevOps (10 openings) | New York, NY | HYBRID (2 days/week",
-  "url": "https://news.ycombinator.com/item?id=50338822",
+  "company": "Affitor",
+  "title": "Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https:/",
+  "url": "https://news.ycombinator.com/item?id=50716810",
   "source": "hn",
   "reasons": [
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Prowork",
+  "title": "Prowork | Senior SRE | NYC/SF ONSITE | Full-time We're expanding our platform to reach non-engineers in Finance, Ops, and Supply Chain to ru",
+  "url": "https://news.ycombinator.com/item?id=50716855",
+  "source": "hn",
+  "reasons": [
+   "senior_or_fulltime",
    "technical",
    "overseas_onsite"
   ]
  },
  {
-  "company": "玖玖造物",
-  "title": "海外AI产品经理（Ai内容+UGC/2000房补）",
-  "url": "https://www.shixiseng.com/intern/inn_i7cvtx7zuc3o",
+  "company": "DNA Future",
+  "title": "内容运营实习生（增长方向）",
+  "url": "https://www.shixiseng.com/intern/inn_9kefspn4svhj",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "时尚传媒",
+  "title": "ai 赋能新媒体增长助理（时尚-媒体-传媒）",
+  "url": "https://www.shixiseng.com/intern/inn_p5o9bzqtusoc",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "流声科技",
+  "title": "产品校园大使（用户增长）",
+  "url": "https://www.shixiseng.com/intern/inn_23itzsnoo5xw",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "滞宝堂平台",
+  "title": "运营实习生",
+  "url": "https://www.shixiseng.com/intern/inn_kosk1wvtznr0",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "梦理科技",
+  "title": "海外运营助理",
+  "url": "https://www.shixiseng.com/intern/inn_9hqlmpidm6yp",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "翊飞",
+  "title": "海外运营（人在当地）",
+  "url": "https://www.shixiseng.com/intern/inn_vcdjg4cm07rf",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "翊飞",
+  "title": "跨境电商运营实习生（人在当地）",
+  "url": "https://www.shixiseng.com/intern/inn_v1nso7wxyjjt",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "曲泉",
+  "title": "运营经理",
+  "url": "https://www.shixiseng.com/intern/inn_fkqsdcdglop2",
   "source": "shixiseng",
   "reasons": [
    "senior_or_fulltime"
   ]
  },
  {
-  "company": "这里陪伴",
-  "title": "AI产品运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_luccmnm8n0jy",
+  "company": "毛小汪",
+  "title": "线上微信营销",
+  "url": "https://www.shixiseng.com/intern/inn_wviln5sreueo",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
   ]
  },
  {
-  "company": "新达耘创",
-  "title": "AI 产品新媒体运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_es3po34wbher",
+  "company": "Nexmento",
+  "title": "市场部实习生",
+  "url": "https://www.shixiseng.com/intern/inn_38yrum1kmxj7",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
   ]
  },
  {
-  "company": "量投科技",
-  "title": "AIGC视频实习生",
-  "url": "https://www.shixiseng.com/intern/inn_v6ftf43wq8tq",
+  "company": "高品蔻洇",
+  "title": "市场营销实习生",
+  "url": "https://www.shixiseng.com/intern/inn_gffqbd3egjui",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
+  ]
+ },
+ {
+  "company": "研途考研",
+  "title": "校园大使（市场方向）",
+  "url": "https://www.shixiseng.com/intern/inn_bmwgcbdj7zbt",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "智鲲出海",
+  "title": "品牌商务BD实习生",
+  "url": "https://www.shixiseng.com/intern/inn_3qoneqkxq2cz",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Cider",
+  "title": "国际化品牌红人营销实习生(A219942)",
+  "url": "https://www.shixiseng.com/intern/inn_ogsf0bkrnnv0",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "西安初域矩创信息科技有限公司",
+  "title": "品牌文案策划（线上远程办公）",
+  "url": "https://www.shixiseng.com/intern/inn_f3zgklgqttix",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "粱大侠",
+  "title": "品牌推广实习生",
+  "url": "https://www.shixiseng.com/intern/inn_wo82mpqishfa",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "粱大侠",
+  "title": "品牌推广实习生",
+  "url": "https://www.shixiseng.com/intern/inn_wn9hzfkbhvda",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "因赛科技",
+  "title": "新媒体运营",
+  "url": "https://www.shixiseng.com/intern/inn_f7ahdt4s74dq",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "御宇",
+  "title": "内容运营",
+  "url": "https://www.shixiseng.com/intern/inn_3d2uchz2yiwo",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "巨星光电",
+  "title": "海外社媒运营",
+  "url": "https://www.shixiseng.com/intern/inn_81pcicgxsni8",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "网易",
+  "title": "小蜜蜂校园大使（线上社群运营）",
+  "url": "https://www.shixiseng.com/intern/inn_zb4pyffbg7lx",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "OPPO",
+  "title": "产品运营经理（用户与舆情运营方向）",
+  "url": "https://www.shixiseng.com/intern/inn_a7nfo4y0pkmj",
+  "source": "shixiseng",
+  "reasons": [
+   "senior_or_fulltime"
+  ]
+ },
+ {
+  "company": "网易有道",
+  "title": "产品运营实习生（英语测评）",
+  "url": "https://www.shixiseng.com/intern/inn_zxduf7nluv5x",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "晞炽科技",
+  "title": "产品运营",
+  "url": "https://www.shixiseng.com/intern/inn_yroxjuc9dtlt",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "晞炽科技",
+  "title": "产品运营",
+  "url": "https://www.shixiseng.com/intern/inn_mtwbqgekde9c",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "熊猫优选",
+  "title": "电商产品实习生",
+  "url": "https://www.shixiseng.com/intern/inn_6de9yocatf4g",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "畅指网络",
+  "title": "产品经理",
+  "url": "https://www.shixiseng.com/intern/inn_hibpla8aqkub",
+  "source": "shixiseng",
+  "reasons": [
+   "senior_or_fulltime"
+  ]
+ },
+ {
+  "company": "妙客莱音",
+  "title": "产品经理",
+  "url": "https://www.shixiseng.com/intern/inn_o0druadszeyl",
+  "source": "shixiseng",
+  "reasons": [
+   "senior_or_fulltime"
+  ]
+ },
+ {
+  "company": "Venuestay",
+  "title": "OTA线上房源BD拓展实习生（全远程/不限城市）",
+  "url": "https://www.shixiseng.com/intern/inn_qehbdo6eblja",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "第六天魔王",
+  "title": "跨境电商运营助理｜远程兼职｜在校大学生优先",
+  "url": "https://eleduck.com/posts/Ygf53K",
+  "source": "eleduck",
+  "reasons": [
+   "senior_or_fulltime"
+  ]
+ },
+ {
+  "company": "Bitpanda",
+  "title": "Intern Business Intelligence",
+  "url": "https://web3.career/trading-intern-summer-2027-dv-commodities-dvtrading/152634",
+  "source": "web3career",
+  "reasons": [
+   "europe_onsite",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Bitpanda",
+  "title": "Intern Automation Delivery QA",
+  "url": "https://web3.career/quantitative-analyst-intern-digital-assets-market-making-hft-keyrock/155863",
+  "source": "web3career",
+  "reasons": [
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Integra",
+  "title": "SUMMER Research Analyst Intern",
+  "url": "https://web3.career/summer-data-analyst-intern-integra/153537",
+  "source": "web3career",
+  "reasons": [
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Integra",
+  "title": "SPRING Research Analyst Intern",
+  "url": "https://web3.career/spring-data-analyst-intern-integra/153535",
+  "source": "web3career",
+  "reasons": [
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "BWC Crypto",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7680",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HeyBondio",
+  "title": "User Operation",
+  "url": "https://dejob.ai/jobDetail?id=7679",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "DeAgentAI",
+  "title": "UI/UX Interface Designer",
+  "url": "https://dejob.ai/jobDetail?id=7678",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Killara Securities Pty Ltd",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7677",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "NEXO APAC",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7676",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "StablePay",
+  "title": "Risk Operations",
+  "url": "https://dejob.ai/jobDetail?id=7674",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Morpho",
+  "title": "Protocol Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7673",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Product Designer",
+  "url": "https://dejob.ai/jobDetail?id=7672",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "FinTax",
+  "title": "Accountant",
+  "url": "https://dejob.ai/jobDetail?id=7671",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Alice AI",
+  "title": "Test Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7670",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7669",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Live Stream Host",
+  "url": "https://dejob.ai/jobDetail?id=7668",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "CNDT",
+  "title": "Fullstack Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7667",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "CNDT",
+  "title": "Mobile Developer",
+  "url": "https://dejob.ai/jobDetail?id=7666",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "OKX",
+  "title": "Community Manager",
+  "url": "https://dejob.ai/jobDetail?id=7664",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Ondo",
+  "title": "Data Scientist",
+  "url": "https://dejob.ai/jobDetail?id=7663",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Ondo",
+  "title": "Blockchain Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7662",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Partner Operation",
+  "url": "https://dejob.ai/jobDetail?id=7658",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "惊蛰量化",
+  "title": "Partner Operation",
+  "url": "https://dejob.ai/jobDetail?id=7657",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "CNDT",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7656",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Detrade",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7653",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "User Growth Operation",
+  "url": "https://dejob.ai/jobDetail?id=7652",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Dora",
+  "title": "User Growth Operation",
+  "url": "https://dejob.ai/jobDetail?id=7651",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Dora",
+  "title": "Finance Director",
+  "url": "https://dejob.ai/jobDetail?id=7650",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Head of Operations",
+  "url": "https://dejob.ai/jobDetail?id=7649",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Dean of Business School",
+  "url": "https://dejob.ai/jobDetail?id=7648",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7647",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7645",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "SEO Manager",
+  "url": "https://dejob.ai/jobDetail?id=7644",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Spot Operations",
+  "url": "https://dejob.ai/jobDetail?id=7642",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7641",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Merchant Operations",
+  "url": "https://dejob.ai/jobDetail?id=7640",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Head of Operations",
+  "url": "https://dejob.ai/jobDetail?id=7639",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7638",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7637",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Futures Operations",
+  "url": "https://dejob.ai/jobDetail?id=7636",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HavenCard",
+  "title": "Product Operation",
+  "url": "https://dejob.ai/jobDetail?id=7635",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Payment Merchant Manager",
+  "url": "https://dejob.ai/jobDetail?id=7634",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "PokePay",
+  "title": "Sales Development Representative",
+  "url": "https://dejob.ai/jobDetail?id=7631",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "Product Operation",
+  "url": "https://dejob.ai/jobDetail?id=7630",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7629",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Marketing Assistant",
+  "url": "https://dejob.ai/jobDetail?id=7628",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "UU WALLET",
+  "title": "DevOps Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7626",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "HRBP",
+  "url": "https://dejob.ai/jobDetail?id=7625",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BGX",
+  "title": "Golang Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7624",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Visual Designer",
+  "url": "https://dejob.ai/jobDetail?id=7623",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Event Planning",
+  "url": "https://dejob.ai/jobDetail?id=7622",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tovest",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7621",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Customer Service Representative",
+  "url": "https://dejob.ai/jobDetail?id=7620",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitunix exchange",
+  "title": "Customer Success Manager",
+  "url": "https://dejob.ai/jobDetail?id=7619",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7618",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7616",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7614",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Futures Operations",
+  "url": "https://dejob.ai/jobDetail?id=7613",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Social Media Manager",
+  "url": "https://dejob.ai/jobDetail?id=7611",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BitBaby",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7610",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BitBaby",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7609",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "BitBaby",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7608",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "NEXO APAC",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7607",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BYDFi",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7606",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "KAST",
+  "title": "Marketing Lead",
+  "url": "https://dejob.ai/jobDetail?id=7605",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Aave",
+  "title": "Content Creator",
+  "url": "https://dejob.ai/jobDetail?id=7604",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7603",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "GMGN",
+  "title": "Growth Manager",
+  "url": "https://dejob.ai/jobDetail?id=7602",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Marisa",
+  "title": "Graphic Designer",
+  "url": "https://dejob.ai/jobDetail?id=7601",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Kraken",
+  "title": "Frontend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7600",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7599",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "OneKey",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7598",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Node.js Developer",
+  "url": "https://dejob.ai/jobDetail?id=7596",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Talent Acquisition",
+  "url": "https://dejob.ai/jobDetail?id=7594",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7593",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Network Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7592",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Cryptography Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7591",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Platform Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7590",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Flutter Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7588",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstralX",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7587",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Test Development Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7586",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Security Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7585",
+  "source": "dejob",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7584",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Data Analyst",
+  "url": "https://dejob.ai/jobDetail?id=7583",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Java Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7582",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7581",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "ATTEX",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7580",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Canaan",
+  "title": "Legal Counsel",
+  "url": "https://dejob.ai/jobDetail?id=7579",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Ethena",
+  "title": "Accountant",
+  "url": "https://dejob.ai/jobDetail?id=7578",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Phantom",
+  "title": "Copywriter",
+  "url": "https://dejob.ai/jobDetail?id=7577",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Customer Support",
+  "url": "https://dejob.ai/jobDetail?id=7576",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7575",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7574",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Senior Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7573",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Senior Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7572",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "asymmetric research",
+  "title": "Project Manager",
+  "url": "https://dejob.ai/jobDetail?id=7571",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "OpenCrypto",
+  "title": "Business Development Lead（兼职）",
+  "url": "https://dejob.ai/jobDetail?id=7570",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Cumberland",
+  "title": "Software Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7569",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Chainalysis",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7568",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "StarPago",
+  "title": "Operation Manager",
+  "url": "https://dejob.ai/jobDetail?id=7567",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "StarPago",
+  "title": "Accountant",
+  "url": "https://dejob.ai/jobDetail?id=7566",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HavenCard",
+  "title": "Security Engineer（兼职）",
+  "url": "https://dejob.ai/jobDetail?id=7565",
+  "source": "dejob",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "HavenCard",
+  "title": "Risk Operations",
+  "url": "https://dejob.ai/jobDetail?id=7564",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BIT",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7562",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Social Media Operation",
+  "url": "https://dejob.ai/jobDetail?id=7561",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7560",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Top.Market",
+  "title": "Event Manager",
+  "url": "https://dejob.ai/jobDetail?id=7559",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tackzone Research",
+  "title": "Quant Researcher",
+  "url": "https://dejob.ai/jobDetail?id=7557",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7556",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Alphio AI",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7555",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Sphere",
+  "title": "Software Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7554",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Rain",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7553",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "PumkinVine",
+  "title": "Business Partner",
+  "url": "https://dejob.ai/jobDetail?id=7552",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Data Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7550",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Analytics Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7549",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Animoca Brands",
+  "title": "Senior Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7548",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Dejob 招聘方",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7546",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "UI/UX Interface Designer",
+  "url": "https://dejob.ai/jobDetail?id=7545",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bullbit",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7544",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "OneKey",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7542",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "PumkinVine",
+  "title": "Content Wrangler",
+  "url": "https://dejob.ai/jobDetail?id=7540",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Customer Support",
+  "url": "https://dejob.ai/jobDetail?id=7539",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Ondo",
+  "title": "Event Manager",
+  "url": "https://dejob.ai/jobDetail?id=7536",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Phantom",
+  "title": "Data Scientist",
+  "url": "https://dejob.ai/jobDetail?id=7535",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7534",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "MetaMask",
+  "title": "VIP Relationship Manager",
+  "url": "https://dejob.ai/jobDetail?id=7533",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Phantom",
+  "title": "AI Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7532",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "OneKey",
+  "title": "Operations and Maintenance Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7530",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "ZOOMEX",
+  "title": "Partner Operation",
+  "url": "https://dejob.ai/jobDetail?id=7528",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Social Media Operation",
+  "url": "https://dejob.ai/jobDetail?id=7527",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "KTX",
+  "title": "Brand Manager",
+  "url": "https://dejob.ai/jobDetail?id=7526",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7524",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "HR Manager",
+  "url": "https://dejob.ai/jobDetail?id=7523",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Top.Market",
+  "title": "Community Operations",
+  "url": "https://dejob.ai/jobDetail?id=7522",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "DevOps Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7521",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Plasma",
+  "title": "Growth Lead",
+  "url": "https://dejob.ai/jobDetail?id=7520",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "D0",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7519",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Ecosystem Manager",
+  "url": "https://dejob.ai/jobDetail?id=7517",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "OneWorld",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7516",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "OneWorld",
+  "title": "Fullstack Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7515",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "OneWorld",
+  "title": "Desktop R&D Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7514",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7512",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Senior Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7511",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Foreso",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7510",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Cathy - Headhunter",
+  "title": "SEO Manager",
+  "url": "https://dejob.ai/jobDetail?id=7509",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Java Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7508",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "XT",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7507",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "R3",
+  "title": "Marketing Lead",
+  "url": "https://dejob.ai/jobDetail?id=7506",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "BYDFi",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7505",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "SOLBIT",
+  "title": "Financial Products & Risk Manager",
+  "url": "https://dejob.ai/jobDetail?id=7504",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "KTX",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7503",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "KTX",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7502",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7501",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "DevOps Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7500",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Analytics Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7499",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Senior Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7498",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Frontend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7497",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Wintermute",
+  "title": "Legal Counsel",
+  "url": "https://dejob.ai/jobDetail?id=7496",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Flow Traders",
+  "title": "Quantitative Researcher",
+  "url": "https://dejob.ai/jobDetail?id=7495",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Adam",
+  "title": "Head of Operations",
+  "url": "https://dejob.ai/jobDetail?id=7494",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Treno Scope",
+  "title": "Market Maker Trader",
+  "url": "https://dejob.ai/jobDetail?id=7493",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BitFrog",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7492",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "fomo",
+  "title": "Product Designer",
+  "url": "https://dejob.ai/jobDetail?id=7490",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Android Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7489",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7488",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Stockcoin.ai",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7486",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Android Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7485",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "IOS Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7484",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "MEXC",
+  "title": "VIP Relationship Manager",
+  "url": "https://dejob.ai/jobDetail?id=7483",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7482",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Chicha",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7481",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Temporal",
+  "title": "Product Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7480",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": " Helius",
+  "title": "Recruiter",
+  "url": "https://dejob.ai/jobDetail?id=7479",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Davion Labs",
+  "title": "Frontend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7478",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Unibet",
+  "title": "Website Designer",
+  "url": "https://dejob.ai/jobDetail?id=7477",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Bitword Limited",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7476",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Mobile Developer",
+  "url": "https://dejob.ai/jobDetail?id=7475",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "BIT",
+  "title": "Technical Lead",
+  "url": "https://dejob.ai/jobDetail?id=7472",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Davion Labs",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7471",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7470",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "UU WALLET",
+  "title": "Test Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7468",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "XXKK",
+  "title": "SEO Manager",
+  "url": "https://dejob.ai/jobDetail?id=7467",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Business Lead",
+  "url": "https://dejob.ai/jobDetail?id=7465",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7464",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "BIT",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7463",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Morpho",
+  "title": "Executive Assistant",
+  "url": "https://dejob.ai/jobDetail?id=7462",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Starknet",
+  "title": "Security Researcher",
+  "url": "https://dejob.ai/jobDetail?id=7461",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Lecturer",
+  "url": "https://dejob.ai/jobDetail?id=7460",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Molecule",
+  "title": "Product Designer",
+  "url": "https://dejob.ai/jobDetail?id=7459",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Customer Service",
+  "url": "https://dejob.ai/jobDetail?id=7458",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "MyToken",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7457",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Hylo",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7454",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Ave.ai",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7453",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "BitBaby",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7451",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Xstable",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7449",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Head of Operations",
+  "url": "https://dejob.ai/jobDetail?id=7448",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Eileen",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7446",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Perle",
+  "title": "Country Lead",
+  "url": "https://dejob.ai/jobDetail?id=7445",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7444",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Streamflow",
+  "title": "Social Media Manager",
+  "url": "https://dejob.ai/jobDetail?id=7443",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7441",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Proto",
+  "title": "Marketing Lead",
+  "url": "https://dejob.ai/jobDetail?id=7440",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "WEEX ",
+  "title": "UI/UX Interface Designer",
+  "url": "https://dejob.ai/jobDetail?id=7439",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "Head of Growth",
+  "url": "https://dejob.ai/jobDetail?id=7438",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7437",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "DevOps Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7436",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "SmartX",
+  "title": "Golang Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7435",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Davion Labs",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7433",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "TianYue",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7432",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Social Media Operation",
+  "url": "https://dejob.ai/jobDetail?id=7431",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Davion Labs",
+  "title": "Business Manager",
+  "url": "https://dejob.ai/jobDetail?id=7430",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7429",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "BIT",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7428",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Operation Manager",
+  "url": "https://dejob.ai/jobDetail?id=7426",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "WEEX ",
+  "title": "Product Manager",
+  "url": "https://dejob.ai/jobDetail?id=7424",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Business Development Lead",
+  "url": "https://dejob.ai/jobDetail?id=7423",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Talent Acquisition",
+  "url": "https://dejob.ai/jobDetail?id=7422",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Xstable",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7421",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Douro Labs",
+  "title": "Brand Designer",
+  "url": "https://dejob.ai/jobDetail?id=7420",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Jump Crypto ",
+  "title": "Python Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7419",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Ethena",
+  "title": "Product Designer",
+  "url": "https://dejob.ai/jobDetail?id=7418",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Dejob 招聘方",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7417",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "FalconX",
+  "title": "Trader",
+  "url": "https://dejob.ai/jobDetail?id=7416",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Delivery Manager",
+  "url": "https://dejob.ai/jobDetail?id=7415",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Event Planning",
+  "url": "https://dejob.ai/jobDetail?id=7413",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Business Development",
+  "url": "https://dejob.ai/jobDetail?id=7411",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Business Director",
+  "url": "https://dejob.ai/jobDetail?id=7410",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
   ]
  },
  {
@@ -715,15 +3173,6 @@
   ]
  },
  {
-  "company": "OpenArt",
-  "title": "Early Adopter & Product Builder Intern, Creative AI",
-  "url": "https://jobs.ashbyhq.com/openart/8dd52ba6-a5b6-40b1-95fe-50de352fa254",
-  "source": "ashby",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
   "company": "Viggle",
   "title": "Growth & Community Intern",
   "url": "https://jobs.ashbyhq.com/viggle/1d3c72e6-2e2c-4c70-9483-95c25fad394b",
@@ -761,7 +3210,7 @@
  },
  {
   "company": "Plaud",
-  "title": "Global Talent Acquisition - San Francisco （Intern / Contract）",
+  "title": "Global Talent Acquisition （Intern / Contract）",
   "url": "https://jobs.ashbyhq.com/Plaud/3b0352aa-5404-4d8d-8b4e-44be079ad31e",
   "source": "ashby",
   "reasons": [
@@ -949,73 +3398,208 @@
   ]
  },
  {
-  "company": "HackQuest",
-  "title": "海外市场增长运营",
-  "url": "https://www.shixiseng.com/intern/inn_shqfzhjmocro",
-  "source": "shixiseng",
+  "company": "Coinbase",
+  "title": "Acceleration Programs Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Accounting Intern",
+  "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Associate Product Manager Intern",
+  "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Business Controller Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Credit Risk Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175369?gh_jid=8175369",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Employee and Workplace Experience Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Institutional Operations Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Internal Audit Analytics Intern",
+  "url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Internal Audit Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Payment Risk Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "People Analytics Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Policy Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Product Design Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Sales Intern",
+  "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Strategic Sourcing Intern",
+  "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Tax Information Reporting Intern",
+  "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Coinbase",
+  "title": "Tax Operations Intern",
+  "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
+  "source": "greenhouse",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Ledger",
+  "title": "Consolidation Intern",
+  "url": "https://jobs.ashbyhq.com/ledger/a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
+  "source": "ashby",
   "reasons": [
    "overseas_onsite"
   ]
  },
  {
-  "company": "喜播集团",
-  "title": "AI短视频运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_3ckl6d2ojqtu",
-  "source": "shixiseng",
+  "company": "SwissBorg",
+  "title": "Cybersecurity Intern",
+  "url": "https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb",
+  "source": "lever",
   "reasons": [
    "overseas_onsite"
   ]
  },
  {
-  "company": "芒果TV",
-  "title": "AI产品社群运营",
-  "url": "https://www.shixiseng.com/intern/inn_rotwx8tpl7co",
-  "source": "shixiseng",
+  "company": "BitGo",
+  "title": "Recruitment Coordinator - Intern (6 Months)",
+  "url": "https://job-boards.greenhouse.io/bitgo/jobs/8944293002",
+  "source": "greenhouse",
   "reasons": [
    "overseas_onsite"
   ]
  },
  {
-  "company": "北京金山办公软件股份有限公司",
-  "title": "产品实习生",
-  "url": "https://www.shixiseng.com/intern/inn_nvtez6e6xpwp",
-  "source": "shixiseng",
+  "company": "yomi88",
+  "title": "网红助理|全程远程|在校大学生或高中生优先",
+  "url": "https://eleduck.com/posts/98f9vD",
+  "source": "eleduck",
+  "reasons": [
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Adam",
+  "title": "Risk Control Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7612",
+  "source": "dejob",
   "reasons": [
    "overseas_onsite"
   ]
  },
  {
-  "company": "大源至诚",
-  "title": "AIGC抽卡师",
-  "url": "https://www.shixiseng.com/intern/inn_jwsdocdsasab",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "爱看互动",
-  "title": "AIGC视频剪辑",
-  "url": "https://www.shixiseng.com/intern/inn_ysmc8x8lryho",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "观察合创",
-  "title": "AIGC视频制作实习生",
-  "url": "https://www.shixiseng.com/intern/inn_su8r5izitijf",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "爱看互动",
-  "title": "AIGC专员（base郑州）",
-  "url": "https://www.shixiseng.com/intern/inn_rewcve8zgjaw",
-  "source": "shixiseng",
+  "company": "Adam",
+  "title": "Risk Control Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7538",
+  "source": "dejob",
   "reasons": [
    "overseas_onsite"
   ]
