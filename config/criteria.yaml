@@ -61,7 +61,7 @@ web3_entry_level: '实习|intern|兼职|part[- ]?time|应届|初级|助理|junio
 
 freshness:
   stale_days: 30     # 超过 30 天且今天没在原渠道再次看到 → 不展示
-  zombie_days: 75    # 超过 75 天一律视为僵尸岗
+  zombie_days: 45    # 超过 45 天一律视为僵尸岗（即使原渠道还挂着）
 
 # 排序权重（越大越靠前）
 ranking:
