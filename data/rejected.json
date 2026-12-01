@@ -652,6 +652,16 @@
   ]
  },
  {
+  "company": "SwissBorg",
+  "title": "Cybersecurity Intern",
+  "url": "https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb",
+  "source": "lever",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "Veryfi, Inc.",
   "title": "Content Marketing Intern",
   "url": "https://www.ycombinator.com/companies/veryfi-inc/jobs/spmg6Ek-content-marketing-intern",
@@ -971,6 +981,15 @@
    "europe_onsite",
    "us_only",
    "region_limited"
+  ]
+ },
+ {
+  "company": "SwissBorg",
+  "title": "Cybersecurity Intern",
+  "url": "https://web3.career/software-engineering-intern-waterloo-university-winter-session-brave/156061",
+  "source": "web3career",
+  "reasons": [
+   "technical"
   ]
  },
  {
@@ -3555,15 +3574,6 @@
   "title": "Consolidation Intern",
   "url": "https://jobs.ashbyhq.com/ledger/a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
   "source": "ashby",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "SwissBorg",
-  "title": "Cybersecurity Intern",
-  "url": "https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb",
-  "source": "lever",
   "reasons": [
    "overseas_onsite"
   ]

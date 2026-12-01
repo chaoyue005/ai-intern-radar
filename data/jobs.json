@@ -1,12 +1,12 @@
 {
  "stats": {
-  "updated_at": "2026-12-01T22:43:30+00:00",
-  "total": 324,
+  "updated_at": "2026-12-01T22:58:00+00:00",
+  "total": 323,
   "crawled_at": "2026-12-01T21:55:56+00:00",
-  "remote": 53,
+  "remote": 52,
   "china_onsite": 271,
   "ai_list": 306,
-  "web3_list": 18,
+  "web3_list": 17,
   "top_picks": [
    "55665c772a09",
    "7ceedb9cf719",
@@ -17,7 +17,7 @@
    "d9c97bcc2829"
   ],
   "added_today_ai": 294,
-  "added_today_web3": 18,
+  "added_today_web3": 17,
   "posted_7d": 149,
   "by_source": {
    "shixiseng": 299,
@@ -26,7 +26,6 @@
    "ashby": 1,
    "greenhouse": 1,
    "lever": 1,
-   "web3career": 1,
    "eleduck": 1
   },
   "added_today": 444,
@@ -5222,68 +5221,6 @@
    },
    "status": "open",
    "score": 105.0
-  },
-  {
-   "id": "f752a98475b2",
-   "title": "Cybersecurity Intern",
-   "apply_url": "https://web3.career/software-engineering-intern-waterloo-university-winter-session-brave/156061",
-   "apply_method": "web3career",
-   "source": "web3career",
-   "location": "Lausanne , (Anywhere)",
-   "lane": "remote",
-   "china_city": null,
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "hr",
-   "semi_technical": false,
-   "sector": "web3",
-   "entry_level": false,
-   "description": "Software Development Interns - Waterloo University Remote - Winter Session About Brave Brave is on a mission to protect the human right to privacy online. We ve built a free web browser that blocks creepy ads and trackers by default, a private search engine with a truly independent index, private AI assistant, latest privacy and security features, and a private ad network (opt-in!) that directly rewards you for your attention. Already over 120 million people regularly use Brave for a faster, more private web. Millions more switch every month. The internet is a sea of ads, hackers, and echo chambers. Big Tech makes huge profits off our data, and tells us what s true and what s not. Brave is fighting back. Join us! Brave is hiring 2 Software Engineer interns this fall from Waterloo University to assist adding AI, security and privacy features to our products. Software Developer Co-op - Internship Role One Contribute to the design, development, and maintenance of data-intensive systems and AI-powered services. Key responsibilities include: Build and maintain ETL pipelines for ingesting, transforming, and loading structured and unstructured data across internal systems Develop backend services and tooling in Python and TypeScript to support data processing workflows and API integrations Integrate and optimize LLM inference pipelines, including prompt engineering, model serving, and evaluation of large language model outputs Deploy and manage containerized workloads on Kubernetes, including writing manifests, configuring autoscaling, and troubleshooting cluster issues Collaborate with cross-functional teams to improve data quality, pipeline reliability, and system observability Software Developer (Privacy) Co-op - Internship Role 2 Contribute to the design, development, and shipping of privacy and security features in the Brave browser (based on Chromium). Key responsibilities include: Prototype, implement, and ship privacy-enhancing features end-to-end in C++ or Rust for the Brave browser Build browser-native privacy protections privacy-enhancing permissions and anti-fingerprinting defenses Navigate and contribute to an extremely large, complex codebase, applying knowledge of the Web security model and Chromium s architecture Work with Web technologies (HTML, CSS, JavaScript) to develop and validate browser features Collaborate async with a geographically-distributed, open source team using Git and GitHub Working at Brave - What we offer Ability to work remotely at an exciting and well-funded international startup headquartered in San Francisco Cutting-edge technology, allowing you to work with state-of-the-art tools and software solutions Competitive compensation of $6000.00 per month for 4 months. Great international exposure and team atmosphere If you are currently a student at Waterloo University, we would love to hear from you. We offer flexible schedules to accommodate your studies. When applying, mention the word CANDYSHOP to show you read the job post completely. This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they are human RNC4yNDkuMjIuMTQxM",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "SwissBorg",
-    "site": "swissborg.com",
-    "one_liner": null,
-    "chinese_team": false,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-10",
-   "deadline": null,
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-01",
-   "pay": {
-    "text": null
-   },
-   "days_text": null,
-   "months_text": null,
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 103.0
   },
   {
    "id": "1cfd92b913ad",
