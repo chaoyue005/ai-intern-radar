@@ -1,12 +1,12 @@
 {
  "stats": {
-  "updated_at": "2026-12-01T22:41:03+00:00",
-  "total": 352,
+  "updated_at": "2026-12-01T22:43:30+00:00",
+  "total": 324,
   "crawled_at": "2026-12-01T21:55:56+00:00",
-  "remote": 61,
-  "china_onsite": 291,
-  "ai_list": 328,
-  "web3_list": 24,
+  "remote": 53,
+  "china_onsite": 271,
+  "ai_list": 306,
+  "web3_list": 18,
   "top_picks": [
    "55665c772a09",
    "7ceedb9cf719",
@@ -16,22 +16,22 @@
    "2f068421f451",
    "d9c97bcc2829"
   ],
-  "added_today_ai": 314,
-  "added_today_web3": 24,
+  "added_today_ai": 294,
+  "added_today_web3": 18,
   "posted_7d": 149,
   "by_source": {
-   "shixiseng": 321,
-   "dejob": 19,
+   "shixiseng": 299,
+   "dejob": 15,
    "seed": 5,
-   "web3career": 3,
    "ashby": 1,
    "greenhouse": 1,
    "lever": 1,
+   "web3career": 1,
    "eleduck": 1
   },
   "added_today": 444,
   "removed_7d": 77,
-  "companies": 177,
+  "companies": 163,
   "sources": []
  },
  "jobs": [
@@ -1182,7 +1182,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 170.0
   },
   {
@@ -2883,7 +2883,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 145.0
   },
   {
@@ -2951,7 +2951,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 145.0
   },
   {
@@ -3019,7 +3019,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 145.0
   },
   {
@@ -3990,7 +3990,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 125.0
   },
   {
@@ -5156,7 +5156,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 105.0
   },
   {
@@ -5532,7 +5532,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 100.0
   },
   {
@@ -5780,7 +5780,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 100.0
   },
   {
@@ -7697,7 +7697,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 75.0
   },
   {
@@ -7825,7 +7825,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 75.0
   },
   {
@@ -8338,7 +8338,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 75.0
   },
   {
@@ -8402,7 +8402,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 75.0
   },
   {
@@ -9730,7 +9730,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 45.0
   },
   {
@@ -19317,7 +19317,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -20021,7 +20021,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -20341,7 +20341,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -20853,7 +20853,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -21301,7 +21301,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -21749,7 +21749,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -25201,7 +25201,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -25265,7 +25265,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0,
    "also_cities": []
   },
@@ -25970,7 +25970,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 25.0
   },
   {
@@ -27498,7 +27498,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "zombie",
    "score": 20.0
   },
   {
@@ -27738,7 +27738,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": 20.0
   },
   {
@@ -34557,7 +34557,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": -25.0
   },
   {
@@ -34877,7 +34877,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": -25.0
   },
   {
@@ -36352,7 +36352,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": -25.0
   },
   {
@@ -36672,7 +36672,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "zombie",
    "score": -25.0
   },
   {
