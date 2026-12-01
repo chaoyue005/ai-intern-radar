@@ -1,13 +1,24 @@
 {
  "stats": {
-  "updated_at": "2026-11-30T14:18:06+00:00",
+  "updated_at": "2026-12-01T09:16:35+00:00",
   "total": 40,
   "remote": 24,
   "china_onsite": 16,
-  "added_today": 9,
-  "removed_7d": 23,
-  "companies": 29,
-  "sources": []
+  "added_today": 7,
+  "removed_7d": 26,
+  "companies": 31,
+  "sources": [
+   "ashby",
+   "eleduck",
+   "greenhouse",
+   "hn",
+   "lever",
+   "recruitee",
+   "shixiseng",
+   "smartrecruiters",
+   "workable",
+   "yc"
+  ]
  },
  "jobs": [
   {
@@ -43,7 +54,7 @@
    "posted_at": null,
    "deadline": "2026-12-10",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "200-250/天",
     "min": 200.0,
@@ -69,185 +80,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 202.7
-  },
-  {
-   "id": "fee15d87581c",
-   "title": "Instagram 运营实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_5gj0hh95exu3",
-   "apply_method": "shixiseng",
-   "source": "seed",
-   "location": "远程",
-   "lane": "remote",
-   "china_city": null,
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "social",
-   "semi_technical": false,
-   "company": {
-    "name": "NemoVideo",
-    "site": "nemovideo.com",
-    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
-    "chinese_team": true,
-    "funding": {
-     "status": "verified",
-     "amount_usd": 10000000,
-     "lead": "IDG",
-     "needs_source": true
-    },
-    "tier": "A",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": null,
-   "deadline": "2026-11-30",
-   "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": null
-   },
-   "days_text": "5天/周",
-   "months_text": null,
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "融资有公开来源"
-    ],
-    "inferred": [],
-    "unverified": []
-   },
-   "status": "open",
-   "score": 197.7
-  },
-  {
-   "id": "d2839bca5cd1",
-   "title": "海外AI内容实习生【线上可转正】",
-   "apply_url": "https://www.shixiseng.com/intern/inn_xbkvcxgbw5vg",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "杭州 远程",
-   "lane": "remote",
-   "china_city": "杭州",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "content",
-   "semi_technical": false,
-   "company": {
-    "name": "NemoVideo",
-    "site": "nemovideo.com",
-    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
-    "chinese_team": true,
-    "funding": {
-     "status": "verified",
-     "amount_usd": 10000000,
-     "lead": "IDG",
-     "needs_source": true
-    },
-    "tier": "A",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-18",
-   "deadline": "2026-11-30",
-   "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "薪资面议"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "融资有公开来源"
-    ],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": []
-   },
-   "status": "open",
-   "score": 196.0,
-   "also_cities": [
-    "北京"
-   ]
-  },
-  {
-   "id": "c0602b8f3ffa",
-   "title": "海外内容运营实习生·AIGC·远程",
-   "apply_url": "https://www.shixiseng.com/intern/inn_wp2dhvjodxkq",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京 远程",
-   "lane": "remote",
-   "china_city": "北京",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "content",
-   "semi_technical": false,
-   "company": {
-    "name": "NemoVideo",
-    "site": "nemovideo.com",
-    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
-    "chinese_team": true,
-    "funding": {
-     "status": "verified",
-     "amount_usd": 10000000,
-     "lead": "IDG",
-     "needs_source": true
-    },
-    "tier": "A",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-18",
-   "deadline": "2026-11-30",
-   "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "薪资面议"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "融资有公开来源"
-    ],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": []
-   },
-   "status": "open",
-   "score": 196.0
+   "score": 202.3
   },
   {
    "id": "e7f98694b533",
@@ -282,7 +115,7 @@
    "posted_at": "2026-11-09",
    "deadline": "2026-12-10",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -306,7 +139,185 @@
     "unverified": []
    },
    "status": "open",
-   "score": 193.0
+   "score": 192.7
+  },
+  {
+   "id": "d2839bca5cd1",
+   "title": "海外AI内容实习生【线上可转正】",
+   "apply_url": "https://www.shixiseng.com/intern/inn_xbkvcxgbw5vg",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "杭州 远程",
+   "lane": "remote",
+   "china_city": "杭州",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "company": {
+    "name": "NemoVideo",
+    "site": "nemovideo.com",
+    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
+    "chinese_team": true,
+    "funding": {
+     "status": "verified",
+     "amount_usd": 10000000,
+     "lead": "IDG",
+     "needs_source": true
+    },
+    "tier": "A",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-12-01",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-11-23",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "薪资面议"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "融资有公开来源"
+    ],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 180.0,
+   "also_cities": [
+    "北京"
+   ]
+  },
+  {
+   "id": "c0602b8f3ffa",
+   "title": "海外内容运营实习生·AIGC·远程",
+   "apply_url": "https://www.shixiseng.com/intern/inn_wp2dhvjodxkq",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "北京 远程",
+   "lane": "remote",
+   "china_city": "北京",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "company": {
+    "name": "NemoVideo",
+    "site": "nemovideo.com",
+    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
+    "chinese_team": true,
+    "funding": {
+     "status": "verified",
+     "amount_usd": 10000000,
+     "lead": "IDG",
+     "needs_source": true
+    },
+    "tier": "A",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-12-01",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-11-23",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "薪资面议"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "融资有公开来源"
+    ],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 180.0
+  },
+  {
+   "id": "fee15d87581c",
+   "title": "Instagram 运营实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_5gj0hh95exu3",
+   "apply_method": "shixiseng",
+   "source": "seed",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "social",
+   "semi_technical": false,
+   "company": {
+    "name": "NemoVideo",
+    "site": "nemovideo.com",
+    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
+    "chinese_team": true,
+    "funding": {
+     "status": "verified",
+     "amount_usd": 10000000,
+     "lead": "IDG",
+     "needs_source": true
+    },
+    "tier": "A",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": null,
+   "deadline": "2026-11-30",
+   "first_seen": "2026-11-23",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": null
+   },
+   "days_text": "5天/周",
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "融资有公开来源"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "closed",
+   "score": 177.3
   },
   {
    "id": "7b948291662b",
@@ -341,7 +352,7 @@
    "posted_at": "2026-11-18",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -365,7 +376,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 176.0,
+   "score": 175.7,
    "also_cities": [
     "广州"
    ]
@@ -403,7 +414,7 @@
    "posted_at": "2026-11-18",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -427,66 +438,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 176.0
-  },
-  {
-   "id": "14b9cfc27697",
-   "title": "海外社媒运营实习生｜AI远程实习",
-   "apply_url": "https://www.shixiseng.com/intern/inn_a6cnn2fphqoi",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "深圳 远程",
-   "lane": "remote",
-   "china_city": "深圳",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "social",
-   "semi_technical": false,
-   "company": {
-    "name": "NemoVideo",
-    "site": "nemovideo.com",
-    "one_liner": "AI 视频剪辑智能体，面向海外创作者",
-    "chinese_team": true,
-    "funding": {
-     "status": "verified",
-     "amount_usd": 10000000,
-     "lead": "IDG",
-     "needs_source": true
-    },
-    "tier": "A",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-18",
-   "deadline": "2026-12-18",
-   "first_seen": "2026-11-30",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "薪资面议"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "融资有公开来源"
-    ],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": []
-   },
-   "status": "open",
-   "score": 176.0
+   "score": 175.7
   },
   {
    "id": "683531acc981",
@@ -521,7 +473,7 @@
    "posted_at": "2026-11-17",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -545,7 +497,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 175.7
+   "score": 175.3
   },
   {
    "id": "8d74b24d6fb2",
@@ -577,7 +529,7 @@
    "posted_at": "2026-11-11",
    "deadline": "2026-12-12",
    "first_seen": "2026-11-28",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "100-200/天",
     "min": 100.0,
@@ -605,7 +557,7 @@
     ]
    },
    "status": "open",
-   "score": 168.7,
+   "score": 168.3,
    "also_cities": [
     "北京"
    ]
@@ -640,7 +592,7 @@
    "posted_at": "2026-11-11",
    "deadline": "2026-12-11",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150-200/天",
     "min": 150.0,
@@ -668,7 +620,7 @@
     ]
    },
    "status": "open",
-   "score": 168.7
+   "score": 168.3
   },
   {
    "id": "06437862491f",
@@ -700,7 +652,7 @@
    "posted_at": "2026-11-21",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -724,7 +676,7 @@
     ]
    },
    "status": "open",
-   "score": 167.0
+   "score": 166.7
   },
   {
    "id": "7ceedb9cf719",
@@ -756,7 +708,7 @@
    "posted_at": "2026-11-26",
    "deadline": null,
    "first_seen": "2026-11-26",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": null
    },
@@ -780,7 +732,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 163.7
+   "score": 163.3
   },
   {
    "id": "4800c0280a4c",
@@ -812,7 +764,7 @@
    "posted_at": "2026-11-10",
    "deadline": "2026-12-09",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -836,7 +788,7 @@
     ]
    },
    "status": "open",
-   "score": 163.3
+   "score": 163.0
   },
   {
    "id": "90ad4458e1f6",
@@ -888,7 +840,67 @@
     "unverified": []
    },
    "status": "open",
-   "score": 162.7
+   "score": 162.3
+  },
+  {
+   "id": "b7c2502c48eb",
+   "title": "海外增长营销实习生（AI 产品方向）",
+   "apply_url": "https://www.shixiseng.com/intern/inn_ggoji1psnjo2",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海 远程",
+   "lane": "remote",
+   "china_city": "上海",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "company": {
+    "name": "灵之宇",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-30",
+   "deadline": "2027-03-03",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "150-200/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 154.7
   },
   {
    "id": "a879d3305b62",
@@ -920,7 +932,7 @@
    "posted_at": "2026-11-26",
    "deadline": "2026-12-27",
    "first_seen": "2026-11-27",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150-200/天",
     "min": 150.0,
@@ -948,7 +960,7 @@
     ]
    },
    "status": "open",
-   "score": 153.7
+   "score": 153.3
   },
   {
    "id": "cba6fb925b33",
@@ -980,7 +992,7 @@
    "posted_at": "2026-11-23",
    "deadline": "2026-12-24",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "100-200/天",
     "min": 100.0,
@@ -1008,7 +1020,66 @@
     ]
    },
    "status": "open",
-   "score": 152.7
+   "score": 152.3
+  },
+  {
+   "id": "bef304412290",
+   "title": "AI产品运营实习生（远程实习）",
+   "apply_url": "https://www.shixiseng.com/intern/inn_k16qmgaxnsr5",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "杭州 远程",
+   "lane": "remote",
+   "china_city": "杭州",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "company": {
+    "name": "Picwiz AI",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-12-01",
+   "deadline": "2027-01-18",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "薪资面议"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 150.0,
+   "also_cities": [
+    "上海"
+   ]
   },
   {
    "id": "693820e383f7",
@@ -1040,7 +1111,7 @@
    "posted_at": "2026-11-30",
    "deadline": "2027-01-14",
    "first_seen": "2026-11-24",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -1064,7 +1135,7 @@
     ]
    },
    "status": "open",
-   "score": 150.0
+   "score": 149.7
   },
   {
    "id": "5b65653e1bda",
@@ -1096,7 +1167,7 @@
    "posted_at": "2026-11-27",
    "deadline": "2026-12-26",
    "first_seen": "2026-11-27",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },
@@ -1120,7 +1191,7 @@
     ]
    },
    "status": "open",
-   "score": 149.0
+   "score": 148.7
   },
   {
    "id": "9f7c76f61c73",
@@ -1152,7 +1223,7 @@
    "posted_at": "2026-10-01",
    "deadline": "2027-10-01",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "100-200/天",
     "min": 100.0,
@@ -1212,7 +1283,7 @@
    "posted_at": "2026-07-06",
    "deadline": "2027-07-07",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "80-150/天",
     "min": 80.0,
@@ -1298,7 +1369,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 137.7
+   "score": 137.3
   },
   {
    "id": "5b7cadd64940",
@@ -1334,7 +1405,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": null
    },
@@ -1356,7 +1427,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 137.7
+   "score": 137.3
   },
   {
    "id": "c6e8110a8671",
@@ -1392,7 +1463,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": null
    },
@@ -1414,355 +1485,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 137.7
-  },
-  {
-   "id": "391567f004f5",
-   "title": "AI 产品运营实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_g59qcribmaqa",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "杭州",
-   "lane": "china_onsite",
-   "china_city": "杭州",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "pm",
-   "semi_technical": false,
-   "company": {
-    "name": "元狲",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-10",
-   "deadline": "2026-12-11",
-   "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "100-200/天",
-    "min": 100.0,
-    "max": 200.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "4个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 68.3
-  },
-  {
-   "id": "8b1d9f67605f",
-   "title": "AI产品运营助理（AI开源工具方向） | 可转正",
-   "apply_url": "https://www.shixiseng.com/intern/inn_ozvhbfmu4ig7",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京",
-   "lane": "china_onsite",
-   "china_city": "北京",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "ops",
-   "semi_technical": false,
-   "company": {
-    "name": "情感机器",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-10",
-   "deadline": "2026-12-11",
-   "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "250-300/天",
-    "min": 250.0,
-    "max": 300.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 68.3
-  },
-  {
-   "id": "183b9200ee91",
-   "title": "美术助理实习生（AIGC）",
-   "apply_url": "https://www.shixiseng.com/intern/inn_hothsau2qusc",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "广州",
-   "lane": "china_onsite",
-   "china_city": "广州",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "marketing",
-   "semi_technical": false,
-   "company": {
-    "name": "元图互动",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-04-07",
-   "deadline": "2026-12-04",
-   "first_seen": "2026-11-26",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "120-150/天",
-    "min": 120.0,
-    "max": 150.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "zombie",
-   "score": 65.0
-  },
-  {
-   "id": "09123dc7edc8",
-   "title": "可转正·AI+短视频/内容运营/综合运营助理",
-   "apply_url": "https://www.shixiseng.com/intern/inn_kfbejg7usukh",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海",
-   "lane": "china_onsite",
-   "china_city": "上海",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "content",
-   "semi_technical": false,
-   "company": {
-    "name": "雄启新程",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-30",
-   "first_seen": "2026-11-29",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "200-250/天",
-    "min": 200.0,
-    "max": 250.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "4天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 55.0
-  },
-  {
-   "id": "812c86d982e9",
-   "title": "AI产品 海外内容运营",
-   "apply_url": "https://www.shixiseng.com/intern/inn_k0hhsqmyjczb",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京",
-   "lane": "china_onsite",
-   "china_city": "北京",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "content",
-   "semi_technical": false,
-   "company": {
-    "name": "鹤冲天科技",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-27",
-   "deadline": "2026-12-27",
-   "first_seen": "2026-11-27",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "150-200/天",
-    "min": 150.0,
-    "max": 200.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "4天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 54.0
-  },
-  {
-   "id": "3ae38086bb69",
-   "title": "AI产品 海外达人运营",
-   "apply_url": "https://www.shixiseng.com/intern/inn_9y6qhi10vegt",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京",
-   "lane": "china_onsite",
-   "china_city": "北京",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "social",
-   "semi_technical": false,
-   "company": {
-    "name": "鹤冲天科技",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "blocked": null,
-    "batch": null,
-    "team_size": null
-   },
-   "posted_at": "2026-11-26",
-   "deadline": "2026-12-27",
-   "first_seen": "2026-11-27",
-   "last_verified_at": "2026-11-30",
-   "pay": {
-    "text": "150-200/天",
-    "min": 150.0,
-    "max": 200.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "4天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 53.7
+   "score": 137.3
   },
   {
    "id": "1cfd92b913ad",
@@ -1794,7 +1517,7 @@
    "posted_at": "2026-11-24",
    "deadline": "2026-12-15",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150-250/天",
     "min": 150.0,
@@ -1820,7 +1543,355 @@
     ]
    },
    "status": "open",
-   "score": 53.0
+   "score": 72.7
+  },
+  {
+   "id": "391567f004f5",
+   "title": "AI 产品运营实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_g59qcribmaqa",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "杭州",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "pm",
+   "semi_technical": false,
+   "company": {
+    "name": "元狲",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-10",
+   "deadline": "2026-12-11",
+   "first_seen": "2026-11-23",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "100-200/天",
+    "min": 100.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "4个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 68.0
+  },
+  {
+   "id": "183b9200ee91",
+   "title": "美术助理实习生（AIGC）",
+   "apply_url": "https://www.shixiseng.com/intern/inn_hothsau2qusc",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "广州",
+   "lane": "china_onsite",
+   "china_city": "广州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "company": {
+    "name": "元图互动",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-04-07",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-11-26",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "120-150/天",
+    "min": 120.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "zombie",
+   "score": 65.0
+  },
+  {
+   "id": "4782de8e2716",
+   "title": "AIGC产品视觉设计师",
+   "apply_url": "https://www.shixiseng.com/intern/inn_cnz4zoqseash",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "杭州",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "company": {
+    "name": "吉上策展",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-30",
+   "deadline": "2026-12-31",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "50-100/天",
+    "min": 50.0,
+    "max": 100.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 54.7
+  },
+  {
+   "id": "09123dc7edc8",
+   "title": "可转正·AI+短视频/内容运营/综合运营助理",
+   "apply_url": "https://www.shixiseng.com/intern/inn_kfbejg7usukh",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "company": {
+    "name": "雄启新程",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-30",
+   "deadline": "2026-12-30",
+   "first_seen": "2026-11-29",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "200-250/天",
+    "min": 200.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "4天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 54.7
+  },
+  {
+   "id": "812c86d982e9",
+   "title": "AI产品 海外内容运营",
+   "apply_url": "https://www.shixiseng.com/intern/inn_k0hhsqmyjczb",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "company": {
+    "name": "鹤冲天科技",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-27",
+   "deadline": "2026-12-27",
+   "first_seen": "2026-11-27",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "150-200/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "4天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 53.7
+  },
+  {
+   "id": "3ae38086bb69",
+   "title": "AI产品 海外达人运营",
+   "apply_url": "https://www.shixiseng.com/intern/inn_9y6qhi10vegt",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "social",
+   "semi_technical": false,
+   "company": {
+    "name": "鹤冲天科技",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "blocked": null,
+    "batch": null,
+    "team_size": null
+   },
+   "posted_at": "2026-11-26",
+   "deadline": "2026-12-27",
+   "first_seen": "2026-11-27",
+   "last_verified_at": "2026-12-01",
+   "pay": {
+    "text": "150-200/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "4天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 53.3
   },
   {
    "id": "b4c4ece449c5",
@@ -1852,7 +1923,7 @@
    "posted_at": "2026-11-24",
    "deadline": "2027-07-15",
    "first_seen": "2026-11-26",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "120-150/天",
     "min": 120.0,
@@ -1878,7 +1949,7 @@
     ]
    },
    "status": "open",
-   "score": 53.0
+   "score": 52.7
   },
   {
    "id": "0c3f4114c1e0",
@@ -1910,7 +1981,7 @@
    "posted_at": "2026-11-23",
    "deadline": "2026-12-24",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "180-200/天",
     "min": 180.0,
@@ -1936,7 +2007,7 @@
     ]
    },
    "status": "open",
-   "score": 52.7
+   "score": 52.3
   },
   {
    "id": "e9920d1d4626",
@@ -1968,7 +2039,7 @@
    "posted_at": "2026-11-20",
    "deadline": "2026-12-31",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "100-200/天",
     "min": 100.0,
@@ -1994,7 +2065,7 @@
     ]
    },
    "status": "open",
-   "score": 51.7
+   "score": 51.3
   },
   {
    "id": "acdaae31f33a",
@@ -2026,7 +2097,7 @@
    "posted_at": "2026-11-20",
    "deadline": "2027-11-21",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150-250/天",
     "min": 150.0,
@@ -2052,7 +2123,7 @@
     ]
    },
    "status": "open",
-   "score": 51.7
+   "score": 51.3
   },
   {
    "id": "e25d5021a9cb",
@@ -2084,7 +2155,7 @@
    "posted_at": "2026-11-20",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "200-300/天",
     "min": 200.0,
@@ -2110,7 +2181,7 @@
     ]
    },
    "status": "open",
-   "score": 51.7
+   "score": 51.3
   },
   {
    "id": "cb77832352ed",
@@ -2142,7 +2213,7 @@
    "posted_at": "2026-11-12",
    "deadline": "2027-01-14",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150/天",
     "min": 150.0,
@@ -2168,7 +2239,7 @@
     ]
    },
    "status": "open",
-   "score": 49.0
+   "score": 48.7
   },
   {
    "id": "c6d24817aeeb",
@@ -2200,7 +2271,7 @@
    "posted_at": "2026-10-24",
    "deadline": "2027-01-20",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "80-100/天",
     "min": 80.0,
@@ -2258,7 +2329,7 @@
    "posted_at": "2026-09-24",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "200/天",
     "min": 200.0,
@@ -2316,7 +2387,7 @@
    "posted_at": "2026-04-28",
    "deadline": "2026-12-24",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "100-150/天",
     "min": 100.0,
@@ -2374,7 +2445,7 @@
    "posted_at": "2026-10-27",
    "deadline": "2027-10-28",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "150-200/天",
     "min": 150.0,
@@ -2432,7 +2503,7 @@
    "posted_at": "2026-10-26",
    "deadline": "2027-10-27",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-11-30",
+   "last_verified_at": "2026-12-01",
    "pay": {
     "text": "薪资面议"
    },

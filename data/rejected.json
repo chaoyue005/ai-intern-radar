@@ -556,6 +556,59 @@
   ]
  },
  {
+  "company": "Capix",
+  "title": "Social Media & Growth Intern",
+  "url": "https://www.ycombinator.com/companies/capix/jobs/N7aREz2-social-media-growth-intern",
+  "source": "yc",
+  "reasons": [
+   "crypto",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Roforco",
+  "title": "UGC content creator",
+  "url": "https://www.ycombinator.com/companies/roforco/jobs/vmYsJa5-ugc-content-creator",
+  "source": "yc",
+  "reasons": [
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Landeed",
+  "title": "EIR: Entrepreneur In Residence",
+  "url": "https://www.ycombinator.com/companies/landeed/jobs/Xt8mnKh-eir-entrepreneur-in-residence",
+  "source": "yc",
+  "reasons": [
+   "crypto",
+   "overseas_onsite",
+   "us_only"
+  ]
+ },
+ {
+  "company": "Ohm",
+  "title": "Founding GTM Intern",
+  "url": "https://www.ycombinator.com/companies/ohm-2/jobs/gJ5Oglm-founding-gtm-intern",
+  "source": "yc",
+  "reasons": [
+   "overseas_onsite",
+   "us_only"
+  ]
+ },
+ {
+  "company": "loopfour",
+  "title": "Social Media Intern",
+  "url": "https://www.ycombinator.com/companies/loopfour/jobs/j8cWw7Z-social-media-intern",
+  "source": "yc",
+  "reasons": [
+   "crypto",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
   "company": "United Risk",
   "title": "United Risk | Early-Career AI Engineers – Full-Stack, Data Science, Infrastructure/DevOps (10 openings) | New York, NY | HYBRID (2 days/week",
   "url": "https://news.ycombinator.com/item?id=50338822",
@@ -573,6 +626,15 @@
   "reasons": [
    "crypto",
    "overseas_onsite"
+  ]
+ },
+ {
+  "company": "百度",
+  "title": "AI增长产品实习生（J107695）",
+  "url": "https://www.shixiseng.com/intern/inn_x7ftranzivq4",
+  "source": "shixiseng",
+  "reasons": [
+   "big_tech"
   ]
  },
  {
@@ -648,6 +710,15 @@
   ]
  },
  {
+  "company": "字节跳动",
+  "title": "用户增长实习生 - AI创新业务",
+  "url": "https://www.shixiseng.com/intern/inn_77j6k4g4pd9o",
+  "source": "shixiseng",
+  "reasons": [
+   "big_tech"
+  ]
+ },
+ {
   "company": "小红书",
   "title": "创新产品增长运营实习生（海外留学生优先）可线上",
   "url": "https://www.shixiseng.com/intern/inn_awzjvczokiyt",
@@ -687,24 +758,6 @@
   "company": "众安保险",
   "title": "体验运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_pciyuq3hkqgn",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "好未来",
-  "title": "策略运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_8ytyqf1af2nk",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "众安国际",
-  "title": "体验运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_wcvqikh8s4gp",
   "source": "shixiseng",
   "reasons": [
    "big_tech"
@@ -765,21 +818,21 @@
   ]
  },
  {
-  "company": "网易有道",
-  "title": "AI漫剧-产品运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_fi2yskmgi9rg",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
   "company": "这里陪伴",
   "title": "AI产品运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_luccmnm8n0jy",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
+  ]
+ },
+ {
+  "company": "字节跳动",
+  "title": "AI产品运营实习生-抖音电商",
+  "url": "https://www.shixiseng.com/intern/inn_ucewxpufsrtj",
+  "source": "shixiseng",
+  "reasons": [
+   "big_tech"
   ]
  },
  {
@@ -822,15 +875,6 @@
   "company": "美团",
   "title": "AI产品运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_cvdnrxfxq3kc",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "AI产品运营实习生-抖音电商",
-  "url": "https://www.shixiseng.com/intern/inn_ucewxpufsrtj",
   "source": "shixiseng",
   "reasons": [
    "big_tech"
@@ -972,9 +1016,9 @@
   ]
  },
  {
-  "company": "百度",
-  "title": "文旅AIGC实习生",
-  "url": "https://www.shixiseng.com/intern/inn_seocbczjfmyb",
+  "company": "哔哩哔哩",
+  "title": "AIGC活动运营实习生",
+  "url": "https://www.shixiseng.com/intern/inn_bdatrxzbaaro",
   "source": "shixiseng",
   "reasons": [
    "big_tech"
@@ -1002,15 +1046,6 @@
   "company": "快手",
   "title": "AIGC直播产品组实习生",
   "url": "https://www.shixiseng.com/intern/inn_jy0z5hfgksm4",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "喜马拉雅",
-  "title": "AIGC音色运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_afq3kkol18fe",
   "source": "shixiseng",
   "reasons": [
    "big_tech"
@@ -1260,15 +1295,6 @@
   ]
  },
  {
-  "company": "OpenAI",
-  "title": "Executive in Residence, Cyber",
-  "url": "https://jobs.ashbyhq.com/openai/6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
-  "source": "ashby",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
   "company": "Scale AI",
   "title": "Finance Fellow - Human Frontier Collective",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565836005",
@@ -1326,15 +1352,6 @@
   "company": "喜播集团",
   "title": "AI短视频运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_3ckl6d2ojqtu",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "有见求职",
-  "title": "运营支持实习生",
-  "url": "https://www.shixiseng.com/intern/inn_j9hpm42bopc4",
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
