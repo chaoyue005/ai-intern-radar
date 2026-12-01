@@ -2,8 +2,8 @@ name: 每日更新
 
 on:
   schedule:
-    # GitHub 定时任务常延迟数小时甚至被跳过，所以在北京时间 03:47–07:17 之间设多个触发点；
-    # 当天第一次成功更新后，后面的触发会自动跳过（见 gate），保证 8 点前更新完且每天只更新一次
+    # 每 2 天更新一次。GitHub 定时任务常延迟数小时甚至被跳过，所以每天北京时间 03:47–07:17 设多个触发点；
+    # gate 会跳过「今天或昨天已经抓取过」的触发，保证隔天 8 点前更新完、每 2 天只抓一次
     - cron: "47 19 * * *"   # 北京 03:47
     - cron: "17 21 * * *"   # 北京 05:17
     - cron: "37 22 * * *"   # 北京 06:37
@@ -35,16 +35,18 @@ jobs:
         name: 今天（北京时间）已更新过就跳过定时触发
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> $GITHUB_OUTPUT; exit 0; fi
-          last=$(python3 -c "import json,datetime as d;u=json.load(open('data/jobs.json'))['stats']['updated_at'];print(d.datetime.fromisoformat(u).astimezone(d.timezone(d.timedelta(hours=8))).date())" 2>/dev/null || echo none)
+          # 每 2 天全量抓取一次：上次抓取是今天或昨天（北京时间）就跳过
+          last=$(python3 -c "import json,datetime as d;st=json.load(open('data/jobs.json'))['stats'];u=st.get('crawled_at') or st['updated_at'];print(d.datetime.fromisoformat(u).astimezone(d.timezone(d.timedelta(hours=8))).date())" 2>/dev/null || echo none)
           today=$(TZ=Asia/Shanghai date +%F)
-          echo "上次更新 $last，今天 $today"
-          if [ "$last" = "$today" ]; then echo "run=false" >> $GITHUB_OUTPUT; else echo "run=true" >> $GITHUB_OUTPUT; fi
+          yday=$(TZ=Asia/Shanghai date -d yesterday +%F)
+          echo "上次抓取 $last，今天 $today"
+          if [ "$last" = "$today" ] || [ "$last" = "$yday" ]; then echo "run=false" >> $GITHUB_OUTPUT; else echo "run=true" >> $GITHUB_OUTPUT; fi
 
   update:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

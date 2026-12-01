@@ -14,8 +14,30 @@ hn:
 shixiseng:
   enabled: true
   pages_per_keyword: 2
-  delay_seconds: 2.5   # 低频访问
-  max_details: 150     # 每天最多打开的详情页数
+  delay_seconds: 2.0   # 低频访问
+  max_details: 600     # 每天最多新打开的详情页数（7 天内看过的直接复用，不重复打开）
+  # 线下城市（4 月中回国后），岗位族关键词在每个城市各查一页
+  cities: [上海, 深圳, 广州, 杭州, 北京, 香港]
+  family_keywords:
+    - 增长 实习
+    - 海外运营 实习
+    - 市场 实习
+    - 品牌 实习
+    - 新媒体运营 实习
+    - 内容运营 实习
+    - 社媒运营 实习
+    - 社群运营 实习
+    - 产品运营 实习
+    - 用户运营 实习
+    - 产品经理 实习
+    - 商务 BD 实习
+    - 战略 实习
+    - 行业研究 实习
+    - 总裁办 实习
+    - 用户研究 实习
+    - 招聘 实习
+    - AI训练师
+  # AI 方向关键词（全国）
   keywords:
     - AI海外增长
     - AI出海运营
@@ -30,13 +52,32 @@ shixiseng:
     - AI 产品经理实习
     - AI 商务 实习
     - 大模型 运营 实习
+    - 智能体 实习
+  # 远程（全国）
+  remote_keywords:
     - AI 远程实习
-  # 仅保留公司名或描述与 AI 相关的岗位
+    - 远程实习 运营
+    - 线上实习 市场
+    - 远程 内容 实习
+    - 远程 新媒体 实习
+    - 居家 实习 海外
+  # Web3 / 加密（全国）
+  web3_keywords:
+    - Web3
+    - 区块链 运营
+    - 区块链 实习
+    - 数字资产 实习
+    - 加密 市场
   ai_signal: 'AI|AIGC|大模型|人工智能|智能体|Agent|LLM|GPT|生成式|多模态|机器人|数字人|算法驱动'
 
 eleduck:
   enabled: true
-  pages: 3
+  pages: 6
+
+web3:
+  enabled: true
+  web3career_pages: 4    # web3.career 实习列表，每页约 15 条，按时间倒序
+  dejob_pages: 5         # Dejob（华语 Web3 招聘），每页 50 条
 
 funding_rss:
   enabled: true
@@ -47,30 +88,44 @@ funding_rss:
   funding_signal: 'raise[sd]?|funding|seed|series [a-e]|融资|领投|天使轮|[a-e] ?轮|pre-?a'
   ai_signal: '\bAI\b|artificial intelligence|LLM|agent|generative|大模型|人工智能|智能体|AIGC'
 
-# Chrome 巡检（在你电脑上运行）的关键词，见 patrol/PATROL.md
+# Chrome 巡检（每天 09:00 在你的 Mac 上运行）的关键词，见 patrol/PATROL.md
 patrol:
   boss:
-    - AI海外增长实习
-    - 远程实习 AI 海外
-    - 海外增长 远程 实习
-    - GTM 实习 AI
-    - AI Agent 海外 增长 实习
+    - AI 运营实习
     - AI 产品运营 实习
-    - AI 内容运营 实习
-  boss_cities: [上海, 杭州, 深圳, 广州, 北京]
+    - 海外运营 实习
+    - 海外增长 实习
+    - 新媒体运营 实习
+    - 内容运营 实习
+    - 市场 实习 AI
+    - 商务 BD 实习
+    - 远程实习
+    - Web3 运营 实习
+    - 区块链 实习
+  boss_cities: [全国, 上海, 深圳, 广州, 杭州, 北京]
   linkedin:
-    - AI startup intern marketing remote
-    - AI growth intern remote
-    - GTM intern AI
-    - product marketing intern AI
-    - content intern AI startup
+    - AI marketing intern
+    - growth intern AI
+    - GTM intern
+    - content intern AI
+    - operations intern AI
+    - web3 marketing intern
+    - crypto intern
+  linkedin_locations: [Remote, Hong Kong, Shanghai, Shenzhen]
   x:
-    - '(招聘 OR 在招) 实习 (增长 OR 运营 OR GTM OR 社媒) AI'
-    - '(hiring) intern (growth OR marketing OR GTM) AI remote'
-    - '"founding" intern (marketing OR growth OR GTM) AI'
-  jobsdb: [AI intern marketing, AI intern operations]
-  jike: [AI 实习 招聘, 出海 实习 远程]
-  nowcoder: [AI 运营 实习, AI 产品 实习]
-  wellfound: [marketing intern AI, growth intern AI]
-  maimai: [AI 实习 运营]
-  xiaohongshu: [AI 实习 远程, AI 出海 实习, 内推 AI 运营]
+    - '(招聘 OR 在招 OR 内推) 实习 (增长 OR 运营 OR GTM OR 社媒 OR 市场) AI'
+    - '(hiring) intern (growth OR marketing OR GTM OR community) AI remote'
+    - '(招聘 OR 内推) 实习 (Web3 OR 加密 OR 交易所)'
+    - '(hiring) intern (web3 OR crypto) (marketing OR community OR BD OR operations)'
+  jobsdb: [AI intern marketing, AI intern operations, web3 intern, crypto intern, marketing intern]
+  ctgoodjobs: [AI intern, web3 intern, marketing intern]
+  jike: [AI 实习 招聘, 出海 实习 远程, Web3 实习]
+  nowcoder: [AI 运营 实习, AI 产品 实习, 市场 实习]
+  wellfound: [marketing intern AI, growth intern AI, operations intern, crypto intern]
+  maimai: [AI 实习 运营, Web3 实习]
+  xiaohongshu: [AI 实习 远程, AI 出海 实习, 内推 AI 运营, Web3 实习, 交易所 实习]
+  exchanges:   # 程序访问不到的交易所官网，巡检时看一眼校招/实习页
+    - https://www.bitget.com/careers
+    - https://www.gate.com/careers
+    - https://www.kucoin.com/careers
+    - https://www.htx.com/careers

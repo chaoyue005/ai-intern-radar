@@ -1,42 +1,38 @@
-# 每日 Chrome 巡检说明（给 Claude 定时任务用）
+# 每日 Chrome 巡检说明（定时任务每天北京时间 09:00 执行）
 
-> 这份文件是定时任务的说明书。每天北京时间 09:00，Claude 桌面版按这里的步骤，在**你已经登录的 Chrome**里巡检登录类渠道，把候选岗位交给你审核。
+> 在**用户已经登录的 Chrome**里，用 Claude in Chrome 工具巡检需要登录的渠道，把岗位**直接收录**到网站（不再等用户审核）。
+> 项目目录：`/Users/chaoyuechen/Documents/AI-Intern-Radar/ai-intern-radar`
 
-## 规则（必须遵守）
-1. **只访问下面列出的渠道和关键词**，不点开与岗位无关的页面（省 token）。
-2. 列表页先看标题：标题里没有「实习 / intern」或者明显是技术岗（工程师、算法、开发、研发、测试），**不点开**。
-3. 每个渠道每天最多点开 **8 条**详情；整次巡检最多 **50 条**。
-4. 遇到验证码、登录弹窗、「访问异常」提示：**立即停止这个渠道**，在报告里注明，不尝试绕过。
-5. 只读不写：不投递、不发消息、不点赞、不关注、不改任何账号设置。
-6. 候选必须满足：AI 公司 + 非技术实习 + 有薪 + （可远程，或者在上海 / 杭州 / 深圳 / 广州 / 北京）。不要 Web3、不要全职。
+## 必须遵守
+1. 只访问下表的渠道和 `config/sources.yaml → patrol` 里的关键词，不打开无关页面。用 `get_page_text` 读文字，不截图（省 token）。
+2. 列表页先看标题：没有「实习 / intern / 兼职 / 应届 / junior」或明显是技术岗（工程师、算法、开发、研发、测试、前端、后端）的，**不点开**。
+3. 每个渠道最多点开 **12 条**详情，整次巡检最多 **80 条**。
+4. 遇到验证码、登录弹窗、「访问异常」：**立刻停止这个渠道**，记下来，不尝试绕过。
+5. 只读：不投递、不发消息、不点赞、不关注、不改设置。在新标签页里操作，不动用户已经打开的标签页。
+6. 收录条件：非技术实习（Web3 方向也可以是兼职 / 初级 / 应届的非技术岗）+ 有薪 + （远程，或者在上海 / 深圳 / 广州 / 杭州 / 北京 / 香港）+ 发布或刷新在 30 天内。不限于 AI 初创，大厂和其他科技公司也收，AI 和 Web3 优先。
+7. **JD 原文一字不删**：description 里放详情页上的完整职位描述，company_intro 放公司介绍原文。
 
-## 渠道和关键词
-关键词在 `config/sources.yaml` 的 `patrol` 部分，可以随时改。
-
+## 渠道
 | 渠道 | 怎么搜 |
 |---|---|
-| Boss 直聘 zhipin.com | 每个关键词搜一次；城市依次选「全国」和 `boss_cities` 里的城市（只看第一页） |
-| LinkedIn Jobs | 关键词 + 筛选 Experience level = Internship；再筛一次 Remote |
-| X / Twitter | 用 `x` 里的搜索式，切到「最新」，只看最近 3 天 |
-| JobsDB 香港 hk.jobsdb.com | `jobsdb` 关键词 |
-| 即刻 web.okjike.com | `jike` 关键词，看最近 7 天 |
-| 牛客 nowcoder.com | `nowcoder` 关键词，实习板块 |
-| Wellfound wellfound.com | `wellfound` 关键词，Job type = Internship |
-| 脉脉 maimai.cn | `maimai` 关键词，只看招聘帖 |
-| 小红书网页版 xiaohongshu.com（不登录） | `xiaohongshu` 关键词；出现登录弹窗就跳过 |
+| Boss 直聘 | `https://www.zhipin.com/web/geek/job?query=关键词&city=城市码`。城市码：全国 100010000、上海 101020100、深圳 101280600、广州 101280100、杭州 101210100、北京 101010100。只看第一页。先出现「请稍候」页面是正常的，等 5 秒会自动进入结果。列表页的薪资会被字体隐藏，要从详情页取。 |
+| LinkedIn Jobs | 关键词 × `linkedin_locations`，筛选 Experience level = Internship，按最新排序，只看 1 页 |
+| X | 用 `x` 搜索式，切到「最新」，只看最近 7 天 |
+| JobsDB 香港 hk.jobsdb.com / CTgoodjobs | `jobsdb`、`ctgoodjobs` 关键词 |
+| 即刻 / 牛客 / 脉脉 / Wellfound | 对应关键词，只看最近 14 天 |
+| 小红书网页版（不登录） | `xiaohongshu` 关键词，出现登录弹窗就跳过 |
+| 交易所官网 | `exchanges` 里的链接，看有没有实习 / 校招岗位 |
 
-## 各渠道已知情况（2026-11-23 实测）
-- **Boss 直聘**：打开搜索链接 `https://www.zhipin.com/web/geek/job?query=关键词&city=100010000`（全国；上海 101020100、杭州 101210100、深圳 101280600、广州 101280100、北京 101010100）。先出现「请稍候」页面是正常的，等 5 秒会自动进入结果，不是验证码。用 `get_page_text` 读列表即可（列表里包含公司、天数/周、月数、地点），只对候选岗位点开详情拿 JD。列表页的薪资数字被字体隐藏，显示为「-元/天」，要从详情页取，取不到就留空。
-- 用 `get_page_text` 读文字，不要截图（省 token）。
-
-## 输出
-1. 把候选写进 `patrol/inbox/YYYY-MM-DD.json`（今天日期），格式是数组，每条：
+## 输出（按顺序做完）
+1. 写 `patrol/inbox/YYYY-MM-DD.json`（今天日期），格式是数组，每条：
    ```json
-   {"company": "", "title": "", "apply_url": "", "source": "boss|linkedin|x|jobsdb|jike|nowcoder|wellfound|maimai|xiaohongshu",
-    "location": "", "pay_text": "", "deadline": "", "description": "JD 原文（尽量完整）", "note": "为什么值得收录 / 有什么疑点"}
+   {"company": "", "title": "", "apply_url": "详情页链接", "source": "boss|linkedin|x|jobsdb|ctgoodjobs|jike|nowcoder|wellfound|maimai|xiaohongshu|exchange",
+    "location": "城市，或「远程」", "pay_text": "", "deadline": "", "posted_at": "YYYY-MM-DD 或空",
+    "sector": "ai|web3|空", "contact_email": "JD 里写的 HR 邮箱，没有就空",
+    "company_intro": "公司介绍原文", "description": "JD 原文，一字不删"}
    ```
-2. 先运行 `.venv/bin/python -m scripts.inbox patrol/inbox/今天.json --check`，它会按网站同样的规则预筛，并标出已经收录过的。
-3. 在对话里给用户看一张**编号清单**（公司、岗位、地点、薪资、来源、疑点），问：「哪些收录？」
-4. 用户回复后运行 `.venv/bin/python -m scripts.inbox patrol/inbox/今天.json --approve 1,3,4`（或 `--approve all`）。
-5. `git add data/manual_jobs.yaml patrol/inbox && git commit -m "巡检收录 今天日期" && git push`。推送后网站会在几分钟内自动更新。
-6. 最后一句话汇报：每个渠道看了几条、收录几条、哪些渠道被拦。
+2. 再写 `patrol/inbox/YYYY-MM-DD.report.json`，记录每个渠道的结果：
+   `{"boss": {"status": "ok|login_required|captcha|blocked|empty", "seen": 0, "collected": 0, "note": ""}, ...}`
+3. 运行：`.venv/bin/python -m scripts.inbox patrol/inbox/今天.json --auto`（按网站同样的规则自动收录新岗位，已收录的刷新核实日期）
+4. 运行：`git add data/manual_jobs.yaml patrol/inbox && git commit -m "巡检收录 今天日期" && git pull --rebase && git push`。推送后网站会在几分钟内自动更新。
+5. 最后用中文给用户发一段汇报：每个渠道是否访问成功、看了几条、收录几条；**访问不了的渠道必须写清楚原因**（需要登录 / 验证码 / 被拦），不能略过。

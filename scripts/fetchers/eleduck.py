@@ -1,4 +1,4 @@
-"""电鸭社区（远程工作）。只看招聘分类，保留提到实习且与 AI 相关的帖子。"""
+"""电鸭社区（远程工作）。只看招聘分类，保留提到实习的帖子（AI / Web3 只做标签，不再作为门槛）。"""
 from __future__ import annotations
 
 import requests
@@ -18,7 +18,6 @@ def _poster(p: dict) -> str:
 def fetch_all(log) -> list[dict]:
     cfg = sources()["eleduck"]
     intern = rx(criteria()["intern"]["include"] + r"|在校|大学生|应届")
-    ai = rx(sources()["shixiseng"]["ai_signal"])
     tech = rx(criteria()["technical"]["exclude_title"])
     out, seen = [], 0
     for page in range(1, cfg.get("pages", 3) + 1):
@@ -31,7 +30,7 @@ def fetch_all(log) -> list[dict]:
         for p in posts:
             title = p.get("full_title") or p.get("title") or ""
             summary = strip_html(p.get("summary") or "")
-            if not intern.search(f"{title} {summary}") or not ai.search(f"{title} {summary}") or tech.search(title):
+            if not intern.search(f"{title} {summary}") or tech.search(title):
                 continue
             # 匿名发帖人、志愿者代发的帖子看不出是哪家公司，无法核实融资
             if _poster(p) == ANON or "志愿者发布" in title:

@@ -115,3 +115,20 @@
 - {name: 博世中国, big_tech: true}
 - {name: 众安保险, big_tech: true, aliases: [众安国际]}
 - {name: 途家网, big_tech: true}
+
+# —— Web3 / 加密：交易所与头部项目官网招聘页（ATS 已验证可访问，2026-12-01） ——
+- {sector: web3, name: Binance 币安, aliases: [Binance, 币安], site: binance.com, ats: {type: greenhouse, slug: binance}, chinese_team: true, notable: true, funding: {status: unverified}}
+- {sector: web3, name: OKX 欧易, aliases: [OKX, 欧易], site: okx.com, ats: {type: greenhouse, slug: okx}, chinese_team: true, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Bybit, site: bybit.com, ats: {type: greenhouse, slug: bybit}, chinese_team: true, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Animoca Brands, site: animocabrands.com, ats: {type: lever, slug: animocabrands}, chinese_team: true, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Coinbase, site: coinbase.com, ats: {type: greenhouse, slug: coinbase}, notable: true, funding: {status: public}}
+- {sector: web3, name: Ripple, site: ripple.com, ats: {type: greenhouse, slug: ripple}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Circle, site: circle.com, ats: {type: ashby, slug: circle}, notable: true, funding: {status: public}}
+- {sector: web3, name: Ledger, site: ledger.com, ats: {type: ashby, slug: ledger}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Bitpanda, site: bitpanda.com, ats: {type: greenhouse, slug: bitpanda}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: SwissBorg, site: swissborg.com, ats: {type: lever, slug: swissborg}, funding: {status: unverified}}
+- {sector: web3, name: BitGo, site: bitgo.com, ats: {type: greenhouse, slug: bitgo}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Phantom, site: phantom.com, ats: {type: ashby, slug: phantom}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Consensys, site: consensys.io, ats: {type: greenhouse, slug: consensys}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Fireblocks, site: fireblocks.com, ats: {type: greenhouse, slug: fireblocks}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: MoonPay, site: moonpay.com, ats: {type: lever, slug: moonpay}, notable: true, funding: {status: unverified}}

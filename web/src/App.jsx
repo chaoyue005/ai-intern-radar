@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
-  FAMILY, GOAL, REPO, SOURCE, STATUS, SUBMIT, TIER, daysUntil, domainOf, fresh, groupCompanies,
+  CITIES, FAMILY, GOAL, REPO, SOURCE, STATUS, SUBMIT, TIER, cityOf, daysSince, daysUntil, domainOf, fresh, groupCompanies,
   money, siteUrl, store, tierLabel,
 } from './lib'
 
@@ -77,7 +77,7 @@ function FundingLine({ c }) {
 
 function laneLabel(j) {
   if (j.lane === 'remote') return { text: j.remote === 'remote_ok' ? '远程' : '远程待确认', cls: 'text-mint border-mint/30 bg-mint/10' }
-  const cities = [j.china_city, ...(j.also_cities || [])].filter(Boolean).join(' / ')
+  const cities = [cityOf(j), ...(j.also_cities || [])].filter(Boolean).join(' / ')
   return { text: cities || '线下', cls: 'text-amber border-amber/30 bg-amber/10' }
 }
 
@@ -95,7 +95,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
     else next[j.id] = { status, title: j.title, company: j.company.name, url: j.apply_url, deadline: j.deadline, at: new Date().toISOString().slice(0, 10) }
     setMine(next)
   }
-  const hasDetail = j.duties_zh?.length || j.requirements_zh?.length
+  const hasDetail = j.description || j.company_intro || j.duties_zh?.length || j.requirements_zh?.length
   return (
     <div className={`group rounded-xl border bg-ink-900/60 transition hover:border-ink-600 ${m ? 'border-brand/50' : 'border-ink-800'}`}>
       <div className="flex flex-wrap items-start gap-3 p-3.5 sm:flex-nowrap">
@@ -103,6 +103,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
         <div className="min-w-0 flex-1">
           {showCompany && <button onClick={() => onCompany?.(j.company.name)} className="text-xs text-ink-300 hover:text-white">{j.company.name}</button>}
           <div className="font-medium leading-snug text-white">{j.title}</div>
+          {j.pick_reasons?.length > 0 && <div className="mt-1 text-xs text-brand">推荐理由：{j.pick_reasons.join(' · ')}</div>}
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             <Pill className={lane.cls}><Icon d={j.lane === 'remote' ? I.globe : I.pin} className="h-3 w-3" />{lane.text}</Pill>
             {j.lane === 'remote' && j.work_auth !== 'us_only' && <Pill className="border-mint/30 bg-mint/10 text-mint">不卡签证</Pill>}
@@ -112,17 +113,27 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {(j.months_text || j.duration_months) && <Pill className="border-ink-700 bg-ink-800 text-ink-300">{j.months_text || `${j.duration_months}个月`}</Pill>}
             {dl !== null && dl >= 0 && <Pill className={dl <= 3 ? 'border-red-400/40 bg-red-400/10 text-red-300' : 'border-ink-700 bg-ink-800 text-ink-300'}>{dl <= 7 ? `${dl} 天后截止` : `截止 ${j.deadline.slice(5)}`}</Pill>}
             {j.portfolio_required && <Pill className="border-ink-700 bg-ink-800 text-ink-300">需作品集</Pill>}
+            {j.sector === 'ai' && <Pill className="border-sky-400/30 bg-sky-400/10 text-sky-300">AI 公司</Pill>}
+            {j.sector === 'web3' && <Pill className="border-violet-400/30 bg-violet-400/10 text-violet-300">Web3</Pill>}
+            {j.entry_level && <Pill className="border-amber/30 bg-amber/10 text-amber" title="Web3 实习岗位很少，这里补充了兼职/初级/应届的非技术岗">初级/兼职（非实习）</Pill>}
+            {j.company.big_tech && <Pill className="border-ink-700 bg-ink-800 text-ink-300">大厂</Pill>}
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-ink-400">
             <span className={fr.cls}>● {fr.text}</span>
             <span>来源 {SOURCE[j.source] || j.source}</span>
             {j.skills?.length > 0 && <span>能力：{j.skills.join(' · ')}</span>}
-            {hasDetail ? <button onClick={() => setOpen(!open)} className="text-brand hover:underline">{open ? '收起' : '职责与要求'}</button> : null}
+            {j.contact_email && <a href={`mailto:${j.contact_email}`} className="text-brand hover:underline">{j.contact_email}</a>}
+            {hasDetail ? <button onClick={() => setOpen(!open)} className="text-brand hover:underline">{open ? '收起' : '查看 JD 原文'}</button> : null}
           </div>
           {open && (
-            <div className="mt-3 grid gap-3 rounded-lg border border-ink-800 bg-ink-950/60 p-3 text-sm sm:grid-cols-2">
-              <div><div className="mb-1 text-xs text-ink-400">做什么</div><ul className="space-y-1 text-ink-100">{j.duties_zh.map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
-              <div><div className="mb-1 text-xs text-ink-400">要什么人</div><ul className="space-y-1 text-ink-100">{j.requirements_zh.map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
+            <div className="mt-3 space-y-3 rounded-lg border border-ink-800 bg-ink-950/60 p-3 text-sm leading-relaxed text-ink-100">
+              {j.company_intro && <div><div className="mb-1 text-xs text-ink-400">公司介绍（原文）</div><p className="whitespace-pre-wrap">{j.company_intro}</p></div>}
+              {j.description
+                ? <div><div className="mb-1 text-xs text-ink-400">岗位描述（原文，未删减）</div><p className="whitespace-pre-wrap">{j.description}</p></div>
+                : <div className="grid gap-3 sm:grid-cols-2">
+                    <div><div className="mb-1 text-xs text-ink-400">做什么</div><ul className="space-y-1">{(j.duties_zh || []).map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
+                    <div><div className="mb-1 text-xs text-ink-400">要什么人</div><ul className="space-y-1">{(j.requirements_zh || []).map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
+                  </div>}
             </div>
           )}
         </div>
@@ -219,7 +230,7 @@ function Activity({ changes }) {
   const groups = useMemo(() => {
     const g = {}; changes.forEach(c => { (g[c.date] ||= []).push(c) }); return Object.entries(g).slice(0, 14)
   }, [changes])
-  if (!groups.length) return <Empty title="还没有动态" body="每天更新后，这里会列出新增和下线的岗位。" />
+  if (!groups.length) return <Empty title="还没有动态" body="每次更新后，这里会列出新增和下线的岗位。" />
   return (
     <div className="space-y-6">
       {groups.map(([d, items]) => {
@@ -295,20 +306,37 @@ function Empty({ title, body }) {
 
 /* ---------- 页面 ---------- */
 
-const DEFAULT_F = { lane: 'remote', q: '', family: null, chinese: false, verified: false, hideBig: false, sort: 'rec' }
+const DEFAULT_F = { lane: 'all', q: '', family: null, city: null, chinese: false, verified: false, hideBig: false, recent: false, sort: 'rec' }
+const PAGE = 20
+
+function Pager({ page, total, onPage }) {
+  const pages = Math.ceil(total / PAGE)
+  if (pages <= 1) return null
+  return (
+    <div className="mt-6 flex items-center justify-center gap-1.5 text-sm">
+      <button disabled={page === 0} onClick={() => onPage(page - 1)} className="rounded-lg border border-ink-700 px-3 py-1.5 text-ink-100 disabled:opacity-40">上一页</button>
+      {[...Array(pages)].map((_, i) => (
+        <button key={i} onClick={() => onPage(i)} className={`h-8 w-8 rounded-lg ${i === page ? 'bg-brand text-white' : 'text-ink-300 hover:bg-ink-800'}`}>{i + 1}</button>
+      ))}
+      <button disabled={page >= pages - 1} onClick={() => onPage(page + 1)} className="rounded-lg border border-ink-700 px-3 py-1.5 text-ink-100 disabled:opacity-40">下一页</button>
+    </div>
+  )
+}
 
 export default function App() {
   const [data, setData] = useState(null)
   const [changes, setChanges] = useState([])
   const [err, setErr] = useState(null)
-  const [tab, setTab] = useState(() => store.get('tab2', 'companies'))
-  const [f, setF] = useState(() => ({ ...DEFAULT_F, ...store.get('filters2', {}), q: '' }))
+  const [tab, setTab] = useState(() => store.get('tab3', 'picks'))
+  const [f, setFRaw] = useState(() => ({ ...DEFAULT_F, ...store.get('filters3', {}), q: '' }))
+  const [page, setPage] = useState(0)
+  const setF = v => { setFRaw(v); setPage(0) }
   const [mine, setMineRaw] = useState(() => store.get('mine2', {}))
   const [openCo, setOpenCo] = useState(null)
   const setMine = v => { setMineRaw(v); store.set('mine2', v) }
 
-  useEffect(() => { store.set('tab2', tab) }, [tab])
-  useEffect(() => { const { q, ...rest } = f; store.set('filters2', rest) }, [f])
+  useEffect(() => { store.set('tab3', tab); setPage(0) }, [tab])
+  useEffect(() => { const { q, ...rest } = f; store.set('filters3', rest) }, [f])
   useEffect(() => {
     fetch('data/jobs.json', { cache: 'no-cache' }).then(r => r.json()).then(setData).catch(e => setErr(String(e)))
     fetch('data/changes.json', { cache: 'no-cache' }).then(r => r.json()).then(setChanges).catch(() => {})
@@ -318,7 +346,10 @@ export default function App() {
   const filtered = useMemo(() => {
     const q = f.q.trim().toLowerCase()
     return live.filter(j => {
+      if (tab === 'web3' ? j.sector !== 'web3' : (tab === 'ai' && j.sector === 'web3')) return false
       if (f.lane !== 'all' && j.lane !== f.lane) return false
+      if (f.city && cityOf(j) !== f.city && !(j.also_cities || []).includes(f.city)) return false
+      if (f.recent && (daysSince(j.posted_at || j.first_seen) ?? 0) > 7) return false
       if (f.family && j.role_family !== f.family) return false
       if (f.chinese && !j.company.chinese_team) return false
       if (f.verified && j.company.tier !== 'A') return false
@@ -326,7 +357,11 @@ export default function App() {
       if (q && !`${j.title} ${j.company.name} ${j.company.one_liner || ''} ${j.location}`.toLowerCase().includes(q)) return false
       return true
     })
-  }, [live, f])
+  }, [live, f, tab])
+  const picks = useMemo(() => {
+    const ids = data?.stats?.top_picks || []
+    return ids.map(id => live.find(j => j.id === id)).filter(Boolean)
+  }, [data, live])
   const companies = useMemo(() => {
     const cs = groupCompanies(filtered)
     const tierRank = { A: 0, B: 1, C: 2 }
@@ -336,16 +371,15 @@ export default function App() {
     return cs
   }, [filtered, f.sort])
   const families = useMemo(() => {
-    const c = {}; live.filter(j => f.lane === 'all' || j.lane === f.lane).forEach(j => { c[j.role_family] = (c[j.role_family] || 0) + 1 })
+    const c = {}; live.filter(j => (tab === 'web3' ? j.sector === 'web3' : tab !== 'ai' || j.sector !== 'web3') && (f.lane === 'all' || j.lane === f.lane)).forEach(j => { c[j.role_family] = (c[j.role_family] || 0) + 1 })
     return Object.entries(c).sort((a, b) => b[1] - a[1])
-  }, [live, f.lane])
+  }, [live, f.lane, tab])
   const allCompanies = useMemo(() => groupCompanies(live), [live])
   const panelCo = openCo && allCompanies.find(c => c.name === openCo)
   const s = data?.stats
-  const tracked = Object.keys(mine).length
-  const laneCount = l => live.filter(j => l === 'all' || j.lane === l).length
-
-  const tabs = [['companies', '公司'], ['jobs', '全部岗位'], ['activity', '本周动态'], ['tracker', `我的投递${tracked ? ` ${tracked}` : ''}`]]
+  const tabs = [['picks', '定向投递'], ['ai', 'AI 与科技'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['tracker', '我的投递']]
+  const isList = tab === 'ai' || tab === 'web3' || tab === 'companies'
+  const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
   return (
     <div className="min-h-screen">
@@ -375,11 +409,11 @@ export default function App() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
-          <h1 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">只收录<span className="text-white">有融资的 AI 初创公司</span>正在招的<span className="text-white">增长、GTM、市场、内容、运营、产品</span>实习。每天重新核实在招状态，标清能否远程、卡不卡签证。</p>
+          <h1 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 公司</h1>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 与科技公司、Web3 / 加密项目正在招的<span className="text-white">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
-              {[['今日新增', s.added_today], ['在招实习', s.total], ['AI 公司', s.companies], ['本周下线', s.removed_7d]].map(([k, v]) => (
+              {[['今日新增', s.added_today], ['AI 与科技在招', s.ai_list ?? s.total], ['Web3 在招', s.web3_list ?? 0], ['7 天内发布', s.posted_7d ?? '-']].map(([k, v]) => (
                 <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-white">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
               ))}
             </div>
@@ -389,11 +423,22 @@ export default function App() {
         {err && <Empty title="数据加载失败" body={err} />}
         {!data && !err && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{[...Array(6)].map((_, i) => <div key={i} className="h-56 animate-pulse rounded-2xl bg-ink-900" />)}</div>}
 
-        {data && (tab === 'companies' || tab === 'jobs') && (
+        {data && tab === 'picks' && (
+          <>
+            <div className="mb-4 rounded-xl border border-brand/30 bg-brand-soft px-4 py-3 text-sm text-ink-100">
+              今天最值得定向投递的 {picks.length} 个岗位：方向贴合、发布新、公司靠谱、能远程或在目标城市。每家公司只推一个，建议逐个准备简历和冷邮件。
+            </div>
+            {picks.length
+              ? <div className="space-y-2.5">{picks.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>
+              : <Empty title="今天还没有推荐" body="数据更新后会自动生成。" />}
+          </>
+        )}
+
+        {data && isList && (
           <>
             <div className="z-30 -mx-4 md:sticky md:top-[57px] mb-5 space-y-3 border-b border-ink-800/60 bg-ink-950/90 px-4 py-3 backdrop-blur-md md:top-[57px]">
               <div className="flex flex-wrap items-center gap-2">
-                <Seg value={f.lane} onChange={v => setF({ ...f, lane: v, family: null })} options={[['remote', `远程可投 ${laneCount('remote')}`], ['china_onsite', `国内线下 ${laneCount('china_onsite')}`], ['all', '全部']]} />
+                <Seg value={f.lane} onChange={v => setF({ ...f, lane: v, family: null, city: null })} options={[['all', '全部'], ['remote', '远程'], ['china_onsite', '线下']]} />
                 <div className="relative min-w-[200px] flex-1">
                   <Icon d={I.search} className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-400" />
                   <input value={f.q} onChange={e => setF({ ...f, q: e.target.value })} placeholder="搜索公司、岗位、城市"
@@ -407,33 +452,40 @@ export default function App() {
               </div>
               <div className="scroll-thin flex items-center gap-1.5 overflow-x-auto pb-0.5">
                 <Toggle on={!f.family} onClick={() => setF({ ...f, family: null })}>全部方向</Toggle>
-                {families.map(([k, n]) => <Toggle key={k} on={f.family === k} onClick={() => setF({ ...f, family: f.family === k ? null : k })}>{FAMILY[k] || k} <span className="text-ink-400">{n}</span></Toggle>)}
+                {families.map(([k]) => <Toggle key={k} on={f.family === k} onClick={() => setF({ ...f, family: f.family === k ? null : k })}>{FAMILY[k] || k}</Toggle>)}
                 <span className="mx-1 h-4 w-px shrink-0 bg-ink-700" />
+                <Toggle on={f.recent} onClick={() => setF({ ...f, recent: !f.recent })}>7 天内发布</Toggle>
                 <Toggle on={f.chinese} onClick={() => setF({ ...f, chinese: !f.chinese })}>华人团队</Toggle>
                 <Toggle on={f.verified} onClick={() => setF({ ...f, verified: !f.verified })}>融资已核实</Toggle>
                 <Toggle on={f.hideBig} onClick={() => setF({ ...f, hideBig: !f.hideBig })}>隐藏大厂</Toggle>
               </div>
+              {f.lane === 'china_onsite' && (
+                <div className="scroll-thin flex items-center gap-1.5 overflow-x-auto pb-0.5">
+                  <Toggle on={!f.city} onClick={() => setF({ ...f, city: null })}>全部城市</Toggle>
+                  {CITIES.map(c => <Toggle key={c} on={f.city === c} onClick={() => setF({ ...f, city: f.city === c ? null : c })}>{c}</Toggle>)}
+                </div>
+              )}
             </div>
-            {f.lane === 'china_onsite' && <p className="mb-4 rounded-xl border border-amber/20 bg-amber/5 px-4 py-2.5 text-sm text-amber">国内线下岗位适合明年 5 月回国后投递。很多公司滚动招聘，可以先关注。</p>}
+            {f.lane === 'china_onsite' && <p className="mb-4 rounded-xl border border-amber/20 bg-amber/5 px-4 py-2.5 text-sm text-amber">线下岗位适合 4 月中旬回国后到岗。很多公司滚动招聘，可以提前投递沟通到岗时间。</p>}
             <div className="mb-3 flex items-center justify-between text-sm text-ink-400">
-              <span>{tab === 'companies' ? `${companies.length} 家公司 · ${filtered.length} 个实习` : `${filtered.length} 个实习`}</span>
+              <span>{tab === 'companies' ? `${companies.length} 家公司 · ${filtered.length} 个岗位` : `共 ${filtered.length} 个岗位 · 第 ${page + 1} 页`}</span>
               <button className="hover:text-white" onClick={() => setF({ ...DEFAULT_F, lane: f.lane })}>重置筛选</button>
             </div>
             {tab === 'companies' && (companies.length
               ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{companies.map(c => <CompanyCard key={c.name} c={c} onOpen={setOpenCo} mine={mine} />)}</div>
               : <Empty title="没有符合条件的公司" body="试试放宽筛选条件，或切换到「全部」。" />)}
-            {tab === 'jobs' && (filtered.length
-              ? <div className="space-y-2.5">{filtered.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>
+            {tab !== 'companies' && (filtered.length
+              ? <><div className="space-y-2.5">{shown.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>
+                  <Pager page={page} total={filtered.length} onPage={p => { setPage(p); window.scrollTo({ top: 0, behavior: 'smooth' }) }} /></>
               : <Empty title="没有符合条件的岗位" body="试试放宽筛选条件。" />)}
           </>
         )}
         {data && tab === 'activity' && <Activity changes={changes} />}
         {data && tab === 'tracker' && <Tracker mine={mine} setMine={setMine} />}
 
-        <footer className="mt-20 grid gap-6 border-t border-ink-800 pt-8 text-xs leading-relaxed text-ink-400 sm:grid-cols-3">
-          <div><div className="mb-1 font-medium text-ink-100">收录标准</div>有融资的 AI 初创公司 · 明确标注实习 · 非技术岗位 · 有薪。不收全职、技术岗、无薪、Web3、只限美国身份的岗位。</div>
-          <div><div className="mb-1 font-medium text-ink-100">时效</div>每天北京时间 8:00 重新抓取并逐条核实。发布超过 60 天的岗位只有当天确认仍在招才会显示，超过 180 天一律不显示。</div>
-          <div><div className="mb-1 font-medium text-ink-100">数据来源</div>公司官方招聘页（Ashby、Greenhouse、Lever）、YC、Hacker News、实习僧、电鸭，以及人工核实的 Boss 直聘、LinkedIn、X 等。<a className="text-brand" href={REPO} target="_blank" rel="noreferrer">开源</a> · <a className="text-brand" href={SUBMIT} target="_blank" rel="noreferrer">提交岗位</a></div>
+        <footer className="mt-20 flex flex-wrap items-center justify-between gap-3 border-t border-ink-800 pt-6 text-xs text-ink-400">
+          <span>AI 初创实习 · 每 2 天早上更新</span>
+          <span><a className="text-brand" href={SUBMIT} target="_blank" rel="noreferrer">提交岗位</a> · <a className="text-brand" href={REPO} target="_blank" rel="noreferrer">GitHub</a></span>
         </footer>
       </main>
 

@@ -32,10 +32,13 @@ class FilterOut(unittest.TestCase):
         for name in ["冰创未来", "LockedIn AI"]:
             self.assertTrue(_company(job("运营实习", company=name), idx)["blocked"], name)
 
-    def test_big_tech_excluded(self):
+    def test_big_tech_kept_but_tagged(self):
+        # 2026-12-01 起不限于 AI 初创：大厂照样收，只打标签、排序靠后
         idx = company_index()
         for name in ["字节跳动", "百度", "小红书"]:
-            self.assertIn("big_tech", company_reject(_company(job("运营实习", company=name), idx)), name)
+            comp = _company(job("运营实习", company=name), idx)
+            self.assertTrue(comp["big_tech"], name)
+            self.assertNotIn("big_tech", company_reject(comp), name)
         self.assertEqual(company_reject(_company(job("运营实习", company="FORMAS.AI"), idx)), [])
 
     def test_part_time_not_intern(self):
@@ -46,6 +49,13 @@ class FilterOut(unittest.TestCase):
     def test_eleduck_anonymous_skipped(self):
         from scripts.fetchers.eleduck import ANON, _poster
         self.assertEqual(_poster({"user": {"nickname": "138****1234"}}), ANON)
+
+    def test_30_day_rule(self):
+        from datetime import date, timedelta
+        old = str(date.today() - timedelta(days=40))
+        self.assertEqual(freshness_status(old, None, None, "2020-01-01"), "stale_unverified")
+        self.assertEqual(freshness_status(old, None, None, str(date.today())), "open")   # 今天仍在原渠道看到
+        self.assertEqual(freshness_status(str(date.today() - timedelta(days=80)), None, None, str(date.today())), "zombie")
 
     def test_rally_zombie(self):
         self.assertEqual(freshness_status("2020-01-01", None, None, "2020-01-01"), "zombie")
@@ -63,8 +73,24 @@ class FilterOut(unittest.TestCase):
     def test_international_not_intern(self):
         self.assertIn("not_intern", classify(job("International Growth Lead"))["reasons"])
 
-    def test_web3(self):
-        self.assertFalse(classify(job("Community Intern", "Join our web3 crypto community. Remote anywhere."))["keep"])
+    def test_web3_now_its_own_list(self):
+        c = classify(job("Community Intern", "Join our web3 crypto community. Remote anywhere."))
+        self.assertTrue(c["keep"])
+        self.assertEqual(c["sector"], "web3")
+
+    def test_web3_entry_level_nontech(self):
+        # Web3 实习少：初级 / 兼职非技术岗也收，打 entry_level 标签
+        c = classify(job("Operations Specialist", "crypto exchange, remote", "Remote", company="HOTCOIN", sector="web3"))
+        self.assertTrue(c["keep"]); self.assertTrue(c["entry_level"])
+        # 资深和工程岗仍然不收
+        self.assertFalse(classify(job("Senior Product Designer", "web3 remote", "Remote", sector="web3"))["keep"])
+        self.assertFalse(classify(job("Junior Backend Engineer", "web3 remote", "Remote", sector="web3"))["keep"])
+        # 非 Web3 的初级全职岗不收
+        self.assertFalse(classify(job("Operations Specialist", "AI startup, remote", "Remote"))["keep"])
+
+    def test_hong_kong_onsite_allowed(self):
+        c = classify(job("Marketing Intern", "Hong Kong office", "Hong Kong SAR"))
+        self.assertTrue(c["keep"]); self.assertEqual(c["china_city"], "Hong Kong")
 
     def test_mba(self):
         self.assertFalse(classify(job("Investment Banking - AI Research (MBA Intern)", "Remote"))["keep"])

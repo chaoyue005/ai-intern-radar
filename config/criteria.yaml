@@ -1,5 +1,5 @@
-# 平台只收 AI 初创公司：大厂（companies.yaml 里 big_tech: true）一律排除
-exclude_big_tech: true
+# 2026-12-01 起：不限于 AI 初创。大厂照样收（打「大厂」标签，排在初创后面）
+exclude_big_tech: false
 
 # 筛选规则。想调整收录口径时，只改这个文件。
 # 所有正则大小写不敏感。
@@ -12,7 +12,7 @@ intern:
 
 technical:
   # 标题命中即视为技术岗（排除）
-  exclude_title: '\bengineer(ing)?\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
+  exclude_title: '\bengineer(ing)?\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|\bjava\b|\bpython\b|golang|solidity|smart contract|\bsystems? build|business it\b|\bit (support|intern)|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
   # 保留但打 semi_technical 标签
   semi_technical: 'devrel|developer (marketing|relations|advocate)|ai trainer|训练师|评测|evaluation|标注|annotat|prompt|提示词'
 
@@ -44,17 +44,24 @@ work_auth:
 unpaid: '\bunpaid\b|无薪|不提供薪资|无补贴|实习证明|volunteer'
 
 hard_exclude:
-  # 名称或描述命中即排除：加密/Web3、声誉风险
-  crypto: '\bweb3\b|\bcrypto\b|blockchain|\bdefi\b|\bnft\b|token launch|区块链|加密货币|币圈|链上'
+  # 名称或描述命中即排除：声誉风险
   mba_only: '\(mba\)|\bmba intern|\bmba (only|students only|candidates)|仅限 ?mba|返校'
   europe_onsite: '\b(london|paris|berlin|amsterdam|munich|dublin|stockholm|madrid|lisbon|zurich)\b.*(on-?site|in[- ]office|hybrid)'
 
-# 国内线下（5 月后）城市
-china_cities: ['上海', '杭州', '深圳', '广州', '北京', 'Shanghai', 'Hangzhou', 'Shenzhen', 'Guangzhou', 'Beijing']
+# 线下城市（4 月中回国后可去），不分先后
+china_cities: ['上海', '杭州', '深圳', '广州', '北京', '香港', 'Shanghai', 'Hangzhou', 'Shenzhen', 'Guangzhou', 'Beijing', 'Hong Kong']
+
+# 行业标签：Web3 / 加密 单独成一个列表；AI 公司排在非 AI 公司前面
+sector:
+  web3: '\bweb ?3(\.0)?\b|\bcrypto|blockchain|\bdefi\b|\bnft\b|\bdao\b|stablecoin|区块链|加密货币|加密资产|数字资产|币圈|链上|稳定币|公链|铭文|\bcex\b|\bdex\b|binance|\bokx\b|bybit|bitget|币安|欧易'
+  ai: '\bAI\b|AIGC|大模型|人工智能|智能体|\bagents?\b|\bLLM|GPT|生成式|多模态|机器人|数字人|machine learning|artificial intelligence|generative'
+
+# Web3 实习岗位太少：Web3 列表额外收「兼职 / 初级 / 应届」的非技术岗（打标签区分，不收资深和工程岗）
+web3_entry_level: '实习|intern|兼职|part[- ]?time|应届|初级|助理|junior|associate|entry[- ]level|graduate|trainee|专员|specialist'
 
 freshness:
-  stale_days: 60
-  zombie_days: 180
+  stale_days: 30     # 超过 30 天且今天没在原渠道再次看到 → 不展示
+  zombie_days: 75    # 超过 75 天一律视为僵尸岗
 
 # 排序权重（越大越靠前）
 ranking:
@@ -64,3 +71,10 @@ ranking:
   deadline_within_14d: 20
   has_pay: 5
   big_tech_penalty: 25   # 仅在 exclude_big_tech 关闭时生效
+  ai_company: 30
+  non_ai_penalty: 20
+
+# 定向投递 Top 7：贴合方向的岗位族
+top_pick:
+  families: [growth, gtm, pmm, marketing, content, social, community, ops, bd, founders_office, pm, strategy]
+  count: 7

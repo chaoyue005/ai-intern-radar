@@ -13,7 +13,9 @@ import time
 import requests
 from fontTools.ttLib import TTFont
 
-from ..common import UA, criteria, rx, sources, strip_html
+from datetime import date, timedelta
+
+from ..common import DATA, UA, criteria, dump_json, load_json, rx, sources, strip_html, today
 
 BASE = "https://www.shixiseng.com"
 logging.getLogger("fontTools").setLevel(logging.ERROR)
@@ -38,7 +40,14 @@ def _decode(s: requests.Session, text: str) -> str:
 
 
 def _get(s: requests.Session, url: str, **kw) -> str:
-    r = s.get(url, headers=UA, timeout=20, **kw)
+    for attempt in range(3):   # 网络抖动重试，间隔逐渐拉长
+        try:
+            r = s.get(url, headers=UA, timeout=20, **kw)
+            break
+        except requests.RequestException:
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
     if r.status_code in (404, 410):
         raise NotFound(url)
     if r.status_code != 200 or "captcha" in r.url:
@@ -82,7 +91,7 @@ def detail(s: requests.Session, iid: str) -> dict:
     comp_intro = ""
     m = re.search(r'class="com-detail"[^>]*>(.*?)</div>', t, re.S)
     if m:
-        comp_intro = strip_html(m.group(1))[:300]
+        comp_intro = strip_html(m.group(1))
     deadline = re.search(r"截止日期[:：]\s*(\d{4}-\d{2}-\d{2})", t)
     refresh = re.search(r'class="job_date[^"]*"[^>]*>.*?(\d{4}-\d{2}-\d{2}|\d+天前|今天|昨天)', t, re.S)
     return {
@@ -95,53 +104,101 @@ def detail(s: requests.Session, iid: str) -> dict:
     }
 
 
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+REMOTE_HINT = re.compile(r"远程|线上|居家|在家")
+DETAIL_CACHE = DATA / "raw" / "shixiseng_details.json"
+
+
+def _queries(cfg) -> list[tuple[str, str, int, str]]:
+    """(关键词, 城市, 页数, 用途)。岗位族关键词按每个线下城市查；AI / 远程 / Web3 关键词查全国。"""
+    q = []
+    for kw in cfg.get("family_keywords", []):
+        for city in cfg.get("cities", []):
+            q.append((kw, city, 1, "city"))
+    for kw in cfg.get("keywords", []):
+        q.append((kw, "全国", cfg.get("pages_per_keyword", 2), "ai"))
+    for kw in cfg.get("remote_keywords", []):
+        q.append((kw, "全国", cfg.get("pages_per_keyword", 2), "remote"))
+    for kw in cfg.get("web3_keywords", []):
+        q.append((kw, "全国", cfg.get("pages_per_keyword", 2), "web3"))
+    return q
+
+
 def fetch_all(log) -> list[dict]:
     cfg = sources()["shixiseng"]
     s = requests.Session()
-    ai = rx(cfg["ai_signal"])
     tech = rx(criteria()["technical"]["exclude_title"])
+    target = set(cfg.get("cities", []))
     seen: dict[str, dict] = {}
+    cache = load_json(DETAIL_CACHE, {})
+    t_today = today()
     try:
-        for kw in cfg["keywords"]:
-            for page in range(1, cfg.get("pages_per_keyword", 2) + 1):
-                t = _get(s, f"{BASE}/interns", params={"keyword": kw, "city": "全国", "page": page})
+        for kw, city, pages, kind in _queries(cfg):
+            for page in range(1, pages + 1):
+                try:
+                    t = _get(s, f"{BASE}/interns", params={"keyword": kw, "city": city, "page": page})
+                except requests.RequestException as e:
+                    log("shixiseng_query_error", f"{kw}/{city}: {str(e)[:80]}")
+                    break
                 items = parse_list(t)
-                for iid, title, pay, city, days, months, company in items:
+                for iid, title, pay, loc, days, months, company in items:
                     title = strip_html(title)
                     if iid in seen or tech.search(title):
                         continue
-                    seen[iid] = {"title": title, "pay_text": strip_html(pay), "city": strip_html(city),
+                    seen[iid] = {"title": title, "pay_text": strip_html(pay), "city": strip_html(loc),
                                  "days": strip_html(days), "months": strip_html(months),
-                                 "company": strip_html(company), "kw": kw}
+                                 "company": strip_html(company), "kw": kw, "kind": kind}
                 time.sleep(cfg.get("delay_seconds", 2.5))
                 if len(items) < 10:
                     break
-        out = []
-        for iid, it in list(seen.items())[: cfg.get("max_details", 150)]:
-            try:
-                d = detail(s, iid)
-            except NotFound:
-                log("shixiseng_skipped_404", iid)
-                continue
-            finally:
-                time.sleep(cfg.get("delay_seconds", 2.5))
+        log("shixiseng_candidates", len(seen))
+
+        # 只为可能保留的岗位打开详情：目标城市，或来自远程 / AI / Web3 关键词，或标题写了远程
+        def worth(it):
+            return any(c in it["city"] for c in target) or it["kind"] != "city" or REMOTE_HINT.search(it["title"])
+        todo = [(iid, it) for iid, it in seen.items() if worth(it)]
+        out, opened = [], 0
+        for iid, it in todo:
+            c = cache.get(iid)
+            if c and c.get("fetched", "") >= str(date.today() - timedelta(days=7)):
+                d = c["d"]       # 7 天内看过详情：列表里还在，就视为仍在招，直接复用
+            else:
+                if opened >= cfg.get("max_details", 600):
+                    continue
+                opened += 1
+                try:
+                    d = detail(s, iid)
+                except NotFound:
+                    log("shixiseng_skipped_404", iid)
+                    continue
+                except requests.RequestException:
+                    continue
+                finally:
+                    time.sleep(cfg.get("delay_seconds", 2.5))
+                cache[iid] = {"fetched": t_today, "d": d}
+            cache[iid]["seen"] = t_today
             if d["offline"]:
                 continue
-            # AI 相关性：标题/公司名/公司简介直接命中，或描述里至少出现 2 次 AI 信号
-            if not ai.search(f"{it['title']} {it['company']} {d['company_intro']}") and len(ai.findall(d["description"])) < 2:
-                continue
             loc = it["city"] + (" 远程" if d["remote_flag"] else "")
+            m = EMAIL.search(d["description"])
             out.append({
                 "company": it["company"], "title": it["title"],
                 "apply_url": f"{BASE}/intern/{iid}", "apply_method": "shixiseng", "source": "shixiseng",
-                "location": loc, "description": d["description"], "deadline": d["deadline"],
+                "location": loc, "description": d["description"], "company_intro": d["company_intro"],
+                "deadline": d["deadline"], "contact_email": m.group(0) if m else None,
                 "pay_text": it["pay_text"], "days_text": it["days"], "months_text": it["months"],
                 "posted_at": d["refreshed"] if d["refreshed"] and d["refreshed"][:2] == "20" else None,
                 "employment_type": "intern", "is_remote": d["remote_flag"] or None,
+                "sector": "web3" if it["kind"] == "web3" and rx(criteria()["sector"]["web3"]).search(
+                    f"{it['title']} {it['company']} {d['company_intro']} {d['description'][:800]}") else None,
                 "company_meta": {"one_liner": d["company_intro"][:120], "chinese_team": True},
             })
-        log("shixiseng_candidates", len(seen))
+        log("shixiseng_details_opened", opened)
         return out
     except Blocked as e:
         log("shixiseng_blocked", str(e))
         return []
+    finally:
+        # 14 天没在列表里出现过的详情缓存清掉
+        cut = str(date.today() - timedelta(days=14))
+        dump_json(DETAIL_CACHE, {k: v for k, v in cache.items() if v.get("seen", v.get("fetched", "")) >= cut})

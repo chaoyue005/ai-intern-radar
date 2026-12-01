@@ -31,7 +31,8 @@ export const SOURCE = {
   ashby: '官网 Ashby', greenhouse: '官网 Greenhouse', lever: '官网 Lever', yc: 'YC', hn: 'Hacker News',
   shixiseng: '实习僧', eleduck: '电鸭', boss: 'Boss 直聘', linkedin: 'LinkedIn', x: 'X', seed: '人工核实',
   submission: '投稿', jobsdb: 'JobsDB', jike: '即刻', nowcoder: '牛客', wellfound: 'Wellfound', maimai: '脉脉',
-  xiaohongshu: '小红书', workable: '官网 Workable',
+  xiaohongshu: '小红书', workable: '官网 Workable', smartrecruiters: '官网 SmartRecruiters', recruitee: '官网 Recruitee',
+  web3career: 'web3.career', dejob: 'Dejob', ctgoodjobs: 'CTgoodjobs',
 }
 
 export const store = {
@@ -55,7 +56,7 @@ export function fresh(j) {
   if (d === 0) return { text: '今天', cls: 'text-mint' }
   if (d <= 7) return { text: `${d} 天前`, cls: 'text-mint' }
   if (d <= 30) return { text: `${d} 天前`, cls: 'text-ink-300' }
-  return { text: `${Math.floor(d / 30)} 个月前 · 今日核实在招`, cls: 'text-amber' }
+  return { text: `${d} 天前 · 今日核实仍在招`, cls: 'text-amber' }
 }
 
 export function money(f) {
@@ -86,4 +87,10 @@ export function groupCompanies(jobs) {
     c.remote = c.remote || j.lane === 'remote'
   }
   return [...m.values()]
+}
+
+export const CITIES = ['上海', '深圳', '广州', '杭州', '北京', '香港']
+export function cityOf(j) {
+  const c = j.china_city || ''
+  return { Shanghai: '上海', Shenzhen: '深圳', Guangzhou: '广州', Hangzhou: '杭州', Beijing: '北京', 'Hong Kong': '香港' }[c] || c
 }

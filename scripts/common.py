@@ -91,10 +91,21 @@ def classify(job: dict) -> dict:
     head = f"{title}\n{loc}\n{desc[:1500]}"
     reasons: list[str] = []
 
+    # 行业：Web3 单独成列表；AI 公司加分
+    sec_blob = f"{title}\n{job.get('company','')}\n{job.get('company_intro') or ''}\n{desc[:1500]}"
+    web3 = job.get("sector") == "web3" or bool(rx(c["sector"]["web3"]).search(sec_blob))
+    ai_co = job.get("sector") == "ai" or bool(rx(c["sector"]["ai"]).search(sec_blob))
+    sector = "web3" if web3 else ("ai" if ai_co else "other")
+
     is_intern = bool(rx(c["intern"]["include"]).search(title)) or (job.get("employment_type") == "intern")
+    # Web3 实习太少：额外收兼职 / 初级 / 应届非技术岗（单独打标签）
+    entry_level = False
+    if not is_intern and web3 and rx(c["web3_entry_level"]).search(title) \
+            and not rx(c["intern"]["exclude_title"].replace(r"|^(?!.*(实习|intern)).*兼职", "")).search(title):
+        is_intern = entry_level = True
     if not is_intern:
         reasons.append("not_intern")
-    if rx(c["intern"]["exclude_title"]).search(title) and not rx(r"intern|实习").search(title):
+    elif rx(c["intern"]["exclude_title"]).search(title) and not rx(r"intern|实习").search(title) and not entry_level:
         reasons.append("senior_or_fulltime")
 
     semi = bool(rx(c["technical"]["semi_technical"]).search(title))
@@ -169,6 +180,8 @@ def classify(job: dict) -> dict:
         "remote": remote,
         "work_auth": work_auth,
         "china_city": city,
+        "sector": sector,
+        "entry_level": entry_level,
     }
 
 

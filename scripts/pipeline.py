@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import re
 import time
 from datetime import date, datetime, timedelta, timezone
@@ -18,9 +19,9 @@ from .common import (DATA, classify, company_index, criteria, dump_json, job_id,
                      norm_company, now_iso, sources, today)
 from .enrich import enrich
 from .verify import check_many
-from .fetchers import ats, eleduck, funding, hn, shixiseng, yc
+from .fetchers import ats, eleduck, funding, hn, shixiseng, web3, yc
 
-FETCHERS = {"ats": ats, "yc": yc, "hn": hn, "shixiseng": shixiseng, "eleduck": eleduck}
+FETCHERS = {"ats": ats, "yc": yc, "hn": hn, "shixiseng": shixiseng, "eleduck": eleduck, "web3": web3}
 JOBS = DATA / "jobs.json"
 CHANGES = DATA / "changes.json"
 REJECTED = DATA / "rejected.json"
@@ -90,7 +91,7 @@ def _company(job: dict, idx: dict) -> dict:
         "name": c["name"], "site": c.get("site") or meta.get("site"),
         "one_liner": c.get("one_liner_zh") or meta.get("one_liner"),
         "chinese_team": bool(c.get("chinese_team")), "funding": funding, "tier": tier,
-        "big_tech": bool(c.get("big_tech")), "blocked": c.get("blocked"), "batch": meta.get("batch"), "team_size": meta.get("team_size"),
+        "big_tech": bool(c.get("big_tech")), "apply_email": c.get("apply_email"), "blocked": c.get("blocked"), "batch": meta.get("batch"), "team_size": meta.get("team_size"),
     }
 
 
@@ -155,6 +156,10 @@ def _score(j: dict) -> float:
         s += w["remote_no_visa"]
     if j["company"]["chinese_team"] and not j["company"].get("big_tech"):
         s += w["chinese_team"]
+    if j.get("sector") == "ai":
+        s += w.get("ai_company", 30)
+    elif j.get("sector") == "other":
+        s -= w.get("non_ai_penalty", 20)
     if j["company"].get("big_tech"):
         s -= w.get("big_tech_penalty", 25)
     s += w["tier"].get(j["company"]["tier"], 0)
@@ -167,6 +172,65 @@ def _score(j: dict) -> float:
     if seen:
         s += max(0, 30 - (date.today() - seen).days) / 3
     return round(s, 1)
+
+
+def _age(r: dict):
+    d = _parse_date(r.get("posted_at") or r.get("first_seen"))
+    return (date.today() - d).days if d else None
+
+
+def top_picks(visible: list[dict]) -> list[dict]:
+    """定向投递 Top N：方向贴合 + 新鲜 + 公司质量 + 可投递性，按规则打分，附上理由。"""
+    cfg = criteria()["top_pick"]
+    fams = set(cfg["families"])
+    scored = []
+    for r in visible:
+        reasons, s = [], 0.0
+        age = _age(r)
+        if age is not None and age <= 7:
+            s += 40; reasons.append(f"{age} 天内发布" if age else "今天发布")
+        elif age is not None and age <= 14:
+            s += 20; reasons.append("两周内发布")
+        if r["role_family"] in fams:
+            s += 30; reasons.append(FAMILY_ZH.get(r["role_family"], r["role_family"]))
+        if r.get("sector") == "ai":
+            s += 25; reasons.append("AI 公司")
+        elif r.get("sector") == "web3":
+            s += 15; reasons.append("Web3")
+        if r["company"]["chinese_team"]:
+            s += 10; reasons.append("华人团队/出海")
+        if r["lane"] == "remote":
+            s += 20; reasons.append("可远程")
+        elif r.get("china_city"):
+            s += 10; reasons.append(f"{r['china_city']}线下")
+        if r["company"]["tier"] == "A":
+            s += 15; reasons.append("融资有公开来源")
+        elif r["company"].get("big_tech") or r["company"]["tier"] == "B":
+            s += 8
+        if r["pay"].get("min"):
+            s += 5; reasons.append("写了薪资")
+        if r.get("contact_email"):
+            s += 10; reasons.append("有招聘邮箱")
+        if r.get("entry_level") or r.get("semi_technical"):
+            s -= 15
+        scored.append((s, r, reasons))
+    scored.sort(key=lambda x: -x[0])
+    picks, per_company = [], Counter()
+    for s, r, reasons in scored:
+        if per_company[r["company"]["name"]] >= 1:   # 每家公司只推一个，保证多样
+            continue
+        per_company[r["company"]["name"]] += 1
+        r["top_pick"] = len(picks) + 1
+        r["pick_reasons"] = reasons
+        picks.append(r)
+        if len(picks) >= cfg.get("count", 7):
+            break
+    return picks
+
+
+FAMILY_ZH = {"growth": "增长方向", "gtm": "GTM/商业化", "pmm": "产品营销", "marketing": "市场方向",
+             "content": "内容方向", "social": "社媒/KOL", "community": "社区运营", "ops": "运营方向",
+             "bd": "BD/合作", "founders_office": "创始人办公室", "pm": "产品方向", "strategy": "战略/研究"}
 
 
 def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool) -> None:
@@ -201,6 +265,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     for j in uniq:
         if j.get("status") == "closed":
             continue
+        known = idx.get(norm_company(j["company"])) or {}
+        if known.get("sector") and not j.get("sector"):
+            j["sector"] = known["sector"]
         cls = classify(j)
         comp = _company(j, idx)
         bad = company_reject(comp)
@@ -238,6 +305,11 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
             "location": j.get("location", ""), "lane": lane, "china_city": cls["china_city"],
             "remote": cls["remote"], "work_auth": cls["work_auth"],
             "role_family": cls["role_family"], "semi_technical": cls["semi_technical"],
+            "sector": cls["sector"], "entry_level": cls["entry_level"],
+            # JD 原文：一字不删，网站展开卡片时原样显示
+            "description": (j.get("description") or "").strip()[:12000],
+            "company_intro": (j.get("company_intro") or "").strip()[:3000],
+            "contact_email": j.get("contact_email") or comp.get("apply_email"),
             "company": {**comp, "one_liner": ai.get("one_liner_zh") or comp["one_liner"]},
             "posted_at": str(posted) if posted else None,
             "deadline": str(j["deadline"]) if j.get("deadline") else None,
@@ -252,6 +324,8 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
             "needs_review": bool(j.get("needs_review")),
             "labels": {
                 "fact": [x for x in ["融资有公开来源" if comp["tier"] == "A" else None,
+                                     "大厂" if comp.get("big_tech") else None,
+                                     "Web3 初级/兼职（非实习）" if cls["entry_level"] else None,
                                      "官方招聘页" if j.get("source") in ("ashby", "greenhouse", "lever", "yc") else None] if x],
                 "inferred": ["远程/签证由描述推断"] if cls["remote"] == "remote_ok" and not j.get("manual") else [],
                 "unverified": [x for x in ["融资未核实" if comp["tier"] == "C" else None,
@@ -292,10 +366,21 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     out = merged
     out.sort(key=lambda r: (-r["score"], r["company"]["name"]))
     visible = [r for r in out if r["status"] == "open"]
+    picks = top_picks(visible)
+    added_ids = {c["id"] for c in changes if c["date"] == today() and c["type"] == "added"}
     stats = {
         "updated_at": now_iso(), "total": len(visible),
+        # 最近一次全渠道抓取的时间（巡检推送触发的「只重新生成」不算），定时任务据此每 2 天抓一次
+        "crawled_at": now_iso() if fetched_sources else load_json(JOBS, {}).get("stats", {}).get("crawled_at"),
         "remote": sum(r["lane"] == "remote" for r in visible),
         "china_onsite": sum(r["lane"] == "china_onsite" for r in visible),
+        "ai_list": sum(r.get("sector") != "web3" for r in visible),
+        "web3_list": sum(r.get("sector") == "web3" for r in visible),
+        "top_picks": [r["id"] for r in picks],
+        "added_today_ai": sum(r["id"] in added_ids and r.get("sector") != "web3" for r in visible),
+        "added_today_web3": sum(r["id"] in added_ids and r.get("sector") == "web3" for r in visible),
+        "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
+        "by_source": dict(sorted(Counter(r["source"] for r in visible).items(), key=lambda kv: -kv[1])),
         "added_today": sum(1 for c in changes if c["date"] == today() and c["type"] == "added"),
         "removed_7d": sum(1 for c in changes if c["type"] == "removed" and c["date"] >= str(date.today() - timedelta(days=7))),
         "companies": len({r["company"]["name"] for r in visible}),
@@ -326,7 +411,8 @@ def main():
             got = mod.fetch_all(log)
             # 渠道正常返回了帖子、只是全被规则筛掉时，0 条是真实结果，不算失败
             seen = sum(i["value"] for i in log.items
-                       if i["key"] in (f"{name}_seen", f"{name}_candidates") and isinstance(i["value"], int))
+                       if (i["key"] in (f"{name}_seen", f"{name}_candidates") or (name == "web3" and i["key"].endswith("_seen")))
+                       and isinstance(i["value"], int))
             if not got and not seen and load_json(cache, []):
                 # 抓到 0 条但上次有数据：大概率是被拦或改版，沿用旧数据，交给 health 报警
                 log(f"{name}_failed", "本次抓到 0 条，已沿用上次数据")
@@ -335,10 +421,13 @@ def main():
             dump_json(cache, got)
             raw.extend(got)
             # 「本次成功抓取的来源」用于判断岗位是否下线
-            fetched |= ({"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"} if name == "ats" else {name})
+            fetched |= ({"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"} if name == "ats"
+                        else {"web3career", "dejob"} if name == "web3" else {name})
             log(f"{name}_raw", len(got))
         except Exception as e:
+            # 渠道整体出错（网络中断等）：沿用上次数据，不让岗位凭空消失
             log(f"{name}_failed", str(e)[:300])
+            raw.extend(load_json(cache, []))
     if not only or "funding" in only:
         try:
             leads = funding.fetch_all(log)
