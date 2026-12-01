@@ -2,8 +2,12 @@ name: 每日更新
 
 on:
   schedule:
-    # 北京时间 03:47 触发。GitHub 定时任务常延迟数小时（整点最拥挤，所以避开整点），提前触发保证 8 点前更新完
-    - cron: "47 19 * * *"
+    # GitHub 定时任务常延迟数小时甚至被跳过，所以在北京时间 03:47–07:17 之间设多个触发点；
+    # 当天第一次成功更新后，后面的触发会自动跳过（见 gate），保证 8 点前更新完且每天只更新一次
+    - cron: "47 19 * * *"   # 北京 03:47
+    - cron: "17 21 * * *"   # 北京 05:17
+    - cron: "37 22 * * *"   # 北京 06:37
+    - cron: "17 23 * * *"   # 北京 07:17
   workflow_dispatch: {}       # 也可以在 Actions 页面手动点「Run workflow」
   push:
     branches: [main]
@@ -20,7 +24,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: data/jobs.json, sparse-checkout-cone-mode: false }
+      - id: g
+        name: 今天（北京时间）已更新过就跳过定时触发
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> $GITHUB_OUTPUT; exit 0; fi
+          last=$(python3 -c "import json,datetime as d;u=json.load(open('data/jobs.json'))['stats']['updated_at'];print(d.datetime.fromisoformat(u).astimezone(d.timezone(d.timedelta(hours=8))).date())" 2>/dev/null || echo none)
+          today=$(TZ=Asia/Shanghai date +%F)
+          echo "上次更新 $last，今天 $today"
+          if [ "$last" = "$today" ]; then echo "run=false" >> $GITHUB_OUTPUT; else echo "run=true" >> $GITHUB_OUTPUT; fi
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
