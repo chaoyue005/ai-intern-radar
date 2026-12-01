@@ -1,81 +1,46 @@
 {
- "at": "2026-12-01T09:16:35+00:00",
+ "at": "2026-12-01T19:42:38+00:00",
  "items": [
   {
-   "key": "ats_error",
-   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-  },
-  {
-   "key": "ats_raw",
-   "value": 90
-  },
-  {
-   "key": "yc_companies",
-   "value": 872
-  },
-  {
-   "key": "yc_raw",
-   "value": 7
-  },
-  {
-   "key": "hn_story",
-   "value": "Ask HN: Who is hiring? (November 2026)"
-  },
-  {
-   "key": "hn_raw",
-   "value": 5
-  },
-  {
-   "key": "shixiseng_candidates",
-   "value": 373
-  },
-  {
-   "key": "shixiseng_raw",
-   "value": 96
-  },
-  {
-   "key": "eleduck_seen",
-   "value": 75
-  },
-  {
-   "key": "eleduck_raw",
-   "value": 0
-  },
-  {
-   "key": "funding_leads",
-   "value": 6
-  },
-  {
    "key": "enrich_skipped",
-   "value": "87 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "131 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-01T09:16:35+00:00",
-    "total": 40,
+    "updated_at": "2026-12-01T19:42:38+00:00",
+    "total": 74,
+    "crawled_at": null,
     "remote": 24,
-    "china_onsite": 16,
-    "added_today": 7,
+    "china_onsite": 50,
+    "ai_list": 74,
+    "web3_list": 0,
+    "top_picks": [
+     "d2839bca5cd1",
+     "7ceedb9cf719",
+     "b7c2502c48eb",
+     "a879d3305b62",
+     "bef304412290",
+     "693820e383f7",
+     "5b65653e1bda"
+    ],
+    "added_today_ai": 38,
+    "added_today_web3": 0,
+    "posted_7d": 24,
+    "by_source": {
+     "shixiseng": 68,
+     "seed": 5,
+     "ashby": 1
+    },
+    "added_today": 43,
     "removed_7d": 26,
-    "companies": 31,
-    "sources": [
-     "ashby",
-     "eleduck",
-     "greenhouse",
-     "hn",
-     "lever",
-     "recruitee",
-     "shixiseng",
-     "smartrecruiters",
-     "workable",
-     "yc"
-    ]
+    "companies": 42,
+    "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 614
+   "value": 2
   }
  ]
 }

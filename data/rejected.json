@@ -561,7 +561,6 @@
   "url": "https://www.ycombinator.com/companies/capix/jobs/N7aREz2-social-media-growth-intern",
   "source": "yc",
   "reasons": [
-   "crypto",
    "us_only",
    "region_limited"
   ]
@@ -582,7 +581,6 @@
   "url": "https://www.ycombinator.com/companies/landeed/jobs/Xt8mnKh-eir-entrepreneur-in-residence",
   "source": "yc",
   "reasons": [
-   "crypto",
    "overseas_onsite",
    "us_only"
   ]
@@ -603,7 +601,6 @@
   "url": "https://www.ycombinator.com/companies/loopfour/jobs/j8cWw7Z-social-media-intern",
   "source": "yc",
   "reasons": [
-   "crypto",
    "us_only",
    "region_limited"
   ]
@@ -619,202 +616,12 @@
   ]
  },
  {
-  "company": "HackQuest",
-  "title": "海外市场增长运营",
-  "url": "https://www.shixiseng.com/intern/inn_shqfzhjmocro",
-  "source": "shixiseng",
-  "reasons": [
-   "crypto",
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "百度",
-  "title": "AI增长产品实习生（J107695）",
-  "url": "https://www.shixiseng.com/intern/inn_x7ftranzivq4",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "网易有道",
-  "title": "海外AI营销实习生",
-  "url": "https://www.shixiseng.com/intern/inn_txp9i7zmh5tp",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "小红书",
-  "title": "创新产品海外内容增长运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_cazludnzwd5q",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "哔哩哔哩",
-  "title": "海外AI 产品运营",
-  "url": "https://www.shixiseng.com/intern/inn_yqxwmuy5v8r1",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "哔哩哔哩",
-  "title": "海外AI 内容运营",
-  "url": "https://www.shixiseng.com/intern/inn_symddoz3td8g",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "百度",
-  "title": "AI产品增长运营实习-金融方向",
-  "url": "https://www.shixiseng.com/intern/inn_ecxwqs1xxl88",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "爱奇艺",
-  "title": "海外AI项目管理实习生(A20872)",
-  "url": "https://www.shixiseng.com/intern/inn_1twvsk4jox24",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "爱奇艺",
-  "title": "海外AI短剧制片实习生(A20618)",
-  "url": "https://www.shixiseng.com/intern/inn_6ochny1nfsic",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
   "company": "玖玖造物",
   "title": "海外AI产品经理（Ai内容+UGC/2000房补）",
   "url": "https://www.shixiseng.com/intern/inn_i7cvtx7zuc3o",
   "source": "shixiseng",
   "reasons": [
    "senior_or_fulltime"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "用户增长实习生 - AI创新业务",
-  "url": "https://www.shixiseng.com/intern/inn_77j6k4g4pd9o",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "小红书",
-  "title": "创新产品增长运营实习生（海外留学生优先）可线上",
-  "url": "https://www.shixiseng.com/intern/inn_awzjvczokiyt",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "网易有道",
-  "title": "增长内容实习生",
-  "url": "https://www.shixiseng.com/intern/inn_l9vkm7dzigyw",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "新浪微博",
-  "title": "【微博AI垂类运营】实习生",
-  "url": "https://www.shixiseng.com/intern/inn_8lwoipgm3sp6",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "AI生态和赛事运营实习生-抖音",
-  "url": "https://www.shixiseng.com/intern/inn_animq9heoknv",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "众安保险",
-  "title": "体验运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_pciyuq3hkqgn",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "小红书",
-  "title": "创新产品增长运营实习生-内容方向",
-  "url": "https://www.shixiseng.com/intern/inn_phjvcmcw4b9p",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "小红书",
-  "title": "创新产品内容增长运营-运动方向",
-  "url": "https://www.shixiseng.com/intern/inn_z63ily2o1ttg",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "海外短视频内容运营实习生-TikTok",
-  "url": "https://www.shixiseng.com/intern/inn_qmjfrbbwqoqk",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "爱奇艺",
-  "title": "AIGC内容创作实习生（海外短剧）(A76545)",
-  "url": "https://www.shixiseng.com/intern/inn_9mfipwxr7szx",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "北京陌陌信息技术有限公司",
-  "title": "产品运营实习生（AI产品运营方向）",
-  "url": "https://www.shixiseng.com/intern/inn_o1fhjm0m4eqk",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "百度",
-  "title": "ai产品运营",
-  "url": "https://www.shixiseng.com/intern/inn_pcgaaelqera5",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
   ]
  },
  {
@@ -827,123 +634,6 @@
   ]
  },
  {
-  "company": "字节跳动",
-  "title": "AI产品运营实习生-抖音电商",
-  "url": "https://www.shixiseng.com/intern/inn_ucewxpufsrtj",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "博世中国",
-  "title": "AI 产品运营与解决方案实习生-GS",
-  "url": "https://www.shixiseng.com/intern/inn_lypiy2cnsgar",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "AI产品运营实习生-TikTok",
-  "url": "https://www.shixiseng.com/intern/inn_8ho2ch9vbzhh",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "网易",
-  "title": "音乐人产品运营（AI产品方向）",
-  "url": "https://www.shixiseng.com/intern/inn_rqmniahyf9n3",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "百度",
-  "title": "AI产品与生态运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_ca67hjoupm0g",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "美团",
-  "title": "AI产品运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_cvdnrxfxq3kc",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "喜马拉雅",
-  "title": "AI创作工具（音剪AI）产品运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_waww4jp3dfok",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "AI产品运营实习生-TikTok",
-  "url": "https://www.shixiseng.com/intern/inn_6rw8qbuwx36m",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "爱奇艺",
-  "title": "产品运营实习生（AI剧本评估）(A87457)",
-  "url": "https://www.shixiseng.com/intern/inn_l4mmpipj2zc9",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "短剧产品运营（AI方向）实习生 - 抖音短剧",
-  "url": "https://www.shixiseng.com/intern/inn_rae3k8qdcnyg",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "网易",
-  "title": "【网易实习】AI产品运营实习生-远程线上",
-  "url": "https://www.shixiseng.com/intern/inn_zrzzyppbpyak",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "字节跳动",
-  "title": "AI数据服务平台产品运营实习生 - TikTok",
-  "url": "https://www.shixiseng.com/intern/inn_gea3j1wsj0mi",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "小红书",
-  "title": "生活方式类 AI 应用 - 产品运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_uwel1xnuddfs",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
   "company": "新达耘创",
   "title": "AI 产品新媒体运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_es3po34wbher",
@@ -953,102 +643,12 @@
   ]
  },
  {
-  "company": "百度",
-  "title": "AI产品实习生",
-  "url": "https://www.shixiseng.com/intern/inn_jem097e8yksq",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "百度",
-  "title": "AI工具产品实习生",
-  "url": "https://www.shixiseng.com/intern/inn_cnwxsnbadkoo",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "哔哩哔哩",
-  "title": "AI产品实习生",
-  "url": "https://www.shixiseng.com/intern/inn_vfvdsy42pm0x",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "好未来",
-  "title": "AIGC设计实习生",
-  "url": "https://www.shixiseng.com/intern/inn_w3y7bzuh5iyo",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
   "company": "量投科技",
   "title": "AIGC视频实习生",
   "url": "https://www.shixiseng.com/intern/inn_v6ftf43wq8tq",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
-  ]
- },
- {
-  "company": "百度",
-  "title": "AIGC产品实习生",
-  "url": "https://www.shixiseng.com/intern/inn_sbro47b0kahv",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "喜马拉雅",
-  "title": "AIGC实习生(J11929)",
-  "url": "https://www.shixiseng.com/intern/inn_uf8mq2glhz1b",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "哔哩哔哩",
-  "title": "AIGC活动运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_bdatrxzbaaro",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "爱奇艺",
-  "title": "AIGC制作实习生(A201734)",
-  "url": "https://www.shixiseng.com/intern/inn_coloj8snhmit",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "美图公司",
-  "title": "AIGC 设计实习生",
-  "url": "https://www.shixiseng.com/intern/inn_yyxa0kg6vm1l",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
-  ]
- },
- {
-  "company": "快手",
-  "title": "AIGC直播产品组实习生",
-  "url": "https://www.shixiseng.com/intern/inn_jy0z5hfgksm4",
-  "source": "shixiseng",
-  "reasons": [
-   "big_tech"
   ]
  },
  {
@@ -1344,6 +944,15 @@
   "title": "Base Labs Fellowship",
   "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51",
   "source": "ashby",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "HackQuest",
+  "title": "海外市场增长运营",
+  "url": "https://www.shixiseng.com/intern/inn_shqfzhjmocro",
+  "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
   ]
