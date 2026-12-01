@@ -77,6 +77,10 @@ eleduck:
 web3:
   enabled: true
   web3career_pages: 4    # web3.career 实习列表，每页约 15 条，按时间倒序
+  web3career_entry:      # 初级非技术岗频道：频道路径 → 看几页
+    /entry-level+non-tech-jobs: 2
+    /entry-level+marketing-jobs: 1
+    /entry-level+remote-jobs: 1
   dejob_pages: 5         # Dejob（华语 Web3 招聘），每页 50 条
 
 funding_rss:
@@ -124,8 +128,35 @@ patrol:
   wellfound: [marketing intern AI, growth intern AI, operations intern, crypto intern]
   maimai: [AI 实习 运营, Web3 实习]
   xiaohongshu: [AI 实习 远程, AI 出海 实习, 内推 AI 运营, Web3 实习, 交易所 实习]
+  # —— Web3 / 加密专项（目标：Web3 列表 30-40 个 30 天内的岗位）——
+  web3_boss: [Web3 运营 实习, Web3 市场 实习, 区块链 实习, 交易所 运营 实习, 加密 BD 实习, Web3 远程 兼职]
+  web3_x:
+    - '(招聘 OR 内推 OR 急招) (实习 OR 实习生) (Web3 OR 加密 OR 交易所 OR 区块链)'
+    - '(hiring OR "we''re hiring") (intern OR internship) (web3 OR crypto OR exchange) (marketing OR community OR BD OR operations OR growth)'
+    - '#web3jobs intern'
+    - '#cryptojobs intern'
+  web3_linkedin: [crypto intern, web3 intern, blockchain marketing intern, crypto exchange intern]
+  web3_linkedin_locations: [Hong Kong, Singapore, Remote]
+  # 程序访问被拒（403）或页面靠脚本加载的 Web3 招聘站：用浏览器读列表，搜 intern
+  web3_boards:
+    - https://cryptojobslist.com/internships
+    - https://crypto.jobs/
+    - https://www.cryptojobs.com/jobs
+    - https://www.remote3.co/web3-internships
+    - https://beincrypto.com/jobs/
+  # 加密 VC 投资组合 / 公链生态招聘板（覆盖几百家加密公司），打开后在搜索框搜 intern
+  web3_vc_boards:
+    - https://jobs.paradigm.xyz/jobs
+    - https://jobs.polychain.capital/jobs
+    - https://jobs.multicoin.capital/jobs
+    - https://jobs.dragonfly.xyz/jobs
+    - https://jobs.panteracapital.com/jobs
+    - https://jobs.solana.com/jobs
+    - https://jobs.ton.org/jobs
+    - https://jobs.sui.io/jobs
   exchanges:   # 程序访问不到的交易所官网，巡检时看一眼校招/实习页
     - https://www.bitget.com/careers
     - https://www.gate.com/careers
     - https://www.kucoin.com/careers
     - https://www.htx.com/careers
+    - https://www.mexc.com/careers

@@ -12,7 +12,7 @@ intern:
 
 technical:
   # 标题命中即视为技术岗（排除）
-  exclude_title: '\bengineer(ing)?\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|\bjava\b|\bpython\b|golang|solidity|smart contract|\bsystems? build|business it\b|\bit (support|intern)|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
+  exclude_title: '\bengineer(ing)?\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|cyber|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|\bjava\b|\bpython\b|golang|solidity|smart contract|\bsystems? build|business it\b|\bit (support|intern)|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
   # 保留但打 semi_technical 标签
   semi_technical: 'devrel|developer (marketing|relations|advocate)|ai trainer|训练师|评测|evaluation|标注|annotat|prompt|提示词'
 

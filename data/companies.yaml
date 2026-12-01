@@ -132,3 +132,5 @@
 - {sector: web3, name: Consensys, site: consensys.io, ats: {type: greenhouse, slug: consensys}, notable: true, funding: {status: unverified}}
 - {sector: web3, name: Fireblocks, site: fireblocks.com, ats: {type: greenhouse, slug: fireblocks}, notable: true, funding: {status: unverified}}
 - {sector: web3, name: MoonPay, site: moonpay.com, ats: {type: lever, slug: moonpay}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Kraken, site: kraken.com, ats: {type: ashby, slug: kraken.com}, notable: true, funding: {status: unverified}}
+- {sector: web3, name: Crypto.com, site: crypto.com, ats: {type: lever, slug: crypto}, notable: true, funding: {status: unverified}}

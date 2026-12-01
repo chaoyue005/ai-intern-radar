@@ -32,7 +32,7 @@ export const SOURCE = {
   shixiseng: '实习僧', eleduck: '电鸭', boss: 'Boss 直聘', linkedin: 'LinkedIn', x: 'X', seed: '人工核实',
   submission: '投稿', jobsdb: 'JobsDB', jike: '即刻', nowcoder: '牛客', wellfound: 'Wellfound', maimai: '脉脉',
   xiaohongshu: '小红书', workable: '官网 Workable', smartrecruiters: '官网 SmartRecruiters', recruitee: '官网 Recruitee',
-  web3career: 'web3.career', dejob: 'Dejob', ctgoodjobs: 'CTgoodjobs',
+  web3career: 'web3.career', dejob: 'Dejob', hashkey: '官网 HashKey', exchange: '交易所官网', telegram: 'Telegram', ctgoodjobs: 'CTgoodjobs',
 }
 
 export const store = {

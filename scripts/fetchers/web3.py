@@ -56,13 +56,19 @@ def web3career(log) -> list[dict]:
     cfg = sources()["web3"]
     tech = rx(criteria()["technical"]["exclude_title"])
     s = requests.Session()
-    rows = []
-    for p in range(1, cfg.get("web3career_pages", 4) + 1):
-        r = s.get(f"{W3}/intern-jobs", params={"page": p}, headers=UA, timeout=TIMEOUT)
+    rows, seen_paths = [], set()
+    # 实习频道翻几页；初级非技术 / 初级市场 / 初级远程频道各看 1-2 页（Web3 实习太少，用初级岗补充）
+    pages = [("/intern-jobs", p, True) for p in range(1, cfg.get("web3career_pages", 4) + 1)]
+    pages += [(path, p, False) for path, n in cfg.get("web3career_entry", {}).items() for p in range(1, n + 1)]
+    for path, p, is_intern in pages:
+        r = s.get(W3 + path, params={"page": p}, headers=UA, timeout=TIMEOUT)
         if r.status_code != 200:
-            log("web3career_error", r.status_code)
-            break
-        rows += _w3_rows(r.text)
+            log("web3career_error", f"{path} {r.status_code}")
+            continue
+        for row in _w3_rows(r.text):
+            if row["path"] not in seen_paths:
+                seen_paths.add(row["path"])
+                rows.append({**row, "is_intern": is_intern})
         time.sleep(1.5)
     log("web3career_seen", len(rows))
     out = []
@@ -83,11 +89,40 @@ def web3career(log) -> list[dict]:
         out.append({
             "company": row["company"], "title": row["title"], "apply_url": W3 + row["path"],
             "apply_method": "web3career", "source": "web3career", "sector": "web3",
-            "location": " ".join(filter(None, [row["loc"], f"({loc_req})" if loc_req else ""])),
+            # 「可申请地区」只对远程岗有意义；线下岗如果带上 Anywhere 会被误判成远程
+            "location": " ".join(filter(None, [row["loc"], f"({loc_req})" if loc_req and remote else ""])),
             "is_remote": True if remote else None, "description": desc,
             "posted_at": (d.get("datePosted") or row["posted"] or "")[:10] or None,
-            "employment_type": "intern",
+            "employment_type": "intern" if row["is_intern"] else None,
         })
+    return out
+
+
+HASHKEY_FEED = "https://group.hashkey.com/en/category/roles/feed/"
+
+
+def hashkey(log) -> list[dict]:
+    """HashKey 集团（香港持牌交易所）官网职位 RSS。"""
+    r = requests.get(HASHKEY_FEED, headers=UA, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for it in r.text.split("<item>")[1:]:
+        def g(tag):
+            m = re.search(rf"<{tag}>(.*?)</{tag}>", it, re.S)
+            return H.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
+        body = g("content:encoded") or g("description")
+        try:
+            posted = datetime.strptime(g("pubDate")[:16], "%a, %d %b %Y").date().isoformat()
+        except ValueError:
+            posted = None
+        title = g("title")
+        loc = "Hong Kong" if rx(r"hong kong|香港").search(f"{title} {body[:2000]}") else ""
+        out.append({"company": "HashKey", "title": title, "apply_url": g("link"), "apply_method": "ats",
+                    "source": "hashkey", "sector": "web3", "location": loc,
+                    "is_remote": True if rx(r"\bremote\b").search(title) else None,
+                    "description": strip_html(body), "posted_at": posted,
+                    "company_meta": {"site": "hashkey.com", "chinese_team": True}})
+    log("hashkey_seen", len(out))
     return out
 
 
@@ -143,7 +178,7 @@ def dejob(log) -> list[dict]:
 
 def fetch_all(log) -> list[dict]:
     out = []
-    for name, fn in (("web3career", web3career), ("dejob", dejob)):
+    for name, fn in (("web3career", web3career), ("dejob", dejob), ("hashkey", hashkey)):
         try:
             got = fn(log)
             log(f"{name}_got", len(got))

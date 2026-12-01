@@ -423,7 +423,7 @@ def main():
             raw.extend(got)
             # 「本次成功抓取的来源」用于判断岗位是否下线
             fetched |= ({"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"} if name == "ats"
-                        else {"web3career", "dejob"} if name == "web3" else {name})
+                        else {"web3career", "dejob", "hashkey"} if name == "web3" else {name})
             log(f"{name}_raw", len(got))
         except Exception as e:
             # 渠道整体出错（网络中断等）：沿用上次数据，不让岗位凭空消失
