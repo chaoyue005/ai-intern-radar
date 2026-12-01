@@ -60,8 +60,9 @@ sector:
 web3_entry_level: '实习|intern|兼职|part[- ]?time|应届|初级|助理|junior|associate|entry[- ]level|graduate|trainee|专员|specialist'
 
 freshness:
-  stale_days: 30     # 超过 30 天且今天没在原渠道再次看到 → 不展示
-  zombie_days: 45    # 超过 45 天一律视为僵尸岗（即使原渠道还挂着）
+  # 只展示 30 天内发布（或刷新）的岗位。超过 30 天一律不展示，原渠道还挂着也不行
+  stale_days: 30
+  zombie_days: 30
 
 # 排序权重（越大越靠前）
 ranking:

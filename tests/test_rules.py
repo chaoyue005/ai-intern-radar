@@ -53,9 +53,9 @@ class FilterOut(unittest.TestCase):
     def test_30_day_rule(self):
         from datetime import date, timedelta
         old = str(date.today() - timedelta(days=40))
-        self.assertEqual(freshness_status(old, None, None, "2020-01-01"), "stale_unverified")
-        self.assertEqual(freshness_status(old, None, None, str(date.today())), "open")   # 今天仍在原渠道看到
-        self.assertEqual(freshness_status(str(date.today() - timedelta(days=50)), None, None, str(date.today())), "zombie")
+        # 超过 30 天：即使今天在原渠道还能看到，也不展示
+        self.assertNotEqual(freshness_status(old, None, None, str(date.today())), "open")
+        self.assertEqual(freshness_status(str(date.today() - timedelta(days=29)), None, None, str(date.today())), "open")
 
     def test_rally_zombie(self):
         self.assertEqual(freshness_status("2020-01-01", None, None, "2020-01-01"), "zombie")
