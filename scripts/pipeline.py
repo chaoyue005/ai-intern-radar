@@ -254,7 +254,8 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     # 去重：同一投递链接只保留一条（人工条目优先）
     seen_urls, uniq = set(), []
     for j in all_raw:
-        u = (j.get("apply_url") or "").split("?")[0].rstrip("/")
+        # 只去掉跟踪参数；像 jobDetail?id=123 这种参数本身就是岗位编号，不能删
+        u = re.sub(r"[?&](utm_[a-z]+|ref|source|gh_src|lever-source)=[^&]*", "", j.get("apply_url") or "").rstrip("/?&")
         if u in seen_urls:
             continue
         seen_urls.add(u)

@@ -130,3 +130,11 @@ class KeepIn(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Dedup(unittest.TestCase):
+    def test_query_id_urls_not_merged(self):
+        import re as _re
+        clean = lambda u: _re.sub(r"[?&](utm_[a-z]+|ref|source|gh_src|lever-source)=[^&]*", "", u).rstrip("/?&")
+        self.assertNotEqual(clean("https://dejob.ai/jobDetail?id=1"), clean("https://dejob.ai/jobDetail?id=2"))
+        self.assertEqual(clean("https://x.com/job/1?utm_source=a"), clean("https://x.com/job/1"))

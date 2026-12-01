@@ -74,7 +74,8 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "data: 每日更新 $(date -u +%F)"
-          git pull --rebase && git push
+          # 期间若有别的更新先推送了数据，以本次刚生成的数据为准（-X theirs 在 rebase 里指本次提交）
+          git pull --rebase -X theirs && git push
       - uses: actions/setup-node@v5
         with: { node-version: 22, cache: npm, cache-dependency-path: web/package-lock.json }
       - name: 构建网站
