@@ -5,7 +5,7 @@ import hashlib
 import html
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 
@@ -26,7 +26,8 @@ def now_iso() -> str:
 
 
 def today() -> str:
-    return datetime.now(timezone.utc).date().isoformat()
+    """按北京时间算「今天」：凌晨的更新属于当天，不会被算成前一天。"""
+    return datetime.now(timezone(timedelta(hours=8))).date().isoformat()
 
 
 @lru_cache
@@ -182,6 +183,10 @@ def classify(job: dict) -> dict:
         "china_city": city,
         "sector": sector,
         "entry_level": entry_level,
+        # 只有描述里明确写了全球 / 不限地区，才标「全球远程」；国内远程岗不标签证相关的东西
+        "remote_scope": "global" if remote == "remote_ok" and rx(
+            r"work from anywhere|remote[^.\n]{0,25}(anywhere|worldwide)|(anywhere|worldwide)[^.\n]{0,15}remote|全球远程|不限地区|不限城市|任何地点"
+        ).search(head) else None,
     }
 
 

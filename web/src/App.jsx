@@ -106,7 +106,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
           {j.pick_reasons?.length > 0 && <div className="mt-1 text-xs text-brand">推荐理由：{j.pick_reasons.join(' · ')}</div>}
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             <Pill className={lane.cls}><Icon d={j.lane === 'remote' ? I.globe : I.pin} className="h-3 w-3" />{lane.text}</Pill>
-            {j.lane === 'remote' && j.work_auth !== 'us_only' && <Pill className="border-mint/30 bg-mint/10 text-mint">不卡签证</Pill>}
+            {j.remote_scope === 'global' && <Pill className="border-mint/30 bg-mint/10 text-mint" title="JD 明确写了全球 / 不限地区可远程">全球远程</Pill>}
             <Pill className="border-ink-700 bg-ink-800 text-ink-300">{FAMILY[j.role_family] || j.role_family}</Pill>
             {j.pay?.text && <Pill className="border-ink-700 bg-ink-800 text-ink-100">{j.pay.text}</Pill>}
             {(j.days_text || j.days_per_week) && <Pill className="border-ink-700 bg-ink-800 text-ink-300">{j.days_text || `${j.days_per_week}天/周`}</Pill>}
@@ -117,6 +117,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {j.sector === 'web3' && <Pill className="border-violet-400/30 bg-violet-400/10 text-violet-300">Web3</Pill>}
             {j.entry_level && <Pill className="border-amber/30 bg-amber/10 text-amber" title="Web3 实习岗位很少，这里补充了兼职/初级/应届的非技术岗">初级/兼职（非实习）</Pill>}
             {j.company.big_tech && <Pill className="border-ink-700 bg-ink-800 text-ink-300">大厂</Pill>}
+            {(j.views != null || j.applicants != null) && <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="渠道公开的数据，可参考竞争程度">{[j.views != null && `${j.views} 浏览`, j.applicants != null && `${j.applicants} 人投递`].filter(Boolean).join(' · ')}</Pill>}
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-ink-400">
             <span className={fr.cls}>● {fr.text}</span>
@@ -306,6 +307,16 @@ function Empty({ title, body }) {
 
 /* ---------- 页面 ---------- */
 
+// 列表划分：AI 初创（AI 公司且非大厂）/ 大厂 / 其他公司（非 AI、非大厂）/ Web3；公司库看全部
+function inTab(j, tab) {
+  const big = j.company.big_tech
+  if (tab === 'web3') return j.sector === 'web3'
+  if (tab === 'startup') return j.sector === 'ai' && !big
+  if (tab === 'bigtech') return j.sector !== 'web3' && big
+  if (tab === 'other') return j.sector === 'other' && !big
+  return true
+}
+
 const DEFAULT_F = { lane: 'all', q: '', family: null, city: null, chinese: false, verified: false, hideBig: false, recent: false, sort: 'rec' }
 const PAGE = 20
 
@@ -327,7 +338,7 @@ export default function App() {
   const [data, setData] = useState(null)
   const [changes, setChanges] = useState([])
   const [err, setErr] = useState(null)
-  const [tab, setTab] = useState(() => store.get('tab3', 'picks'))
+  const [tab, setTab] = useState(() => { const t = store.get('tab3', 'picks'); return ['picks', 'startup', 'bigtech', 'other', 'web3', 'companies', 'activity', 'tracker'].includes(t) ? t : 'picks' })
   const [f, setFRaw] = useState(() => ({ ...DEFAULT_F, ...store.get('filters3', {}), q: '' }))
   const [page, setPage] = useState(0)
   const setF = v => { setFRaw(v); setPage(0) }
@@ -346,7 +357,7 @@ export default function App() {
   const filtered = useMemo(() => {
     const q = f.q.trim().toLowerCase()
     return live.filter(j => {
-      if (tab === 'web3' ? j.sector !== 'web3' : (tab === 'ai' && j.sector === 'web3')) return false
+      if (!inTab(j, tab)) return false
       if (f.lane !== 'all' && j.lane !== f.lane) return false
       if (f.city && cityOf(j) !== f.city && !(j.also_cities || []).includes(f.city)) return false
       if (f.recent && (daysSince(j.posted_at || j.first_seen) ?? 0) > 7) return false
@@ -371,14 +382,14 @@ export default function App() {
     return cs
   }, [filtered, f.sort])
   const families = useMemo(() => {
-    const c = {}; live.filter(j => (tab === 'web3' ? j.sector === 'web3' : tab !== 'ai' || j.sector !== 'web3') && (f.lane === 'all' || j.lane === f.lane)).forEach(j => { c[j.role_family] = (c[j.role_family] || 0) + 1 })
+    const c = {}; live.filter(j => inTab(j, tab) && (f.lane === 'all' || j.lane === f.lane)).forEach(j => { c[j.role_family] = (c[j.role_family] || 0) + 1 })
     return Object.entries(c).sort((a, b) => b[1] - a[1])
   }, [live, f.lane, tab])
   const allCompanies = useMemo(() => groupCompanies(live), [live])
   const panelCo = openCo && allCompanies.find(c => c.name === openCo)
   const s = data?.stats
-  const tabs = [['picks', '定向投递'], ['ai', 'AI 与科技'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['tracker', '我的投递']]
-  const isList = tab === 'ai' || tab === 'web3' || tab === 'companies'
+  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['tracker', '我的投递']]
+  const isList = ['startup', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
   const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
   return (
@@ -409,11 +420,11 @@ export default function App() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
-          <h1 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 与科技公司、Web3 / 加密项目正在招的<span className="text-white">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
+          <h1 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-white">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
-              {[['今日新增', s.added_today], ['AI 与科技在招', s.ai_list ?? s.total], ['Web3 在招', s.web3_list ?? 0], ['7 天内发布', s.posted_7d ?? '-']].map(([k, v]) => (
+              {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['大厂在招', s.big_tech_list ?? '-'], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
                 <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-white">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
               ))}
             </div>

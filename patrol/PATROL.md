@@ -40,7 +40,8 @@ Web3 的岗位 `sector` 填 `web3`。Web3 可以收兼职 / 初级 / 应届的**
    {"company": "", "title": "", "apply_url": "详情页链接", "source": "boss|linkedin|x|jobsdb|ctgoodjobs|jike|nowcoder|wellfound|maimai|xiaohongshu|exchange",
     "location": "城市，或「远程」", "pay_text": "", "deadline": "", "posted_at": "YYYY-MM-DD 或空",
     "sector": "ai|web3|空", "contact_email": "JD 里写的 HR 邮箱，没有就空",
-    "company_intro": "公司介绍原文", "description": "JD 原文，一字不删"}
+    "company_intro": "公司介绍原文", "description": "JD 原文，一字不删",
+    "applicants": "页面上写了申请/投递人数就填数字（如 LinkedIn「52 applicants」），没有就不填"}
    ```
 2. 再写 `patrol/inbox/YYYY-MM-DD.report.json`，记录每个渠道的结果：
    `{"boss": {"status": "ok|login_required|captcha|blocked|empty", "seen": 0, "collected": 0, "note": ""}, ...}`

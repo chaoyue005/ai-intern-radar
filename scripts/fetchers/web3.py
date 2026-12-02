@@ -167,6 +167,7 @@ def dejob(log) -> list[dict]:
                 "contact_email": x.get("email") or None, "pay_text": pay,
                 "posted_at": date.fromtimestamp(ts / 1000).isoformat() if ts else None,
                 "employment_type": "intern" if x.get("workTypeName") == "Intern" else None,
+                "views": x.get("viewCount"), "applicants": x.get("applyCount"),
                 "company_meta": {"site": x.get("companyWebsite"), "chinese_team": bool(re.search(r"[一-鿿]", desc[:200]))},
             })
         if len(res) < 50:

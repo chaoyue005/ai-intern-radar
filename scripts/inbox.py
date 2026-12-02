@@ -50,7 +50,7 @@ def main():
             continue
         job = {k: v for k, v in c.items() if k in ("company", "title", "apply_url", "source", "location", "pay_text",
                                                     "deadline", "description", "company_intro", "contact_email",
-                                                    "posted_at", "sector") and v}
+                                                    "posted_at", "sector", "applicants", "views") and v}
         job["apply_method"] = c.get("source", "ats")
         job["verified_at"] = today()
         if any(w in (c.get("location") or "").lower() for w in ("远程", "remote", "anywhere", "线上")):

@@ -16,7 +16,7 @@ from datetime import date, datetime, timedelta, timezone
 import yaml
 
 from .common import (DATA, classify, company_index, criteria, dump_json, job_id, load_json,
-                     norm_company, now_iso, sources, today)
+                     norm_company, now_iso, rx, sources, today)
 from .enrich import enrich
 from .verify import check_many
 from .fetchers import ats, eleduck, funding, hn, shixiseng, web3, yc
@@ -91,7 +91,7 @@ def _company(job: dict, idx: dict) -> dict:
         "name": c["name"], "site": c.get("site") or meta.get("site"),
         "one_liner": c.get("one_liner_zh") or meta.get("one_liner"),
         "chinese_team": bool(c.get("chinese_team")), "funding": funding, "tier": tier,
-        "big_tech": bool(c.get("big_tech")), "apply_email": c.get("apply_email"), "blocked": c.get("blocked"), "batch": meta.get("batch"), "team_size": meta.get("team_size"),
+        "big_tech": bool(c.get("big_tech") or rx(criteria()["big_tech_names"]).search(c["name"] or "")), "apply_email": c.get("apply_email"), "blocked": c.get("blocked"), "batch": meta.get("batch"), "team_size": meta.get("team_size"),
     }
 
 
@@ -185,6 +185,8 @@ def top_picks(visible: list[dict]) -> list[dict]:
     fams = set(cfg["families"])
     scored = []
     for r in visible:
+        if r["company"].get("big_tech"):   # 定向投递只推 AI 初创 / Web3 / 中小公司，大厂在大厂列表里看
+            continue
         reasons, s = [], 0.0
         age = _age(r)
         if age is not None and age <= 7:
@@ -306,7 +308,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
             "location": j.get("location", ""), "lane": lane, "china_city": cls["china_city"],
             "remote": cls["remote"], "work_auth": cls["work_auth"],
             "role_family": cls["role_family"], "semi_technical": cls["semi_technical"],
-            "sector": cls["sector"], "entry_level": cls["entry_level"],
+            "sector": cls["sector"], "entry_level": cls["entry_level"], "remote_scope": cls["remote_scope"],
+            # 竞争热度：渠道公开了才有（Dejob 有浏览/投递数；LinkedIn 巡检时记录申请人数）
+            "views": j.get("views"), "applicants": j.get("applicants"),
             # JD 原文：一字不删，网站展开卡片时原样显示
             "description": (j.get("description") or "").strip()[:12000],
             "company_intro": (j.get("company_intro") or "").strip()[:3000],
@@ -337,23 +341,8 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         rec["score"] = _score(rec)
         out.append(rec)
 
-    # 变更：上次在、这次不在（且该渠道这次成功抓取了）→ 下线
-    now_ids = {r["id"] for r in out if r["status"] == "open"}
-    changes = load_json(CHANGES, [])
-    for pid, p in prev.items():
-        if p.get("status") == "open" and pid not in now_ids and (p.get("source") in fetched_sources or p.get("source") == "seed"):
-            changes.append({"date": today(), "type": "removed", "id": pid, "company": p["company"]["name"],
-                            "title": p["title"], "url": p.get("apply_url")})
-    for r in out:
-        if r["id"] not in prev and r["status"] == "open":
-            changes.append({"date": today(), "type": "added", "id": r["id"], "company": r["company"]["name"],
-                            "title": r["title"], "url": r.get("apply_url")})
-    # 同一天同一条只保留一次；只保留最近 30 天
-    cutoff = str(date.today() - timedelta(days=30))
-    dedup = {(c["date"], c["type"], c["id"]): c for c in changes if c["date"] >= cutoff}
-    changes = sorted(dedup.values(), key=lambda c: c["date"], reverse=True)
-
     # 同公司、同岗位名（去掉括号里的城市/编号）在多个城市发布 → 合并成一条
+    pre_merge = list(out)
     merged, by_key = [], {}
     for r in sorted(out, key=lambda r: -r["score"]):
         k = (r["company"]["name"], r["lane"], re.sub(r"[（(【\[].*?[)）】\]]", "", r["title"]).strip().lower())
@@ -367,8 +356,22 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     out = merged
     out.sort(key=lambda r: (-r["score"], r["company"]["name"]))
     visible = [r for r in out if r["status"] == "open"]
+    # 变更记录：只按「网站上真正显示的岗位」算，保证「今日新增」≤「在招」
+    open_any = {r["id"] for r in pre_merge if r["status"] == "open"}   # 含被合并的多城市重复条目
+    vis_ids = {r["id"] for r in visible}
+    changes = [c for c in load_json(CHANGES, []) if not (c["date"] == today() and c["type"] == "added")]
+    for pid, p in prev.items():
+        if p.get("status") == "open" and pid not in open_any and (p.get("source") in fetched_sources or p.get("source") == "seed"):
+            changes.append({"date": today(), "type": "removed", "id": pid, "company": p["company"]["name"],
+                            "title": p["title"], "url": p.get("apply_url")})
+    for r in visible:
+        if r["first_seen"] == today():
+            changes.append({"date": today(), "type": "added", "id": r["id"], "company": r["company"]["name"],
+                            "title": r["title"], "url": r.get("apply_url")})
+    cutoff = str(date.today() - timedelta(days=30))
+    dedup = {(c["date"], c["type"], c["id"]): c for c in changes if c["date"] >= cutoff}
+    changes = sorted(dedup.values(), key=lambda c: c["date"], reverse=True)
     picks = top_picks(visible)
-    added_ids = {c["id"] for c in changes if c["date"] == today() and c["type"] == "added"}
     stats = {
         "updated_at": now_iso(), "total": len(visible),
         # 最近一次全渠道抓取的时间（巡检推送触发的「只重新生成」不算），定时任务据此每 2 天抓一次
@@ -378,11 +381,12 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         "ai_list": sum(r.get("sector") != "web3" for r in visible),
         "web3_list": sum(r.get("sector") == "web3" for r in visible),
         "top_picks": [r["id"] for r in picks],
-        "added_today_ai": sum(r["id"] in added_ids and r.get("sector") != "web3" for r in visible),
-        "added_today_web3": sum(r["id"] in added_ids and r.get("sector") == "web3" for r in visible),
+        "startup_list": sum(r.get("sector") == "ai" and not r["company"].get("big_tech") for r in visible),
+        "big_tech_list": sum(r.get("sector") != "web3" and r["company"].get("big_tech") for r in visible),
+        "other_list": sum(r.get("sector") == "other" and not r["company"].get("big_tech") for r in visible),
         "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
         "by_source": dict(sorted(Counter(r["source"] for r in visible).items(), key=lambda kv: -kv[1])),
-        "added_today": sum(1 for c in changes if c["date"] == today() and c["type"] == "added"),
+        "added_today": sum(r["first_seen"] == today() for r in visible),
         "removed_7d": sum(1 for c in changes if c["type"] == "removed" and c["date"] >= str(date.today() - timedelta(days=7))),
         "companies": len({r["company"]["name"] for r in visible}),
         "sources": sorted(fetched_sources),
