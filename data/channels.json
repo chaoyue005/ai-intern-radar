@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T01:02:43+00:00",
- "patrol_date": null,
+ "updated_at": "2026-12-03T09:33:22+00:00",
+ "patrol_date": "2026-12-03",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
@@ -107,93 +107,132 @@
   "x": {
    "name": "X（推特）",
    "kind": "patrol",
-   "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "shown": 7,
+   "status": "ok",
+   "note": "x_overseas 4 条 + x 4 条 + web3_x 4 条搜索式全部执行（最新、since:2026-11-19）；#web3jobs / #cryptojobs intern 无结果；多数为印度/非洲技术岗或聚合号，未收",
+   "at": "2026-12-03",
+   "seen": 145,
+   "collected": 7
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "shown": 8,
+   "status": "ok",
+   "note": "新版搜索页忽略 location 参数，改为把地点写进关键词（China / Hong Kong / remote worldwide / United Kingdom）；Experience=Internship、Past week；Online Ecosystem 无薪、商汤 AI 产品实习需前后端开发、Biggbell 未写薪资，均未收",
+   "at": "2026-12-03",
+   "seen": 215,
+   "collected": 9
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "blocked",
+   "note": "首页可打开但未登录；搜索页 /web/geek/job 和 /web/geek/jobs 等待 20 秒以上一直停在「加载中，请稍候」，安全校验未通过，按规则停止（web3_boss 关键词同样无法检索）",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "wellfound": {
    "name": "Wellfound",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "login_required",
+   "note": "未登录，/jobs 只有落地页，Internship 筛选需登录；只读了公开的 Remote Marketing 列表（673 个结果第 1 页，无实习岗）",
+   "at": "2026-12-03",
+   "seen": 75,
+   "collected": 0
   },
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "shown": 2,
+   "status": "ok",
+   "note": "AI intern marketing / AI intern operations / web3 intern / crypto intern / marketing intern 五组关键词，14 天内；Homily 综合实习生薪资面议未收",
+   "at": "2026-12-03",
+   "seen": 124,
+   "collected": 2
   },
   "ctgoodjobs": {
    "name": "CTgoodjobs 香港",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "captcha",
+   "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "jike": {
    "name": "即刻",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "login_required",
+   "note": "搜索页跳转到扫码登录页",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "nowcoder": {
    "name": "牛客",
    "kind": "patrol",
-   "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "shown": 4,
+   "status": "ok",
+   "note": "职位搜索「AI运营实习」可直接访问；详情页不显示发布日期，posted_at 留空",
+   "at": "2026-12-03",
+   "seen": 12,
+   "collected": 4
   },
   "maimai": {
    "name": "脉脉",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "login_required",
+   "note": "搜索页跳转到 /platform/login",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "xiaohongshu": {
    "name": "小红书",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "login_required",
+   "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "exchange": {
    "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "empty",
+   "note": "Bitget / Gate / KuCoin 招聘页只显示英国区落地页、没有岗位列表；HTX /careers 404；MEXC /careers 跳转 404",
+   "at": "2026-12-03",
+   "seen": 0,
+   "collected": 0
   },
   "cryptojobslist": {
    "name": "Web3 招聘站（cryptojobslist 等，程序被拒）",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "ok",
+   "note": "web3_boards：cryptojobslist /internship 与 /remote_internship 有列表（Amber Media 实习已由领英收录；CertiK BD Intern 发布于 10-19 且限美国，不收）；crypto.jobs 无实习；cryptojobs.com 搜 intern 无结果；remote3 实习均为 3 个月前；beincrypto 招聘页只有 4 个全职岗",
+   "at": "2026-12-03",
+   "seen": 60,
+   "collected": 0
   },
   "vc_board": {
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "Chrome 巡检还没有运行过"
+   "status": "ok",
+   "note": "Paradigm/Pantera 搜 intern 无结果；Polychain/Multicoin/Dragonfly/Solana 有少量 intern 但均为技术岗、美国/欧洲线下或超过 30 天（Bybit Governance Intern / Business Manager 为斜杠职级不收）；jobs.ton.org 跳转到 ton.org 主页；Sui 14 个岗位无实习",
+   "at": "2026-12-03",
+   "seen": 40,
+   "collected": 0
   }
  }
 }

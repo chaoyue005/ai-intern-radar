@@ -1,20 +1,20 @@
 {
- "at": "2026-12-03T01:02:43+00:00",
+ "at": "2026-12-03T09:33:22+00:00",
  "items": [
   {
    "key": "enrich_skipped",
-   "value": "1119 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1140 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-03T01:02:43+00:00",
-    "total": 350,
+    "updated_at": "2026-12-03T09:33:22+00:00",
+    "total": 371,
     "crawled_at": "2026-12-03T01:01:05+00:00",
-    "remote": 98,
-    "china_onsite": 252,
-    "ai_list": 341,
-    "web3_list": 9,
+    "remote": 103,
+    "china_onsite": 268,
+    "ai_list": 356,
+    "web3_list": 15,
     "top_picks": [
      "55665c772a09",
      "7ceedb9cf719",
@@ -22,30 +22,34 @@
      "b7c2502c48eb",
      "5105726a280e",
      "da2f4db45e6d",
-     "03d9613d45c2",
-     "56d0ff86772c",
-     "5997fc40f9ae",
-     "34c12632b7a5"
+     "29910a63107c",
+     "93ea81b4e23e",
+     "d155bd1b39ca",
+     "71b00d6277e7"
     ],
-    "startup_list": 86,
-    "overseas_list": 1,
-    "big_tech_list": 151,
+    "startup_list": 97,
+    "overseas_list": 2,
+    "big_tech_list": 154,
     "other_list": 103,
     "older_shown": 36,
     "older_hidden": 138,
-    "posted_7d": 183,
+    "posted_7d": 202,
     "by_source": {
      "shixiseng": 328,
+     "linkedin": 8,
      "dejob": 7,
+     "x": 7,
      "himalayas": 6,
      "seed": 5,
+     "nowcoder": 4,
      "weworkremotely": 2,
+     "jobsdb": 2,
      "ashby": 1,
      "lever": 1
     },
-    "added_today": 9,
+    "added_today": 30,
     "removed_7d": 75,
-    "companies": 190,
+    "companies": 211,
     "sources": []
    }
   },
