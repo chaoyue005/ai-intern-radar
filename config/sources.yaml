@@ -91,6 +91,12 @@ funding_rss:
   funding_signal: 'raise[sd]?|funding|seed|series [a-e]|融资|领投|天使轮|[a-e] ?轮|pre-?a'
   ai_signal: '\bAI\b|artificial intelligence|LLM|agent|generative|大模型|人工智能|智能体|AIGC'
 
+# 海外远程招聘站（程序抓取，免费）。Remotive 的 robots.txt 禁止程序访问接口，不抓
+remote_boards:
+  enabled: true
+  himalayas_queries: [intern, marketing intern, growth intern, business development intern, operations intern, content intern, community intern]
+  himalayas_pages: 4
+
 # Chrome 巡检（每 2 天 09:00 在你的 Mac 上运行）的关键词，见 patrol/PATROL.md
 patrol:
   boss:

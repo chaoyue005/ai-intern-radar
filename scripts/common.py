@@ -94,7 +94,10 @@ def classify(job: dict) -> dict:
 
     # 行业：Web3 单独成列表；AI 公司加分
     sec_blob = f"{title}\n{job.get('company','')}\n{job.get('company_intro') or ''}\n{desc[:1500]}"
-    web3 = job.get("sector") == "web3" or bool(rx(c["sector"]["web3"]).search(sec_blob))
+    # Web3：看标题、公司名、公司介绍；正文只是顺带提到一次「区块链」不算（贝塔斯曼「消费投资」被误判过）
+    w3 = rx(c["sector"]["web3"])
+    web3 = job.get("sector") == "web3" or bool(w3.search(f"{title}\n{job.get('company','')}\n{job.get('company_intro') or ''}")) \
+        or len(w3.findall(desc[:3000])) >= 2
     ai_co = job.get("sector") == "ai" or bool(rx(c["sector"]["ai"]).search(sec_blob))
     sector = "web3" if web3 else ("ai" if ai_co else "other")
 
@@ -108,6 +111,11 @@ def classify(job: dict) -> dict:
         reasons.append("not_intern")
     elif rx(c["intern"]["exclude_title"]).search(title) and not rx(r"intern|实习").search(title) and not entry_level:
         reasons.append("senior_or_fulltime")
+
+    # 斜杠标题：任何一段是职级岗、且这一段不带实习/兼职 → 排除
+    parts = [p for p in re.split(r"\s*[/|｜·]\s*", title) if p.strip()]
+    if len(parts) > 1 and any(rx(c["rank_title"]).search(p) and not rx(r"intern|实习|兼职|part[- ]?time").search(p) for p in parts):
+        reasons.append("rank_in_title")
 
     semi = bool(rx(c["technical"]["semi_technical"]).search(title))
     if rx(c["technical"]["exclude_title"]).search(title) and not semi:

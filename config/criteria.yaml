@@ -47,9 +47,13 @@ unpaid: '\bunpaid\b|无薪|不提供薪资|无补贴|实习证明|volunteer'
 
 # 只看标题：HR / 招聘类岗位不收（用户不感兴趣）。「达人招募」「用户招募」用的是「招募」，不受影响
 title_exclude:
-  hr_role: '招聘|人力|人事|(?<![a-z])hr(bp)?(?![a-z])|\brecruit(er|ers|ing)\b|talent acquisition|people (ops|operations|partner)'
+  # 博士岗：标题写了博士 / PhD 的不收
+  phd_only: '博士|\bph\.?d\b|doctoral'
+  hr_role: '招聘|人力|人事|(?<![a-z])hr(bp)?(?![a-z])|\brecruit(er|ers|ing)\b|recruitment coordinator|^recruitment (intern|assistant)|talent acquisition|people (ops|operations|partner)'
 
 hard_exclude:
+  # 正文明确只招博士（「博士优先」不算）
+  phd_required: '仅限博士|博士研究生在读|在读博士生|博士在读|phd (students|candidates) only|currently (pursuing|enrolled in) a ph\.?d'
   # 名称或描述命中即排除：声誉风险
   mba_only: '\(mba\)|\bmba intern|\bmba (only|students only|candidates)|仅限 ?mba|返校'
   europe_onsite: '\b(london|paris|berlin|amsterdam|munich|dublin|stockholm|madrid|lisbon|zurich)\b.*(on-?site|in[- ]office|hybrid)'
@@ -63,12 +67,18 @@ sector:
   ai: '\bAI\b|AIGC|大模型|人工智能|智能体|\bagents?\b|\bLLM|GPT|生成式|多模态|机器人|数字人|machine learning|artificial intelligence|generative'
 
 # Web3 实习岗位太少：Web3 列表额外收「兼职 / 初级 / 应届」的非技术岗（打标签区分，不收资深和工程岗）
-web3_entry_level: '实习|intern|兼职|part[- ]?time|应届|初级|助理|junior|associate|entry[- ]level|graduate|trainee|专员|specialist'
+# 2026-12-03 起：Web3 只收实习或兼职，专员 / Associate / Specialist / Junior 正式岗都不收
+web3_entry_level: '实习|intern|兼职|part[- ]?time'
+
+# 斜杠标题里任何一段是职级岗（且这一段不带实习/兼职），整条排除，例如「Governance Intern / Business Manager」
+rank_title: '\b(manager|specialist|associate|executive|lead|officer|analyst|coordinator|director|head)\b|专员|经理|主管|总监|负责人'
 
 freshness:
   # 只展示 30 天内发布（或刷新）的岗位。超过 30 天一律不展示，原渠道还挂着也不行
   stale_days: 30
   zombie_days: 30
+  # 2026-12-03：默认只显示 14 天内发布的；15–30 天只留高质量的（标「较早发布」）
+  fresh_days: 14
 
 # 排序权重（越大越靠前）
 ranking:
@@ -84,4 +94,6 @@ ranking:
 # 定向投递 Top 7：贴合方向的岗位族
 top_pick:
   families: [growth, gtm, pmm, marketing, content, social, community, ops, bd, founders_office, pm, strategy]
-  count: 7
+  count: 10
+  max_per_source: 4          # 同一来源最多 4 个，保证渠道多样
+  min_overseas_or_web3: 2    # 至少 2 个海外 AI 初创或 Web3（当期有合格岗位时）

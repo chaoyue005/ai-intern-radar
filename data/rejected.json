@@ -6,6 +6,8 @@
   "source": "ashby",
   "reasons": [
    "technical",
+   "phd_only",
+   "phd_required",
    "overseas_onsite"
   ]
  },
@@ -254,6 +256,7 @@
   "source": "ashby",
   "reasons": [
    "technical",
+   "phd_required",
    "overseas_onsite"
   ]
  },
@@ -334,6 +337,7 @@
   "source": "ashby",
   "reasons": [
    "technical",
+   "phd_only",
    "overseas_onsite"
   ]
  },
@@ -493,6 +497,7 @@
   "source": "ashby",
   "reasons": [
    "technical",
+   "phd_required",
    "overseas_onsite"
   ]
  },
@@ -542,6 +547,7 @@
   "source": "ashby",
   "reasons": [
    "technical",
+   "phd_required",
    "overseas_onsite"
   ]
  },
@@ -552,6 +558,15 @@
   "source": "greenhouse",
   "reasons": [
    "technical"
+  ]
+ },
+ {
+  "company": "Bybit",
+  "title": "Governance Intern / Business Manager",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048918101",
+  "source": "greenhouse",
+  "reasons": [
+   "rank_in_title"
   ]
  },
  {
@@ -609,6 +624,7 @@
   "source": "greenhouse",
   "reasons": [
    "technical",
+   "phd_required",
    "region_limited"
   ]
  },
@@ -679,6 +695,16 @@
   "source": "lever",
   "reasons": [
    "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "BitGo",
+  "title": "Recruitment Coordinator - Intern (6 Months)",
+  "url": "https://job-boards.greenhouse.io/bitgo/jobs/8944293002",
+  "source": "greenhouse",
+  "reasons": [
+   "hr_role",
    "overseas_onsite"
   ]
  },
@@ -976,6 +1002,15 @@
   ]
  },
  {
+  "company": "深圳市弥思图咨询有限公司",
+  "title": "财富管理经理 Wealth Management Manager/Intern",
+  "url": "https://www.shixiseng.com/intern/inn_6r7jlx4niwy6",
+  "source": "shixiseng",
+  "reasons": [
+   "rank_in_title"
+  ]
+ },
+ {
   "company": "Venuestay",
   "title": "OTA线上房源BD拓展实习生（全远程/不限城市）",
   "url": "https://www.shixiseng.com/intern/inn_qehbdo6eblja",
@@ -1018,6 +1053,25 @@
   "source": "shixiseng",
   "reasons": [
    "unpaid"
+  ]
+ },
+ {
+  "company": "前海方舟",
+  "title": "行业研究实习生（博士）",
+  "url": "https://www.shixiseng.com/intern/inn_gyay6uvapknn",
+  "source": "shixiseng",
+  "reasons": [
+   "phd_only",
+   "phd_required"
+  ]
+ },
+ {
+  "company": "上海天使会",
+  "title": "创业者关系与行业研究方向 实习生",
+  "url": "https://www.shixiseng.com/intern/inn_iwouwo2oeq5b",
+  "source": "shixiseng",
+  "reasons": [
+   "phd_required"
   ]
  },
  {
@@ -1851,7 +1905,8 @@
   "url": "https://www.shixiseng.com/intern/inn_i7cvtx7zuc3o",
   "source": "shixiseng",
   "reasons": [
-   "senior_or_fulltime"
+   "senior_or_fulltime",
+   "rank_in_title"
   ]
  },
  {
@@ -1935,6 +1990,15 @@
   "source": "shixiseng",
   "reasons": [
    "unpaid"
+  ]
+ },
+ {
+  "company": "上海科学智能研究院",
+  "title": "实习-赛博龙虾驯养师|科学智能体研究实习生(A119542)",
+  "url": "https://www.shixiseng.com/intern/inn_amzafa9maklt",
+  "source": "shixiseng",
+  "reasons": [
+   "phd_required"
   ]
  },
  {
@@ -2280,6 +2344,88 @@
   ]
  },
  {
+  "company": "Bitgo",
+  "title": "Recruitment Coordinator Intern 6 Months",
+  "url": "https://web3.career/junior-marketing-executive-animocabrands/156149",
+  "source": "web3career",
+  "reasons": [
+   "hr_role",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Animoca Brands Limited",
+  "title": "Junior Marketing Executive",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156108",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156107",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156106",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156105",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156104",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156103",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156102",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Tether",
+  "title": "Junior Legal Compliance Analyst Asset Recovery",
+  "url": "https://web3.career/junior-legal-compliance-analyst-asset-recovery-tether/156101",
+  "source": "web3career",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "Integra",
   "title": "SPRING Marketing and Business Development Intern",
   "url": "https://web3.career/sales-junior-mid-level-derivatives-us-sales-new-york-b2c2/154246",
@@ -2294,6 +2440,7 @@
   "url": "https://web3.career/junior-project-manager-keet-p2p-100-remote-tetheroperationslimited/155221",
   "source": "web3career",
   "reasons": [
+   "not_intern",
    "us_only",
    "region_limited"
   ]
@@ -2346,6 +2493,44 @@
   ]
  },
  {
+  "company": "BGX",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7684",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Kleepay",
+  "title": "Backend Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7683",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Finance Business Partner",
+  "url": "https://dejob.ai/jobDetail?id=7682",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Brightline Labs",
+  "title": "Video Producer",
+  "url": "https://dejob.ai/jobDetail?id=7681",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "BWC Crypto",
   "title": "Business Development",
   "url": "https://dejob.ai/jobDetail?id=7680",
@@ -2385,6 +2570,15 @@
   "company": "NEXO APAC",
   "title": "Business Development",
   "url": "https://dejob.ai/jobDetail?id=7676",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Perle",
+  "title": "Operations Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7675",
   "source": "dejob",
   "reasons": [
    "not_intern"
@@ -2479,6 +2673,15 @@
   ]
  },
  {
+  "company": "Coingecko",
+  "title": "Operations Associate",
+  "url": "https://dejob.ai/jobDetail?id=7665",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "OKX",
   "title": "Community Manager",
   "url": "https://dejob.ai/jobDetail?id=7664",
@@ -2509,6 +2712,24 @@
    "technical",
    "us_only",
    "region_limited"
+  ]
+ },
+ {
+  "company": "Nodexx",
+  "title": "Fund Review Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7660",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HOTCOIN",
+  "title": "Operations Associate",
+  "url": "https://dejob.ai/jobDetail?id=7659",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
   ]
  },
  {
@@ -2850,6 +3071,16 @@
   ]
  },
  {
+  "company": "Adam",
+  "title": "Risk Control Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7612",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "HOTCOIN",
   "title": "Social Media Manager",
   "url": "https://dejob.ai/jobDetail?id=7611",
@@ -2992,6 +3223,15 @@
   ]
  },
  {
+  "company": "Eather - Headhunter",
+  "title": "Social Support Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7595",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "AstroX",
   "title": "Talent Acquisition",
   "url": "https://dejob.ai/jobDetail?id=7594",
@@ -3042,6 +3282,15 @@
  },
  {
   "company": "Gate",
+  "title": "Community Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7589",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Gate",
   "title": "Flutter Engineer",
   "url": "https://dejob.ai/jobDetail?id=7588",
   "source": "dejob",
@@ -3075,6 +3324,7 @@
   "url": "https://dejob.ai/jobDetail?id=7585",
   "source": "dejob",
   "reasons": [
+   "not_intern",
    "technical"
   ]
  },
@@ -3397,6 +3647,15 @@
   ]
  },
  {
+  "company": "Miya - Headhunter",
+  "title": "Marketing Associate",
+  "url": "https://dejob.ai/jobDetail?id=7547",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "Dejob 招聘方",
   "title": "Business Development",
   "url": "https://dejob.ai/jobDetail?id=7546",
@@ -3425,6 +3684,15 @@
  },
  {
   "company": "OneKey",
+  "title": "Legal Support Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7543",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "OneKey",
   "title": "Security Engineer",
   "url": "https://dejob.ai/jobDetail?id=7542",
   "source": "dejob",
@@ -3446,6 +3714,16 @@
   "company": "Coinbase",
   "title": "Customer Support",
   "url": "https://dejob.ai/jobDetail?id=7539",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Adam",
+  "title": "Risk Control Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7538",
   "source": "dejob",
   "reasons": [
    "not_intern",
@@ -3603,6 +3881,7 @@
   "url": "https://dejob.ai/jobDetail?id=7518",
   "source": "dejob",
   "reasons": [
+   "not_intern",
    "hr_role"
   ]
  },
@@ -3847,6 +4126,15 @@
   ]
  },
  {
+  "company": "OneKey",
+  "title": "SEO Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7491",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "fomo",
   "title": "Product Designer",
   "url": "https://dejob.ai/jobDetail?id=7490",
@@ -3994,6 +4282,24 @@
   ]
  },
  {
+  "company": "Eather - Headhunter",
+  "title": "Risk Control Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7474",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Eather - Headhunter",
+  "title": "Social Support Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7473",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "BIT",
   "title": "Technical Lead",
   "url": "https://dejob.ai/jobDetail?id=7472",
@@ -4034,6 +4340,15 @@
   "company": "XXKK",
   "title": "SEO Manager",
   "url": "https://dejob.ai/jobDetail?id=7467",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Deepcoin",
+  "title": "Operations Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7466",
   "source": "dejob",
   "reasons": [
    "not_intern"
@@ -4279,6 +4594,15 @@
   ]
  },
  {
+  "company": "Orca ",
+  "title": "Community Support Associate",
+  "url": "https://dejob.ai/jobDetail?id=7434",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
   "company": "Davion Labs",
   "title": "Business Development",
   "url": "https://dejob.ai/jobDetail?id=7433",
@@ -4337,6 +4661,15 @@
   "company": "AstroX",
   "title": "Operation Manager",
   "url": "https://dejob.ai/jobDetail?id=7426",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Finance Associate",
+  "url": "https://dejob.ai/jobDetail?id=7425",
   "source": "dejob",
   "reasons": [
    "not_intern"
@@ -4439,33 +4772,6 @@
   ]
  },
  {
-  "company": "HOTCOIN",
-  "title": "Event Planning",
-  "url": "https://dejob.ai/jobDetail?id=7413",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "Nodexx",
-  "title": "Business Development",
-  "url": "https://dejob.ai/jobDetail?id=7411",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "Nodexx",
-  "title": "Business Director",
-  "url": "https://dejob.ai/jobDetail?id=7410",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
   "company": "HashKey",
   "title": "Senior Compliance Manager – Singapore",
   "url": "https://group.hashkey.com/en/senior-compliance-manager-singapore/",
@@ -4521,6 +4827,15 @@
  },
  {
   "company": "HashKey",
+  "title": "Management Trainee, HashKey Global Graduate Program (Hong Kong Based)",
+  "url": "https://group.hashkey.com/en/management-trainee-hashkey-global-graduate-program-hong-kong-based/",
+  "source": "hashkey",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "HashKey",
   "title": "OTC Sales",
   "url": "https://group.hashkey.com/en/otc-sales/",
   "source": "hashkey",
@@ -4535,6 +4850,82 @@
   "source": "hashkey",
   "reasons": [
    "not_intern"
+  ]
+ },
+ {
+  "company": "e-Careers Limited",
+  "title": "Recruitment Coordinator Intern",
+  "url": "https://himalayas.app/companies/e-careers-limited/jobs/recruitment-coordinator-intern",
+  "source": "himalayas",
+  "reasons": [
+   "hr_role"
+  ]
+ },
+ {
+  "company": "Culture Vitale",
+  "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Culture Vitale",
+  "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-9792003122",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Culture Vitale",
+  "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-7828507360",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Bybit",
+  "title": "Governance Intern / Business Manager",
+  "url": "https://himalayas.app/companies/bybit/jobs/governance-intern-business-manager",
+  "source": "himalayas",
+  "reasons": [
+   "rank_in_title"
+  ]
+ },
+ {
+  "company": "Wavelength Network",
+  "title": "Marketing & Business Development Internship",
+  "url": "https://himalayas.app/companies/wavelength-network/jobs/marketing-business-development-internship",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Grouse Software Labs Inc",
+  "title": "Part Time: Growth & Marketing Manager",
+  "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-1",
+  "source": "weworkremotely",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Pinterest",
+  "title": "Software Engineer Intern 2027 (USA)",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa",
+  "source": "weworkremotely",
+  "reasons": [
+   "technical",
+   "us_only",
+   "region_limited"
   ]
  },
  {
@@ -4970,15 +5361,6 @@
   ]
  },
  {
-  "company": "BitGo",
-  "title": "Recruitment Coordinator - Intern (6 Months)",
-  "url": "https://job-boards.greenhouse.io/bitgo/jobs/8944293002",
-  "source": "greenhouse",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
   "company": "HackQuest",
   "title": "海外市场增长运营",
   "url": "https://www.shixiseng.com/intern/inn_shqfzhjmocro",
@@ -5375,15 +5757,6 @@
   ]
  },
  {
-  "company": "Bitgo",
-  "title": "Recruitment Coordinator Intern 6 Months",
-  "url": "https://web3.career/junior-marketing-executive-animocabrands/156149",
-  "source": "web3career",
-  "reasons": [
-   "region_limited"
-  ]
- },
- {
   "company": "Integra",
   "title": "FALL Marketing and Business Development Intern",
   "url": "https://web3.career/compliance-engineer-intern-certik/151746",
@@ -5408,24 +5781,6 @@
   "source": "web3career",
   "reasons": [
    "region_limited"
-  ]
- },
- {
-  "company": "Adam",
-  "title": "Risk Control Specialist",
-  "url": "https://dejob.ai/jobDetail?id=7612",
-  "source": "dejob",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "Adam",
-  "title": "Risk Control Specialist",
-  "url": "https://dejob.ai/jobDetail?id=7538",
-  "source": "dejob",
-  "reasons": [
-   "overseas_onsite"
   ]
  }
 ]

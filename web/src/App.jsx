@@ -115,8 +115,10 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {j.portfolio_required && <Pill className="border-ink-700 bg-ink-800 text-ink-300">需作品集</Pill>}
             {j.sector === 'ai' && <Pill className="border-sky-500/30 bg-sky-500/10 text-sky-700">AI 公司</Pill>}
             {j.sector === 'web3' && <Pill className="border-violet-500/30 bg-violet-500/10 text-violet-700">Web3</Pill>}
-            {j.entry_level && <Pill className="border-amber/30 bg-amber/10 text-amber" title="Web3 实习岗位很少，这里补充了兼职/初级/应届的非技术岗">初级/兼职（非实习）</Pill>}
+            {j.entry_level && <Pill className="border-amber/30 bg-amber/10 text-amber" title="平台标注为兼职">兼职</Pill>}
             {j.company.big_tech && <Pill className="border-ink-700 bg-ink-800 text-ink-300">大厂</Pill>}
+            {j.older && <Pill className="border-amber/30 bg-amber/10 text-amber" title="发布超过 14 天，因为公司或方向质量高而保留">较早发布</Pill>}
+            <CompanyFacts c={j.company} />
             {(j.views != null || j.applicants != null) && <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="渠道公开的数据，可参考竞争程度">{[j.views != null && `${j.views} 浏览`, j.applicants != null && `${j.applicants} 人投递`].filter(Boolean).join(' · ')}</Pill>}
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-ink-400">
@@ -308,13 +310,76 @@ function Empty({ title, body }) {
 /* ---------- 页面 ---------- */
 
 // 列表划分：AI 初创（AI 公司且非大厂）/ 大厂 / 其他公司（非 AI、非大厂）/ Web3；公司库看全部
+// 列表由后台统一划分（j.list）：startup 国内/华人 AI 初创、overseas 海外 AI 初创（可远程）、bigtech、other、web3
 function inTab(j, tab) {
-  const big = j.company.big_tech
-  if (tab === 'web3') return j.sector === 'web3'
-  if (tab === 'startup') return j.sector === 'ai' && !big
-  if (tab === 'bigtech') return j.sector !== 'web3' && big
-  if (tab === 'other') return j.sector === 'other' && !big
+  if (['startup', 'overseas', 'bigtech', 'other', 'web3'].includes(tab)) return j.list === tab
   return true
+}
+
+const TRUST = {
+  high: { label: '靠谱度 高', cls: 'border-mint/30 bg-mint/10 text-mint' },
+  mid: { label: '靠谱度 中', cls: 'border-sky-500/30 bg-sky-500/10 text-sky-700' },
+  check: { label: '靠谱度 待核实', cls: 'border-red-500/30 bg-red-500/10 text-red-700' },
+}
+
+function CompanyFacts({ c }) {
+  const t = TRUST[c.trust?.level]
+  const f = c.funding || {}
+  const fund = c.tier === 'A' ? [f.round, money(f)].filter(Boolean).join(' ') || '融资已核实'
+    : c.funding_text || (f.status === 'yc_only' ? `YC ${c.batch || ''}` : c.big_tech ? '大厂 / 上市' : null)
+  return (
+    <>
+      {t && <Pill className={t.cls} title={(c.trust.why || []).join('；')}>{t.label}</Pill>}
+      <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="融资情况">{fund ? `融资 ${fund}` : '融资未知'}</Pill>
+      <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="公司规模">规模 {c.size || '未知'}</Pill>
+    </>
+  )
+}
+
+const CH_STATUS = {
+  ok: ['已检索', 'text-mint'], failed: ['失败', 'text-red-700'], login_required: ['需要登录', 'text-amber'],
+  captcha: ['验证码拦截', 'text-amber'], blocked: ['被拦截', 'text-red-700'], empty: ['检索了，0 结果', 'text-ink-300'],
+  error: ['出错', 'text-red-700'], skipped: ['不抓（规则不允许）', 'text-ink-400'], not_run: ['还没运行', 'text-amber'],
+  missing: ['巡检报告里没有', 'text-red-700'], pending: ['等下次抓取', 'text-ink-400'],
+}
+
+function Channels({ ch }) {
+  if (!ch) return <Empty title="渠道报告还没生成" body="下一次更新后出现。" />
+  const rows = Object.entries(ch.channels || {})
+  const group = (k) => rows.filter(([, c]) => (k === 'auto' ? c.kind !== 'patrol' : c.kind === 'patrol'))
+  return (
+    <div className="space-y-6">
+      <p className="text-sm text-ink-300">每个已确认渠道最近一次的检索情况。「程序自动抓取」每 2 天在 GitHub 上运行；「Chrome 巡检」每 2 天在你的 Mac 上用已登录的 Chrome 运行{ch.patrol_date ? `，最近一次是 ${ch.patrol_date}` : '，还没有运行过'}。</p>
+      {[['auto', '程序自动抓取'], ['patrol', 'Chrome 巡检（需要登录的渠道）']].map(([k, title]) => (
+        <div key={k}>
+          <h3 className="mb-2 font-medium text-ink-50">{title}</h3>
+          <div className="scroll-thin overflow-x-auto rounded-xl border border-ink-800 bg-ink-900/60">
+            <table className="w-full min-w-[640px] text-sm">
+              <thead><tr className="border-b border-ink-800 text-left text-xs text-ink-400">
+                <th className="px-3 py-2 font-normal">渠道</th><th className="px-3 py-2 font-normal">状态</th><th className="px-3 py-2 font-normal">看了</th>
+                <th className="px-3 py-2 font-normal">收录</th><th className="px-3 py-2 font-normal">网站在招</th><th className="px-3 py-2 font-normal">时间</th><th className="px-3 py-2 font-normal">卡点 / 说明</th></tr></thead>
+              <tbody>
+                {group(k).map(([key, c]) => {
+                  const [label, cls] = CH_STATUS[c.status] || [c.status || '-', 'text-ink-300']
+                  return (
+                    <tr key={key} className="border-b border-ink-800 last:border-0">
+                      <td className="px-3 py-2 text-ink-100">{c.name}</td>
+                      <td className={`px-3 py-2 whitespace-nowrap ${cls}`}>{label}</td>
+                      <td className="px-3 py-2 text-ink-300">{c.seen ?? '-'}</td>
+                      <td className="px-3 py-2 text-ink-300">{c.collected ?? '-'}</td>
+                      <td className="px-3 py-2 text-ink-50">{c.shown ?? 0}</td>
+                      <td className="px-3 py-2 whitespace-nowrap text-xs text-ink-400">{c.at ? String(c.at).slice(0, 10) : '-'}</td>
+                      <td className="px-3 py-2 text-xs text-ink-300">{c.note || ''}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  )
 }
 
 const DEFAULT_F = { lane: 'all', q: '', family: null, city: null, chinese: false, verified: false, hideBig: false, recent: false, sort: 'rec' }
@@ -355,8 +420,9 @@ function Welcome({ stats, onEnter }) {
 export default function App() {
   const [data, setData] = useState(null)
   const [changes, setChanges] = useState([])
+  const [channels, setChannels] = useState(null)
   const [err, setErr] = useState(null)
-  const [tab, setTab] = useState(() => { const t = store.get('tab3', 'picks'); return ['picks', 'startup', 'bigtech', 'other', 'web3', 'companies', 'activity', 'tracker'].includes(t) ? t : 'picks' })
+  const [tab, setTab] = useState(() => { const t = store.get('tab3', 'picks'); return ['picks', 'startup', 'overseas', 'bigtech', 'other', 'web3', 'companies', 'activity', 'channels', 'tracker'].includes(t) ? t : 'picks' })
   const [f, setFRaw] = useState(() => ({ ...DEFAULT_F, ...store.get('filters3', {}), q: '' }))
   const [page, setPage] = useState(0)
   const setF = v => { setFRaw(v); setPage(0) }
@@ -372,6 +438,7 @@ export default function App() {
   useEffect(() => {
     fetch('data/jobs.json', { cache: 'no-cache' }).then(r => r.json()).then(setData).catch(e => setErr(String(e)))
     fetch('data/changes.json', { cache: 'no-cache' }).then(r => r.json()).then(setChanges).catch(() => {})
+    fetch('data/channels.json', { cache: 'no-cache' }).then(r => r.json()).then(setChannels).catch(() => {})
   }, [])
 
   const live = useMemo(() => (data?.jobs || []).filter(j => j.status === 'open'), [data])
@@ -409,8 +476,8 @@ export default function App() {
   const allCompanies = useMemo(() => groupCompanies(live), [live])
   const panelCo = openCo && allCompanies.find(c => c.name === openCo)
   const s = data?.stats
-  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['tracker', '我的投递']]
-  const isList = ['startup', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
+  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['overseas', '海外 AI 初创'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['channels', '渠道报告'], ['tracker', '我的投递']]
+  const isList = ['startup', 'overseas', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
   const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
   if (welcome) return <Welcome stats={data?.stats} onEnter={enter} />
@@ -424,7 +491,7 @@ export default function App() {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand"><svg viewBox="0 0 32 32" className="h-5 w-5"><path d="M9 22l7-13 7 13" stroke="white" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
             <div className="whitespace-nowrap leading-tight"><div className="font-display text-[16px] font-normal tracking-wide text-ink-50">AI Startup</div><div className="text-[11px] text-ink-400">AI 初创实习</div></div>
           </a>
-          <nav className="ml-2 hidden gap-0.5 lg:flex">
+          <nav className="ml-2 hidden min-w-0 gap-0.5 xl:flex">
             {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300 hover:text-ink-50'}`}>{label}</button>)}
           </nav>
           <div className="ml-auto flex items-center gap-2">
@@ -432,7 +499,7 @@ export default function App() {
             <a href={REPO} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-ink-50 px-3 py-1.5 text-sm font-medium text-ink-950 hover:bg-ink-100"><Icon d={I.star} />Star</a>
           </div>
         </div>
-        <nav className="scroll-thin flex gap-1 overflow-x-auto px-4 pb-2 lg:hidden">
+        <nav className="scroll-thin flex gap-1 overflow-x-auto px-4 pb-2 xl:hidden">
           {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`shrink-0 rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300'}`}>{label}</button>)}
         </nav>
       </header>
@@ -444,10 +511,10 @@ export default function App() {
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
           <h1 className="mt-4 font-display text-3xl font-light tracking-wide text-ink-50 sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，默认只显示 14 天内发布的岗位。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
-              {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['大厂在招', s.big_tech_list ?? '-'], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
+              {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['海外 AI 初创', s.overseas_list ?? 0], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
                 <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-ink-50">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
               ))}
             </div>
@@ -460,7 +527,7 @@ export default function App() {
         {data && tab === 'picks' && (
           <>
             <div className="mb-4 rounded-xl border border-brand/30 bg-brand-soft px-4 py-3 text-sm text-ink-100">
-              今天最值得定向投递的 {picks.length} 个岗位：方向贴合、发布新、公司靠谱、能远程或在目标城市。每家公司只推一个，建议逐个准备简历和冷邮件。
+              今天最值得定向投递的 {picks.length} 个岗位：方向贴合、发布新、公司靠谱、能远程或在目标城市。每家公司只推一个，同一渠道最多 4 个，尽量包含海外 AI 初创和 Web3。建议逐个准备简历和冷邮件。
             </div>
             {picks.length
               ? <div className="space-y-2.5">{picks.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>
@@ -470,7 +537,7 @@ export default function App() {
 
         {data && isList && (
           <>
-            <div className="z-30 -mx-4 lg:sticky lg:top-[57px] mb-5 space-y-3 border-b border-ink-800/60 bg-ink-950/90 px-4 py-3 backdrop-blur-md">
+            <div className="z-30 -mx-4 xl:sticky xl:top-[57px] mb-5 space-y-3 border-b border-ink-800/60 bg-ink-950/90 px-4 py-3 backdrop-blur-md">
               <div className="flex flex-wrap items-center gap-2">
                 <Seg value={f.lane} onChange={v => setF({ ...f, lane: v, family: null, city: null })} options={[['all', '全部'], ['remote', '远程'], ['china_onsite', '线下']]} />
                 <div className="relative min-w-[200px] flex-1">
@@ -515,6 +582,7 @@ export default function App() {
           </>
         )}
         {data && tab === 'activity' && <Activity changes={changes} />}
+        {data && tab === 'channels' && <Channels ch={channels} />}
         {data && tab === 'tracker' && <Tracker mine={mine} setMine={setMine} />}
 
         <footer className="mt-20 flex flex-wrap items-center justify-between gap-3 border-t border-ink-800 pt-6 text-xs text-ink-400">

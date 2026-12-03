@@ -15,13 +15,14 @@ from datetime import date, datetime, timedelta, timezone
 
 import yaml
 
-from .common import (DATA, classify, company_index, criteria, dump_json, job_id, load_json,
+from .common import (DATA, ROOT, classify, company_index, criteria, dump_json, job_id, load_json,
                      norm_company, now_iso, rx, sources, today)
 from .enrich import enrich
 from .verify import check_many
-from .fetchers import ats, eleduck, funding, hn, shixiseng, web3, yc
+from .fetchers import ats, eleduck, funding, hn, remote_boards, shixiseng, web3, yc
 
-FETCHERS = {"ats": ats, "yc": yc, "hn": hn, "shixiseng": shixiseng, "eleduck": eleduck, "web3": web3}
+FETCHERS = {"ats": ats, "yc": yc, "hn": hn, "shixiseng": shixiseng, "eleduck": eleduck, "web3": web3,
+            "remote_boards": remote_boards}
 JOBS = DATA / "jobs.json"
 CHANGES = DATA / "changes.json"
 REJECTED = DATA / "rejected.json"
@@ -92,7 +93,37 @@ def _company(job: dict, idx: dict) -> dict:
         "one_liner": c.get("one_liner_zh") or meta.get("one_liner"),
         "chinese_team": bool(c.get("chinese_team")), "funding": funding, "tier": tier,
         "big_tech": bool(c.get("big_tech") or rx(criteria()["big_tech_names"]).search(c["name"] or "")), "apply_email": c.get("apply_email"), "blocked": c.get("blocked"), "batch": meta.get("batch"), "team_size": meta.get("team_size"),
+        "size": meta.get("size") or (f"{meta['team_size']} 人" if meta.get("team_size") else None),
+        "funding_text": meta.get("funding_text"),
     }
+
+
+OFFICIAL = {"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee", "yc", "hashkey", "exchange"}
+
+
+def trust_of(rec: dict) -> dict:
+    """靠谱程度（规则打分，why 是理由）：high 高 / mid 中 / check 待核实。"""
+    c = rec["company"]
+    why_hi = [x for x in [
+        "融资有公开来源" if c["tier"] == "A" else None,
+        "YC 投资" if c.get("batch") or (c.get("funding") or {}).get("status") == "yc_only" else None,
+        "官网招聘系统直接发布" if rec.get("source") in OFFICIAL else None,
+        "大厂 / 上市公司" if c.get("big_tech") else None] if x]
+    if why_hi:
+        return {"level": "high", "why": why_hi}
+    risk = [x for x in [
+        "猎头代发" if re.search(r"headhunter|猎头|人力资源服务", c["name"], re.I) else None,
+        "没有公司介绍" if len(rec.get("company_intro") or "") < 30 and not c.get("one_liner") else None] if x]
+    size = c.get("size") or ""
+    small = bool(re.match(r"\s*(少于|1-|0-)", size)) or not size
+    why_mid = [x for x in [
+        f"规模 {size}" if size and not small else None,
+        f"融资阶段 {c['funding_text']}" if c.get("funding_text") else None,
+        "有官网" if c.get("site") else None,
+        "有公司介绍" if len(rec.get("company_intro") or "") >= 30 else None] if x]
+    if not risk and (len(why_mid) >= 2 or (size and not small)):
+        return {"level": "mid", "why": why_mid}
+    return {"level": "check", "why": risk + (why_mid or ["只有招聘平台信息"])}
 
 
 def _lane(cls: dict) -> str | None:
@@ -179,6 +210,45 @@ def _age(r: dict):
     return (date.today() - d).days if d else None
 
 
+DOMESTIC_SOURCES = {"shixiseng", "eleduck", "boss", "dejob", "jike", "nowcoder", "maimai", "xiaohongshu", "hashkey"}
+
+
+def list_of(r: dict) -> str:
+    """网站上的列表：web3 / bigtech / overseas（海外 AI 初创，可远程）/ startup（国内 / 华人 AI 初创）/ other。"""
+    if r.get("sector") == "web3":
+        return "web3"
+    if r["company"].get("big_tech"):
+        return "bigtech"
+    if r.get("sector") != "ai":
+        return "other"
+    head = f"{r['title']} {(r.get('description') or '')[:600]}"
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", head)) / max(1, len(head))
+    if (r["lane"] == "remote" and not r.get("china_city") and not r["company"]["chinese_team"]
+            and r.get("source") not in DOMESTIC_SOURCES and cjk < 0.1):
+        return "overseas"
+    return "startup"
+
+
+def apply_fresh_window(rows: list[dict]) -> None:
+    """默认只显示 14 天内的岗位；15–30 天只留高质量的（融资已核实的 AI 初创，或方向对口且评分前 20%），并标「较早发布」。"""
+    fc = criteria()["freshness"]
+    win = fc.get("fresh_days", 14)
+    fams = set(criteria()["top_pick"]["families"])
+    open_rows = [r for r in rows if r["status"] == "open"]
+    scores = sorted((r["score"] for r in open_rows), reverse=True)
+    p80 = scores[max(0, len(scores) // 5 - 1)] if scores else 0
+    for r in open_rows:
+        age = _age(r)
+        r["older"] = False
+        if age is None or age <= win:
+            continue
+        good = (r["company"]["tier"] == "A" and r.get("sector") == "ai") or (r["role_family"] in fams and r["score"] >= p80)
+        if good:
+            r["older"] = True
+        else:
+            r["status"] = "older_hidden"
+
+
 def top_picks(visible: list[dict]) -> list[dict]:
     """定向投递 Top N：方向贴合 + 新鲜 + 公司质量 + 可投递性，按规则打分，附上理由。"""
     cfg = criteria()["top_pick"]
@@ -217,18 +287,40 @@ def top_picks(visible: list[dict]) -> list[dict]:
             s -= 15
         scored.append((s, r, reasons))
     scored.sort(key=lambda x: -x[0])
-    picks, per_company = [], Counter()
-    for s, r, reasons in scored:
-        if per_company[r["company"]["name"]] >= 1:   # 每家公司只推一个，保证多样
-            continue
-        per_company[r["company"]["name"]] += 1
-        r["top_pick"] = len(picks) + 1
-        r["pick_reasons"] = reasons
-        picks.append(r)
-        if len(picks) >= cfg.get("count", 7):
-            break
-    return picks
+    n, src_cap, quota = cfg.get("count", 10), cfg.get("max_per_source", 4), cfg.get("min_overseas_or_web3", 2)
+    picks, per_company, per_source = [], Counter(), Counter()
 
+    def take(s, r, reasons):
+        per_company[r["company"]["name"]] += 1
+        per_source[r["source"]] += 1
+        r["pick_reasons"] = reasons + [f"来源 {SOURCE_ZH.get(r['source'], r['source'])}"]
+        picks.append((s, r))
+
+    def ok(r):   # 每家公司只推一个；同一来源最多 4 个，保证渠道多样
+        return per_company[r["company"]["name"]] < 1 and per_source[r["source"]] < src_cap
+
+    # 先保证至少 2 个海外 AI 初创 / Web3（当期有合格岗位时）
+    for s, r, reasons in scored:
+        if sum(list_of(x) in ("overseas", "web3") for _, x in picks) >= quota:
+            break
+        if list_of(r) in ("overseas", "web3") and ok(r) and s >= 60:
+            take(s, r, reasons)
+    for s, r, reasons in scored:
+        if len(picks) >= n:
+            break
+        if r in [x for _, x in picks] or not ok(r):
+            continue
+        take(s, r, reasons)
+    picks.sort(key=lambda x: -x[0])
+    for i, (_, r) in enumerate(picks, 1):
+        r["top_pick"] = i
+    return [r for _, r in picks]
+
+
+SOURCE_ZH = {"shixiseng": "实习僧", "boss": "Boss 直聘", "linkedin": "领英", "x": "X", "dejob": "Dejob",
+             "web3career": "web3.career", "himalayas": "Himalayas", "weworkremotely": "We Work Remotely",
+             "remoteok": "RemoteOK", "ashby": "官网", "greenhouse": "官网", "lever": "官网", "yc": "YC",
+             "hashkey": "官网", "wellfound": "Wellfound", "eleduck": "电鸭"}
 
 FAMILY_ZH = {"growth": "增长方向", "gtm": "GTM/商业化", "pmm": "产品营销", "marketing": "市场方向",
              "content": "内容方向", "social": "社媒/KOL", "community": "社区运营", "ops": "运营方向",
@@ -337,6 +429,7 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
                                            "社区帖子，需人工核实" if j.get("needs_review") else None] if x],
             },
         }
+        rec["company"]["trust"] = trust_of(rec)
         rec["status"] = freshness_status(rec["posted_at"], rec["first_seen"], rec["deadline"], rec["last_verified_at"])
         rec["score"] = _score(rec)
         out.append(rec)
@@ -355,6 +448,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         merged.append(r)
     out = merged
     out.sort(key=lambda r: (-r["score"], r["company"]["name"]))
+    apply_fresh_window(out)
+    for r in out:
+        r["list"] = list_of(r)
     visible = [r for r in out if r["status"] == "open"]
     # 变更记录：只按「网站上真正显示的岗位」算，保证「今日新增」≤「在招」
     open_any = {r["id"] for r in pre_merge if r["status"] == "open"}   # 含被合并的多城市重复条目
@@ -381,9 +477,12 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         "ai_list": sum(r.get("sector") != "web3" for r in visible),
         "web3_list": sum(r.get("sector") == "web3" for r in visible),
         "top_picks": [r["id"] for r in picks],
-        "startup_list": sum(r.get("sector") == "ai" and not r["company"].get("big_tech") for r in visible),
-        "big_tech_list": sum(r.get("sector") != "web3" and r["company"].get("big_tech") for r in visible),
-        "other_list": sum(r.get("sector") == "other" and not r["company"].get("big_tech") for r in visible),
+        "startup_list": sum(r["list"] == "startup" for r in visible),
+        "overseas_list": sum(r["list"] == "overseas" for r in visible),
+        "big_tech_list": sum(r["list"] == "bigtech" for r in visible),
+        "other_list": sum(r["list"] == "other" for r in visible),
+        "older_shown": sum(bool(r.get("older")) for r in visible),
+        "older_hidden": sum(r["status"] == "older_hidden" for r in out),
         "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
         "by_source": dict(sorted(Counter(r["source"] for r in visible).items(), key=lambda kv: -kv[1])),
         "added_today": sum(r["first_seen"] == today() for r in visible),
@@ -395,6 +494,73 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     dump_json(CHANGES, changes)
     dump_json(REJECTED, rejected[:3000])
     log("stats", stats)
+
+
+CHANNELS_FILE = DATA / "channels.json"
+# 已确认的渠道清单。auto = GitHub 程序自动抓取；patrol = Chrome 巡检（需要登录 / 程序被拒）
+CHANNELS = [
+    ("shixiseng", "实习僧", "auto", "shixiseng", ["shixiseng"]),
+    ("ats", "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）", "auto", "ats", ["ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"]),
+    ("yc", "YC Work at a Startup", "auto", "yc", ["yc"]),
+    ("hn", "Hacker News Who's Hiring", "auto", "hn", ["hn"]),
+    ("eleduck", "电鸭（远程）", "auto", "eleduck", ["eleduck"]),
+    ("himalayas", "Himalayas（海外远程）", "auto", "remote_boards", ["himalayas"]),
+    ("weworkremotely", "We Work Remotely（海外远程）", "auto", "remote_boards", ["weworkremotely"]),
+    ("remoteok", "RemoteOK（海外远程）", "auto", "remote_boards", ["remoteok"]),
+    ("remotive", "Remotive（海外远程）", "skip", None, []),
+    ("web3career", "web3.career", "auto", "web3", ["web3career"]),
+    ("dejob", "Dejob（华语 Web3）", "auto", "web3", ["dejob"]),
+    ("hashkey", "HashKey 官网", "auto", "web3", ["hashkey"]),
+    ("x", "X（推特）", "patrol", None, ["x"]),
+    ("linkedin", "领英 LinkedIn", "patrol", None, ["linkedin"]),
+    ("boss", "Boss 直聘", "patrol", None, ["boss"]),
+    ("wellfound", "Wellfound", "patrol", None, ["wellfound"]),
+    ("jobsdb", "JobsDB 香港", "patrol", None, ["jobsdb"]),
+    ("ctgoodjobs", "CTgoodjobs 香港", "patrol", None, ["ctgoodjobs"]),
+    ("jike", "即刻", "patrol", None, ["jike"]),
+    ("nowcoder", "牛客", "patrol", None, ["nowcoder"]),
+    ("maimai", "脉脉", "patrol", None, ["maimai"]),
+    ("xiaohongshu", "小红书", "patrol", None, ["xiaohongshu"]),
+    ("exchange", "交易所官网（Bitget / Gate / KuCoin / HTX）", "patrol", None, ["exchange"]),
+    ("cryptojobslist", "Web3 招聘站（cryptojobslist 等，程序被拒）", "patrol", None, ["cryptojobslist", "web3_board"]),
+    ("vc_board", "加密 VC 投资组合招聘板", "patrol", None, ["vc_board"]),
+]
+SKIP_NOTE = {"remotive": "网站 robots.txt 禁止程序访问它的接口，按规矩不抓"}
+
+
+def write_channels(log: Log, ran: set[str]) -> None:
+    """渠道报告：每个已确认渠道最近一次的检索结果 + 网站上现在显示多少条来自它。"""
+    prev = load_json(CHANNELS_FILE, {}).get("channels", {})
+    items = {i["key"]: i["value"] for i in log.items}
+    jobs = [j for j in load_json(JOBS, {}).get("jobs", []) if j.get("status") == "open"]
+    by_src = Counter(j.get("source") for j in jobs)
+    reports = sorted((ROOT / "patrol" / "inbox").glob("*.report.json"))
+    patrol = load_json(reports[-1], {}) if reports else {}
+    patrol_date = reports[-1].name[:10] if reports else None
+    out = {}
+    for key, name, kind, fetcher, srcs in CHANNELS:
+        e = dict(prev.get(key, {}))
+        e.update({"name": name, "kind": kind, "shown": sum(by_src[x] for x in srcs)})
+        if kind == "skip":
+            e.update({"status": "skipped", "note": SKIP_NOTE.get(key, "")})
+        elif kind == "auto" and fetcher in ran:
+            failed = items.get(f"{key}_failed") or items.get(f"{key}_blocked") or (
+                items.get(f"{fetcher}_failed") if fetcher == key or fetcher in ("ats", "yc", "hn", "eleduck", "shixiseng") else None)
+            seen = items.get(f"{key}_seen") or items.get(f"{key}_candidates") or items.get(f"{key}_companies")
+            got = items.get(f"{key}_got", items.get(f"{key}_raw"))
+            e.update({"at": now_iso(), "status": "failed" if failed else "ok", "seen": seen, "collected": got,
+                      "note": str(failed)[:200] if failed else ""})
+        elif kind == "auto" and not e.get("status"):
+            e.update({"status": "pending", "note": "下一次全量抓取后显示（每 2 天一次）"})
+        elif kind == "patrol":
+            r = patrol.get(key) or {}
+            if patrol_date:
+                e.update({"at": patrol_date, "status": r.get("status") or "missing", "seen": r.get("seen"),
+                          "collected": r.get("collected"), "note": r.get("note") or ("巡检报告里没有这个渠道" if not r else "")})
+            else:
+                e.update({"status": "not_run", "note": "Chrome 巡检还没有运行过"})
+        out[key] = e
+    dump_json(CHANNELS_FILE, {"updated_at": now_iso(), "patrol_date": patrol_date, "channels": out})
 
 
 def main():
@@ -416,7 +582,7 @@ def main():
             got = mod.fetch_all(log)
             # 渠道正常返回了帖子、只是全被规则筛掉时，0 条是真实结果，不算失败
             seen = sum(i["value"] for i in log.items
-                       if (i["key"] in (f"{name}_seen", f"{name}_candidates") or (name == "web3" and i["key"].endswith("_seen")))
+                       if (i["key"] in (f"{name}_seen", f"{name}_candidates") or (name in ("web3", "remote_boards") and i["key"].endswith("_seen")))
                        and isinstance(i["value"], int))
             if not got and not seen and load_json(cache, []):
                 # 抓到 0 条但上次有数据：大概率是被拦或改版，沿用旧数据，交给 health 报警
@@ -427,7 +593,8 @@ def main():
             raw.extend(got)
             # 「本次成功抓取的来源」用于判断岗位是否下线
             fetched |= ({"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"} if name == "ats"
-                        else {"web3career", "dejob", "hashkey"} if name == "web3" else {name})
+                        else {"web3career", "dejob", "hashkey"} if name == "web3"
+                        else {"himalayas", "weworkremotely", "remoteok"} if name == "remote_boards" else {name})
             log(f"{name}_raw", len(got))
         except Exception as e:
             # 渠道整体出错（网络中断等）：沿用上次数据，不让岗位凭空消失
@@ -444,6 +611,8 @@ def main():
         except Exception as e:
             log("funding_failed", str(e)[:300])
     build(raw, fetched, log, do_enrich=not args.no_enrich)
+    ran = {n for n in FETCHERS if not only or n in only}
+    write_channels(log, ran if fetched else set())
     log("seconds", round(time.time() - t0))
     dump_json(RUNLOG, {"at": now_iso(), "items": log.items})
 

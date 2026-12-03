@@ -82,7 +82,7 @@ jobs:
         working-directory: web
         run: |
           npm ci
-          mkdir -p public/data && cp ../data/jobs.json ../data/changes.json public/data/
+          mkdir -p public/data && cp ../data/jobs.json ../data/changes.json ../data/channels.json public/data/
           npm run build
       - uses: actions/upload-pages-artifact@v4
         with: { path: web/dist }

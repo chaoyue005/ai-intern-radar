@@ -1,0 +1,199 @@
+{
+ "updated_at": "2026-12-03T01:01:22+00:00",
+ "patrol_date": null,
+ "channels": {
+  "shixiseng": {
+   "name": "实习僧",
+   "kind": "auto",
+   "shown": 328,
+   "status": "pending",
+   "note": "下一次全量抓取后显示（每 2 天一次）"
+  },
+  "ats": {
+   "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
+   "kind": "auto",
+   "shown": 2,
+   "status": "pending",
+   "note": "下一次全量抓取后显示（每 2 天一次）"
+  },
+  "yc": {
+   "name": "YC Work at a Startup",
+   "kind": "auto",
+   "shown": 0,
+   "status": "pending",
+   "note": "下一次全量抓取后显示（每 2 天一次）"
+  },
+  "hn": {
+   "name": "Hacker News Who's Hiring",
+   "kind": "auto",
+   "shown": 0,
+   "status": "pending",
+   "note": "下一次全量抓取后显示（每 2 天一次）"
+  },
+  "eleduck": {
+   "name": "电鸭（远程）",
+   "kind": "auto",
+   "shown": 0,
+   "status": "pending",
+   "note": "下一次全量抓取后显示（每 2 天一次）"
+  },
+  "himalayas": {
+   "name": "Himalayas（海外远程）",
+   "kind": "auto",
+   "shown": 6,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 367,
+   "collected": 12,
+   "note": ""
+  },
+  "weworkremotely": {
+   "name": "We Work Remotely（海外远程）",
+   "kind": "auto",
+   "shown": 2,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 100,
+   "collected": 5,
+   "note": ""
+  },
+  "remoteok": {
+   "name": "RemoteOK（海外远程）",
+   "kind": "auto",
+   "shown": 0,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 100,
+   "collected": 0,
+   "note": ""
+  },
+  "remotive": {
+   "name": "Remotive（海外远程）",
+   "kind": "skip",
+   "shown": 0,
+   "status": "skipped",
+   "note": "网站 robots.txt 禁止程序访问它的接口，按规矩不抓"
+  },
+  "web3career": {
+   "name": "web3.career",
+   "kind": "auto",
+   "shown": 0,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 86,
+   "collected": 40,
+   "note": ""
+  },
+  "dejob": {
+   "name": "Dejob（华语 Web3）",
+   "kind": "auto",
+   "shown": 7,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 250,
+   "collected": 250,
+   "note": ""
+  },
+  "hashkey": {
+   "name": "HashKey 官网",
+   "kind": "auto",
+   "shown": 0,
+   "at": "2026-12-03T01:01:05+00:00",
+   "status": "ok",
+   "seen": 9,
+   "collected": 9,
+   "note": ""
+  },
+  "x": {
+   "name": "X（推特）",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "linkedin": {
+   "name": "领英 LinkedIn",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "boss": {
+   "name": "Boss 直聘",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "wellfound": {
+   "name": "Wellfound",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "jobsdb": {
+   "name": "JobsDB 香港",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "ctgoodjobs": {
+   "name": "CTgoodjobs 香港",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "jike": {
+   "name": "即刻",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "nowcoder": {
+   "name": "牛客",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "maimai": {
+   "name": "脉脉",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "xiaohongshu": {
+   "name": "小红书",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "exchange": {
+   "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "cryptojobslist": {
+   "name": "Web3 招聘站（cryptojobslist 等，程序被拒）",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  },
+  "vc_board": {
+   "name": "加密 VC 投资组合招聘板",
+   "kind": "patrol",
+   "shown": 0,
+   "status": "not_run",
+   "note": "Chrome 巡检还没有运行过"
+  }
+ }
+}

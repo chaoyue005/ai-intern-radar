@@ -78,15 +78,29 @@ class FilterOut(unittest.TestCase):
         self.assertTrue(c["keep"])
         self.assertEqual(c["sector"], "web3")
 
-    def test_web3_entry_level_nontech(self):
-        # Web3 实习少：初级 / 兼职非技术岗也收，打 entry_level 标签
-        c = classify(job("Operations Specialist", "crypto exchange, remote", "Remote", company="HOTCOIN", sector="web3"))
+    def test_web3_only_intern_or_part_time(self):
+        # 2026-12-03 用户要求：Web3 只收实习或兼职
+        c = classify(job("Business Development（兼职）", "crypto exchange, remote", "Remote", company="Bridge", sector="web3"))
         self.assertTrue(c["keep"]); self.assertTrue(c["entry_level"])
-        # 资深和工程岗仍然不收
+        for t in ["Operations Specialist", "Fund Review Specialist", "Operations Associate", "Junior Marketing Executive"]:
+            self.assertFalse(classify(job(t, "crypto exchange, remote", "Remote", sector="web3"))["keep"], t)
         self.assertFalse(classify(job("Senior Product Designer", "web3 remote", "Remote", sector="web3"))["keep"])
         self.assertFalse(classify(job("Junior Backend Engineer", "web3 remote", "Remote", sector="web3"))["keep"])
-        # 非 Web3 的初级全职岗不收
-        self.assertFalse(classify(job("Operations Specialist", "AI startup, remote", "Remote"))["keep"])
+
+    def test_slash_title_with_rank(self):
+        c = classify(job("Governance Intern / Business Manager", "crypto, remote", "Remote", company="Bybit", sector="web3"))
+        self.assertIn("rank_in_title", c["reasons"])
+        self.assertTrue(classify(job("Product Manager Intern / 产品经理实习", "AI 远程", "远程"))["keep"])
+        self.assertTrue(classify(job("海外内容运营实习生｜AIGC", "远程", "远程"))["keep"])
+
+    def test_phd_only(self):
+        self.assertFalse(classify(job("行业研究实习生（博士）", "", "深圳", company="前海方舟"))["keep"])
+        self.assertFalse(classify(job("战略研究实习生", "要求：博士研究生在读", "上海"))["keep"])
+        self.assertTrue(classify(job("战略研究实习生", "硕士及以上，博士优先", "上海"))["keep"])
+
+    def test_web3_not_from_passing_mention(self):
+        c = classify(job("消费投资实习生", "关注消费、科技等赛道，偶尔涉及区块链项目", "上海", company="贝塔斯曼"))
+        self.assertNotEqual(c["sector"], "web3")
 
     def test_hong_kong_onsite_allowed(self):
         c = classify(job("Marketing Intern", "Hong Kong office", "Hong Kong SAR"))

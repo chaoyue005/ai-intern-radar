@@ -94,8 +94,14 @@ def detail(s: requests.Session, iid: str) -> dict:
         comp_intro = strip_html(m.group(1))
     deadline = re.search(r"截止日期[:：]\s*(\d{4}-\d{2}-\d{2})", t)
     refresh = re.search(r'class="job_date[^"]*"[^>]*>.*?(\d{4}-\d{2}-\d{2}|\d+天前|今天|昨天)', t, re.S)
+    # 页面内嵌数据里有公司规模、投递人数、融资阶段（有的公司不填）
+    scale = re.search(r'i\.scale="([^"]*)"', t)
+    delivered = re.search(r"i\.delivered_num=(\d+)", t)
+    stock = re.search(r'i\.stock_status="([^"]+)"', t)
     return {
         "description": desc, "company_intro": comp_intro,
+        "scale": scale.group(1) if scale else "", "applicants": int(delivered.group(1)) if delivered else None,
+        "stock_status": stock.group(1) if stock else "",
         "deadline": deadline.group(1) if deadline else None,
         "refreshed": refresh.group(1) if refresh else None,
         "offline": "已下线" in t or "职位已关闭" in t,
@@ -160,7 +166,9 @@ def fetch_all(log) -> list[dict]:
         out, opened = [], 0
         for iid, it in todo:
             c = cache.get(iid)
-            if c and c.get("fetched", "") >= str(date.today() - timedelta(days=7)):
+            fresh = c and c.get("fetched", "") >= str(date.today() - timedelta(days=7))
+            # 旧缓存没有公司规模：名额够就重新打开补上，名额不够就先用旧的
+            if fresh and ("scale" in c["d"] or opened >= cfg.get("max_details", 600)):
                 d = c["d"]       # 7 天内看过详情：列表里还在，就视为仍在招，直接复用
             else:
                 if opened >= cfg.get("max_details", 600):
@@ -189,9 +197,12 @@ def fetch_all(log) -> list[dict]:
                 "pay_text": it["pay_text"], "days_text": it["days"], "months_text": it["months"],
                 "posted_at": d["refreshed"] if d["refreshed"] and d["refreshed"][:2] == "20" else None,
                 "employment_type": "intern", "is_remote": d["remote_flag"] or None,
+                # 只看标题、公司名、公司介绍判断 Web3（正文顺带提到「区块链」不算）
                 "sector": "web3" if it["kind"] == "web3" and rx(criteria()["sector"]["web3"]).search(
-                    f"{it['title']} {it['company']} {d['company_intro']} {d['description'][:800]}") else None,
-                "company_meta": {"one_liner": d["company_intro"][:120], "chinese_team": True},
+                    f"{it['title']} {it['company']} {d['company_intro']}") else None,
+                "applicants": d.get("applicants"),
+                "company_meta": {"one_liner": d["company_intro"][:120], "chinese_team": True,
+                                 "size": d.get("scale") or None, "funding_text": d.get("stock_status") or None},
             })
         log("shixiseng_details_opened", opened)
         return out
