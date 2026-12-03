@@ -91,7 +91,7 @@ funding_rss:
   funding_signal: 'raise[sd]?|funding|seed|series [a-e]|融资|领投|天使轮|[a-e] ?轮|pre-?a'
   ai_signal: '\bAI\b|artificial intelligence|LLM|agent|generative|大模型|人工智能|智能体|AIGC'
 
-# Chrome 巡检（每天 09:00 在你的 Mac 上运行）的关键词，见 patrol/PATROL.md
+# Chrome 巡检（每 2 天 09:00 在你的 Mac 上运行）的关键词，见 patrol/PATROL.md
 patrol:
   boss:
     - AI 运营实习
@@ -115,6 +115,13 @@ patrol:
     - web3 marketing intern
     - crypto intern
   linkedin_locations: [Remote, Hong Kong, Shanghai, Shenzhen]
+  # 海外 AI 初创（只收可远程的）
+  linkedin_overseas: [AI startup marketing intern, AI startup growth intern, startup operations intern, GTM intern, community intern AI, founder's associate intern]
+  x_overseas:
+    - '("we''re hiring" OR hiring) (intern OR internship) (AI OR "AI startup") remote -filter:replies'
+    - '(founding OR "first hire") (intern OR internship) AI (growth OR marketing OR GTM OR ops)'
+    - '(YC OR "Y Combinator") (hiring OR "we''re hiring") intern (marketing OR growth OR ops OR community)'
+    - '"intern" ("DM me" OR "apply here") AI startup (growth OR content OR community OR GTM)'
   x:
     - '(招聘 OR 在招 OR 内推) 实习 (增长 OR 运营 OR GTM OR 社媒 OR 市场) AI'
     - '(hiring) intern (growth OR marketing OR GTM OR community) AI remote'
@@ -124,7 +131,7 @@ patrol:
   ctgoodjobs: [AI intern, web3 intern, marketing intern]
   jike: [AI 实习 招聘, 出海 实习 远程, Web3 实习]
   nowcoder: [AI 运营 实习, AI 产品 实习, 市场 实习]
-  wellfound: [marketing intern AI, growth intern AI, operations intern, crypto intern]
+  wellfound: [marketing intern, growth intern, operations intern, business development intern, community intern, crypto intern]
   maimai: [AI 实习 运营, Web3 实习]
   xiaohongshu: [AI 实习 远程, AI 出海 实习, 内推 AI 运营, Web3 实习, 交易所 实习]
   # —— Web3 / 加密专项（目标：Web3 列表 30-40 个 30 天内的岗位）——
