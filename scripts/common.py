@@ -126,6 +126,9 @@ def classify(job: dict) -> dict:
 
     if rx(c["unpaid"]).search(blob) and not rx(r"paid internship|带薪|\$\d|¥|元/天|/天").search(blob):
         reasons.append("unpaid")
+    for key, pat in (c.get("title_exclude") or {}).items():
+        if rx(pat).search(title):
+            reasons.append(key)
     for key, pat in c["hard_exclude"].items():
         if rx(pat).search(f"{title}\n{job.get('company','')}\n{desc[:3000]}"):
             reasons.append(key)
@@ -173,6 +176,9 @@ def classify(job: dict) -> dict:
     if remote == "region_limited" and not city:
         reasons.append("region_limited")
 
+    # HR 岗按标题已排除；剩下被归到 hr 的只是描述里提到了招聘，不算 HR 岗
+    if family == "hr":
+        family = None
     return {
         "keep": not reasons,
         "reasons": reasons,

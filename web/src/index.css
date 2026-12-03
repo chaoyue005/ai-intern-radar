@@ -2,25 +2,28 @@
 
 @theme {
   --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-  --color-ink-950: #08090d;
-  --color-ink-900: #0d0f15;
-  --color-ink-850: #12151d;
-  --color-ink-800: #181c26;
-  --color-ink-700: #252a37;
-  --color-ink-600: #343a4a;
-  --color-ink-400: #7d8599;
-  --color-ink-300: #a3aabb;
-  --color-ink-100: #e6e8ef;
-  --color-brand: #8b7bff;
-  --color-brand-soft: #8b7bff1f;
-  --color-mint: #34d399;
-  --color-amber: #fbbf24;
+  --font-display: "Lexend", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  /* 暖色浅底：数字越大越浅（沿用原来的变量名，整站一起换色） */
+  --color-ink-950: #faf6ef;
+  --color-ink-900: #fffdf9;
+  --color-ink-850: #f6f0e6;
+  --color-ink-800: #ece3d6;
+  --color-ink-700: #e0d5c4;
+  --color-ink-600: #cfc1ad;
+  --color-ink-400: #8a7d6c;
+  --color-ink-300: #6b5f50;
+  --color-ink-100: #2f2720;
+  --color-ink-50: #1f1914;
+  --color-brand: #e8775a;
+  --color-brand-soft: #e8775a1f;
+  --color-mint: #0f9d6e;
+  --color-amber: #c27c0e;
 }
 
-:root { color-scheme: dark; }
+:root { color-scheme: light; }
 html, body { background: var(--color-ink-950); color: var(--color-ink-100); }
 body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
-::selection { background: #8b7bff55; }
-.glow-top { background: radial-gradient(60% 50% at 50% 0%, #8b7bff22 0%, transparent 70%); }
+::selection { background: #e8775a40; }
+.glow-top { background: radial-gradient(60% 50% at 50% 0%, #f6c9a855 0%, transparent 70%); }
 .scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
-.scroll-thin::-webkit-scrollbar-thumb { background: #343a4a; border-radius: 3px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #cfc1ad; border-radius: 3px; }

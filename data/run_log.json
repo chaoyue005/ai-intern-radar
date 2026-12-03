@@ -1,20 +1,20 @@
 {
- "at": "2026-12-02T15:20:33+00:00",
+ "at": "2026-12-03T00:05:36+00:00",
  "items": [
   {
    "key": "enrich_skipped",
-   "value": "1229 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1144 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-02T15:20:33+00:00",
-    "total": 547,
+    "updated_at": "2026-12-03T00:05:36+00:00",
+    "total": 491,
     "crawled_at": "2026-12-01T23:37:51+00:00",
-    "remote": 106,
-    "china_onsite": 441,
-    "ai_list": 526,
-    "web3_list": 21,
+    "remote": 102,
+    "china_onsite": 389,
+    "ai_list": 471,
+    "web3_list": 20,
     "top_picks": [
      "55665c772a09",
      "7ceedb9cf719",
@@ -22,31 +22,30 @@
      "b7c2502c48eb",
      "5105726a280e",
      "a879d3305b62",
-     "1d92e57e4013"
+     "47ad391a49b5"
     ],
-    "startup_list": 103,
-    "big_tech_list": 257,
-    "other_list": 166,
-    "posted_7d": 227,
+    "startup_list": 97,
+    "big_tech_list": 228,
+    "other_list": 146,
+    "posted_7d": 186,
     "by_source": {
-     "shixiseng": 521,
-     "dejob": 15,
+     "shixiseng": 467,
+     "dejob": 14,
      "seed": 5,
      "web3career": 2,
      "ashby": 1,
      "greenhouse": 1,
-     "lever": 1,
-     "eleduck": 1
+     "lever": 1
     },
-    "added_today": 0,
+    "added_today": 1,
     "removed_7d": 75,
-    "companies": 275,
+    "companies": 250,
     "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 4
+   "value": 3
   }
  ]
 }

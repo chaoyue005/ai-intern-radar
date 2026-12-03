@@ -11,14 +11,14 @@ export const FAMILY = {
 
 export const TIER = {
   A: { label: '融资已核实', cls: 'text-mint border-mint/30 bg-mint/10' },
-  B: { label: 'YC / 知名', cls: 'text-sky-300 border-sky-400/30 bg-sky-400/10' },
+  B: { label: 'YC / 知名', cls: 'text-sky-700 border-sky-500/30 bg-sky-500/10' },
   C: { label: '融资待核实', cls: 'text-ink-300 border-ink-600 bg-ink-800' },
 }
 
 export function tierLabel(c) {
   const st = c.funding?.status
   if (c.tier === 'A') return { label: st === 'public' ? '已上市' : '融资已核实', cls: TIER.A.cls }
-  if (st === 'yc_only') return { label: 'YC 投资', cls: 'text-orange-300 border-orange-400/30 bg-orange-400/10' }
+  if (st === 'yc_only') return { label: 'YC 投资', cls: 'text-orange-700 border-orange-500/30 bg-orange-500/10' }
   if (st === 'self_reported') return { label: '融资为公司自述', cls: TIER.B.cls }
   if (c.big_tech) return { label: '大厂', cls: TIER.C.cls }
   if (c.tier === 'B') return { label: '知名公司 · 融资待补来源', cls: TIER.B.cls }

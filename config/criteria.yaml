@@ -45,6 +45,10 @@ work_auth:
 
 unpaid: '\bunpaid\b|无薪|不提供薪资|无补贴|实习证明|volunteer'
 
+# 只看标题：HR / 招聘类岗位不收（用户不感兴趣）。「达人招募」「用户招募」用的是「招募」，不受影响
+title_exclude:
+  hr_role: '招聘|人力|人事|(?<![a-z])hr(bp)?(?![a-z])|\brecruit(er|ers|ing)\b|talent acquisition|people (ops|operations|partner)'
+
 hard_exclude:
   # 名称或描述命中即排除：声誉风险
   mba_only: '\(mba\)|\bmba intern|\bmba (only|students only|candidates)|仅限 ?mba|返校'

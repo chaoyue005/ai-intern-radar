@@ -49,7 +49,7 @@ function Seg({ value, onChange, options }) {
     <div className="inline-flex rounded-lg border border-ink-700 bg-ink-900 p-0.5">
       {options.map(([v, label]) => (
         <button key={v} onClick={() => onChange(v)}
-          className={`rounded-md px-3 py-1.5 text-sm transition ${value === v ? 'bg-ink-700 text-white shadow-sm' : 'text-ink-300 hover:text-white'}`}>{label}</button>
+          className={`rounded-md px-3 py-1.5 text-sm transition ${value === v ? 'bg-ink-700 text-ink-50 shadow-sm' : 'text-ink-300 hover:text-ink-50'}`}>{label}</button>
       ))}
     </div>
   )
@@ -58,7 +58,7 @@ function Seg({ value, onChange, options }) {
 function Toggle({ on, onClick, children }) {
   return (
     <button onClick={onClick}
-      className={`shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-[13px] transition ${on ? 'border-brand/60 bg-brand-soft text-white' : 'border-ink-700 text-ink-300 hover:border-ink-600 hover:text-white'}`}>{children}</button>
+      className={`shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-[13px] transition ${on ? 'border-brand/60 bg-brand-soft text-ink-50' : 'border-ink-700 text-ink-300 hover:border-ink-600 hover:text-ink-50'}`}>{children}</button>
   )
 }
 
@@ -101,8 +101,8 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
       <div className="flex flex-wrap items-start gap-3 p-3.5 sm:flex-nowrap">
         {showCompany && <button onClick={() => onCompany?.(j.company.name)}><Logo c={j.company} size={40} /></button>}
         <div className="min-w-0 flex-1">
-          {showCompany && <button onClick={() => onCompany?.(j.company.name)} className="text-xs text-ink-300 hover:text-white">{j.company.name}</button>}
-          <div className="font-medium leading-snug text-white">{j.title}</div>
+          {showCompany && <button onClick={() => onCompany?.(j.company.name)} className="text-xs text-ink-300 hover:text-ink-50">{j.company.name}</button>}
+          <div className="font-medium leading-snug text-ink-50">{j.title}</div>
           {j.pick_reasons?.length > 0 && <div className="mt-1 text-xs text-brand">推荐理由：{j.pick_reasons.join(' · ')}</div>}
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             <Pill className={lane.cls}><Icon d={j.lane === 'remote' ? I.globe : I.pin} className="h-3 w-3" />{lane.text}</Pill>
@@ -111,10 +111,10 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {j.pay?.text && <Pill className="border-ink-700 bg-ink-800 text-ink-100">{j.pay.text}</Pill>}
             {(j.days_text || j.days_per_week) && <Pill className="border-ink-700 bg-ink-800 text-ink-300">{j.days_text || `${j.days_per_week}天/周`}</Pill>}
             {(j.months_text || j.duration_months) && <Pill className="border-ink-700 bg-ink-800 text-ink-300">{j.months_text || `${j.duration_months}个月`}</Pill>}
-            {dl !== null && dl >= 0 && <Pill className={dl <= 3 ? 'border-red-400/40 bg-red-400/10 text-red-300' : 'border-ink-700 bg-ink-800 text-ink-300'}>{dl <= 7 ? `${dl} 天后截止` : `截止 ${j.deadline.slice(5)}`}</Pill>}
+            {dl !== null && dl >= 0 && <Pill className={dl <= 3 ? 'border-red-500/40 bg-red-500/10 text-red-700' : 'border-ink-700 bg-ink-800 text-ink-300'}>{dl <= 7 ? `${dl} 天后截止` : `截止 ${j.deadline.slice(5)}`}</Pill>}
             {j.portfolio_required && <Pill className="border-ink-700 bg-ink-800 text-ink-300">需作品集</Pill>}
-            {j.sector === 'ai' && <Pill className="border-sky-400/30 bg-sky-400/10 text-sky-300">AI 公司</Pill>}
-            {j.sector === 'web3' && <Pill className="border-violet-400/30 bg-violet-400/10 text-violet-300">Web3</Pill>}
+            {j.sector === 'ai' && <Pill className="border-sky-500/30 bg-sky-500/10 text-sky-700">AI 公司</Pill>}
+            {j.sector === 'web3' && <Pill className="border-violet-500/30 bg-violet-500/10 text-violet-700">Web3</Pill>}
             {j.entry_level && <Pill className="border-amber/30 bg-amber/10 text-amber" title="Web3 实习岗位很少，这里补充了兼职/初级/应届的非技术岗">初级/兼职（非实习）</Pill>}
             {j.company.big_tech && <Pill className="border-ink-700 bg-ink-800 text-ink-300">大厂</Pill>}
             {(j.views != null || j.applicants != null) && <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="渠道公开的数据，可参考竞争程度">{[j.views != null && `${j.views} 浏览`, j.applicants != null && `${j.applicants} 人投递`].filter(Boolean).join(' · ')}</Pill>}
@@ -131,7 +131,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
               {j.company_intro && <div><div className="mb-1 text-xs text-ink-400">公司介绍（原文）</div><p className="whitespace-pre-wrap">{j.company_intro}</p></div>}
               {j.description
                 ? <div><div className="mb-1 text-xs text-ink-400">岗位描述（原文，未删减）</div><p className="whitespace-pre-wrap">{j.description}</p></div>
-                : <div className="grid gap-3 sm:grid-cols-2">
+                : <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     <div><div className="mb-1 text-xs text-ink-400">做什么</div><ul className="space-y-1">{(j.duties_zh || []).map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
                     <div><div className="mb-1 text-xs text-ink-400">要什么人</div><ul className="space-y-1">{(j.requirements_zh || []).map((x, i) => <li key={i}>· {x}</li>)}</ul></div>
                   </div>}
@@ -164,8 +164,8 @@ function CompanyCard({ c, onOpen, mine }) {
         <Logo c={c} />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <span className="truncate text-[15px] font-semibold text-white">{c.name}</span>
-            {c.chinese_team && !c.big_tech && <Pill className="border-rose-400/30 bg-rose-400/10 text-rose-300">华人团队</Pill>}
+            <span className="truncate text-[15px] font-semibold text-ink-50">{c.name}</span>
+            {c.chinese_team && !c.big_tech && <Pill className="border-rose-500/30 bg-rose-500/10 text-rose-700">华人团队</Pill>}
           </div>
           {c.one_liner && <p className="mt-0.5 line-clamp-2 text-[13px] leading-relaxed text-ink-300">{c.one_liner}</p>}
         </div>
@@ -199,22 +199,22 @@ function CompanyPanel({ c, onClose, mine, setMine }) {
     return () => { window.removeEventListener('keydown', k); document.body.style.overflow = '' }
   }, [onClose])
   return (
-    <div className="fixed inset-0 z-50 flex justify-end bg-black/60 backdrop-blur-sm" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex justify-end bg-ink-50/30 backdrop-blur-sm" onClick={onClose}>
       <div onClick={e => e.stopPropagation()} className="scroll-thin h-full w-full max-w-2xl overflow-y-auto border-l border-ink-800 bg-ink-950 p-5 sm:p-7">
         <div className="flex items-start gap-4">
           <Logo c={c} size={56} />
           <div className="min-w-0 flex-1">
-            <h2 className="text-xl font-semibold text-white">{c.name}</h2>
+            <h2 className="text-xl font-semibold text-ink-50">{c.name}</h2>
             {c.one_liner && <p className="mt-1 text-sm text-ink-300">{c.one_liner}</p>}
           </div>
-          <button onClick={onClose} aria-label="关闭" className="rounded-lg p-1.5 text-ink-400 hover:bg-ink-800 hover:text-white"><Icon d={I.x} className="h-5 w-5" /></button>
+          <button onClick={onClose} aria-label="关闭" className="rounded-lg p-1.5 text-ink-400 hover:bg-ink-800 hover:text-ink-50"><Icon d={I.x} className="h-5 w-5" /></button>
         </div>
         <div className="mt-4 space-y-2">
           <FundingLine c={c} />
           <div className="flex flex-wrap gap-2 text-xs">
             {c.site && <a href={siteUrl(c.site)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg border border-ink-700 px-2.5 py-1 text-ink-100 hover:border-brand">官网<Icon d={I.ext} className="h-3 w-3" /></a>}
-            {c.batch && <Pill className="border-orange-400/30 bg-orange-400/10 text-orange-300">YC {c.batch}</Pill>}
-            {c.chinese_team && <Pill className="border-rose-400/30 bg-rose-400/10 text-rose-300">华人团队</Pill>}
+            {c.batch && <Pill className="border-orange-500/30 bg-orange-500/10 text-orange-700">YC {c.batch}</Pill>}
+            {c.chinese_team && <Pill className="border-rose-500/30 bg-rose-500/10 text-rose-700">华人团队</Pill>}
           </div>
         </div>
         <h3 className="mb-3 mt-6 text-sm font-medium text-ink-300">在招实习 · {c.jobs.length}</h3>
@@ -238,11 +238,11 @@ function Activity({ changes }) {
         const add = items.filter(c => c.type === 'added'); const rm = items.filter(c => c.type === 'removed')
         return (
           <section key={d}>
-            <div className="mb-2 flex items-baseline gap-3"><h3 className="font-medium text-white">{d}</h3><span className="text-xs text-ink-400"><span className="text-mint">+{add.length}</span> 新增 · <span className="text-red-300">−{rm.length}</span> 下线</span></div>
+            <div className="mb-2 flex items-baseline gap-3"><h3 className="font-medium text-ink-50">{d}</h3><span className="text-xs text-ink-400"><span className="text-mint">+{add.length}</span> 新增 · <span className="text-red-700">−{rm.length}</span> 下线</span></div>
             <div className="divide-y divide-ink-800 rounded-xl border border-ink-800 bg-ink-900/60">
               {[...add, ...rm].slice(0, 60).map(c => (
                 <a key={c.type + c.id} href={c.url} target="_blank" rel="noreferrer" className="flex items-center gap-3 px-3.5 py-2 text-sm hover:bg-ink-850">
-                  <span className={`w-8 shrink-0 text-xs ${c.type === 'added' ? 'text-mint' : 'text-red-300'}`}>{c.type === 'added' ? '新增' : '下线'}</span>
+                  <span className={`w-8 shrink-0 text-xs ${c.type === 'added' ? 'text-mint' : 'text-red-700'}`}>{c.type === 'added' ? '新增' : '下线'}</span>
                   <span className="w-36 shrink-0 truncate text-ink-300">{c.company}</span>
                   <span className={`truncate ${c.type === 'removed' ? 'text-ink-400 line-through' : 'text-ink-100'}`}>{c.title}</span>
                 </a>
@@ -263,7 +263,7 @@ function Tracker({ mine, setMine }) {
   return (
     <div className="space-y-5">
       <div className="rounded-2xl border border-ink-800 bg-ink-900/70 p-5">
-        <div className="flex items-baseline justify-between"><span className="text-sm text-ink-300">投递目标</span><span className="text-sm text-ink-300"><span className="text-2xl font-semibold text-white">{applied}</span> / {GOAL}</span></div>
+        <div className="flex items-baseline justify-between"><span className="text-sm text-ink-300">投递目标</span><span className="text-sm text-ink-300"><span className="text-2xl font-semibold text-ink-50">{applied}</span> / {GOAL}</span></div>
         <div className="mt-3 h-2 overflow-hidden rounded-full bg-ink-800"><div className="h-full rounded-full bg-brand transition-all" style={{ width: `${pct}%` }} /></div>
       </div>
       <div className="scroll-thin flex gap-3 overflow-x-auto pb-2">
@@ -280,7 +280,7 @@ function Tracker({ mine, setMine }) {
                       <div className="text-xs text-ink-400">{v.company}</div>
                       <a href={v.url} target="_blank" rel="noreferrer" className="line-clamp-2 text-ink-100 hover:text-brand">{v.title}</a>
                       <div className="mt-2 flex items-center justify-between">
-                        <span className={`text-[11px] ${d !== null && d >= 0 && d <= 3 ? 'text-red-300' : 'text-ink-400'}`}>{v.deadline ? `截止 ${v.deadline.slice(5)}` : ''}</span>
+                        <span className={`text-[11px] ${d !== null && d >= 0 && d <= 3 ? 'text-red-700' : 'text-ink-400'}`}>{v.deadline ? `截止 ${v.deadline.slice(5)}` : ''}</span>
                         <select value={v.status} onChange={e => setMine({ ...mine, [id]: { ...v, status: e.target.value } })}
                           className="rounded border border-ink-700 bg-ink-900 px-1 py-0.5 text-[11px] text-ink-100">{STATUS.map(x => <option key={x}>{x}</option>)}</select>
                       </div>
@@ -299,7 +299,7 @@ function Tracker({ mine, setMine }) {
 function Empty({ title, body }) {
   return (
     <div className="rounded-2xl border border-dashed border-ink-700 px-6 py-14 text-center">
-      <div className="font-medium text-white">{title}</div>
+      <div className="font-medium text-ink-50">{title}</div>
       <p className="mx-auto mt-1 max-w-md text-sm text-ink-400">{body}</p>
     </div>
   )
@@ -334,6 +334,24 @@ function Pager({ page, total, onPage }) {
   )
 }
 
+function Welcome({ stats, onEnter }) {
+  return (
+    <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 text-center">
+      <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 45% at 50% 38%, #f6c9a866 0%, transparent 70%)' }} />
+      <div className="relative flex flex-col items-center">
+        <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-brand shadow-[0_10px_40px_-10px_#e8775a99] sm:h-20 sm:w-20">
+          <svg viewBox="0 0 32 32" className="h-10 w-10 sm:h-12 sm:w-12"><path d="M9 22l7-13 7 13" stroke="white" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        </div>
+        <h1 className="mt-8 font-display text-5xl font-light tracking-wide text-ink-50 sm:text-7xl">AI Startup</h1>
+        <p className="mt-3 font-display text-sm font-light tracking-[0.3em] text-ink-400 sm:text-base">AI 初创实习</p>
+        <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-300">有融资的 AI 初创公司，以及大厂、Web3 正在招的非技术实习。远程和国内六城线下，每 2 天更新。</p>
+        <button onClick={onEnter} className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-display text-[15px] font-normal tracking-wide text-white shadow-[0_8px_30px_-8px_#e8775a99] transition hover:brightness-105">查看岗位<span aria-hidden>→</span></button>
+        {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 大厂 {stats.big_tech_list ?? '-'} · Web3 {stats.web3_list ?? 0} 个在招</p>}
+      </div>
+    </div>
+  )
+}
+
 export default function App() {
   const [data, setData] = useState(null)
   const [changes, setChanges] = useState([])
@@ -344,6 +362,9 @@ export default function App() {
   const setF = v => { setFRaw(v); setPage(0) }
   const [mine, setMineRaw] = useState(() => store.get('mine2', {}))
   const [openCo, setOpenCo] = useState(null)
+  // 第一次打开先显示 logo 欢迎页；点过「查看岗位」之后再打开就直接进列表
+  const [welcome, setWelcome] = useState(() => !store.get('welcomed', false))
+  const enter = () => { store.set('welcomed', true); setWelcome(false); window.scrollTo(0, 0) }
   const setMine = v => { setMineRaw(v); store.set('mine2', v) }
 
   useEffect(() => { store.set('tab3', tab); setPage(0) }, [tab])
@@ -392,25 +413,27 @@ export default function App() {
   const isList = ['startup', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
   const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
+  if (welcome) return <Welcome stats={data?.stats} onEnter={enter} />
+
   return (
     <div className="min-h-screen">
       <div className="glow-top pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
       <header className="sticky top-0 z-40 border-b border-ink-800/80 bg-ink-950/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-          <a href="./" className="flex items-center gap-2.5">
+          <a href="./" onClick={e => { e.preventDefault(); setWelcome(true) }} className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand"><svg viewBox="0 0 32 32" className="h-5 w-5"><path d="M9 22l7-13 7 13" stroke="white" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
-            <div className="leading-tight"><div className="text-[15px] font-semibold text-white">AI 初创实习</div><div className="text-[11px] text-ink-400">AIStartupIntern</div></div>
+            <div className="whitespace-nowrap leading-tight"><div className="font-display text-[16px] font-normal tracking-wide text-ink-50">AI Startup</div><div className="text-[11px] text-ink-400">AI 初创实习</div></div>
           </a>
-          <nav className="ml-4 hidden gap-1 md:flex">
-            {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-white' : 'text-ink-300 hover:text-white'}`}>{label}</button>)}
+          <nav className="ml-2 hidden gap-0.5 lg:flex">
+            {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300 hover:text-ink-50'}`}>{label}</button>)}
           </nav>
           <div className="ml-auto flex items-center gap-2">
             <a href={SUBMIT} target="_blank" rel="noreferrer" className="hidden items-center gap-1 rounded-lg border border-ink-700 px-3 py-1.5 text-sm text-ink-100 hover:border-ink-600 sm:inline-flex"><Icon d={I.plus} />提交岗位</a>
-            <a href={REPO} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-white px-3 py-1.5 text-sm font-medium text-ink-950 hover:bg-ink-100"><Icon d={I.star} />Star</a>
+            <a href={REPO} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-ink-50 px-3 py-1.5 text-sm font-medium text-ink-950 hover:bg-ink-100"><Icon d={I.star} />Star</a>
           </div>
         </div>
-        <nav className="scroll-thin flex gap-1 overflow-x-auto px-4 pb-2 md:hidden">
-          {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`shrink-0 rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-white' : 'text-ink-300'}`}>{label}</button>)}
+        <nav className="scroll-thin flex gap-1 overflow-x-auto px-4 pb-2 lg:hidden">
+          {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`shrink-0 rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300'}`}>{label}</button>)}
         </nav>
       </header>
 
@@ -420,19 +443,19 @@ export default function App() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
-          <h1 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-white">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
+          <h1 className="mt-4 font-display text-3xl font-light tracking-wide text-ink-50 sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，每 2 天早上更新，只留一个月内仍在招的岗位。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
               {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['大厂在招', s.big_tech_list ?? '-'], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
-                <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-white">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
+                <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-ink-50">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
               ))}
             </div>
           )}
         </section>
 
         {err && <Empty title="数据加载失败" body={err} />}
-        {!data && !err && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{[...Array(6)].map((_, i) => <div key={i} className="h-56 animate-pulse rounded-2xl bg-ink-900" />)}</div>}
+        {!data && !err && <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">{[...Array(6)].map((_, i) => <div key={i} className="h-56 animate-pulse rounded-2xl bg-ink-900" />)}</div>}
 
         {data && tab === 'picks' && (
           <>
@@ -447,13 +470,13 @@ export default function App() {
 
         {data && isList && (
           <>
-            <div className="z-30 -mx-4 md:sticky md:top-[57px] mb-5 space-y-3 border-b border-ink-800/60 bg-ink-950/90 px-4 py-3 backdrop-blur-md md:top-[57px]">
+            <div className="z-30 -mx-4 lg:sticky lg:top-[57px] mb-5 space-y-3 border-b border-ink-800/60 bg-ink-950/90 px-4 py-3 backdrop-blur-md">
               <div className="flex flex-wrap items-center gap-2">
                 <Seg value={f.lane} onChange={v => setF({ ...f, lane: v, family: null, city: null })} options={[['all', '全部'], ['remote', '远程'], ['china_onsite', '线下']]} />
                 <div className="relative min-w-[200px] flex-1">
                   <Icon d={I.search} className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-400" />
                   <input value={f.q} onChange={e => setF({ ...f, q: e.target.value })} placeholder="搜索公司、岗位、城市"
-                    className="w-full rounded-lg border border-ink-700 bg-ink-900 py-2 pl-9 pr-3 text-sm text-white outline-none placeholder:text-ink-400 focus:border-brand" />
+                    className="w-full rounded-lg border border-ink-700 bg-ink-900 py-2 pl-9 pr-3 text-sm text-ink-50 outline-none placeholder:text-ink-400 focus:border-brand" />
                 </div>
                 {tab === 'companies' && (
                   <select value={f.sort} onChange={e => setF({ ...f, sort: e.target.value })} className="rounded-lg border border-ink-700 bg-ink-900 px-2.5 py-2 text-sm text-ink-100 outline-none">
@@ -480,10 +503,10 @@ export default function App() {
             {f.lane === 'china_onsite' && <p className="mb-4 rounded-xl border border-amber/20 bg-amber/5 px-4 py-2.5 text-sm text-amber">线下岗位适合 4 月中旬回国后到岗。很多公司滚动招聘，可以提前投递沟通到岗时间。</p>}
             <div className="mb-3 flex items-center justify-between text-sm text-ink-400">
               <span>{tab === 'companies' ? `${companies.length} 家公司 · ${filtered.length} 个岗位` : `共 ${filtered.length} 个岗位 · 第 ${page + 1} 页`}</span>
-              <button className="hover:text-white" onClick={() => setF({ ...DEFAULT_F, lane: f.lane })}>重置筛选</button>
+              <button className="hover:text-ink-50" onClick={() => setF({ ...DEFAULT_F, lane: f.lane })}>重置筛选</button>
             </div>
             {tab === 'companies' && (companies.length
-              ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{companies.map(c => <CompanyCard key={c.name} c={c} onOpen={setOpenCo} mine={mine} />)}</div>
+              ? <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">{companies.map(c => <CompanyCard key={c.name} c={c} onOpen={setOpenCo} mine={mine} />)}</div>
               : <Empty title="没有符合条件的公司" body="试试放宽筛选条件，或切换到「全部」。" />)}
             {tab !== 'companies' && (filtered.length
               ? <><div className="space-y-2.5">{shown.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>

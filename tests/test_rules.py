@@ -113,6 +113,12 @@ class KeepIn(unittest.TestCase):
         self.assertTrue(c["keep"], c)
         self.assertEqual(_lane(c), "china_onsite")
 
+    def test_hr_roles_removed(self):
+        for t in ["HR实习生", "招聘实习生", "Recruiting Intern", "HR Operations Specialist", "人力资源实习"]:
+            self.assertIn("hr_role", classify(job(t, "", "上海"))["reasons"], t)
+        self.assertNotIn("hr_role", classify(job("达人招募实习", "", "上海"))["reasons"])
+        self.assertNotIn("hr_role", classify(job("Influencer Recruitment Intern", "Remote anywhere", "Remote"))["reasons"])
+
     def test_market_bd_not_technical(self):
         self.assertNotIn("technical", classify(job("市场开发实习生", "", "深圳"))["reasons"])
 
