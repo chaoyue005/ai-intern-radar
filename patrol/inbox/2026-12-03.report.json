@@ -1,0 +1,93 @@
+{
+ "x": {
+  "status": "ok",
+  "seen": 145,
+  "opened": 10,
+  "collected": 7,
+  "note": "x_overseas 4 条 + x 4 条 + web3_x 4 条搜索式全部执行（最新、since:2026-11-19）；#web3jobs / #cryptojobs intern 无结果；多数为印度/非洲技术岗或聚合号，未收"
+ },
+ "linkedin": {
+  "status": "ok",
+  "seen": 215,
+  "opened": 12,
+  "collected": 9,
+  "note": "新版搜索页忽略 location 参数，改为把地点写进关键词（China / Hong Kong / remote worldwide / United Kingdom）；Experience=Internship、Past week；Online Ecosystem 无薪、商汤 AI 产品实习需前后端开发、Biggbell 未写薪资，均未收"
+ },
+ "boss": {
+  "status": "blocked",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "首页可打开但未登录；搜索页 /web/geek/job 和 /web/geek/jobs 等待 20 秒以上一直停在「加载中，请稍候」，安全校验未通过，按规则停止（web3_boss 关键词同样无法检索）"
+ },
+ "wellfound": {
+  "status": "login_required",
+  "seen": 75,
+  "opened": 0,
+  "collected": 0,
+  "note": "未登录，/jobs 只有落地页，Internship 筛选需登录；只读了公开的 Remote Marketing 列表（673 个结果第 1 页，无实习岗）"
+ },
+ "jobsdb": {
+  "status": "ok",
+  "seen": 124,
+  "opened": 3,
+  "collected": 2,
+  "note": "AI intern marketing / AI intern operations / web3 intern / crypto intern / marketing intern 五组关键词，14 天内；Homily 综合实习生薪资面议未收"
+ },
+ "ctgoodjobs": {
+  "status": "captcha",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止"
+ },
+ "jike": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索页跳转到扫码登录页"
+ },
+ "nowcoder": {
+  "status": "ok",
+  "seen": 12,
+  "opened": 4,
+  "collected": 4,
+  "note": "职位搜索「AI运营实习」可直接访问；详情页不显示发布日期，posted_at 留空"
+ },
+ "maimai": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索页跳转到 /platform/login"
+ },
+ "xiaohongshu": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过"
+ },
+ "exchange": {
+  "status": "empty",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "Bitget / Gate / KuCoin 招聘页只显示英国区落地页、没有岗位列表；HTX /careers 404；MEXC /careers 跳转 404"
+ },
+ "cryptojobslist": {
+  "status": "ok",
+  "seen": 60,
+  "opened": 1,
+  "collected": 0,
+  "note": "web3_boards：cryptojobslist /internship 与 /remote_internship 有列表（Amber Media 实习已由领英收录；CertiK BD Intern 发布于 10-19 且限美国，不收）；crypto.jobs 无实习；cryptojobs.com 搜 intern 无结果；remote3 实习均为 3 个月前；beincrypto 招聘页只有 4 个全职岗"
+ },
+ "vc_board": {
+  "status": "ok",
+  "seen": 40,
+  "opened": 0,
+  "collected": 0,
+  "note": "Paradigm/Pantera 搜 intern 无结果；Polychain/Multicoin/Dragonfly/Solana 有少量 intern 但均为技术岗、美国/欧洲线下或超过 30 天（Bybit Governance Intern / Business Manager 为斜杠职级不收）；jobs.ton.org 跳转到 ton.org 主页；Sui 14 个岗位无实习"
+ }
+}
