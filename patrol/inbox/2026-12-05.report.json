@@ -1,0 +1,15 @@
+{
+ "x": {"status": "ok", "seen": 163, "opened": 8, "collected": 3, "note": "x_overseas 4 条 + x 4 条 + web3_x 前 2 条搜索式已执行（最新）；中途搜索页连续报「Something went wrong」（疑似限流），等待后恢复，#web3jobs intern / #cryptojobs intern 两条未再执行。收录 Spartan Group 分析实习（远程可）、交易所 PMM 实习、FameEX 远程兼职 SEO；海外 AI 初创帖多为印度/非洲技术岗、聚合号或未写薪资（Cyber Toddler、dyeus、HR 类 AI Intern），未收"},
+ "linkedin": {"status": "ok", "seen": 70, "opened": 9, "collected": 8, "note": "新版搜索页忽略 geoId / location / Remote 参数，所有关键词结果都固定在「香港 80 公里」；Experience=Internship、Past week。共跑 9 组关键词（含 linkedin_overseas 3 组、web3_linkedin 2 组）。HR Plus「AI Intern」实为搭建 AI agent 的技术岗，未收"},
+ "boss": {"status": "blocked", "seen": 0, "opened": 0, "collected": 0, "note": "首页能打开但显示未登录；搜索页 /web/geek/job 与 /web/geek/jobs 等待 20 秒以上一直停在「加载中，请稍候」，按规则停止（web3_boss 关键词同样无法检索）"},
+ "wellfound": {"status": "login_required", "seen": 20, "opened": 0, "collected": 0, "note": "未登录，/jobs 只有落地页，Internship 筛选需登录；公开的 Remote Marketing 列表第 1 页无实习岗"},
+ "jobsdb": {"status": "ok", "seen": 92, "opened": 5, "collected": 3, "note": "AI intern marketing / web3 intern / crypto intern / AI intern operations，14 天内按最新排序。CASETiFY 市场实习（非科技公司）、中科院港创院 AI 中心商业战略实习（要求硕士及以上）未收"},
+ "ctgoodjobs": {"status": "captcha", "seen": 0, "opened": 0, "collected": 0, "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止"},
+ "jike": {"status": "login_required", "seen": 0, "opened": 0, "collected": 0, "note": "搜索页跳转到扫码登录页"},
+ "nowcoder": {"status": "login_required", "seen": 2, "opened": 0, "collected": 0, "note": "综合搜索只露出 2 张职位卡（科大讯飞 合肥、网易有道 北京，无发布日期）；实习广场 /jobs/intern/center 未登录时列表为空，无法打开详情"},
+ "maimai": {"status": "login_required", "seen": 0, "opened": 0, "collected": 0, "note": "搜索页跳转到 /platform/login"},
+ "xiaohongshu": {"status": "login_required", "seen": 0, "opened": 0, "collected": 0, "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过"},
+ "exchange": {"status": "empty", "seen": 0, "opened": 0, "collected": 0, "note": "Bitget / Gate / KuCoin 招聘页为落地页，无实习信息；HTX /careers 404；MEXC /careers 跳转 404"},
+ "cryptojobslist": {"status": "ok", "seen": 40, "opened": 0, "collected": 0, "note": "web3_boards：cryptojobslist /internships 已 404，改用 /internship（14 条，Amber Mia 已由领英收录，其余多为 Coinbase 美国、技术岗）；crypto.jobs 只有 Coinbase 美国实习；cryptojobs.com 无实习；remote3 实习均为 3 个月前；beincrypto 招聘页无实习"},
+ "vc_board": {"status": "ok", "seen": 60, "opened": 1, "collected": 0, "note": "Paradigm（勾选 Internship only）、Polychain、Multicoin、Dragonfly、Pantera、Solana 搜 intern：均为美国/欧洲线下、技术岗或超过 30 天（SkyTrade Marketing Intern 已 6 个月以上；Bybit Governance Intern / Business Manager 为斜杠职级不收）；jobs.ton.org 跳转到 ton.org 主页；Sui 14 个岗位无实习"}
+}
