@@ -1,12 +1,12 @@
 {
  "stats": {
-  "updated_at": "2026-12-05T02:46:41+00:00",
-  "total": 362,
+  "updated_at": "2026-12-05T16:56:21+00:00",
+  "total": 369,
   "crawled_at": "2026-12-05T02:46:41+00:00",
-  "remote": 94,
-  "china_onsite": 268,
-  "ai_list": 347,
-  "web3_list": 15,
+  "remote": 95,
+  "china_onsite": 274,
+  "ai_list": 352,
+  "web3_list": 17,
   "top_picks": [
    "55665c772a09",
    "2d03c12ad25f",
@@ -19,46 +19,29 @@
    "0d1ed73a43b5",
    "71b00d6277e7"
   ],
-  "startup_list": 95,
+  "startup_list": 98,
   "overseas_list": 2,
-  "big_tech_list": 154,
+  "big_tech_list": 156,
   "other_list": 96,
   "older_shown": 45,
   "older_hidden": 146,
-  "posted_7d": 192,
+  "posted_7d": 198,
   "by_source": {
    "shixiseng": 321,
-   "linkedin": 8,
+   "linkedin": 13,
+   "x": 8,
    "dejob": 7,
-   "x": 7,
    "himalayas": 6,
    "seed": 5,
    "nowcoder": 4,
-   "jobsdb": 2,
+   "jobsdb": 3,
    "ashby": 1,
    "lever": 1
   },
-  "added_today": 71,
+  "added_today": 7,
   "removed_7d": 147,
-  "companies": 205,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "yc"
-  ]
+  "companies": 212,
+  "sources": []
  },
  "jobs": [
   {
@@ -2688,7 +2671,7 @@
    "posted_at": null,
    "deadline": "2026-12-10",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "200-250/天",
     "min": 200.0,
@@ -4798,7 +4781,7 @@
    "posted_at": null,
    "deadline": "2026-11-30",
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -9879,7 +9862,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -9956,7 +9939,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-11-23",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -10271,7 +10254,7 @@
    "posted_at": "2026-12-01",
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "Paid（Competitive pay）"
    },
@@ -10375,6 +10358,80 @@
    "list": "web3"
   },
   {
+   "id": "2a4658c4a2ea",
+   "title": "Analyst Intern (Market Neutral Fund)",
+   "apply_url": "https://jobs.spartangroup.io/companies/the-spartan-group/jobs/100576887-analyst-intern-market-neutral-fund",
+   "apply_method": "x",
+   "source": "x",
+   "location": "远程（新加坡优先，可远程）",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "strategy",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "Analyst Intern (Market Neutral Fund)\nThe Spartan Group\nIntern\nSingapore\nPosted on Nov 24, 2026\n\nSpartan Capital is seeking to hire an analyst intern for our market neutral fund. The fund aims to earn returns in crypto without taking a view on price, across centralized exchanges and DeFi. Prior fund experience is not mandatory. However, a good understanding of crypto markets is essential. You will play an integral part in generating alpha, either by sourcing deals or by building new strategies, while sharing the operational work with a small team.\n\nRole\n\nYou will need to be flexible and adaptable. Some examples of your role include:\n\nHustling for new deals by staying active in the market, following up and negotiating\n\nBuilding relationships across the industry through outreach and networking events\n\nResearching and backtesting new quant, DeFi and options strategies for the fund\n\nSupporting due diligence on DeFi protocols and onchain opportunities, assessing risks and evaluating whether the returns reward the risk undertaken\n\nTaking on parts of the fund’s monthly operations, including coordinating with the fund administrator on the NAV\n\nPreparing the monthly investor newsletter and month-end valuations\n\nRequirements\n\nWorking knowledge of DeFi and derivatives such as perpetual futures and options\n\nExperience interacting with different blockchains, DeFi protocols and block explorers\n\nAbility to hustle for opportunities, with confidence in networking and negotiating\n\nAbility to work with data; building backtests with Python or AI tools is a plus\n\nStrong attention to numbers and detail, as your work feeds into investor reporting\n\nGrit under pressure; proactive learner who works independently and takes ownership\n\nStrong written and verbal communication skills\n\nConditions\n\nSingapore preferred; remote possible\n\nFull-time internship; minimum 3 months\n\nCan lead to a full-time role; you will need to show you can either bring in deals through your network or build and run quant strategies\n\nTo-apply\n\nSend an email with your CV and cover letter to job@spartangroup.io\n\nIn the cover letter, detail your interest in crypto markets, your relevant experience, a time you had to hustle or negotiate and how your skills could contribute to the fund\n\nInclude in the email your Telegram username and any app or analysis you have built\n\nPlease specify the role you’re applying for\n\nShortlisted candidates will be asked to put together a short strategy pitch, followed by a call with the team\n\nBefore the call, we expect you to have spent a week or two reading up on DeFi protocols and testing them with small amounts\n\nThe Spartan Group is an equal opportunity employer.\n\n——X 帖子原文（@crypto_vazima，2026-12-02，https://x.com/crypto_vazima/status/2128032360335585371）——\n📊 Hiring: Analyst Intern (Market Neutral Fund) - The Spartan Group\n📍 Remote (Singapore preferred / Remote possible) | 🕐 November 24, 2026 | 💰 Disclosed on interview | 💼 Full-time | 🔗 DeFi / Derivatives / Python / Onchain",
+   "company_intro": "Spartan Capital is seeking to hire an analyst intern for our market neutral fund. The fund aims to earn returns in crypto without taking a view on price, across centralized exchanges and DeFi.",
+   "contact_email": "job@spartangroup.io",
+   "company": {
+    "name": "The Spartan Group",
+    "site": "https://www.spartangroup.io",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "有官网",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-11-24",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": "未公开（面试时告知）"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 106.3,
+   "older": false,
+   "list": "web3"
+  },
+  {
    "id": "9e69617c15a9",
    "title": "PMM实习生（产品营销与运营支持）",
    "apply_url": "https://x.com/shirley64711/status/2124671774822408504",
@@ -10422,7 +10479,7 @@
    "posted_at": "2026-11-23",
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-03",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -22562,7 +22619,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "150-300元/天",
     "min": 150.0,
@@ -22714,7 +22771,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "150-250元/天",
     "min": 150.0,
@@ -22794,7 +22851,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -22872,7 +22929,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-05",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": "190-200元/天",
     "min": 190.0,
@@ -23445,6 +23502,156 @@
    "list": "other"
   },
   {
+   "id": "ae6a3c56b9b8",
+   "title": "Part-time Intern (Commercial / General Stream)",
+   "apply_url": "https://hk.jobsdb.com/job/96306940",
+   "apply_method": "jobsdb",
+   "source": "jobsdb",
+   "location": "香港（葵兴）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "other",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "CHINA MOBILE HONG KONG COMPANY LIMITED (\"CMHK\") is the wholly-owned subsidiary of China Mobile Limited (HKEx: 941), which ranks 53rd on the Fortune Global 500.\n\nOur company is dedicated to delivering an exceptional service experience and to become a world-class sci-tech service enterprise, focusing on its three principal businesses of communications services, computing services and AI services. Guided by this vision, we cultivate a culture of trust, responsibility, and care — creating an environment where people can thrive. At CMHK, we are committed to unlocking human potential and empowering every striver to achieve success. We now invite high-caliber professionals to join us on this journey.\n\nRole Overview:\n\nWe are seeking a motivated and detail-oriented Intern to join our Business Department. This role offers hands-on exposure to commercial operations, market analysis, project coordination, and client/partner support within a fast-paced telecommunications and technology environment.\n\nSkills & Requirements\n\nAble to work at least 2 full day (9:00AM-6:00PM) per week\n\nGood command of Written Chinese & English\n\nFields of Study : Any Discipline\n\nEducation Level (pursuing / obtained) : Bachelor Degree\n\nOther Requirements\n\nMeticulous and work independently\n\nProficiency in MS Office & written Chinese\n\nHow to apply:\n\nPlease submit your application to us by clicking the APPLY NOW button and send your full resume with your availability, current and expected salary(Hourly Rate) to us.\n\nCMHK is committed to be an equal opportunity employer. We offer exceptional benefits package and the opportunity to work in a challenging environment. Personal data provided by applicants will be treated strictly in accordance with our personal data policy and for recruitment purposes only.",
+   "company_intro": "CHINA MOBILE HONG KONG COMPANY LIMITED (\"CMHK\") is the wholly-owned subsidiary of China Mobile Limited (HKEx: 941), which ranks 58th on the Fortune Global 500.\n\nOur company strives to offer superior service experience and to become a first-class service provider in the development of digitalized and intelligent Hong Kong. We are preserving an environment with trust, responsibility and caring. At CMHK, we commit to maximizing people’s potential and paving the way toward success for every striver. We are now inviting high caliber professional to join us.",
+   "contact_email": null,
+   "company": {
+    "name": "China Mobile Hong Kong（中国移动香港）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "1,001-5,000 employees",
+    "funding_text": "母公司港交所上市（HKEx: 941）",
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 1,001-5,000 employees",
+      "融资阶段 母公司港交所上市（HKEx: 941）",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-04",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": "时薪（申请时填写期望时薪）"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 39.7,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "ee214f66d736",
+   "title": "Intern – AI Applications & Growth",
+   "apply_url": "https://www.linkedin.com/jobs/view/4433683039/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（混合办公）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "100",
+   "description": "岗位职责｜Role Responsibilities\n\n我们正在寻找一位具备扎实 AI 应用能力的实习生，能够在真实创业环境中，直接参与 AI 工具在组织效率、增长与业务实践中的落地。\n\n你将参与的工作包括但不限于：\n\nAI 应用与工具实践\n\n熟练使用并对比主流 AI / 大模型工具，包括但不限于 ChatGPT / OpenAI API、Perplexity ，Climind 及其他 AI 应用；\n理解不同模型在能力边界、适用场景与输出质量上的差异，并在实际任务中做出判断与选择；\n探索 AI 在信息处理、研究、内容生成与工作自动化中的最优实践。\n\n内部效率与组织优化\n\n利用 AI 工具优化公司内部流程与协作方式；\n参与知识沉淀、信息结构化及 AI 辅助工作流设计；\n协助推动团队在 AI 使用上的标准化与效率提升。\n\n对外增长与内容支持\n\n支持用户触达与内容增长相关工作；\n使用 AI 辅助提升客户沟通、内容生产与传播效率；\n参与品牌、研究或市场相关的 AI 实验性项目。\n\n创业项目参与\n\n有机会直接参与 Climind 正在推进的前沿或实验性项目；\n\n在真实的创业场景中理解 AI 如何服务业务决策与增长。\n\n任职要求｜Qualifications必备条件：\n\n具备良好的 AI 工具实际使用经验，不仅停留在“会用”，而是理解“为什么用、怎么选”；\n具备独立学习能力和判断能力，能够快速上手新工具与新任务；\n中文流利，可作为主要工作语言。\n\n加分项（Plus）：\n\nSTEM 背景（数学 / 计算机 / 物理 / 工程等）；\n英文能力良好，能够阅读英文技术或行业资料；\n\n对 AI 在真实商业或组织场景中的应用有长期兴趣。\n\n岗位特点｜What Makes This Role Different\n\n非传统执行型实习，而是 AI + 增长 + 组织效率 的综合实践角色；\n直接接触真实业务与创业决策，而非“影子式”学习；\n高自由度、高学习密度，适合希望快速建立 AI 应用能力与商业理解 的候选人。",
+   "company_intro": "Founded in 2023, Climind is a funded environmental AI company headquartered in Hong Kong, with offices in Shenzhen and Singapore and a global footprint.\n\nWe started by building AI for environmental regulations, helping companies navigate complex requirements across global markets and turn regulatory intelligence into actionable decisions. Our clients and partners include the World Bank, BCG, the International Renewable Energy Agency (IRENA), Meinian Health, CCX Green Finance International, illuminem, Botree Recycling, DT House, HKU Jockey Club Enterprise Sustainability Global Research Institute, and Civic Exchange. Climind has received support from institutions including the United Nations, the World Bank, Hong Kong Science Park, Tsinghua University, and Hong Kong Baptist University.\n\nToday, we are building an AI platform for the global recycled materials and waste market. Climind connects testing, regulatory and transaction data to help businesses standardize material information, navigate cross-border requirements, match supply with demand, and facilitate transactions more efficiently. We are starting with high-value recycled materials and progressively expanding across medical waste, solar components, scrap metals, retired industrial equipment, and other material streams.\n\nOur mission is to make the global movement of recycled materials more transparent, efficient and scalable through AI.\n\nClimind has been represented at leading global platforms across climate, energy, finance and AI, including the UN COP, Oslo Energy Forum, World Bank Innovate4Climate, FII, Misk Global Forum, Tencent SSV and THE Convention, with coverage from Bloomberg, CGTN and FT Chinese.",
+   "contact_email": null,
+   "company": {
+    "name": "Climind",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "11-50 位员工",
+    "funding_text": "已融资（公司自述 funded）",
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 11-50 位员工",
+      "融资阶段 已融资（公司自述 funded）",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-04",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 39.7,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "efeddb4df8ea",
    "title": "Category Management Operations Intern",
    "apply_url": "https://hk.jobsdb.com/job/96255686",
@@ -23494,6 +23701,81 @@
    "deadline": null,
    "first_seen": "2026-12-03",
    "last_verified_at": "2026-12-03",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 39.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "3ad8c24e29e9",
+   "title": "Category Management Operations Intern",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495168297/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（混合办公）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "27",
+   "description": "Carousell Group is the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in seven markets under the brands Carousell, Carousell Media Group, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH and Revo Financial, serving tens of millions of monthly active users. Carousell is backed by leading investors including Telenor Group, Rakuten Ventures, Naver, STIC Investments, 500 Global and Peak XV Partners (formerly known as Sequoia Capital India).\n\nWe are a diverse team across Southeast Asia, India, Taiwan, and Hong Kong, united by our goal to create a sustainable and circular future. Through tech-driven platforms and innovation, we empower users to buy and sell pre-loved items with confidence. We leverage cutting-edge technology, including advancements in AI to enhance user experience, safety, and convenience both online and offline. Join us in shaping the future of recommerce, where sustainability and technology come together to create real-world impact.\n\nJob Description\n\nAbout the role\n\nWe're looking for a hands-on intern to join our Category Management team in Hong Kong. You'll work closely with our live sellers and help keep their shows, orders and payouts running smoothly. This role is a good fit if you like solving problems, talking to people and being where the action is in a fast-growing part of the business.\n\nWhat you'll do\n\nBe the go-to contact for live sellers on day-to-day questions and issues\n\nHelp with show scheduling: onboard first-time sellers and follow up when slots or shows need adjusting\n\nHelp resolve delivery issues, such as meetup vs. shipping, courier delivery and order confirmation\n\nHelp resolve payment and payout issues, such as failed payments, withdrawals and instant payouts\n\nSupport joint campaigns with sellers, such as event outreach, TCG shop partnerships, show links and giveaways\n\nKeep follow-ups and tracking organised, using data and AI tools to work smarter\n\nQualifications\n\nWhat we're looking for\n\nCurrent university students or recent graduates from any discipline. No specific background or prior experience is required.\n\nComfortable with numbers and basic Excel / Google Sheets (e.g. sorting, filtering, simple formulas) to keep things organised\n\nStrong communication skills and confidence talking to sellers\n\nCurious about AI tools and keen to use them in your daily work\n\nFluent in Cantonese and English\n\nBonus: an interest in live commerce, collectibles or trading card games\n\nDetails\n\nLocation: Hong Kong (hybrid: 2–3 days a week in office, picked from Mon/Tue/Thur, and the rest remote)\n\nCommitment: 28–36 hours a week (about 4 hours a day). Hours are flexible to fit your schedule, but you'll need to be available on weekends, since most live shows run Fri–Sun. You'll get at least one rest day each week, usually a weekday.\n\nDuration: 6 months, with the possibility of extension based on performance. Strong performers may move to a longer contract and, over time, a full-time role.\n\nStart date: as soon as possible (December or early January)\n\nWhy join us\n\nWork directly with the Category Management team and see how a regional marketplace runs day to day\n\nReal ownership and real impact from day one in a fast-growing area of the business\n\nA collaborative team that's happy to help you grow\n\nAdditional Information\n\nBy proceeding with your application, you are adhering to our PDPA policies. In case you are interested to know more, read about our Candidates Personal Data Privacy Statement.",
+   "company_intro": "Carousell Group is the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice.\n\nFounded in 2012, the Group serves tens of millions of users across seven key markets under the brands including Carousell, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH, and Revo Financial.\n\nOur growth is backed by global investors, including Telenor Group, Rakuten Ventures, Naver, STIC Investments, 500 Global, and Peak XV Partners (formerly known as Sequoia Capital India).",
+   "contact_email": null,
+   "company": {
+    "name": "Carousell Group",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "501-1000 位员工",
+    "funding_text": "Telenor、Rakuten Ventures、Naver、500 Global、Peak XV 投资",
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 501-1000 位员工",
+      "融资阶段 Telenor、Rakuten Ventures、Naver、500 Global、Peak XV 投资",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-02",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -52436,6 +52718,81 @@
    "list": "bigtech"
   },
   {
+   "id": "59c443be7f3e",
+   "title": "Strategy Intern (BytePlus) - 2027 Start",
+   "apply_url": "https://www.linkedin.com/jobs/view/4474559174/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "strategy",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "100",
+   "description": "Responsibilities\n\nAbout the Team\n\nAs part of BytePlus, you'll help enterprise customers build what's next for their business. Leveraging Bytedance's cutting-edge technologies, we are devoted to developing innovative products and solutions to shape the future. We help our clients to focus on what truly matters. Centering on innovation and excellence, we create gamechanging solutions that help businesses to unleash their potential. You can help us to achieve our mission. The Project Management Office (PMO) is the central engine that drives the execution of strategic company initiatives and elevates cross-functional collaboration. We are committed to engineering clear and efficient project management frameworks, ensuring key business priorities are seamlessly delivered from conception to completion. By fostering a stable, transparent, and synergistic operational environment, we act as a catalyst to boost organizational effectiveness and help teams achieve their best work.\n\nWe are looking for talented individuals to join us for an internship. Our internship program offers students hands-on experience, industry exposure, and opportunities to apply their knowledge to real-world challenges while building a strong foundation for personal and professional growth.\n\nInterns will gain practical experience, explore potential career paths, and participate in social events, learning programs, and development workshops alongside industry professionals.\n\nCandidates may apply to a maximum of two positions across Our Company and its affiliates globally. Applications will be considered in the order they are submitted.\n\nApplications are reviewed on a rolling basis, so we encourage you to apply early. Please clearly state your availability in your resume, including your start and end dates.\n\nAs a Strategy Intern, you will work at the intersection of market intelligence, competitive research, and go-to-market execution — gaining hands-on exposure to how a fast-moving AI company tracks industry shifts, monitors the competitive landscape, and identifies and prioritizes business opportunities in target markets.\n\nResponsibilities\n\nIndustry Trend Tracking\nConduct ongoing desktop research to monitor developments across the AI industry, including model releases, funding activity, regulatory shifts, and emerging use cases\nSynthesize findings into structured briefs and flag emerging trends that may represent new business opportunities for the team\nCompetitive Intelligence\nTrack competitor product updates, go-to-market moves, partnership announcements, and positioning across key markets\nOrganize and maintain competitive intelligence in a format that supports strategic decision-making and team discussions\nGTM Support\nResearch specific industries or verticals to assess market opportunity, customer pain points, and AI adoption trends\nAssist in building and maintaining prospect lists by identifying and qualifying potential customers through desk research and public data sources\n\nQualifications\n\nMinimum Qualifications:\n\nCurrently an undergraduate pursuing a Bachelor's degree or a higher program\nHigh fluency in oral and verbal English and Mandarin is required as this role requires close collaboration with internal stakeholders in Mainland China\n\nPreferred Qualifications\n\nPrevious internship experience in strategy, consulting, investment, or industry research\nProficient in using AI tools (e.g. Claude, ChatGPT, Any version of Openclaw) for information gathering, synthesis, and analysis — comfort with AI-assisted research workflows is strongly preferred\nExcellent analytical thinking and communication skills — able to synthesize large volumes of information and present findings clearly and logically\nHighly self-driven, detail-oriented, and comfortable managing multiple workstreams in a fast-paced environment\nGenuine curiosity about the AI industry and how technology companies scale internationally\n\nBy submitting an application for this role, you accept and agree to our global applicant privacy policy, which may be accessed here: https://jobs.bytedance.com/en/legal/privacy\n\nIf you have any questions, please reach out to us at apac-earlycareers@bytedance.com",
+   "company_intro": "Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. With a suite of more than a dozen products, including TikTok, Lemon8, CapCut and Pico as well as platforms specific to the China market, including Toutiao, Douyin, and Xigua, ByteDance has made it easier and more fun for people to connect with, consume, and create content.\n\nAs part of BytePlus, you'll help enterprise customers build what's next for their business. Leveraging Bytedance's cutting-edge technologies, we are devoted to developing innovative products and solutions to shape the future.",
+   "contact_email": "apac-earlycareers@bytedance.com",
+   "company": {
+    "name": "字节跳动（BytePlus）",
+    "site": "https://jobs.bytedance.com",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "10001+ 位员工",
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "why": [
+      "大厂 / 上市公司"
+     ]
+    }
+   },
+   "posted_at": "2026-12-04",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 14.7,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
    "id": "d3c3a81acfa0",
    "title": "市场营销实习生-市场部(MJ020847)",
    "apply_url": "https://www.shixiseng.com/intern/inn_di7yuyqzs88p",
@@ -53188,9 +53545,83 @@
    "posted_at": "2026-12-01",
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-03",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 8.7,
+   "older": false,
+   "list": "web3"
+  },
+  {
+   "id": "349d3e66b97e",
+   "title": "实习生（Fund Middle & Back Office Intern）",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496248738/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（现场办公）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "100",
+   "description": "Fund Middle & Back Office Intern\n\nPaid internship | 3–4 days per week\n\nWe’re looking for an intern to support our fund’s day-to-day operations and administration and assist with marketing projects. You’ll gain hands-on experience with fund operations and work across teams.\n\nWhat you’ll do\n\nFund Operations — Maintain operational records, check data for accuracy, help prepare recurring reports, and follow up on outstanding items.\nAdministration — Organize documents, coordinate meetings, and assist with day-to-day administrative tasks.\nMarketing — Help update fund presentations and marketing materials, coordinate events, and assist with post-event follow-up.\n\nWhat we’re looking for\n\nCurrently enrolled in a bachelor’s or postgraduate degree program.\nAvailable to work 3–4 days per week.\nInterested in the fund industry, with strong attention to detail and good organizational skills.\nAble to communicate clearly, work across teams, and handle confidential information with discretion.\nComfortable using Microsoft Office applications, including Word, Excel, and PowerPoint, as well as Google Workspace tools, to organize and check data.\n\n职位发布者添加的要求：已获得在香港特别行政区工作的许可",
+   "company_intro": "B7 Capital is a fund of funds manager focused on Web3 quantitative strategy investments, with deep expertise in the Asian digital asset management space. The core team members are graduates of prestigious universities both in China and abroad, including Yale University, the University of Michigan, the University of Hong Kong, Peking University, and Renmin University of China, and possess extensive experience in quantitative trading, risk management, and digital asset investment.",
+   "contact_email": null,
+   "company": {
+    "name": "B7 Capital",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "2-10 位员工",
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 2-10 位员工",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-01",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": "Paid internship"
    },
    "days_text": null,
    "months_text": null,
@@ -53262,7 +53693,7 @@
    "posted_at": "2026-11-30",
    "deadline": null,
    "first_seen": "2026-12-03",
-   "last_verified_at": "2026-12-03",
+   "last_verified_at": "2026-12-06",
    "pay": {
     "text": null
    },
@@ -68371,6 +68802,81 @@
    },
    "status": "older_hidden",
    "score": -35.7,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
+   "id": "61ff8698aead",
+   "title": "Marketing & Design Intern",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495917445/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（现场办公）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "95",
+   "description": "About Us\n\nFounded in 1999 and listed on NASDAQ in 2003 and HKEX in 2021, Trip.com Group is a leading global travel service provider comprising of Trip.com, Ctrip, Skyscanner, and Qunar.\n\nAcross its platforms, Trip.com Group integrates travel resources from industry partners and helps travellers worldwide pursue the perfect trip with exceptional travel products and services.\n\nWe have four Customer Service Centres for Trip.com established in Japan, Korea, the UK, and the Philippines, providing 24/7 customer service in 19 different languages.\n\nWe have more than 30,000 employees scattered across 30 countries in Asia, Europe, the Americas, and Oceania, striving to expand our global markets and aiming to be the world’s leading and most trusted family of online travel brands that aspire to deliver the perfect trip at the best price for every traveller.\n\nWorking Days: At least 6 months with a commitment of 2-3 working days weekly during school term, and 5 days weekly during school break\n\nIn this Role, you’ll get to\n\nDesign digital marketing collaterals\nAssist in creating communications materials including eDM, push, WhatsApp content\nManage and grow WhatsApp community including drafting content, engaging with users etc.\nMonitor comms performance and prepare insight report\nResearch on market trends and updates\nPerform general administrative tasks for the team\n\nWhat you'll Need to Succeed\n\nEnrolled in a Marketing, Design, Communications or Social Science or related Bachelor’s degree program\nProficient in graphic design software (ie. AI & Photoshop)\nCreative, proactive and strong nose for trendy news\nAble to multi-task and pay attention to detail\nNative proficiency in Cantonese and English\n\nWhy Trip.com Group\n\nWe offer a stage to unleash your full potential and drive global impact. As an international team, we embrace an open and inclusive culture that supports and respect team members in and out of the workplace. Everyone is on a trip, whether it's a career trip or a life trip. At Trip.com Group, you can define your own trip by setting a goal and celebrate your success by recognizing the progress you have made.\n\nWhat’s more?\n\nOur rapid business growth in global offers abundant career opportunities at various levels and in multiple functions\nInternal transfer is encouraged, and global job rotation program enable you to pursue a global career path and make global impact\nWe provide learning opportunities to further your career in areas of leadership capability, soft skill and professional expertise.\nWe encourage flexible work arrangement\nHave fun with company-sponsored greetings and activities at holidays, birthdays, and colorful team events.\n\nClick the link to learn more about What makes Trip.com Group a leading global travel service provider?\n\nClick the link to learn more about This is a Trip Where Both Your Career and Life Can Flourish!\n\nFind out more job opportunities at https://careers.trip.com\n\nHave a good trip, and see you soon!",
+   "company_intro": "Founded in 1999 and listed on NASDAQ in 2003 and HKEX in 2021, Trip.com Group is a leading global travel service provider comprising of Trip.com, Ctrip, Skyscanner, and Qunar.\n\nAcross its platforms, Trip.com Group integrates travel resources from industry partners and helps travellers worldwide pursue the perfect trip with exceptional travel products and services.\n\nWe have four Customer Service Centres for Trip.com established in Japan, Korea, the UK, and the Philippines, providing 24/7 customer service in 19 different languages.\n\nWe have more than 30,000 employees scattered across 30 countries in Asia, Europe, the Americas, and Oceania, striving to expand our global markets and aiming to be the world’s leading and most trusted family of online travel brands that aspire to deliver the perfect trip at the best price for every traveller.",
+   "contact_email": null,
+   "company": {
+    "name": "携程集团（Trip.com Group）",
+    "site": "https://careers.trip.com",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "10001+ 位员工",
+    "funding_text": "纳斯达克 / 港交所上市",
+    "trust": {
+     "level": "high",
+     "why": [
+      "大厂 / 上市公司"
+     ]
+    }
+   },
+   "posted_at": "2026-11-30",
+   "deadline": null,
+   "first_seen": "2026-12-06",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": -36.7,
    "older": false,
    "list": "bigtech"
   },

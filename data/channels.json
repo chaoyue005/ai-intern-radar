@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T02:46:41+00:00",
- "patrol_date": "2026-12-03",
+ "updated_at": "2026-12-05T16:56:21+00:00",
+ "patrol_date": "2026-12-05",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
@@ -122,30 +122,30 @@
   "x": {
    "name": "X（推特）",
    "kind": "patrol",
-   "shown": 7,
+   "shown": 8,
    "status": "ok",
-   "note": "x_overseas 4 条 + x 4 条 + web3_x 4 条搜索式全部执行（最新、since:2026-11-19）；#web3jobs / #cryptojobs intern 无结果；多数为印度/非洲技术岗或聚合号，未收",
-   "at": "2026-12-03",
-   "seen": 145,
-   "collected": 7
+   "note": "x_overseas 4 条 + x 4 条 + web3_x 前 2 条搜索式已执行（最新）；中途搜索页连续报「Something went wrong」（疑似限流），等待后恢复，#web3jobs intern / #cryptojobs intern 两条未再执行。收录 Spartan Group 分析实习（远程可）、交易所 PMM 实习、FameEX 远程兼职 SEO；海外 AI 初创帖多为印度/非洲技术岗、聚合号或未写薪资（Cyber Toddler、dyeus、HR 类 AI Intern），未收",
+   "at": "2026-12-05",
+   "seen": 163,
+   "collected": 3
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 8,
+   "shown": 13,
    "status": "ok",
-   "note": "新版搜索页忽略 location 参数，改为把地点写进关键词（China / Hong Kong / remote worldwide / United Kingdom）；Experience=Internship、Past week；Online Ecosystem 无薪、商汤 AI 产品实习需前后端开发、Biggbell 未写薪资，均未收",
-   "at": "2026-12-03",
-   "seen": 215,
-   "collected": 9
+   "note": "新版搜索页忽略 geoId / location / Remote 参数，所有关键词结果都固定在「香港 80 公里」；Experience=Internship、Past week。共跑 9 组关键词（含 linkedin_overseas 3 组、web3_linkedin 2 组）。HR Plus「AI Intern」实为搭建 AI agent 的技术岗，未收",
+   "at": "2026-12-05",
+   "seen": 70,
+   "collected": 8
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 0,
    "status": "blocked",
-   "note": "首页可打开但未登录；搜索页 /web/geek/job 和 /web/geek/jobs 等待 20 秒以上一直停在「加载中，请稍候」，安全校验未通过，按规则停止（web3_boss 关键词同样无法检索）",
-   "at": "2026-12-03",
+   "note": "首页能打开但显示未登录；搜索页 /web/geek/job 与 /web/geek/jobs 等待 20 秒以上一直停在「加载中，请稍候」，按规则停止（web3_boss 关键词同样无法检索）",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -154,20 +154,20 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "未登录，/jobs 只有落地页，Internship 筛选需登录；只读了公开的 Remote Marketing 列表（673 个结果第 1 页，无实习岗）",
-   "at": "2026-12-03",
-   "seen": 75,
+   "note": "未登录，/jobs 只有落地页，Internship 筛选需登录；公开的 Remote Marketing 列表第 1 页无实习岗",
+   "at": "2026-12-05",
+   "seen": 20,
    "collected": 0
   },
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 2,
+   "shown": 3,
    "status": "ok",
-   "note": "AI intern marketing / AI intern operations / web3 intern / crypto intern / marketing intern 五组关键词，14 天内；Homily 综合实习生薪资面议未收",
-   "at": "2026-12-03",
-   "seen": 124,
-   "collected": 2
+   "note": "AI intern marketing / web3 intern / crypto intern / AI intern operations，14 天内按最新排序。CASETiFY 市场实习（非科技公司）、中科院港创院 AI 中心商业战略实习（要求硕士及以上）未收",
+   "at": "2026-12-05",
+   "seen": 92,
+   "collected": 3
   },
   "ctgoodjobs": {
    "name": "CTgoodjobs 香港",
@@ -175,7 +175,7 @@
    "shown": 0,
    "status": "captcha",
    "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止",
-   "at": "2026-12-03",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -185,7 +185,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索页跳转到扫码登录页",
-   "at": "2026-12-03",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -193,11 +193,11 @@
    "name": "牛客",
    "kind": "patrol",
    "shown": 4,
-   "status": "ok",
-   "note": "职位搜索「AI运营实习」可直接访问；详情页不显示发布日期，posted_at 留空",
-   "at": "2026-12-03",
-   "seen": 12,
-   "collected": 4
+   "status": "login_required",
+   "note": "综合搜索只露出 2 张职位卡（科大讯飞 合肥、网易有道 北京，无发布日期）；实习广场 /jobs/intern/center 未登录时列表为空，无法打开详情",
+   "at": "2026-12-05",
+   "seen": 2,
+   "collected": 0
   },
   "maimai": {
    "name": "脉脉",
@@ -205,7 +205,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索页跳转到 /platform/login",
-   "at": "2026-12-03",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -215,7 +215,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过",
-   "at": "2026-12-03",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -224,8 +224,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "empty",
-   "note": "Bitget / Gate / KuCoin 招聘页只显示英国区落地页、没有岗位列表；HTX /careers 404；MEXC /careers 跳转 404",
-   "at": "2026-12-03",
+   "note": "Bitget / Gate / KuCoin 招聘页为落地页，无实习信息；HTX /careers 404；MEXC /careers 跳转 404",
+   "at": "2026-12-05",
    "seen": 0,
    "collected": 0
   },
@@ -234,9 +234,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "web3_boards：cryptojobslist /internship 与 /remote_internship 有列表（Amber Media 实习已由领英收录；CertiK BD Intern 发布于 10-19 且限美国，不收）；crypto.jobs 无实习；cryptojobs.com 搜 intern 无结果；remote3 实习均为 3 个月前；beincrypto 招聘页只有 4 个全职岗",
-   "at": "2026-12-03",
-   "seen": 60,
+   "note": "web3_boards：cryptojobslist /internships 已 404，改用 /internship（14 条，Amber Mia 已由领英收录，其余多为 Coinbase 美国、技术岗）；crypto.jobs 只有 Coinbase 美国实习；cryptojobs.com 无实习；remote3 实习均为 3 个月前；beincrypto 招聘页无实习",
+   "at": "2026-12-05",
+   "seen": 40,
    "collected": 0
   },
   "vc_board": {
@@ -244,9 +244,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "Paradigm/Pantera 搜 intern 无结果；Polychain/Multicoin/Dragonfly/Solana 有少量 intern 但均为技术岗、美国/欧洲线下或超过 30 天（Bybit Governance Intern / Business Manager 为斜杠职级不收）；jobs.ton.org 跳转到 ton.org 主页；Sui 14 个岗位无实习",
-   "at": "2026-12-03",
-   "seen": 40,
+   "note": "Paradigm（勾选 Internship only）、Polychain、Multicoin、Dragonfly、Pantera、Solana 搜 intern：均为美国/欧洲线下、技术岗或超过 30 天（SkyTrade Marketing Intern 已 6 个月以上；Bybit Governance Intern / Business Manager 为斜杠职级不收）；jobs.ton.org 跳转到 ton.org 主页；Sui 14 个岗位无实习",
+   "at": "2026-12-05",
+   "seen": 60,
    "collected": 0
   }
  }
