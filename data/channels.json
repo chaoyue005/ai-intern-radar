@@ -1,69 +1,84 @@
 {
- "updated_at": "2026-12-03T09:33:22+00:00",
+ "updated_at": "2026-12-05T02:46:41+00:00",
  "patrol_date": "2026-12-03",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 328,
-   "status": "pending",
-   "note": "下一次全量抓取后显示（每 2 天一次）"
+   "shown": 321,
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-05T02:46:41+00:00",
+   "seen": 1245,
+   "collected": 1034
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
    "shown": 2,
-   "status": "pending",
-   "note": "下一次全量抓取后显示（每 2 天一次）"
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-05T02:46:41+00:00",
+   "seen": null,
+   "collected": 124
   },
   "yc": {
    "name": "YC Work at a Startup",
    "kind": "auto",
    "shown": 0,
-   "status": "pending",
-   "note": "下一次全量抓取后显示（每 2 天一次）"
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-05T02:46:41+00:00",
+   "seen": 870,
+   "collected": 2
   },
   "hn": {
    "name": "Hacker News Who's Hiring",
    "kind": "auto",
    "shown": 0,
-   "status": "pending",
-   "note": "下一次全量抓取后显示（每 2 天一次）"
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-05T02:46:41+00:00",
+   "seen": null,
+   "collected": 8
   },
   "eleduck": {
    "name": "电鸭（远程）",
    "kind": "auto",
    "shown": 0,
-   "status": "pending",
-   "note": "下一次全量抓取后显示（每 2 天一次）"
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-05T02:46:41+00:00",
+   "seen": 150,
+   "collected": 3
   },
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
    "shown": 6,
-   "at": "2026-12-03T01:01:05+00:00",
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
-   "seen": 367,
+   "seen": 319,
    "collected": 12,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
-   "shown": 2,
-   "at": "2026-12-03T01:01:05+00:00",
+   "shown": 0,
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
    "seen": 100,
-   "collected": 5,
+   "collected": 0,
    "note": ""
   },
   "remoteok": {
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-03T01:01:05+00:00",
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
-   "seen": 100,
+   "seen": 99,
    "collected": 0,
    "note": ""
   },
@@ -78,7 +93,7 @@
    "name": "web3.career",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-03T01:01:05+00:00",
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
    "seen": 86,
    "collected": 40,
@@ -88,7 +103,7 @@
    "name": "Dejob（华语 Web3）",
    "kind": "auto",
    "shown": 7,
-   "at": "2026-12-03T01:01:05+00:00",
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
    "seen": 250,
    "collected": 250,
@@ -98,7 +113,7 @@
    "name": "HashKey 官网",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-03T01:01:05+00:00",
+   "at": "2026-12-05T02:46:41+00:00",
    "status": "ok",
    "seen": 9,
    "collected": 9,

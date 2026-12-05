@@ -22,5 +22,77 @@
   "posted_at": "2026-12-01",
   "employment_type": "intern",
   "needs_review": true
+ },
+ {
+  "company": "Robo OI",
+  "title": "Robo OI | Bioengineering Research Intern, Content Creator Intern | San Francisco, CA | ONSITE | INTERNS (paid, Winter 2026 to 2027) | https:",
+  "apply_url": "https://news.ycombinator.com/item?id=50723980",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Bioengineering Research Intern, Content Creator Intern | San Francisco, CA | ONSITE | INTERNS (paid, Winter 2026 to 2027) | https://robooi.bio/careers Robo OI is an early-stage research startup explor",
+  "description": "Robo OI | Bioengineering Research Intern, Content Creator Intern | San Francisco, CA | ONSITE | INTERNS (paid, Winter 2026 to 2027) | https://robooi.bio/careers Robo OI is an early-stage research startup exploring the intersection of biological intelligence, artificial intelligence and robotics. We use living human neurons (organoid intelligence) as a training instrument for robots. Our aim is to teach robots to adapt with fewer real-world trials, and to deliver what is learned as ordinary software that the robot runs on its own hardware. We are hiring two paid interns in San Francisco, starting mid-December 2026, for about 7 weeks: - Bioengineering Research Intern: neuronal cell culture, optogenetics, electrophysiology, microelectrode arrays and neural data analysis (Python, MATLAB or R). https://robooi.bio/careers/1 - Content Creator Intern: record the team's work and turn it into videos, graphics and posts across our channels. https://robooi.bio/careers/2 For selected interns we cover round-trip flights to and from San Francisco, accommodation and meals, plus hourly pay. Candidates on CPT and OPT are supported. Apply through the form on each role's page.",
+  "posted_at": "2026-12-02",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
+  "company": "Seeing Systems",
+  "title": "Seeing Systems | Software Engineering Intern (OCaml) | London, UK | ONSITE | £2,500-£3,000/month We build autonomous drones and the software",
+  "apply_url": "https://news.ycombinator.com/item?id=50725947",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Software Engineering Intern (OCaml) | London, UK | ONSITE | £2,500-£3,000/month We build autonomous drones and the software that flies them in swarms. Most of our code is OCaml, our CTO is ex-Jane Str",
+  "description": "Seeing Systems | Software Engineering Intern (OCaml) | London, UK | ONSITE | £2,500-£3,000/month We build autonomous drones and the software that flies them in swarms. Most of our code is OCaml, our CTO is ex-Jane Street. We also write Python for perception and TypeScript for UIs. OCaml experience is a plus, as is functional programming in any language (Haskell, F#, Scala). We are hiring people based in the UK. Apply: https://www.ycombinator.com/companies/seeing-systems/jobs/pB...",
+  "posted_at": "2026-12-02",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
+  "company": "Prior Labs",
+  "title": "Prior Labs | Berlin / Freiburg / NYC | ONSITE | Full-time | Multiple Roles | Prior Labs Deep learning transformed text and images but mostly",
+  "apply_url": "https://news.ycombinator.com/item?id=50729361",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Berlin / Freiburg / NYC | ONSITE | Full-time | Multiple Roles | Prior Labs Deep learning transformed text and images but mostly skipped tables - the data behind most clinical trials, financial models,",
+  "description": "Prior Labs | Berlin / Freiburg / NYC | ONSITE | Full-time | Multiple Roles | Prior Labs Deep learning transformed text and images but mostly skipped tables - the data behind most clinical trials, financial models, and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer. Our approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. Your whole dataset goes in as context, predictions come out in a single forward pass - no per-dataset training, no hyperparameter tuning, seconds instead of hours. It works: TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, production use from liquid biopsy to rail maintenance. As of last month we're an independent lab inside SAP, backed by €1B+ - models stay open, research stays public, same team and offices. Open roles (most can sit in any of our three offices): Senior ML Infrastructure Engineer - own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance, and the tooling layer. We spend tens of millions/year on compute; you own that budget. Research Scientist, Foundation Model - drive the model agenda: novel architectures, scaling 10K to 1M+ samples, multimodal and causal directions. PhD + top-venue publications or equivalent. Research Engineer, Foundation Model - same agenda from the engineering side: you design experiments, write the training and eval infra, and co-author the papers. ML Engineer, Cloud Platform - design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s. Full Stack Engineer, ML Platform - build the product end to end. TS + Python, React/FastAPI/Postgres. Also hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles. ~50-person team with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs. All roles: https://jobs.ashbyhq.com/prior-labs",
+  "posted_at": "2026-12-02",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
+  "company": "ClickHouse",
+  "title": " A kcp maintainer and CNCF Ambassador who started as a Linux sysadmin and has worked with Kubernetes since 2018",
+  "apply_url": "https://news.ycombinator.com/item?id=50733954",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Distributed Data Infrastructure Engineer (Senior / Staff / Principal) | REMOTE (US/EU) | Full-time ClickHouse is a popular open-source OLAP database. We are ClickHouse, Inc., the company behind the da",
+  "description": "ClickHouse | Distributed Data Infrastructure Engineer (Senior / Staff / Principal) | REMOTE (US/EU) | Full-time ClickHouse is a popular open-source OLAP database. We are ClickHouse, Inc., the company behind the database, building a best-in-class real-time data warehouse. I lead the team that owns autoscaling and the distributed cache in ClickHouse Cloud. It's a small team, and I'm hiring more people like my amazing team-mates: A distributed systems PhD who researched resource management and fault tolerance.\n A kcp maintainer and CNCF Ambassador who started as a Linux sysadmin and has worked with Kubernetes since 2018\n An engineer who reads has experience with Cassandra, etcd storage internals, memory allocators etc\nThe profile we are looking for: You go below the abstraction. When a controller, a cache, or an allocator misbehaves, you read the code\n You've operated what you built. On-call for stateful systems has shaped how you design\n You write things down: design docs, blog posts, papers, or talks\n You argue with data. You scrutinize fleet metrics, run simulations, and apply forecasting or ML where they beat a simpler rule. This is something I personally value a lot in an Engineer\nWhat you'll work on: Autoscaling algorithms and infrastructure for a large fleet of stateful database services\n A multi-tenant distributed caching layer on top of object storage\n Our own ClickHouse-based internal data infrastructure\nRequirements: Strong Go, Kubernetes, and distributed systems background (operators, controllers, or upstream contributions are a plus)\n Production database SRE or distributed cache operations experience. Please no generic DevOps profiles. We need SWE+SRE people.\n Participation in an on-call rotation debugging live infrastructure, database, and cache issues\nEmail me: manish.gill [at] clickhouse [dot] com. A link to something you wrote or built tells me more than a CV. How autoscaling works in ClickHouse Cloud: [0] Make-Before-Break (MBB) semantics inside our Operator: https://clickhouse.com/blog/make-before-break-faster-scaling... [1] The two-window recommender algorithm: https://clickhouse.com/blog/smarter-auto-scaling [2] Reactive scaling using Controller Runtime: https://clickhouse.com/blog/making-clickhouse-cloud-autoscal... [3] \"Autoscaling Is Not Just Resource Allocation\", our HPTS 2026 talk: https://sacheendra.github.io/assets/pdf/2026-hpts-stalluri-a... [4] Building a Distributed Cache for S3: https://clickhouse.com/blog/building-a-distributed-cache-for...",
+  "posted_at": "2026-12-02",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
+  "company": "Stellar Science",
+  "title": "Stellar Science | Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH | Full time, interns/co-ops | U.S. citizenship required ",
+  "apply_url": "https://news.ycombinator.com/item?id=50736914",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH | Full time, interns/co-ops | U.S. citizenship required | https://www.stellarscience.com Company : We're a small scientific software d",
+  "description": "Stellar Science | Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH | Full time, interns/co-ops | U.S. citizenship required | https://www.stellarscience.com Company : We're a small scientific software development company that develops custom scientific and engineering analysis applications in domains including: space situational awareness (monitoring the locations, health and status of on-orbit satellites), image simulation, high power microwave systems, modeling and simulation, laser systems modeling, AI/ML including physics-informed neural networks (PINN), human body thermoregulation, computer vision and image processing, high performance computing (HPC), computer aided design (CAD), and more. All exciting applications and no CRUD. We emphasize high quality code and lightweight processes that free software engineers to be productive. Experience : Except for interns, we currently require a Bachelors degree in physics, engineering, math, computer science, or a related field. Masters or PhD is a plus. (Roughly 25% of our staff have PhDs.) Technologies : Lots of C++23, Qt 6.9, CMake, git, OpenGL, CUDA, Boost, Jenkins. Windows and Linux, msvc/gcc/clang/clangcl. AI/ML and analysis projects use Python and C++. Web projects use Java and TypeScript/React. We have several AI-focused projects, but we're a bit behind the curve on developer AI adoption, and we're okay with that. Apply online : at https://www.stellarscience.com/careers/ .",
+  "posted_at": "2026-12-02",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
+  "company": "ChainSecurity",
+  "title": "ChainSecurity | Blockchain Security Engineer | Full-time | INTERNS , HYBRID/REMOTE, Zurich, Switzerland | VISA possible (for an employment) ",
+  "apply_url": "https://news.ycombinator.com/item?id=50746669",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Blockchain Security Engineer | Full-time | INTERNS , HYBRID/REMOTE, Zurich, Switzerland | VISA possible (for an employment) | https://chainsecurity.com/ ChainSecurity is a young and innovative cyberse",
+  "description": "ChainSecurity | Blockchain Security Engineer | Full-time | INTERNS , HYBRID/REMOTE, Zurich, Switzerland | VISA possible (for an employment) | https://chainsecurity.com/ ChainSecurity is a young and innovative cybersecurity company that operates in the blockchain and cryptocurrency space. Our mission is to make the blockchain space secure and trustworthy for people, companies, and governments alike. We are proud of our security experts from the renowned universities ETH Zurich, EPFL Lausanne and others. We are trusted by 100+ blockchain companies and established corporations with security audits and services. We have secured complex systems for top blockchain clients, such as decentralized finance (DeFi) projects, and multinational organizations, such as banks and industrial consortia. A ChainSecurity Auditor will review the most complex blockchain projects to find vulnerabilities which no-one else can. By using state of the art tools, expert knowledge and a deep understanding of the fundamentals, we secure projects handling billions, often forming the foundation in the new paradigm of an open financial system. Your Responsibilities: *Work directly with the developers of the most successful teams in the blockchain industry to audit their code and secure their products *Contribute to our security tools and create new ones in collaboration with our internal research team *Conduct security research and publish your findings Requirements: *Strong background in software engineering, focused on security relevant areas and most importantly being able to reason about complex code *Experience with penetration testing, vulnerability scanning, threat modeling or similar is a plus *Good knowledge of cryptography *Proficiency with Linux and Git *Good written communication skills * Fluent in OOP programming language Bonus Points: *Formal Verification, White Box, Vulnerability Scanning *Solid Blockchain Knowledge *Consensus Algorithms Join us here: https://www.chainsecurity.com/jobs/blockchain-security-engin... Questions about the role? Contact: jobs@chainsecurity.com",
+  "posted_at": "2026-12-03",
+  "employment_type": "intern",
+  "needs_review": true
  }
 ]
