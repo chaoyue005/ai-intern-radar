@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-05T16:56:21+00:00",
+ "updated_at": "2026-12-07T02:12:00+00:00",
  "patrol_date": "2026-12-05",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 321,
+   "shown": 388,
    "status": "ok",
    "note": "",
-   "at": "2026-12-05T02:46:41+00:00",
-   "seen": 1245,
-   "collected": 1034
+   "at": "2026-12-07T02:12:00+00:00",
+   "seen": 1235,
+   "collected": 1190
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
@@ -18,7 +18,7 @@
    "shown": 2,
    "status": "ok",
    "note": "",
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "seen": null,
    "collected": 124
   },
@@ -28,8 +28,8 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-05T02:46:41+00:00",
-   "seen": 870,
+   "at": "2026-12-07T02:12:00+00:00",
+   "seen": 872,
    "collected": 2
   },
   "hn": {
@@ -38,7 +38,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "seen": null,
    "collected": 8
   },
@@ -48,25 +48,25 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "seen": 150,
    "collected": 3
   },
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
-   "shown": 6,
-   "at": "2026-12-05T02:46:41+00:00",
+   "shown": 4,
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
-   "seen": 319,
-   "collected": 12,
+   "seen": 391,
+   "collected": 13,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 0,
@@ -76,7 +76,7 @@
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
    "seen": 99,
    "collected": 0,
@@ -93,7 +93,7 @@
    "name": "web3.career",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
    "seen": 86,
    "collected": 40,
@@ -102,8 +102,8 @@
   "dejob": {
    "name": "Dejob（华语 Web3）",
    "kind": "auto",
-   "shown": 7,
-   "at": "2026-12-05T02:46:41+00:00",
+   "shown": 6,
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
    "seen": 250,
    "collected": 250,
@@ -113,7 +113,7 @@
    "name": "HashKey 官网",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-05T02:46:41+00:00",
+   "at": "2026-12-07T02:12:00+00:00",
    "status": "ok",
    "seen": 9,
    "collected": 9,

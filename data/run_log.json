@@ -1,60 +1,181 @@
 {
- "at": "2026-12-05T16:56:21+00:00",
+ "at": "2026-12-07T02:12:00+00:00",
  "items": [
   {
+   "key": "ats_error",
+   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
+  },
+  {
+   "key": "ats_raw",
+   "value": 124
+  },
+  {
+   "key": "yc_companies",
+   "value": 872
+  },
+  {
+   "key": "yc_raw",
+   "value": 2
+  },
+  {
+   "key": "hn_story",
+   "value": "Ask HN: Who is hiring? (December 2026)"
+  },
+  {
+   "key": "hn_raw",
+   "value": 8
+  },
+  {
+   "key": "shixiseng_candidates",
+   "value": 1235
+  },
+  {
+   "key": "shixiseng_details_opened",
+   "value": 600
+  },
+  {
+   "key": "shixiseng_raw",
+   "value": 1190
+  },
+  {
+   "key": "eleduck_seen",
+   "value": 150
+  },
+  {
+   "key": "eleduck_raw",
+   "value": 3
+  },
+  {
+   "key": "web3career_seen",
+   "value": 86
+  },
+  {
+   "key": "web3career_got",
+   "value": 40
+  },
+  {
+   "key": "dejob_seen",
+   "value": 250
+  },
+  {
+   "key": "dejob_got",
+   "value": 250
+  },
+  {
+   "key": "hashkey_seen",
+   "value": 9
+  },
+  {
+   "key": "hashkey_got",
+   "value": 9
+  },
+  {
+   "key": "web3_raw",
+   "value": 299
+  },
+  {
+   "key": "himalayas_seen",
+   "value": 391
+  },
+  {
+   "key": "himalayas_got",
+   "value": 13
+  },
+  {
+   "key": "weworkremotely_seen",
+   "value": 100
+  },
+  {
+   "key": "weworkremotely_got",
+   "value": 0
+  },
+  {
+   "key": "remoteok_seen",
+   "value": 99
+  },
+  {
+   "key": "remoteok_got",
+   "value": 0
+  },
+  {
+   "key": "remote_boards_raw",
+   "value": 13
+  },
+  {
+   "key": "funding_leads",
+   "value": 3
+  },
+  {
    "key": "enrich_skipped",
-   "value": "1089 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1210 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-05T16:56:21+00:00",
-    "total": 369,
-    "crawled_at": "2026-12-05T02:46:41+00:00",
-    "remote": 95,
-    "china_onsite": 274,
-    "ai_list": 352,
-    "web3_list": 17,
+    "updated_at": "2026-12-07T02:11:59+00:00",
+    "total": 433,
+    "crawled_at": "2026-12-07T02:11:59+00:00",
+    "remote": 116,
+    "china_onsite": 317,
+    "ai_list": 417,
+    "web3_list": 16,
     "top_picks": [
      "55665c772a09",
+     "f9fe8c483c93",
      "2d03c12ad25f",
      "eab3540dbbce",
-     "b7c2502c48eb",
      "da2f4db45e6d",
      "29910a63107c",
      "7ceedb9cf719",
-     "d155bd1b39ca",
      "0d1ed73a43b5",
-     "71b00d6277e7"
+     "71b00d6277e7",
+     "4b25fd63bd2d"
     ],
-    "startup_list": 98,
+    "startup_list": 105,
     "overseas_list": 2,
-    "big_tech_list": 156,
-    "other_list": 96,
-    "older_shown": 45,
-    "older_hidden": 146,
-    "posted_7d": 198,
+    "big_tech_list": 180,
+    "other_list": 130,
+    "older_shown": 44,
+    "older_hidden": 140,
+    "posted_7d": 252,
     "by_source": {
-     "shixiseng": 321,
+     "shixiseng": 388,
      "linkedin": 13,
      "x": 8,
-     "dejob": 7,
-     "himalayas": 6,
+     "dejob": 6,
      "seed": 5,
+     "himalayas": 4,
      "nowcoder": 4,
      "jobsdb": 3,
      "ashby": 1,
      "lever": 1
     },
-    "added_today": 7,
-    "removed_7d": 147,
-    "companies": 212,
-    "sources": []
+    "added_today": 75,
+    "removed_7d": 161,
+    "companies": 240,
+    "sources": [
+     "ashby",
+     "dejob",
+     "eleduck",
+     "greenhouse",
+     "hashkey",
+     "himalayas",
+     "hn",
+     "lever",
+     "recruitee",
+     "remoteok",
+     "shixiseng",
+     "smartrecruiters",
+     "web3career",
+     "weworkremotely",
+     "workable",
+     "yc"
+    ]
    }
   },
   {
    "key": "seconds",
-   "value": 4
+   "value": 2534
   }
  ]
 }
