@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T04:39:15+00:00",
- "patrol_date": "2026-12-07",
+ "updated_at": "2026-12-09T11:42:02+00:00",
+ "patrol_date": "2026-12-09",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
@@ -122,30 +122,30 @@
   "x": {
    "name": "X（推特）",
    "kind": "patrol",
-   "shown": 10,
+   "shown": 11,
    "status": "ok",
-   "note": "x_overseas 4 条、x 4 条、web3_x 4 条（含 #web3jobs / #cryptojobs）搜索式全部执行，切「最新」+ since:2026-11-23。海外 AI 初创帖多为印度岗位聚合号、佣金制或技术岗，无可收；收录 Davion Labs 远程市场运营实习（面议）、HOTCOIN 远程增长运营实习（500 USD/月）。KCEX 远程 BD 实习（$1–1.5K/月）网站已收录，未重复；Roulo.gg 为博彩类、Loopring 已收录",
-   "at": "2026-12-07",
-   "seen": 172,
-   "collected": 2
+   "note": "x_overseas 4 条、x 4 条、web3_x 4 条（含 #web3jobs / #cryptojobs）全部执行，切「最新」+ since:2026-11-25。海外 AI 初创帖多为印度/非洲岗位聚合号、技术岗或 DM 型兼职，无可收（\"DM me\" 搜索式与 #cryptojobs 无结果）；收录 Mojo AI 交易助手远程 Web3 实习（4 类岗位，投递邮箱）、西羊石 AI 公众号编辑实习（深圳/远程，网站已有，刷新）。KCEX 远程 BD 实习网站已收录未重复；meme 33 岗汇总帖无投递方式未收；Founder's Associate 等非实习不收。注意：Mojo 帖子写了「有竞争力的实习补贴」，但因含「实习证明」被自动规则判为无薪未入库（放行规则不认「补贴」二字），需人工确认",
+   "at": "2026-12-09",
+   "seen": 195,
+   "collected": 1
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 19,
+   "shown": 26,
    "status": "ok",
-   "note": "Experience=Internship、Past week、按最新。地点参数被忽略，改为把城市写进关键词（Shanghai / Shenzhen / Singapore / United Kingdom）后可切换地点。收录 Zeuspace（香港加密市场实习）、格灵深瞳（远程品牌市场）、哈啰出行（上海增长运营）、长桥 Longbridge AI（深圳 AI Agent 产品运营）、生生科技（深圳 AI 初创海外运营）、MEXC（远程数字营销）。Sangfor 实习要求工科背景、EHSCity 远程无薪，未收",
-   "at": "2026-12-07",
-   "seen": 140,
-   "collected": 6
+   "note": "Experience=Internship、Past week、按最新；地点参数仍被忽略，把城市写进关键词（Hong Kong/Shanghai/Shenzhen/Beijing/Hangzhou/United Kingdom/United States/Singapore）切换，加 f_WT=2 时地点锁定香港。收录 Binance BAP 两条（远程）、MEXC 理财运营（远程）、Climind、Lummory、Lemonbox、Goods4Fans（领英误挂 WeRide）、theInterna 英国远程 GTM、同道猎聘、途家、洛必德。越疆 JD 与标题不符（快消产品+硕士）、OtterHalf 新加坡办公室混合办公、HR Plus 等未收。其中 Climind 网站已有，本次为刷新核实",
+   "at": "2026-12-09",
+   "seen": 240,
+   "collected": 11
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "搜索页直接跳转到 /web/user/ 登录页（未登录），按规则停止；web3_boss 关键词同样无法检索",
-   "at": "2026-12-07",
+   "note": "AI运营实习 搜索直接跳转 /web/user/ 登录页；Web3运营 实习 搜索页停在骨架屏、列表不加载（未登录），按规则停止，web3_boss 关键词无法检索",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -154,9 +154,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "未登录，Internship 筛选需登录；/role/r/marketing-intern 跳回 /remote，/role/marketing 公开列表 38 个岗位与 /remote 第 1 页均无实习",
-   "at": "2026-12-07",
-   "seen": 58,
+   "note": "未登录，/role/r/marketing-intern 与 /role/r/growth-marketing 均跳回 /remote；公开列表第 1 页 54 个岗位无 intern / part-time",
+   "at": "2026-12-09",
+   "seen": 54,
    "collected": 0
   },
   "jobsdb": {
@@ -164,9 +164,9 @@
    "kind": "patrol",
    "shown": 3,
    "status": "ok",
-   "note": "AI intern marketing / web3 intern / crypto intern / AI intern operations / marketing intern，14 天内按最新排序。Bitfire 市场实习要求在港就读并持学生签证，未收；其余为非科技公司或技术岗",
-   "at": "2026-12-07",
-   "seen": 123,
+   "note": "AI intern marketing（0 结果）/ AI intern operations / marketing intern / web3 intern（仅 1 条全职）/ crypto intern，14 天内按最新：实习多为金融、保险、物流、技术岗，无 AI/Web3 非技术实习",
+   "at": "2026-12-09",
+   "seen": 91,
    "collected": 0
   },
   "ctgoodjobs": {
@@ -175,7 +175,7 @@
    "shown": 0,
    "status": "captcha",
    "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止",
-   "at": "2026-12-07",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -185,7 +185,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索页跳转到 web.okjike.com/login 扫码登录页",
-   "at": "2026-12-07",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -194,9 +194,9 @@
    "kind": "patrol",
    "shown": 4,
    "status": "login_required",
-   "note": "综合搜索只露出 2 张职位卡；迅雷海外活动运营实习（深圳 200-250/天）投递期自 2026-10-20 起，超过 30 天，未收；实习广场需登录",
-   "at": "2026-12-07",
-   "seen": 2,
+   "note": "综合搜索只露出 4 张职位卡；慧策（掌上先机）产品运营实习 北京 300-400/天 详情页无发布日期、无法确认 14 天内，未收；市场 实习 无职位卡；实习广场需登录",
+   "at": "2026-12-09",
+   "seen": 4,
    "collected": 0
   },
   "maimai": {
@@ -205,7 +205,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索页跳转到 /platform/login",
-   "at": "2026-12-07",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -215,7 +215,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过",
-   "at": "2026-12-07",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -225,7 +225,7 @@
    "shown": 0,
    "status": "empty",
    "note": "Bitget / Gate / KuCoin 招聘页无实习信息；HTX /careers 404；MEXC /careers 跳转 404（MEXC 实习已从领英收录）",
-   "at": "2026-12-07",
+   "at": "2026-12-09",
    "seen": 0,
    "collected": 0
   },
@@ -234,9 +234,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "cryptojobslist /internship 19 条（Amber 已收录，其余多为 Coinbase 美国、技术岗）；crypto.jobs 仅 Tax Operations Intern；cryptojobs.com 无实习；remote3 最新仍为 2025 年 9 月；beincrypto 招聘页无实习",
-   "at": "2026-12-07",
-   "seen": 30,
+   "note": "cryptojobslist /internships 已 404，改用 /internship：14 条（Amber 媒体广告实习已收录，其余 Coinbase 美国、Microsoft 技术岗）；crypto.jobs 首页无实习；cryptojobs.com 搜索结果未渲染；remote3 最新仍为 4 个月前；beincrypto 招聘页无实习",
+   "at": "2026-12-09",
+   "seen": 35,
    "collected": 0
   },
   "vc_board": {
@@ -244,9 +244,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "Paradigm（84 条 intern 结果）、Polychain、Multicoin、Dragonfly、Pantera、Solana、Sui 搜 intern：均为美国/欧洲线下、技术岗或超过 30 天；Bybit Governance Intern / Business Manager 为斜杠职级不收；jobs.ton.org 跳转 ton.org 主页",
-   "at": "2026-12-07",
-   "seen": 90,
+   "note": "Paradigm / Polychain / Multicoin / Dragonfly / Pantera / Solana / Sui 搜 intern：多为美国线下或技术岗；Lattica Growth Intern 远程但纯佣金且面向博彩/预测市场用户，不收；SkyTrade 市场实习为 6 个月前且含 Volunteer，不收；Bybit Governance Intern / Business Manager 斜杠职级不收；jobs.ton.org 跳转 ton.org 主页",
+   "at": "2026-12-09",
+   "seen": 140,
    "collected": 0
   }
  }

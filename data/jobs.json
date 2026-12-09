@@ -1,35 +1,35 @@
 {
  "stats": {
-  "updated_at": "2026-12-09T04:39:15+00:00",
-  "total": 448,
+  "updated_at": "2026-12-09T11:42:02+00:00",
+  "total": 456,
   "crawled_at": "2026-12-09T04:39:15+00:00",
-  "remote": 116,
-  "china_onsite": 332,
-  "ai_list": 429,
-  "web3_list": 19,
+  "remote": 119,
+  "china_onsite": 337,
+  "ai_list": 436,
+  "web3_list": 20,
   "top_picks": [
    "57fe1cf927ff",
    "5a556179c802",
    "f9fe8c483c93",
    "2d03c12ad25f",
+   "088a67d9b852",
    "6827045fd81c",
+   "3198bc675234",
    "e3f1db005380",
    "7ceedb9cf719",
-   "bf4aa075cb17",
-   "3906a51b93b5",
-   "07732d6fe600"
+   "d76c29051b99"
   ],
-  "startup_list": 114,
+  "startup_list": 120,
   "overseas_list": 3,
   "big_tech_list": 186,
-  "other_list": 126,
+  "other_list": 127,
   "older_shown": 56,
   "older_hidden": 154,
-  "posted_7d": 234,
+  "posted_7d": 242,
   "by_source": {
    "shixiseng": 395,
-   "linkedin": 19,
-   "x": 10,
+   "linkedin": 26,
+   "x": 11,
    "seed": 5,
    "dejob": 5,
    "himalayas": 5,
@@ -38,27 +38,10 @@
    "ashby": 1,
    "lever": 1
   },
-  "added_today": 89,
+  "added_today": 97,
   "removed_7d": 180,
-  "companies": 245,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "yc"
-  ]
+  "companies": 251,
+  "sources": []
  },
  "jobs": [
   {
@@ -1801,7 +1784,7 @@
     "可远程",
     "来源 官网"
    ],
-   "top_pick": 7
+   "top_pick": 9
   },
   {
    "id": "57fe1cf927ff",
@@ -6010,6 +5993,92 @@
    "list": "web3"
   },
   {
+   "id": "3198bc675234",
+   "title": "海外社媒运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497919054/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "social",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "该职位来源于猎聘 【关于我们】 Goods4Fans 是由知名跨境电商平台孵化诞生的泛二次元与潮流文化出海品牌。 团队虽然处于快速扩张的创业发展期，但我们已在北美市场打下扎实基本盘——拥有数千人规模的海外核心二次元高黏性社群，并建立了成熟的全球履约体系与稳定的高复购客群。 目前，我们正全面发力 TCG/CCG 卡牌、正版潮玩周边 的全球化内容营销与社媒矩阵建设。如果你热爱二次元与卡牌文化，擅长捕捉海外流量风向，并渴望在具有爆发力的跨境赛道中主导从 0 到 1、从 1 到 100 的内容增长，欢迎加入 Goods4Fans！ 【岗位职责】 -负责多IP在海外主流社媒（Instagram、Facebook、X/Twitter、小红书等）日常运营与增长策略。 -结合产品圈层热点，输出符合平台算法与受众口味的爆款图文及短视频内容（如拆盒开箱、工艺特写、独占卡情报、玩家梗文化等）。 -深度社群（Discord/Reddit）共建、日常互动、活动策划与内容反哺 -优质海外达人触达，挖掘并建联匹配品牌调性的海外二次元/卡牌博主（YouTuber、Twitch 主播、TikTok 达人等）。推进多元合作，跟进内容产出，放大社媒声量。 -应用 AI 工具（ChatGPT、Claude、Midjourney 等）赋能内容全流程，包括选题库搭建、地道海外英文文案撰写、分镜脚本规划及视觉创意生成。 -持续监测各渠道的核心运营数据（曝光量、完播率、互动率、粉丝增长、引流转化等），根据数据反馈敏捷迭代内容风格与发布策略。 【任职要求】 -核心面向海外（尤其是北美）受众，需具备优秀的英文书面表达能力，能够写出地道、符合海外网络语境的内容。 -社媒网感敏锐，熟悉 多平台的内容逻辑与推荐机制，对视觉审美、爆款封面等有极高的直觉。 -熟练将主流 AI 工具（Gemini、Claude、ChatGPT、Midjourney 等）融入日常工作流，善于利用 Prompt 高效完成素材创意与文案产出。 -自驱与解决问题能力：具备强烈的创业心态与主观能动性，目标导向，能在快节奏、扁平化的团队环境中快速落地想法并复盘优化。 -拥有高效的沟通协作能力，性格开朗活泼 【加分项】 资深卡牌/二次元玩家（核心加分）：熟悉 TCG/CCG 卡牌（如宝可梦、游戏王、火影忍者、符文战场 等），熟悉常见稀有度体系（CR/AR/MR/PR 等）与拆卡圈层文化，能与资深玩家打成一片。 有海外社媒账号或小红书个人号从 0 到 1 起号经验，有操盘过高赞爆款图文/视频案例者优先。 掌握剪映/CapCut、Canva 或 Photoshop，能够独立完成快节奏二次元/卡牌开箱短视频的混剪与包装。",
+   "company_intro": "Goods4Fans 是由知名跨境电商平台孵化诞生的泛二次元与潮流文化出海品牌。",
+   "contact_email": null,
+   "company": {
+    "name": "Goods4Fans（领英挂在 WeRide 名下，来源猎聘）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "check",
+     "why": [
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "150-200 元/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 145.0,
+   "older": false,
+   "list": "startup",
+   "pick_reasons": [
+    "今天发布",
+    "社媒/KOL",
+    "AI 公司",
+    "可远程",
+    "写了薪资",
+    "来源 领英"
+   ],
+   "top_pick": 7
+  },
+  {
    "id": "1c91d259cddf",
    "title": "Business Development Associate（实习）",
    "apply_url": "https://dejob.ai/jobDetail?id=7537",
@@ -6552,6 +6621,88 @@
    "score": 140.3,
    "older": true,
    "list": "other"
+  },
+  {
+   "id": "088a67d9b852",
+   "title": "公众号编辑实习生（AI 方向）",
+   "apply_url": "https://x.com/xitang_ai/status/2130498628426834392",
+   "apply_method": "x",
+   "source": "x",
+   "location": "深圳 / 远程",
+   "lane": "remote",
+   "china_city": "深圳",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "#X招聘\n由于公众号商单业务扩张，目前还急需 AI 公众号编辑。\n感兴趣的小伙伴可以投简历，也欢迎各位大佬们帮忙推荐。\n\n公众号编辑｜AI 方向｜实习／全职\n\n西羊石想招公众号编辑，实习、全职都欢迎，主要负责 AI 相关内容的写作。\n\n我们有自己的公众号和内容团队，日常写工具体验、使用教程和品牌合作文章。希望找到喜欢写作、关注 AI，也愿意把新东西研究明白的伙伴。\n\n你主要负责什么\n\n根据选题查找资料、整理思路，完成公众号文章初稿。\n体验文章涉及的 AI 工具，记录操作过程，整理截图和案例。\n和团队一起修改标题、结构、文字和配图，把文章打磨清楚。\n比如，体验一款 AI 办公工具，把它能做什么、具体怎么用、实际效果如何，写成读者看得懂的文章。如果你也擅长 AI 视频等方向，可以参与对应的工具实测和内容创作。\n\n我们希望你\n\n有基本的写作能力，表达清楚，能把一件事讲明白。\n熟悉并实际使用过常用的 AI 办公类工具，能用它们完成资料整理、文档处理、PPT 制作等日常任务。\n会使用 AI 辅助写作，并能自己核查信息、操作步骤和结论。\n关注 AI 产品和应用，愿意尝试新工具，把不熟悉的功能研究明白。\n做事认真，能按约定交稿，也愿意根据反馈修改。\n\n有这些经验会更加分\n\n熟悉 AI 视频类工具，能实际制作 AI 视频，有作品可以展示。\n熟悉 AI 图像、编程等其他方向的工具，有具体应用案例。\n写过公众号、教程或产品体验文章，或者运营过自己的内容账号。\n实习生在具备上述基础的前提下，更看重写作基础、学习意愿和动手能力。\n\n全职伙伴更看重写作质量、独立推进能力和交稿稳定性，希望你能完成从查资料、体验工具到成稿修改的完整过程。\n\n你能参与什么\n\n跟着团队参与真实的公众号内容和品牌项目，从研究工具、讨论选题到写稿改稿，积累文章作品和实际经验。\n\n工作方式\n\n实习、全职均可。\n实习生每周至少实习 4 天，实习时长至少 3 个月。\n深圳线下优先，也接受远程，需要保持稳定沟通、按约定交稿。\n薪酬及具体工作安排，结合应聘类型和个人能力面议。\n投递方式\n\n请将简历和 1—2 篇能体现写作能力的作品发送至：\n\nhr@xysaiai.cn\n\n邮件主题：公众号编辑＋姓名＋实习／全职\n\n写作作品可以是个人文章、校园作业或已发布内容。请简单介绍你常用的 AI 办公工具，以及用它们做过什么。有 AI 视频、图像等作品或自己的内容账号，也欢迎一并提供，并说明自己负责的部分。\n\n请注明目前所在城市、希望线下还是远程，以及最快到岗时间。应聘实习的同学，再补充每周可实习天数和预计实习时长。",
+   "company_intro": "我们有自己的公众号和内容团队，日常写工具体验、使用教程和品牌合作文章。",
+   "contact_email": "hr@xysaiai.cn",
+   "company": {
+    "name": "西羊石（艾造科技）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "check",
+     "why": [
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "面议"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 140.0,
+   "older": false,
+   "list": "startup",
+   "pick_reasons": [
+    "今天发布",
+    "内容方向",
+    "AI 公司",
+    "可远程",
+    "有招聘邮箱",
+    "来源 X"
+   ],
+   "top_pick": 5
   },
   {
    "id": "90ad4458e1f6",
@@ -12032,7 +12183,7 @@
     "有招聘邮箱",
     "来源 X"
    ],
-   "top_pick": 5
+   "top_pick": 6
   },
   {
    "id": "d155bd1b39ca",
@@ -12109,6 +12260,80 @@
    },
    "status": "open",
    "score": 111.3,
+   "older": false,
+   "list": "web3"
+  },
+  {
+   "id": "ea39b3f17b78",
+   "title": "理财运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500237563/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程（香港）",
+   "lane": "remote",
+   "china_city": "香港",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "8",
+   "description": "About MEXC\n\nFounded in 2018, MEXC is a global cryptocurrency exchange serving millions of users worldwide. We are committed to building a secure, efficient, and accessible platform for digital asset trading.\n\nMEXC is known for offering some of the lowest trading fees in the market, deep liquidity across a wide range of assets, and fast access to trending tokens. Our platform provides a comprehensive suite of services including spot trading, derivatives, staking, and other digital asset products designed for both retail and institutional users\n\nBuilt on high-performance infrastructure and a user-first philosophy, MEXC delivers fast execution, strong market depth, and a seamless trading experience for global users.\n\nAt MEXC, we believe the best platforms are built through constant improvement and open collaboration. We value direct communication, practical thinking, and individuals who take ownership of their ideas. Teams are encouraged to share insights, challenge assumptions, and contribute to how the platform evolves.\n\nAs the digital asset industry continues to evolve, we remain focused on innovation, transparency, and global expansion while building a trusted platform for the next generation of financial technology\n\nJob Highlights:\n\nWorking in the cutting-edge field of Fintech, with great career development opportunities in a growing company.\nFlexible working hours and casual work attire\n\n【岗位职责】\n\n1、产品运营维护：负责交易所理财类产品日常运营、页面维护、上线跟进及数据复盘，保障业务稳定运行。\n\n2、活动落地执行：协助策划、落地理财产品拉新、促活活动，跟进流程、监控数据，完成复盘总结。\n\n3、用户与数据运营：梳理用户反馈及产品痛点，统计复盘业务数据，协助优化运营策略。\n\n4、行业竞品调研：跟踪Web3、交易所理财赛道动态及竞品玩法，输出调研与分析内容。\n\n【要求】\n\n1、学历：985院校本科及以上，或海外QS前100同等学历；商科、计算机、大数据等专业优先。\n\n2、毕业时间：在读学生，距离毕业至少1年，可长期稳定实习。\n\n3、实习经历：具备1段及以上互联网产品经理/产品运营实习经验，熟悉基础运营、复盘工作。\n\n4、实习时间：每周全职5天，可连续实习6个月及以上，时间稳定。\n\n【加分条件】\n\n1、优先有Web3、区块链、交易所、理财资管相关实习/项目经验，熟悉赛道生态。\n\n2、具备基础数据分析能力。\n\nWhy Join Us\n\nAt MEXC, we believe people do their best work when they are trusted with real responsibility and given the freedom to grow.\n\n• Ownership & Initiative – We encourage individuals to take initiative, lead projects, and contribute ideas that help shape how we build and improve the platform.\n\n• Learning Culture – We regularly organize internal training programs, knowledge-sharing sessions, and learning initiatives where team members can both develop new skills and share their expertise with others.\n\n• Ideas That Matter – New ideas are welcomed and discussed openly. Team members have a real voice in shaping which proposals move forward, and meaningful contributions are recognized and rewarded.\n\n• Room to Grow – As a rapidly expanding global exchange, roles evolve quickly and individuals often have opportunities to expand their scope and take on greater responsibilities.\n\n• Global Collaboration – Work with colleagues across different regions and cultures while contributing to a platform used by millions of users worldwide.",
+   "company_intro": "Founded in 2018, MEXC is a global cryptocurrency exchange serving millions of users worldwide.",
+   "contact_email": null,
+   "company": {
+    "name": "MEXC",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "1001-5000 employees",
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 1001-5000 employees",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "未注明"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 110.0,
    "older": false,
    "list": "web3"
   },
@@ -12193,7 +12418,7 @@
     "有招聘邮箱",
     "来源 X"
    ],
-   "top_pick": 6
+   "top_pick": 8
   },
   {
    "id": "d88e628580b9",
@@ -26654,6 +26879,93 @@
    "list": "web3"
   },
   {
+   "id": "d76c29051b99",
+   "title": "用户运营实习生（家庭机器人）",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497905627/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "该职位来源于猎聘 岗位背景： 我们正在为一款面向有老人家庭的智能守护机器人，执行“核心圈层试用”计划。作为实习生，你将深入一线，在导师指导下负责种子用户的招募、沟通与社群维护，积累宝贵的从0到1用户运营实战经验。 核心职责： 一、协助种子用户招募（占比40%） 1、在导师指导下，撰写并发布招募文案（微信朋友圈、家庭/养老社群、小红书等渠道）。 2、 协助设计并投放筛选问卷，根据“目标用户画像”筛选出10-20个符合条件的试用家庭。 3、与报名用户进行电话/微信初步沟通，确认参与意愿，介绍试用流程。 4、维护“种子用户候选名单”电子台账，及时更新筛选进度。 二、协助用户社群运营（占比40%） 1、协助建立试用用户微信群，执行群运营计划（如发布每日问候、使用小技巧、答疑）。 2、在群内发布“任务提醒”（如“今天记得让机器人巡逻一次哦”），统计用户活跃情况。 3、及时响应群内用户日常问题（如“怎么充电”、“怎么重置Wi-Fi”），复杂问题按流程转交技术支持。 4、协助策划简单的群内互动活动（如“晒出你家机器人的巡逻路线”），提升用户参与感。 三、激励与裂变支持（占比20%） 1、协助管理试用激励（如优惠券、小礼品）的统计与发放。 2、 试用结束时，协助收集用户推荐意向，记录推荐关系。 任职要求： 一、硬性条件： 1、本科或研究生在读，大三大四/研一研二优先，专业不限。 2、能保证每周至少4天实习，持续3个月以上。 3、熟练使用微信、问卷工具（问卷星/金数据）、办公软件（Excel/飞书）。 4、有相关机器人产品设计、运营等实习经验或在校参加机器人相关比赛学生优先考虑。 二、软性要求： 1、沟通有温度： 愿意和老年人、中年人耐心沟通，能用亲切、关怀的语气交流，而非“销售”口吻。 2、细心负责： 能耐心处理重复性咨询，准确记录用户反馈，不遗漏重要信息。 3、快速学习： 能快速掌握产品功能，并用简单语言向用户解释（如“跌倒检测”）。 4、共情能力： 能站在“子女关心父母”的角度理解用户需求。\n\n加分项： 1、 有社群运营、社团外联、志愿者服务等经历。 2、 有与长辈相处的深刻体会（如照顾过祖辈）。 3、会使用Canva、剪映等工具制作简单宣传物料。 你将获得：\n参与智能硬件从0到1用户验证全流程的宝贵经历。\n系统学习用户招募、社群运营、数据整理等实战技能，获得一对一导师指导。\n实习津贴 + 项目奖金（根据表现）。\n表现优秀者可转正为正式员工。",
+   "company_intro": "面向有老人家庭的智能守护机器人创业团队。",
+   "contact_email": null,
+   "company": {
+    "name": "北京洛必德科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "check",
+     "why": [
+      "没有公司介绍",
+      "只有招聘平台信息"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "120-150 元/天",
+    "min": 120.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 45.0,
+   "older": false,
+   "list": "startup",
+   "pick_reasons": [
+    "今天发布",
+    "运营方向",
+    "AI 公司",
+    "北京线下",
+    "写了薪资",
+    "来源 领英"
+   ],
+   "top_pick": 10
+  },
+  {
    "id": "3f5bfb818214",
    "title": "海外社媒运营",
    "apply_url": "https://www.shixiseng.com/intern/inn_43dgovrr4x0n",
@@ -27505,6 +27817,162 @@
    "list": "other"
   },
   {
+   "id": "2475261e8b78",
+   "title": "CRM运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496833545/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "1",
+   "description": "该职位来源于猎聘 职责描述： - 负责微信等平台的日常用户运营 - 管理完善客户数据 - 协助制定运营策略，并通过数据分析不断复盘完善 - 执行面向会员的营销活动 任职要求： - 对用户运营感兴趣，能深入理解用户，站在用户角度思考，有数据思维及用户敏感度 - 关注并学习私域增长相关知识，对消费品赛道保持好奇心 - 实习周期可在3个月以上，每周到岗3-5天",
+   "company_intro": "LemonBox offers nutrition research based personalized daily vitamin solutions to consumers.",
+   "contact_email": null,
+   "company": {
+    "name": "Lemonbox AI Nutrition",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "11-50 人",
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 11-50 人",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-08",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "150 元/天",
+    "min": 150.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 44.7,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "faf63bec19dc",
+   "title": "海外用户运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496886367/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "1",
+   "description": "职位来源于实习僧。\n\n【岗位职责】 1. 用户调研：设计问卷、通过邮件与社交平台触达感兴趣的用户、预约并参与线上访谈，整理访谈记录与问卷结果，提炼出可执行的用户洞察。 2. 维护用户社群：跟进已招募来的北美用户，运营邮件列表与社群（Discord / WhatsApp / Instagram），负责日常沟通，并邀请他们参加访谈、新品测试与众筹预热活动。 3. 配合上线前的市场测试：整理预约页与落地页的数据，跟踪同类产品的动态，输出决策。 4. 短视频与社媒内容：拍摄、剪辑并发布简单的短视频，和产品、内容同学一起把社媒账号从零搭起来。 【任职要求】 1.学历与专业：本科及以上在读，市场营销、传播、传媒、心理学、设计相关专业优先。 2.语言： * 能用英文独立写邮件、回私信、约访谈并完成线上线下沟通（硬门槛） * 大学英语四级及以上；具备第二外语能力者加分 3.经历： * 有北美留学、海外生活或工作经历优先 * 做过问卷设计、用户访谈、市场测试、活动组织或海外社媒账号运营者优先 * 熟悉 Instagram / TikTok / YouTube / Reddit 等主流平台生态，自己做过账号的优先 4.技能与素养： * 会用剪映 / CapCut 等剪辑工具，能出镜拍摄 * 学东西快、做事主动、愿意跟陌生人打交道 * 能尽快到岗，实习 4 个月以上；表现优异者可转正 * 投递请发送相关作品经历 此岗位为深圳科创学院下孵创业团队在招岗位——Lummory（不止有光） 【团队简介】 Lummory（不止有光）是一支早期创业团队，首款产品是面向女性用户的 AI 智能影像硬件，主打北美市场，计划 2027 年上半年在 Kickstarter 上线。产品已完成多轮迭代，正在量产准备阶段。\n\n职位薪资：\n\n100-150/天\n\n想要了解更多，可以访问公司官网：https://www.innoxsz.com/",
+   "company_intro": "Lummory（不止有光）是一支早期创业团队，首款产品是面向女性用户的 AI 智能影像硬件，主打北美市场，计划 2027 年上半年在 Kickstarter 上线。",
+   "contact_email": null,
+   "company": {
+    "name": "Lummory 不止有光（深圳科创学院孵化）",
+    "site": "https://www.innoxsz.com/",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "有官网",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-08",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "100-150 元/天",
+    "min": 100.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 44.7,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "bf4aa075cb17",
    "title": "渠道增长运营实习生",
    "apply_url": "https://www.linkedin.com/jobs/view/4499227487/",
@@ -27581,16 +28049,7 @@
    "status": "open",
    "score": 44.3,
    "older": false,
-   "list": "startup",
-   "pick_reasons": [
-    "2 天内发布",
-    "增长方向",
-    "AI 公司",
-    "上海线下",
-    "写了薪资",
-    "来源 领英"
-   ],
-   "top_pick": 8
+   "list": "startup"
   },
   {
    "id": "3906a51b93b5",
@@ -27668,16 +28127,86 @@
    "status": "open",
    "score": 44.0,
    "older": false,
-   "list": "startup",
-   "pick_reasons": [
-    "3 天内发布",
-    "市场方向",
-    "AI 公司",
-    "上海线下",
-    "写了薪资",
-    "来源 领英"
-   ],
-   "top_pick": 9
+   "list": "startup"
+  },
+  {
+   "id": "fc8f69669088",
+   "title": "AI效能提升运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498891209/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "职位来源于实习僧。\n\n销售策略运营部门是销售体系的\"大脑\"：以数据与AI为杠杆，负责销售流程设计、销售方法论沉淀与智能化工具落地，持续提升一线团队的人效与转化效率。 岗位职责： 1、提效策略设计：从商机流转到回款的各节点做诊断，针对低效环节设计优化策略，定位业务痛点、增长机会与潜在风险，提升L2C链路节点转化效率与整体销售完成率。 2、智能化工具落地：联动产品、研发团队开发数据看板、标签治理、智能分析等工具，结合AI工具提升一线团队工作效率 3、AI效能落地：All in AI方向探索，通过大模型接入、Agent搭建、技能部署等方式,将AI落地到重复低效的工作环节中，沉淀可复用的AI辅助运营方法论与Prompt模板库，持续提升团队整体运营效率 4、流程与SOP优化:针对零散杂乱的工作场景梳理标准化操作流程,明月确各环节时间节点与操作规范,可大幅提升单人可承接的业务体量,在不增加人力成本的前提下拓展业务规模。 任职要求： 1、本科及以上在读，统计学/数据科学/计算机/信息管理相关专业优先，对AI应用有强烈兴趣与探索精神者同样欢迎 2、具备优秀的逻辑思维能力与结构化表达能力，能将复杂业务问题拆解清晰 3、工作踏实细致，具备主动发现问题、推动问题闭环的意识 4、每周可保证4天及以上出勤 加分项： 1、有AI产品深度使用经验或Prompt工程实践经验（熟悉Coze、飞书Aily等Agent平台者优先） 2、熟悉CRM系统或飞书多维表格等数据协作工具 3、掌握Excel/SQL等数据分析工具\n\n职位薪资：\n\n150-200/天\n\n想要了解更多，可以访问公司官网：https://lpt.liepin.com/",
+   "company_intro": "同道建立了一个以实时用户数据为核心的智能化用户营销平台，让所有营销人员可以通过同道，轻松地对用户实行精细化运营策略。",
+   "contact_email": null,
+   "company": {
+    "name": "同道猎聘",
+    "site": "https://lpt.liepin.com/",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "11-50 人",
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 11-50 人",
+      "有官网",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-05",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "150-200 元/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 43.7,
+   "older": false,
+   "list": "startup"
   },
   {
    "id": "07732d6fe600",
@@ -27755,16 +28284,7 @@
    "status": "open",
    "score": 43.7,
    "older": false,
-   "list": "startup",
-   "pick_reasons": [
-    "4 天内发布",
-    "运营方向",
-    "AI 公司",
-    "深圳线下",
-    "写了薪资",
-    "来源 领英"
-   ],
-   "top_pick": 10
+   "list": "startup"
   },
   {
    "id": "0d1ed73a43b5",
@@ -28891,7 +29411,7 @@
    "posted_at": "2026-12-04",
    "deadline": null,
    "first_seen": "2026-12-06",
-   "last_verified_at": "2026-12-06",
+   "last_verified_at": "2026-12-09",
    "pay": {
     "text": null
    },
@@ -63146,6 +63666,85 @@
    "status": "zombie",
    "score": -5.0,
    "list": "bigtech"
+  },
+  {
+   "id": "594247b19ba8",
+   "title": "AI原生网站产品运营实习生(A22855)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498892211/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "职位来源于实习僧。\n\n职责描述： 岗位职责: 1、协助负责海外AI原生官网日常迭代与优化工作,包含用户需求调 研、内容优化、功能体验打磨、落地跟进,数据监控分析及效果复盘,持续提升网站留存与转化效率; 2、负责海外站点SEO整体优化,页面结构、落地关键词布局、内容更新等优化动作,提升网站在Google的自然流量与搜索引擎排名; 3、依托AI工具完成海外社媒内容生产、素材创作与内容种草,搭建智能化内容批量产出链路; 4、针对入境游网站或者小程序的相关C端功能,进行针对境外用的本地化改进与优化,最终实现用户下单全链路的走通。 任职要求： 任职要求: 1、本科大四及以上学历在校学生优先,专业不限,有互联网产品品SEO、新媒体运营实习经验或海外留学经验者优先; 2、具备良好的逻辑思维、数据敏感度和学习能力,善于发现网站运营及内容投放中的问题并主动优化; 3、爱逛海外社媒和论坛,愿意尝试使用AI等工具落地内容生主产、项目构建和运营提效等工作; 4、要求每周出勤不少于5天,实习周期不少于3个月,确保工作的连续性与稳定性。\n\n职位薪资：\n\n150-200/天\n\n想要了解更多，可以访问公司官网：http://www.tujia.com",
+   "company_intro": "途家，全球公寓民宿预订平台，于2011年12月1日正式上线。\n作为中国住宿分享的引领者，途家致力于为房客提供丰富、优质、更个性的出行住宿体验，又为房东提供高收益且有保障的闲置房屋分享平台。\n\n途家现已覆盖国内335个目的地和海外1018个目的地，在线房源超过45万套，包含公寓、民宿、别墅等住宿产品及延展服务，可满足以“多人、多天、个性化、高覆盖”为特征的出行住宿需求，包括但不限于家庭出游、商务差旅、休闲度假、聚会团建和过渡性住宿等各类需求。用户可通过电脑、手机、微信、7×24小时客服电话等多种渠道轻松预订，即刻体验当地人的生活，同时享受这一新兴住宿方式带来的温馨、舒适和便捷。途家提供的房屋全部实地验真，并为房客提供高达1000万元人民币的“安心租”先行赔付保障基金，确保消费者的每一次安心入住。",
+   "contact_email": null,
+   "company": {
+    "name": "途家",
+    "site": "http://www.tujia.com",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "1001-5000 人",
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "why": [
+      "规模 1001-5000 人",
+      "有官网",
+      "有公司介绍"
+     ]
+    }
+   },
+   "posted_at": "2026-12-05",
+   "deadline": null,
+   "first_seen": "2026-12-09",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "150-200 元/天",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": -6.3,
+   "older": false,
+   "list": "other"
   },
   {
    "id": "37169d5544ce",
