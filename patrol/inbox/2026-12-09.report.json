@@ -1,0 +1,93 @@
+{
+ "x": {
+  "status": "ok",
+  "seen": 195,
+  "opened": 3,
+  "collected": 1,
+  "note": "x_overseas 4 条、x 4 条、web3_x 4 条（含 #web3jobs / #cryptojobs）全部执行，切「最新」+ since:2026-11-25。海外 AI 初创帖多为印度/非洲岗位聚合号、技术岗或 DM 型兼职，无可收（\"DM me\" 搜索式与 #cryptojobs 无结果）；收录 Mojo AI 交易助手远程 Web3 实习（4 类岗位，投递邮箱）、西羊石 AI 公众号编辑实习（深圳/远程，网站已有，刷新）。KCEX 远程 BD 实习网站已收录未重复；meme 33 岗汇总帖无投递方式未收；Founder's Associate 等非实习不收。注意：Mojo 帖子写了「有竞争力的实习补贴」，但因含「实习证明」被自动规则判为无薪未入库（放行规则不认「补贴」二字），需人工确认"
+ },
+ "linkedin": {
+  "status": "ok",
+  "seen": 240,
+  "opened": 13,
+  "collected": 11,
+  "note": "Experience=Internship、Past week、按最新；地点参数仍被忽略，把城市写进关键词（Hong Kong/Shanghai/Shenzhen/Beijing/Hangzhou/United Kingdom/United States/Singapore）切换，加 f_WT=2 时地点锁定香港。收录 Binance BAP 两条（远程）、MEXC 理财运营（远程）、Climind、Lummory、Lemonbox、Goods4Fans（领英误挂 WeRide）、theInterna 英国远程 GTM、同道猎聘、途家、洛必德。越疆 JD 与标题不符（快消产品+硕士）、OtterHalf 新加坡办公室混合办公、HR Plus 等未收。其中 Climind 网站已有，本次为刷新核实"
+ },
+ "boss": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "AI运营实习 搜索直接跳转 /web/user/ 登录页；Web3运营 实习 搜索页停在骨架屏、列表不加载（未登录），按规则停止，web3_boss 关键词无法检索"
+ },
+ "wellfound": {
+  "status": "login_required",
+  "seen": 54,
+  "opened": 0,
+  "collected": 0,
+  "note": "未登录，/role/r/marketing-intern 与 /role/r/growth-marketing 均跳回 /remote；公开列表第 1 页 54 个岗位无 intern / part-time"
+ },
+ "jobsdb": {
+  "status": "ok",
+  "seen": 91,
+  "opened": 0,
+  "collected": 0,
+  "note": "AI intern marketing（0 结果）/ AI intern operations / marketing intern / web3 intern（仅 1 条全职）/ crypto intern，14 天内按最新：实习多为金融、保险、物流、技术岗，无 AI/Web3 非技术实习"
+ },
+ "ctgoodjobs": {
+  "status": "captcha",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止"
+ },
+ "jike": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索页跳转到 web.okjike.com/login 扫码登录页"
+ },
+ "nowcoder": {
+  "status": "login_required",
+  "seen": 4,
+  "opened": 1,
+  "collected": 0,
+  "note": "综合搜索只露出 4 张职位卡；慧策（掌上先机）产品运营实习 北京 300-400/天 详情页无发布日期、无法确认 14 天内，未收；市场 实习 无职位卡；实习广场需登录"
+ },
+ "maimai": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索页跳转到 /platform/login"
+ },
+ "xiaohongshu": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过"
+ },
+ "exchange": {
+  "status": "empty",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "Bitget / Gate / KuCoin 招聘页无实习信息；HTX /careers 404；MEXC /careers 跳转 404（MEXC 实习已从领英收录）"
+ },
+ "cryptojobslist": {
+  "status": "ok",
+  "seen": 35,
+  "opened": 0,
+  "collected": 0,
+  "note": "cryptojobslist /internships 已 404，改用 /internship：14 条（Amber 媒体广告实习已收录，其余 Coinbase 美国、Microsoft 技术岗）；crypto.jobs 首页无实习；cryptojobs.com 搜索结果未渲染；remote3 最新仍为 4 个月前；beincrypto 招聘页无实习"
+ },
+ "vc_board": {
+  "status": "ok",
+  "seen": 140,
+  "opened": 2,
+  "collected": 0,
+  "note": "Paradigm / Polychain / Multicoin / Dragonfly / Pantera / Solana / Sui 搜 intern：多为美国线下或技术岗；Lattica Growth Intern 远程但纯佣金且面向博彩/预测市场用户，不收；SkyTrade 市场实习为 6 个月前且含 Volunteer，不收；Bybit Governance Intern / Business Manager 斜杠职级不收；jobs.ton.org 跳转 ton.org 主页"
+ }
+}
