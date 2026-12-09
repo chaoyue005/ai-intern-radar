@@ -94,5 +94,17 @@
   "posted_at": "2026-12-03",
   "employment_type": "intern",
   "needs_review": true
+ },
+ {
+  "company": "TransCore",
+  "title": "TransCore | Multiple Roles (SRE / Senior Engineer / Principal Engineer) | Hybrid (Greater Atlanta Metro Area) | Full-time | https://transcor",
+  "apply_url": "https://news.ycombinator.com/item?id=50813488",
+  "apply_method": "email",
+  "source": "hn",
+  "location": "Multiple Roles (SRE / Senior Engineer / Principal Engineer) | Hybrid (Greater Atlanta Metro Area) | Full-time | https://transcore.com/careers We're building something new at TransCore! Our Smart Mobil",
+  "description": "TransCore | Multiple Roles (SRE / Senior Engineer / Principal Engineer) | Hybrid (Greater Atlanta Metro Area) | Full-time | https://transcore.com/careers We're building something new at TransCore! Our Smart Mobility team is developing a cloud-native platform that connects tolling, parking, and transit through mobile applications. We're looking for engineers who want to help build and shape a new platform. Our tech stack includes C#, .NET, Azure, APIs, and Angular/TypeScript, but we are assessing new entries into our tech stack as well. We are building a Cloud Native Platform with a CNCF tech stack. We're open to engineers at all levels, from those with a couple of years of experience (including co-ops and internships) to seasoned developers. If you enjoy solving complex problems, building scalable systems, and working on technology that people use in the real world, we'd love to connect. Location: 157 Technology Pkwy, Peachtree Corners, GA (Atlanta area). Interested? Apply here: https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26...",
+  "posted_at": "2026-12-08",
+  "employment_type": "intern",
+  "needs_review": true
  }
 ]
