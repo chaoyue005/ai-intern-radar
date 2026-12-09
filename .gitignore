@@ -8,3 +8,15 @@ data/cache/
 .DS_Store
 web/public/data/
 .claude/
+
+# Outreach module: private data must never be committed
+private/
+outreach_private/
+**/evidence_bank.md
+**/people.jsonl
+**/outreach_log.csv
+**/gmail_token*.json
+**/client_secret*.json
+.env
+# 证据库模板里写着用户本人经历和成绩，也不能进公开仓库
+outreach/templates/evidence_bank*.md
