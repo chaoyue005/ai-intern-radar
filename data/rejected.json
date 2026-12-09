@@ -920,30 +920,12 @@
   ]
  },
  {
-  "company": "Nexmento",
-  "title": "市场部实习生",
-  "url": "https://www.shixiseng.com/intern/inn_38yrum1kmxj7",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "时儒出海",
   "title": "市场研究助理（全职）",
   "url": "https://www.shixiseng.com/intern/inn_ghhuw65xw5cs",
   "source": "shixiseng",
   "reasons": [
    "senior_or_fulltime"
-  ]
- },
- {
-  "company": "高品蔻洇",
-  "title": "市场营销实习生",
-  "url": "https://www.shixiseng.com/intern/inn_gffqbd3egjui",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
   ]
  },
  {
@@ -1236,15 +1218,6 @@
   ]
  },
  {
-  "company": "头豹研究院",
-  "title": "AI 产品经理助理",
-  "url": "https://www.shixiseng.com/intern/inn_xcitm0cdz2zw",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "益普索",
   "title": "元宇宙研究院-用户研究实习生",
   "url": "https://www.shixiseng.com/intern/inn_jb5v6ua9h8c4",
@@ -1336,27 +1309,9 @@
   ]
  },
  {
-  "company": "量投科技",
-  "title": "AIGC视频实习生",
-  "url": "https://www.shixiseng.com/intern/inn_v6ftf43wq8tq",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "网易有道",
   "title": "市场营销实习生（AI产品方向）",
   "url": "https://www.shixiseng.com/intern/inn_yczvp8h5n7qm",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "欧力OATLY",
-  "title": "市场部实习生（AI 内容营销方向）",
-  "url": "https://www.shixiseng.com/intern/inn_8kor2fgfijse",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1370,15 +1325,6 @@
   "reasons": [
    "unpaid",
    "overseas_onsite"
-  ]
- },
- {
-  "company": "石墨文档",
-  "title": "海外社媒运营实习生（远程）",
-  "url": "https://www.shixiseng.com/intern/inn_h0rfbtjh72aq",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
   ]
  },
  {
@@ -1408,16 +1354,6 @@
   "source": "shixiseng",
   "reasons": [
    "phd_required"
-  ]
- },
- {
-  "company": "唱吧",
-  "title": "AI游戏创作运营实习生（远程实习）",
-  "url": "https://www.shixiseng.com/intern/inn_32tthiijhvr7",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid",
-   "region_limited"
   ]
  },
  {
@@ -1750,15 +1686,6 @@
   ]
  },
  {
-  "company": "梦理科技",
-  "title": "海外运营助理",
-  "url": "https://www.shixiseng.com/intern/inn_9hqlmpidm6yp",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "小翼传媒",
   "title": "海外社媒运营",
   "url": "https://www.shixiseng.com/intern/inn_lfm9xlpbkrxm",
@@ -1771,24 +1698,6 @@
   "company": "上药科园贸易",
   "title": "数字营销实习生",
   "url": "https://www.shixiseng.com/intern/inn_ppvo3qmccmdb",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "Agora Space",
-  "title": "数字营销实习生",
-  "url": "https://www.shixiseng.com/intern/inn_7zuo1suzvu0o",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "东正汽车金融",
-  "title": "资产管理部 实习生",
-  "url": "https://www.shixiseng.com/intern/inn_hpa7hkjfqmrf",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -5244,6 +5153,15 @@
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
+  ]
+ },
+ {
+  "company": "唱吧",
+  "title": "AI游戏创作运营实习生（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_32tthiijhvr7",
+  "source": "shixiseng",
+  "reasons": [
+   "region_limited"
   ]
  },
  {

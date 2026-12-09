@@ -133,6 +133,11 @@ class KeepIn(unittest.TestCase):
         self.assertNotIn("hr_role", classify(job("达人招募实习", "", "上海"))["reasons"])
         self.assertNotIn("hr_role", classify(job("Influencer Recruitment Intern", "Remote anywhere", "Remote"))["reasons"])
 
+    def test_allowance_counts_as_paid(self):
+        c = classify(job("Web3 社区运营实习", "远程。提供有竞争力的实习补贴，可开实习证明。", "远程", sector="web3"))
+        self.assertNotIn("unpaid", c["reasons"])
+        self.assertIn("unpaid", classify(job("运营实习", "无补贴，可开实习证明", "上海"))["reasons"])
+
     def test_market_bd_not_technical(self):
         self.assertNotIn("technical", classify(job("市场开发实习生", "", "深圳"))["reasons"])
 

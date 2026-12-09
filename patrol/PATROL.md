@@ -29,10 +29,10 @@
 | 2 | **LinkedIn Jobs** | 用 `linkedin` × `linkedin_locations`，筛选条件：Experience level = Internship，Date posted = Past week，按最新排序，只看 1 页。<br>海外 AI 初创用 `linkedin_overseas`，地点选 Worldwide 或 United Kingdom，并勾选 Remote。<br>页面上写了申请人数（如「52 applicants」）就填 `applicants`，公司规模填 `company_size`。 |
 | 3 | **Boss 直聘** | `https://www.zhipin.com/web/geek/job?query=关键词&city=城市码`。<br>城市码：全国 100010000、上海 101020100、深圳 101280600、广州 101280100、杭州 101210100、北京 101010100。<br>只看第一页。先出现「请稍候」页面是正常的，等 5 秒会自动进入结果。列表页的薪资会被字体隐藏，要从详情页取。公司规模和融资阶段在详情页右侧，填进 `company_size` 和 `funding_text`。 |
 | 4 | **Wellfound** | `wellfound` 关键词，勾选 Remote 和 Internship |
-| 5 | JobsDB 香港 hk.jobsdb.com / CTgoodjobs | `jobsdb`、`ctgoodjobs` 关键词 |
+| 5 | JobsDB 香港 hk.jobsdb.com / CTgoodjobs | `jobsdb` 关键词。CTgoodjobs 前 4 次都弹人机验证：只打开一次，如果又是验证页就立即记录 `captcha` 并跳过，不再尝试其他关键词 |
 | 6 | 即刻 / 牛客 / 脉脉 | 对应关键词，只看最近 14 天 |
 | 7 | 小红书网页版（不登录） | `xiaohongshu` 关键词，出现登录弹窗就记录并跳过 |
-| 8 | 交易所官网 | `exchanges` 里的链接，看有没有实习岗位 |
+| 8 | 交易所官网 | `exchanges` 里的链接，每个只打开招聘首页看一眼（前 4 次都没有实习，HTX 的页面打不开）。没有 intern 字样就记录 `empty`，不翻页 |
 
 ### Web3 / 加密专项（Web3 列表目标 30–40 个，只收实习或兼职）
 程序已经自动抓了 Dejob、web3.career、HashKey，以及币安、OKX、Bybit、Kraken、Crypto.com 等官网。**巡检只补程序抓不到的**：

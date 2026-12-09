@@ -132,7 +132,8 @@ def classify(job: dict) -> dict:
                 family = fam
                 break
 
-    if rx(c["unpaid"]).search(blob) and not rx(r"paid internship|带薪|\$\d|¥|元/天|/天").search(blob):
+    # 写了「实习补贴 / 津贴 / stipend」也算有薪（Mojo 写了「实习补贴」又提到「实习证明」，被误判过）
+    if rx(c["unpaid"]).search(blob) and not rx(r"paid internship|带薪|\$\d|¥|元/天|/天|(?<!无)(?<!不提供)补贴|津贴|实习补助|\bstipend").search(blob):
         reasons.append("unpaid")
     for key, pat in (c.get("title_exclude") or {}).items():
         if rx(pat).search(title):
