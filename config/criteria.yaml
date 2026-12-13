@@ -14,7 +14,7 @@ intern:
 
 technical:
   # 标题命中即视为技术岗（排除）
-  exclude_title: '\bengineer(ing)?\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|cyber|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|\bjava\b|\bpython\b|golang|solidity|smart contract|\bsystems? build|business it\b|\bit (support|intern)|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
+  exclude_title: '\bengineer(ing)?\b|\barchitecture\b|\bdatapath\b|\bfirmware\b|\bscientist\b|\bdeveloper\b(?! (marketing|relations|advocate))|\bsoftware\b|machine learning|\bml\b|\bhardware\b|\bsecurity\b|cyber|\binfra(structure)?\b|\bquant\b|\bresearch(er)? (scientist|engineer)\b|\bdata engineer|\bbackend\b|\bfrontend\b|\bfull[- ]?stack\b|\bdevops\b|\bsre\b|\bfirmware\b|\bcomputer vision\b|\bswe\b|research(er)? intern|\bresearcher\b|research (internship|fellow)|applied research|technical staff|mechatronic|mechanical|thermal|electrical|\bdv\b|\bdft\b|si/pi|inference|data scien|test automation|\bphd\b|\bstem\b|\bjava\b|\bpython\b|golang|solidity|smart contract|\bsystems? build|business it\b|\bit (support|intern)|算法|研发|(?<!市场|业务|商务|渠道)开发|工程师|前端|后端|测试|运维|架构|芯片|嵌入式'
   # 保留但打 semi_technical 标签
   semi_technical: 'devrel|developer (marketing|relations|advocate)|ai trainer|训练师|评测|evaluation|标注|annotat|prompt|提示词'
 
@@ -94,10 +94,10 @@ ranking:
 # 定向投递 Top 7：贴合方向的岗位族
 top_pick:
   families: [growth, gtm, pmm, marketing, content, social, community, ops, bd, founders_office, pm, strategy]
-  count: 15                  # 最多 15 个
-  min_count: 10              # 「高」不够 10 个时才用「中」补
-  max_per_list: 4            # 每个类别（AI 初创 / 海外 / 中小厂 / Web3）最多 4 个
-  bigtech_max: 3             # 大厂最多 3 个
+  count: 20                  # 定向投递 20 个
+  min_count: 20              # 「高」不够时用「中」补满
+  max_per_list: 7            # 每个类别最多 7 个
+  bigtech_max: 6             # 大厂最多 6 个
   # 方向不对的岗位（股权 / 投资 / 证券研究、行政、财务、猎头顾问等）不进定向投递
   exclude_title: '股权|投资|投研|行业研究|证券|基金|二级市场|研究员|资产|财务|会计|审计|行政|前台|助理|猎头|顾问|equity|investment|analyst|accounts? payable|finance intern'
 

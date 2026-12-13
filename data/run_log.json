@@ -1,73 +1,74 @@
 {
- "at": "2026-12-13T20:50:47+00:00",
+ "at": "2026-12-13T21:38:17+00:00",
  "items": [
-  {
-   "key": "enrich_skipped",
-   "value": "1265 条（未设置 ANTHROPIC_API_KEY）"
-  },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-13T20:50:47+00:00",
-    "total": 439,
-    "crawled_at": "2026-12-13T08:50:17+00:00",
-    "remote": 124,
-    "china_onsite": 311,
-    "ai_list": 417,
-    "web3_list": 22,
+    "updated_at": "2026-12-13T21:38:17+00:00",
+    "total": 381,
+    "crawled_at": "2026-12-13T21:35:17+00:00",
+    "remote": 72,
+    "china_onsite": 306,
+    "ai_list": 368,
+    "web3_list": 13,
     "top_picks": [
+     "ee909c9c85a9",
      "eab3540dbbce",
+     "bf4aa075cb17",
      "d968370ef324",
+     "a33b35e8e22a",
      "5e59c6f50b25",
      "c381ba27bb51",
      "e76b073f9066",
      "b7b3d744c97c",
-     "7ceedb9cf719",
+     "de9265f52095",
      "efeddb4df8ea",
      "9b1ee78cdea7",
+     "5aa69d549497",
      "eced89ea8100",
      "c0602b8f3ffa",
      "ea39b3f17b78",
+     "1adb026e9a19",
+     "4b25fd63bd2d",
+     "8a900d90b714",
      "2475261e8b78"
     ],
-    "startup_list": 89,
-    "overseas_list": 9,
+    "startup_list": 56,
+    "overseas_list": 4,
     "big_tech_list": 194,
-    "other_list": 98,
+    "other_list": 87,
     "sme_list": 27,
-    "overseas_onsite": 4,
-    "vetted_companies": 36,
+    "overseas_onsite": 3,
+    "vetted_companies": 35,
     "trust_levels": {
-     "mid": 37,
-     "unverified": 187,
-     "low": 40,
-     "high": 175
+     "mid": 26,
+     "low": 25,
+     "unverified": 154,
+     "high": 176
     },
-    "older_shown": 56,
-    "older_hidden": 149,
+    "older_shown": 0,
+    "older_hidden": 213,
     "posted_7d": 209,
     "by_source": {
-     "shixiseng": 375,
+     "shixiseng": 331,
      "linkedin": 25,
-     "x": 10,
-     "himalayas": 6,
-     "dejob": 5,
-     "ashby": 4,
-     "seed": 4,
+     "himalayas": 7,
+     "x": 6,
      "nowcoder": 4,
      "jobsdb": 3,
      "greenhouse": 2,
-     "lever": 1
+     "ashby": 2,
+     "dejob": 1
     },
-    "added_today": 4,
-    "removed_7d": 233,
-    "companies": 252,
+    "added_today": 6,
+    "removed_7d": 289,
+    "companies": 214,
     "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 3
+   "value": 5
   }
  ]
 }

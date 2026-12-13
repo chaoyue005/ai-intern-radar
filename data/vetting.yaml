@@ -238,6 +238,7 @@
   aliases: [洛必德]
   category: ai_startup
   rating: mid
+  no_pick: true   # 2024 年后没有新融资和业务消息，用户也明确不认可，不进定向投递
   checked: 2026-12-13
   funding: 36 氪项目库记录：2020 年 A 轮千万级，2022 年 B 轮亿元级，2024 年 B+ 轮（金额和投资方未披露）
   team: 2018 年成立；没有核实到团队规模
@@ -432,3 +433,93 @@
   risk: 资金规模小
   sources:
     - https://www.startmeup.hk/case-studies/climinda-climate-ripe-for-innovation/
+
+- name: 万国数据 GDS
+  aliases: [万国数据, GDS, GDS Holdings]
+  category: sme
+  region: 上海
+  rating: high
+  checked: 2026-12-13
+  funding: 纳斯达克 + 港交所两地上市（GDS / 9698.HK），不依赖创投融资
+  team: 国内头部第三方数据中心运营商，创始人黄伟；员工约 2000 多人
+  business: 2026 年第三季度营收 31.8 亿元，同比增长 10.1%；新增订单 80% 以上来自三大互联网和云客户
+  growth: AI 算力需求带动订单，2026 年预计新增约 1 吉瓦订单
+  ownership: 岗位直接参与经营 AI Agent 场景落地（成本、收益、能耗分析），能接触真实业务数据
+  risk: 岗位偏数据分析，需要会 Excel，懂一点 Python 更好
+  sources:
+    - https://news.10jqka.com.cn/20261125/c682219431.shtml
+    - https://www.datacenterdynamics.com/en/news/gds-holdings-raises-full-year-sales-target-to-1gw-by-end-2026/
+
+- name: 哈啰出行
+  category: bigtech
+  region: 上海
+  rating: high
+  checked: 2026-12-13
+  funding: 蚂蚁集团等投资的成熟平台公司，2016 年成立
+  team: 国内头部两轮出行 + 顺风车平台，员工数千人
+  business: 共享单车、助力车、顺风车、酒旅等多条业务线，用户规模过亿
+  growth: 业务成熟，增长项目（好物频道、骑行权益）在扩张
+  ownership: 渠道增长岗从素材制作、投放上线到数据复盘全流程参与
+  risk: 注意：同公司在实习僧以「哈啰」名义发的「Purrrr 海外运营实习生」是按点赞计奖励的创作者招募，不是正式实习，不推荐
+  sources:
+    - https://www.linkedin.com/company/hellobike/
+
+- name: 拳头游戏
+  aliases: [Riot Games, 拳头游戏 Riot]
+  category: bigtech
+  region: 上海
+  rating: high
+  checked: 2026-12-13
+  funding: 腾讯全资子公司
+  team: 英雄联盟、无畏契约开发商，全球数千名员工
+  business: 全球头部游戏公司，中国战略团队直接服务高管层
+  growth: 稳定
+  ownership: JD 写明「有机会成为项目负责人之一」，产出直接给高管层做战略决策
+  risk: 要求线下至少每周 4 天、6 个月以上，英语优秀
+  sources:
+    - https://www.riotgames.com/en/who-we-are
+
+- name: 韶音科技
+  aliases: [韶音, Shokz]
+  category: sme
+  region: 深圳
+  rating: high
+  checked: 2026-12-13
+  funding: 未上市、未公开大额融资，靠自身营收发展
+  team: 骨传导和开放式耳机品牌，深圳总部
+  business: 2022 年营收突破 60 亿元；Omdia 数据显示 2025 年全球开放式耳机出货份额 19%，连续三年第一
+  growth: 扩展到助听器等新品类
+  ownership: 用户研究岗参与新品测试、用户访谈和洞察输出，能直接影响产品迭代
+  risk: 营收为媒体报道数字，非公开财报；岗位偏用户研究，不是增长或运营
+  sources:
+    - https://www.baijing.cn/article/52291
+    - https://uk.shokz.com/blogs/news/omdia-top-one-open-ear-headphones
+
+- name: CASETiFY
+  category: sme
+  region: 上海 / 香港
+  rating: mid
+  checked: 2026-12-13
+  funding: 2021 年 A 轮（C Ventures），之后无公开融资
+  team: 香港起家的潮流手机壳品牌，员工约 450–550 人（第三方估算）
+  business: 第三方估算 2025 年 GMV 约 2.57 亿美元；2026 年 9 月 Impact Case 累计售出超过 1900 万件
+  growth: 持续做 IP 联名（如 2026 年 10 月与小岛工作室联名）
+  ownership: 参与联名项目从策划到媒体传播的全流程
+  risk: 营收和人数都只有第三方估算；2026 年 5 月在美国伊利诺伊州因环保宣传被起诉；不是 AI 公司
+  sources:
+    - https://ecdb.com/resources/sample-data/retailer/casetify
+    - https://www.cbinsights.com/company/casetify
+
+- name: 己式科技
+  category: ai_startup
+  region: 上海
+  rating: mid
+  checked: 2026-12-13
+  funding: 完成数千万元人民币 A 轮（Dealroom 报道），投资方未公开
+  team: 创始人兼总裁吴凯华
+  business: AI 硬件 + MarsGate AIoT 平台，拓展 AI 陪伴、机器人、家电
+  growth: A 轮资金用于扩大 AI 硬件业务和出海
+  ownership: AI 产品运营岗覆盖用户沟通、内容增长、产品反馈、数据复盘，接触面广
+  risk: 缺口：查不到付费客户和营收规模，投资方未公开
+  sources:
+    - https://dealroom.co/news/167588-jixian-technology-raises-tens-of-millions-of-yuan-series-a-to-scale-ai-h

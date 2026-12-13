@@ -276,6 +276,16 @@
   ]
  },
  {
+  "company": "Etched",
+  "title": "Datapath Architecture Intern",
+  "url": "https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+  "source": "ashby",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "Together AI",
   "title": "Research Intern, Frontier Agents (Summer 2027)",
   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
@@ -490,7 +500,7 @@
  {
   "company": "Scale AI",
   "title": "Software Engineering Intern (Summer 2027) ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
   "source": "greenhouse",
   "reasons": [
    "technical",
@@ -500,7 +510,7 @@
  {
   "company": "Scale AI",
   "title": "Software Engineering Intern (Summer 2027) ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
   "source": "greenhouse",
   "reasons": [
    "technical",
@@ -962,15 +972,6 @@
   ]
  },
  {
-  "company": "百度",
-  "title": "产品运营经理",
-  "url": "https://www.shixiseng.com/intern/inn_yaveifimyonu",
-  "source": "shixiseng",
-  "reasons": [
-   "senior_or_fulltime"
-  ]
- },
- {
   "company": "Freeleaps",
   "title": "产品经理（UX设计）",
   "url": "https://www.shixiseng.com/intern/inn_wisitwql8zyy",
@@ -1300,6 +1301,69 @@
   ]
  },
  {
+  "company": "申米",
+  "title": "新媒体运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_obohd4gzlauz",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容创作专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_eyaesuzfkr9f",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "新媒体运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_gsz4jmnlkkiz",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_c7eutir8w6kk",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_q3gjv1xlegrq",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_tpolknk1nvhg",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "新媒体运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_jabdq0m2exld",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
   "company": "上海飞丰",
   "title": "视频剪辑（线上）",
   "url": "https://www.shixiseng.com/intern/inn_n7yapfalb1gp",
@@ -1381,15 +1445,6 @@
   "company": "粱大侠",
   "title": "线上推广实习生",
   "url": "https://www.shixiseng.com/intern/inn_tbemhebqhdlc",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "Anny保险理财工作室",
-  "title": "实习总经理助理（线上）",
-  "url": "https://www.shixiseng.com/intern/inn_qwae4zpfmjow",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -4153,9 +4208,57 @@
   ]
  },
  {
+  "company": "Job Squad",
+  "title": "Unpaid Marketing Internship at Job Squad - Fully Remote",
+  "url": "https://himalayas.app/companies/job-squad/jobs/unpaid-marketing-internship-at-job-squad-fully-remote",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Wavelength Network",
+  "title": "Marketing & Business Development Internship",
+  "url": "https://himalayas.app/companies/wavelength-network/jobs/marketing-business-development-internship",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "Wing Assistant",
+  "title": "AI & Tech Internship Program (Software, Product, Ops, GTM)",
+  "url": "https://himalayas.app/companies/wing-assistant/jobs/ai-tech-internship-program-software-product-ops-gtm-6296174458",
+  "source": "himalayas",
+  "reasons": [
+   "technical",
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Culture Vitale",
+  "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-7828507360",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
   "company": "Culture Vitale",
   "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
   "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-9792003122",
+  "source": "himalayas",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Culture Vitale",
+  "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un",
   "source": "himalayas",
   "reasons": [
    "unpaid"
@@ -4171,23 +4274,42 @@
   ]
  },
  {
-  "company": "Wavelength Network",
-  "title": "Marketing & Business Development Internship",
-  "url": "https://himalayas.app/companies/wavelength-network/jobs/marketing-business-development-internship",
-  "source": "himalayas",
-  "reasons": [
-   "unpaid",
-   "us_only",
-   "region_limited"
-  ]
- },
- {
   "company": "ISD",
   "title": "Information Operations Intern (UK)",
   "url": "https://himalayas.app/companies/isd/jobs/information-operations-intern-uk",
   "source": "himalayas",
   "reasons": [
    "europe_onsite"
+  ]
+ },
+ {
+  "company": "NVIDIA",
+  "title": "PhD Research Intern, AI for Climate and Weather Simulation - 2027",
+  "url": "https://himalayas.app/companies/nvidia/jobs/phd-research-intern-ai-for-climate-and-weather-simulation-2027",
+  "source": "himalayas",
+  "reasons": [
+   "technical",
+   "phd_only",
+   "us_only",
+   "region_limited"
+  ]
+ },
+ {
+  "company": "CENSUS SA",
+  "title": "🚀 CENSUS AI / ML / Data Science Internship",
+  "url": "https://himalayas.app/companies/census-sa/jobs/census-ai-ml-data-science-internship",
+  "source": "himalayas",
+  "reasons": [
+   "technical"
+  ]
+ },
+ {
+  "company": "CertiK",
+  "title": "Compliance Engineer Intern",
+  "url": "https://himalayas.app/companies/certik/jobs/compliance-engineer-intern",
+  "source": "himalayas",
+  "reasons": [
+   "technical"
   ]
  },
  {

@@ -136,6 +136,7 @@ def trust_of(rec: dict) -> dict:
         dims = {k: v.get(k) for k in ("funding", "team", "business", "growth", "ownership", "risk") if v.get(k)}
         return {"level": v["rating"], "vetted": True, "checked": str(v.get("checked") or ""),
                 "region": v.get("region"), "dims": dims, "sources": v.get("sources") or [],
+                "contacts": v.get("contacts") or [],
                 "why": [x for x in [v.get("funding"), v.get("business")] if x][:2]}
     size, ft = c.get("size") or "", c.get("funding_text") or ""
     if c.get("big_tech"):
@@ -281,22 +282,14 @@ def list_of(r: dict) -> str:
 
 
 def apply_fresh_window(rows: list[dict]) -> None:
-    """默认只显示 14 天内的岗位；15–30 天只留高质量的（融资已核实的 AI 初创，或方向对口且评分前 20%），并标「较早发布」。"""
-    fc = criteria()["freshness"]
-    win = fc.get("fresh_days", 14)
-    fams = set(criteria()["top_pick"]["families"])
-    open_rows = [r for r in rows if r["status"] == "open"]
-    scores = sorted((r["score"] for r in open_rows), reverse=True)
-    p80 = scores[max(0, len(scores) // 5 - 1)] if scores else 0
-    for r in open_rows:
-        age = _age(r)
-        r["older"] = False
-        if age is None or age <= win:
+    """硬性时效：只显示 14 天内发布的岗位，超过 14 天一律下架（2026-12-14 起取消 15–30 天的例外）。"""
+    win = criteria()["freshness"].get("fresh_days", 14)
+    for r in rows:
+        if r["status"] != "open":
             continue
-        good = (r["company"]["tier"] == "A" and r.get("sector") == "ai") or (r["role_family"] in fams and r["score"] >= p80)
-        if good:
-            r["older"] = True
-        else:
+        r["older"] = False
+        age = _age(r)
+        if age is not None and age > win:
             r["status"] = "older_hidden"
 
 
@@ -329,12 +322,19 @@ def top_picks(visible: list[dict]) -> list[dict]:
     cands.sort(key=lambda x: (-x[0], x[1]["company"]["name"]))
     picks, seen, per_list = [], set(), Counter()
 
+    def ckey(r):  # 同一家公司的不同叫法（如 Carousell / Carousell Group）算一家
+        v = vetting_for(r["company"]["name"])
+        return v["name"] if v else r["company"]["name"]
+
     def can(r):
         lst = r["list"]
-        return (r["company"]["name"] not in seen and per_list[lst] < (bigtech_max if lst == "bigtech" else per_list_max))
+        v = vetting_for(r["company"]["name"])
+        if v and v.get("no_pick"):  # 档案里标了不推荐的（例如用户明确不认可的公司）
+            return False
+        return (ckey(r) not in seen and per_list[lst] < (bigtech_max if lst == "bigtech" else per_list_max))
 
     def take(r):
-        seen.add(r["company"]["name"]); per_list[r["list"]] += 1; picks.append(r)
+        seen.add(ckey(r)); per_list[r["list"]] += 1; picks.append(r)
 
     # 第一轮：每个类别先各取 2 个「高」（有的话），保证覆盖面
     for lst in ("overseas", "startup", "sme", "bigtech", "web3"):
@@ -372,12 +372,45 @@ def top_picks(visible: list[dict]) -> list[dict]:
                              f"来源 {SOURCE_ZH.get(r['source'], r['source'])}"]
         if t["level"] == "mid" and (t.get("dims") or {}).get("risk"):
             r["pick_reasons"].append(f"注意：{t['dims']['risk']}")
+        r["outreach"] = outreach_of(r)
     return picks
+
+
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+LEAD_KW = {"growth": "growth", "gtm": "GTM", "pmm": "marketing", "marketing": "marketing", "content": "content",
+           "social": "social media", "community": "community", "ops": "operations", "bd": "business development",
+           "founders_office": "founder", "pm": "product", "strategy": "strategy"}
+
+
+def outreach_of(r: dict) -> list[dict]:
+    """定向投递的外联渠道。只用公开写出的信息，不猜邮箱、不用付费查询：
+    1) JD 或公司档案里公开写出的邮箱（附出处）；2) 官方投递入口；3) 领英搜索链接（找招聘负责人和业务负责人，由你自己打开查看）。"""
+    out, seen = [], set()
+    def add(kind, value, source=None, note=None):
+        if value and value not in seen:
+            seen.add(value)
+            out.append({"type": kind, "value": value, "source": source, "note": note})
+    for c in (r["company"].get("trust") or {}).get("contacts") or []:
+        add(c.get("type", "联系方式"), c.get("value"), c.get("source"), c.get("note"))
+    text = " ".join(x for x in (r.get("contact_email"), r.get("description"), r.get("company_intro")) if x)
+    for m in EMAIL_RE.findall(text):
+        if not re.search(r"noreply|no-reply|example|privacy|support@|abuse|举报", m, re.I):
+            add("JD 里公开的邮箱", m, r.get("apply_url"))
+    add("官方投递入口", r.get("apply_url"), note=f"来源 {SOURCE_ZH.get(r['source'], r['source'])}")
+    from urllib.parse import quote
+    name = re.sub(r"[（(].*?[)）]", "", r["company"]["name"]).strip()
+    kw = LEAD_KW.get(r["role_family"], "")
+    add("领英：找招聘负责人", "https://www.linkedin.com/search/results/people/?keywords=" + quote(f"{name} recruiter OR talent OR HR"),
+        note="只读查看，不要自动加好友")
+    if kw:
+        add("领英：找业务负责人", "https://www.linkedin.com/search/results/people/?keywords=" + quote(f"{name} head of {kw}"),
+            note="冷邮件写给业务负责人通常比写给 HR 回复率高")
+    return out
 
 
 SOURCE_ZH = {"shixiseng": "实习僧", "boss": "Boss 直聘", "linkedin": "领英", "x": "X", "dejob": "Dejob",
              "web3career": "web3.career", "himalayas": "Himalayas", "weworkremotely": "We Work Remotely",
-             "remoteok": "RemoteOK", "ashby": "官网", "greenhouse": "官网", "lever": "官网", "yc": "YC",
+             "remoteok": "RemoteOK", "jobicy": "Jobicy", "workingnomads": "Working Nomads", "ashby": "官网", "greenhouse": "官网", "lever": "官网", "yc": "YC",
              "hashkey": "官网", "wellfound": "Wellfound", "eleduck": "电鸭"}
 
 FAMILY_ZH = {"growth": "增长方向", "gtm": "GTM/商业化", "pmm": "产品营销", "marketing": "市场方向",
@@ -574,6 +607,8 @@ CHANNELS = [
     ("himalayas", "Himalayas（海外远程）", "auto", "remote_boards", ["himalayas"]),
     ("weworkremotely", "We Work Remotely（海外远程）", "auto", "remote_boards", ["weworkremotely"]),
     ("remoteok", "RemoteOK（海外远程）", "auto", "remote_boards", ["remoteok"]),
+    ("jobicy", "Jobicy（海外远程）", "auto", "remote_boards", ["jobicy"]),
+    ("workingnomads", "Working Nomads（海外远程）", "auto", "remote_boards", ["workingnomads"]),
     ("remotive", "Remotive（海外远程）", "skip", None, []),
     ("web3career", "web3.career", "auto", "web3", ["web3career"]),
     ("dejob", "Dejob（华语 Web3）", "auto", "web3", ["dejob"]),
@@ -663,7 +698,7 @@ def main():
             # 「本次成功抓取的来源」用于判断岗位是否下线
             fetched |= ({"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee"} if name == "ats"
                         else {"web3career", "dejob", "hashkey"} if name == "web3"
-                        else {"himalayas", "weworkremotely", "remoteok"} if name == "remote_boards" else {name})
+                        else {"himalayas", "weworkremotely", "remoteok", "jobicy", "workingnomads"} if name == "remote_boards" else {name})
             log(f"{name}_raw", len(got))
         except Exception as e:
             # 渠道整体出错（网络中断等）：沿用上次数据，不让岗位凭空消失

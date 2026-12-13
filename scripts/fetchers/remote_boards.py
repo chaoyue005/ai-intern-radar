@@ -4,6 +4,9 @@
 - We Work Remotely 公开 RSS
 - RemoteOK 公开接口（按要求链回原帖、注明来源）
 
+- Jobicy 公开接口（要求注明来源、申请按钮指向原帖）
+- Working Nomads 公开接口（exposed_jobs）
+
 不抓：Remotive（robots.txt 禁止程序访问 /api）。
 """
 from __future__ import annotations
@@ -108,9 +111,46 @@ def remoteok(log) -> list[dict]:
     return out
 
 
+def jobicy(log) -> list[dict]:
+    seen, out = 0, []
+    for ind in ("marketing", "business", "management", "copywriting", "supporting", "seller", "dev"):
+        r = requests.get("https://jobicy.com/api/v2/remote-jobs", params={"count": 100, "industry": ind}, headers=UA, timeout=TIMEOUT)
+        if r.status_code != 200:
+            continue
+        rows = r.json().get("jobs", [])
+        seen += len(rows)
+        for x in rows:
+            if not rx(INTERN).search(x.get("jobTitle") or "") or not _region_ok([x.get("jobGeo") or ""]):
+                continue
+            out.append({"company": x.get("companyName") or "", "title": H.unescape(x["jobTitle"]), "apply_url": x.get("url"),
+                        "apply_method": "jobicy", "source": "jobicy", "location": f"Remote ({x.get('jobGeo') or 'Worldwide'})",
+                        "is_remote": True, "description": strip_html(x.get("jobDescription") or ""),
+                        "posted_at": (x.get("pubDate") or "")[:10] or None})
+        time.sleep(1)
+    log("jobicy_seen", seen)
+    return out
+
+
+def workingnomads(log) -> list[dict]:
+    r = requests.get("https://www.workingnomads.com/api/exposed_jobs/", headers=UA, timeout=TIMEOUT)
+    r.raise_for_status()
+    rows = r.json()
+    out = []
+    for x in rows:
+        if not rx(INTERN).search(x.get("title") or "") or not _region_ok([x.get("location") or ""]):
+            continue
+        out.append({"company": x.get("company_name") or "", "title": x["title"], "apply_url": x.get("url"),
+                    "apply_method": "workingnomads", "source": "workingnomads", "location": f"Remote ({x.get('location') or 'Worldwide'})",
+                    "is_remote": True, "description": strip_html(x.get("description") or ""),
+                    "posted_at": (x.get("pub_date") or "")[:10] or None})
+    log("workingnomads_seen", len(rows))
+    return out
+
+
 def fetch_all(log) -> list[dict]:
     out = []
-    for name, fn in (("himalayas", himalayas), ("weworkremotely", weworkremotely), ("remoteok", remoteok)):
+    for name, fn in (("himalayas", himalayas), ("weworkremotely", weworkremotely), ("remoteok", remoteok),
+                     ("jobicy", jobicy), ("workingnomads", workingnomads)):
         try:
             got = fn(log)
             log(f"{name}_got", len(got))

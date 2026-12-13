@@ -129,8 +129,17 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {j.skills?.length > 0 && <span>能力：{j.skills.join(' · ')}</span>}
             {j.contact_email && <a href={`mailto:${j.contact_email}`} className="text-brand hover:underline">{j.contact_email}</a>}
             {hasDetail ? <button onClick={() => setOpen(!open)} className="text-brand hover:underline">{open ? '收起' : '查看 JD 原文'}</button> : null}
-            <button onClick={() => setVet(!vet)} className="text-brand hover:underline">{vet ? '收起背景核查' : '公司背景核查'}</button>
+            <button onClick={() => setVet(!vet)} className="text-brand hover:underline">{vet ? '收起背景核查' : j.company.trust?.contacts?.length ? `公司背景核查 · 外联渠道 ${j.company.trust.contacts.length} 个` : '公司背景核查'}</button>
           </div>
+          {j.outreach?.length > 0 && (
+            <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px]">
+              <span className="text-ink-400">外联：</span>
+              {j.outreach.map((o, i) => (
+                <a key={i} href={/@/.test(o.value) && !/^https?:/.test(o.value) ? `mailto:${o.value}` : o.value} target="_blank" rel="noreferrer"
+                  title={[o.note, o.source && `出处 ${o.source}`].filter(Boolean).join(' · ')} className="text-brand hover:underline">
+                  {/@/.test(o.value) && !/^https?:/.test(o.value) ? `${o.type} ${o.value}` : o.type}</a>))}
+            </div>
+          )}
           {vet && <Vetting t={j.company.trust} />}
           {open && (
             <div className="mt-3 space-y-3 rounded-lg border border-ink-800 bg-ink-950/60 p-3 text-sm leading-relaxed text-ink-100">
@@ -345,6 +354,17 @@ function Vetting({ t }) {
           ))}
         </dl>
       ) : <ul className="list-disc pl-4">{(t.why || []).map((w, i) => <li key={i}>{w}</li>)}</ul>}
+      {t.contacts?.length > 0 && (
+        <div className="mt-2 border-t border-ink-800 pt-2">
+          <div className="mb-1 text-ink-400">外联渠道（只收公开写出的，附出处）</div>
+          <ul className="space-y-0.5">{t.contacts.map((c, i) => (
+            <li key={i}><span className="text-ink-400">{c.type}：</span>
+              {/^[^@\s]+@[^@\s]+$/.test(c.value) ? <a href={`mailto:${c.value}`} className="text-brand hover:underline">{c.value}</a>
+                : /^https?:/.test(c.value) ? <a href={c.value} target="_blank" rel="noreferrer" className="text-brand hover:underline">{c.value.replace(/^https?:\/\//, '').slice(0, 60)}</a> : c.value}
+              {c.source && <> · <a href={c.source} target="_blank" rel="noreferrer" className="text-ink-400 hover:underline">出处</a></>}
+              {c.note && <span className="text-ink-400"> · {c.note}</span>}</li>))}</ul>
+        </div>
+      )}
       {t.sources?.length > 0 && <div className="mt-1.5 flex flex-wrap gap-x-3">{t.sources.map((u, i) => <a key={u} href={u} target="_blank" rel="noreferrer" className="text-brand hover:underline">来源 {i + 1}</a>)}</div>}
     </div>
   )
@@ -540,7 +560,7 @@ export default function App() {
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
           <h1 className="mt-4 font-display text-3xl font-light tracking-wide text-ink-50 sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，默认只显示 14 天内发布的岗位。</p>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，只显示 14 天内发布的岗位，超过 14 天自动下架。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
               {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['海外 AI 初创', s.overseas_list ?? 0], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
