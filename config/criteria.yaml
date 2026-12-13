@@ -8,7 +8,7 @@ big_tech_names: '(字节|抖音|百度|小红书|美团|哔哩哔哩|网易|爱�
 
 intern:
   # 必须命中其一（单词边界，避免误匹配 international）
-  include: '\bintern(ship)?s?\b|实习|\bin[- ]residence\b|\bfellow(ship)?\b|\bambassador\b|\bco-?op\b'
+  include: '\bintern(ship)?s?\b|accelerator program|实习|\bin[- ]residence\b|\bfellow(ship)?\b|\bambassador\b|\bco-?op\b'
   # 命中即排除（全职、高级职位）
   exclude_title: '\b(senior|sr\.?|staff|principal|lead|head|director|manager|vp|chief(?! of staff intern))\b|全职|正式员工|社招|经理(?!助理)|总监|负责人|^(?!.*(实习|intern)).*兼职'
 
@@ -99,5 +99,5 @@ top_pick:
   max_per_list: 7            # 每个类别最多 7 个
   bigtech_max: 6             # 大厂最多 6 个
   # 方向不对的岗位（股权 / 投资 / 证券研究、行政、财务、猎头顾问等）不进定向投递
-  exclude_title: '股权|投资|投研|行业研究|证券|基金|二级市场|研究员|资产|财务|会计|审计|行政|前台|助理|猎头|顾问|equity|investment|analyst|accounts? payable|finance intern'
+  exclude_title: 'ambassador|大使|股权|投资|投研|行业研究|证券|基金|二级市场|研究员|资产|财务|会计|审计|行政|前台|助理|猎头|顾问|equity|investment|analyst|accounts? payable|finance intern'
 

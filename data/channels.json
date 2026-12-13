@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T21:39:26+00:00",
- "patrol_date": "2026-12-09",
+ "updated_at": "2026-12-13T21:58:04+00:00",
+ "patrol_date": "2026-12-13",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
@@ -144,28 +144,28 @@
    "kind": "patrol",
    "shown": 6,
    "status": "ok",
-   "note": "x_overseas 4 条、x 4 条、web3_x 4 条（含 #web3jobs / #cryptojobs）全部执行，切「最新」+ since:2026-11-25。海外 AI 初创帖多为印度/非洲岗位聚合号、技术岗或 DM 型兼职，无可收（\"DM me\" 搜索式与 #cryptojobs 无结果）；收录 Mojo AI 交易助手远程 Web3 实习（4 类岗位，投递邮箱）、西羊石 AI 公众号编辑实习（深圳/远程，网站已有，刷新）。KCEX 远程 BD 实习网站已收录未重复；meme 33 岗汇总帖无投递方式未收；Founder's Associate 等非实习不收。注意：Mojo 帖子写了「有竞争力的实习补贴」，但因含「实习证明」被自动规则判为无薪未入库（放行规则不认「补贴」二字），需人工确认",
-   "at": "2026-12-09",
-   "seen": 195,
-   "collected": 1
+   "note": "4 组搜索式（英文 hiring/intern/AI、founding/YC intern、中文 招聘实习 AI、web3）切「最新」+ since:2026-11-30。结果多为岗位聚合号转发、印度/尼日利亚/巴黎线下岗，或已评为低的公司（Hotcoin、PicWiz、KCEX），无可收",
+   "at": "2026-12-13",
+   "seen": 80,
+   "collected": 0
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 25,
+   "shown": 32,
    "status": "ok",
-   "note": "Experience=Internship、Past week、按最新；地点参数仍被忽略，把城市写进关键词（Hong Kong/Shanghai/Shenzhen/Beijing/Hangzhou/United Kingdom/United States/Singapore）切换，加 f_WT=2 时地点锁定香港。收录 Binance BAP 两条（远程）、MEXC 理财运营（远程）、Climind、Lummory、Lemonbox、Goods4Fans（领英误挂 WeRide）、theInterna 英国远程 GTM、同道猎聘、途家、洛必德。越疆 JD 与标题不符（快消产品+硕士）、OtterHalf 新加坡办公室混合办公、HR Plus 等未收。其中 Climind 网站已有，本次为刷新核实",
-   "at": "2026-12-09",
-   "seen": 240,
-   "collected": 11
+   "note": "上海 / 香港 / 深圳 × AI 实习关键词，Internship + 过去两周 + 按最新；国内结果大多与实习僧重复。新收：Binance 增长运营（香港远程）、字节 BytePlus 战略实习（香港）、京东香港品类实习、美图校园大使（远程兼职）、Razer BD 实习（深圳）。英国远程结果多为中介（theInterna、Apply4U），不收",
+   "at": "2026-12-13",
+   "seen": 160,
+   "collected": 5
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "AI运营实习 搜索直接跳转 /web/user/ 登录页；Web3运营 实习 搜索页停在骨架屏、列表不加载（未登录），按规则停止，web3_boss 关键词无法检索",
-   "at": "2026-12-09",
+   "note": "Chrome 里未登录：首页显示手机号 + 验证码登录框，搜索页卡在「加载中」",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -174,19 +174,19 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "未登录，/role/r/marketing-intern 与 /role/r/growth-marketing 均跳回 /remote；公开列表第 1 页 54 个岗位无 intern / part-time",
-   "at": "2026-12-09",
-   "seen": 54,
+   "note": "未登录，无法筛选实习",
+   "at": "2026-12-13",
+   "seen": 0,
    "collected": 0
   },
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
    "shown": 3,
-   "status": "ok",
-   "note": "AI intern marketing（0 结果）/ AI intern operations / marketing intern / web3 intern（仅 1 条全职）/ crypto intern，14 天内按最新：实习多为金融、保险、物流、技术岗，无 AI/Web3 非技术实习",
-   "at": "2026-12-09",
-   "seen": 91,
+   "status": "not_run",
+   "note": "本次补跑未覆盖",
+   "at": "2026-12-13",
+   "seen": 0,
    "collected": 0
   },
   "ctgoodjobs": {
@@ -194,8 +194,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "captcha",
-   "note": "打开即跳转「我们需要确认您是人类」人机验证页，按规则停止",
-   "at": "2026-12-09",
+   "note": "沿用上次：人机验证，按规则不尝试",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -204,8 +204,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "搜索页跳转到 web.okjike.com/login 扫码登录页",
-   "at": "2026-12-09",
+   "note": "未登录，跳转扫码登录页",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -214,9 +214,9 @@
    "kind": "patrol",
    "shown": 4,
    "status": "login_required",
-   "note": "综合搜索只露出 4 张职位卡；慧策（掌上先机）产品运营实习 北京 300-400/天 详情页无发布日期、无法确认 14 天内，未收；市场 实习 无职位卡；实习广场需登录",
-   "at": "2026-12-09",
-   "seen": 4,
+   "note": "未登录，弹出登录框",
+   "at": "2026-12-13",
+   "seen": 0,
    "collected": 0
   },
   "maimai": {
@@ -224,8 +224,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "搜索页跳转到 /platform/login",
-   "at": "2026-12-09",
+   "note": "未登录，首页显示「登录/注册」",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -234,8 +234,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "搜索结果页显示「登录后查看搜索结果」，按规则跳过",
-   "at": "2026-12-09",
+   "note": "未登录（跳转 rednote.com 国际版）",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -243,9 +243,9 @@
    "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
    "kind": "patrol",
    "shown": 0,
-   "status": "empty",
-   "note": "Bitget / Gate / KuCoin 招聘页无实习信息；HTX /careers 404；MEXC /careers 跳转 404（MEXC 实习已从领英收录）",
-   "at": "2026-12-09",
+   "status": "not_run",
+   "note": "本次补跑未覆盖",
+   "at": "2026-12-13",
    "seen": 0,
    "collected": 0
   },
@@ -253,41 +253,41 @@
    "name": "Web3 招聘站（cryptojobslist 等，程序被拒）",
    "kind": "patrol",
    "shown": 0,
-   "status": "ok",
-   "note": "cryptojobslist /internships 已 404，改用 /internship：14 条（Amber 媒体广告实习已收录，其余 Coinbase 美国、Microsoft 技术岗）；crypto.jobs 首页无实习；cryptojobs.com 搜索结果未渲染；remote3 最新仍为 4 个月前；beincrypto 招聘页无实习",
-   "at": "2026-12-09",
-   "seen": 35,
+   "status": "not_run",
+   "note": "本次补跑未覆盖",
+   "at": "2026-12-13",
+   "seen": 0,
    "collected": 0
   },
   "vc_board": {
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
    "shown": 0,
-   "status": "ok",
-   "note": "Paradigm / Polychain / Multicoin / Dragonfly / Pantera / Solana / Sui 搜 intern：多为美国线下或技术岗；Lattica Growth Intern 远程但纯佣金且面向博彩/预测市场用户，不收；SkyTrade 市场实习为 6 个月前且含 Volunteer，不收；Bybit Governance Intern / Business Manager 斜杠职级不收；jobs.ton.org 跳转 ton.org 主页",
-   "at": "2026-12-09",
-   "seen": 140,
+   "status": "not_run",
+   "note": "本次补跑未覆盖",
+   "at": "2026-12-13",
+   "seen": 0,
    "collected": 0
   },
   "incubator_boards": {
    "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed、General Catalyst、Antler）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2026-12-09",
-   "status": "missing",
-   "seen": null,
-   "collected": null,
-   "note": "巡检报告里没有这个渠道"
+   "at": "2026-12-13",
+   "status": "not_run",
+   "seen": 0,
+   "collected": 0,
+   "note": "本次补跑未覆盖"
   },
   "linkedin_na": {
    "name": "领英北美远程（只收对英国 / 欧洲开放的）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2026-12-09",
-   "status": "missing",
-   "seen": null,
-   "collected": null,
-   "note": "巡检报告里没有这个渠道"
+   "at": "2026-12-13",
+   "status": "ok",
+   "seen": 70,
+   "collected": 0,
+   "note": "英国 / 全球远程 + 过去 1–2 周：多为中介或伦敦线下非 AI 公司，无可收"
   }
  }
 }

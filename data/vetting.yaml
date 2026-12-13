@@ -523,3 +523,51 @@
   risk: 缺口：查不到付费客户和营收规模，投资方未公开
   sources:
     - https://dealroom.co/news/167588-jixian-technology-raises-tens-of-millions-of-yuan-series-a-to-scale-ai-h
+
+- name: Binance
+  aliases: [币安]
+  category: web3
+  region: 香港 / 远程
+  rating: high
+  checked: 2026-12-13
+  funding: 不依赖外部融资，全球交易量最大的加密货币交易所
+  team: 全球分布式团队，员工数千人
+  business: 服务 3 亿多用户、100 多个国家和地区
+  growth: 业务覆盖交易、支付、理财、机构服务
+  ownership: Binance Accelerator Program 是正式的 3–6 个月实习项目，有固定培养安排
+  risk: 2023 年与美国司法部达成 43 亿美元和解，监管风险需留意
+  sources:
+    - https://en.wikipedia.org/wiki/Binance
+    - https://www.linkedin.com/jobs/view/4499339481/
+
+- name: 美图 Meitu
+  aliases: [美图, Meitu Inc., 美图公司]
+  category: bigtech
+  region: 香港 / 远程
+  rating: high
+  checked: 2026-12-13
+  funding: 港交所上市（1357.HK）
+  team: 美图秀秀、美颜相机、Wink 等 AI 影像产品，员工数千人
+  business: 订阅制 AI 影像和设计工具，付费用户规模大
+  growth: AI 设计和视频工具持续扩张
+  ownership: 校园大使是远程兼职，以内容和校园活动为主
+  risk: 这是校园大使（兼职），不是全职实习，含金量低于正式实习
+  sources:
+    - https://en.wikipedia.org/wiki/Meitu
+    - https://www.linkedin.com/jobs/view/4478509175/
+
+- name: Razer
+  aliases: [雷蛇]
+  category: sme
+  region: 深圳
+  rating: high
+  checked: 2026-12-13
+  funding: 2017 年港交所上市，2022 年私有化退市
+  team: 全球游戏硬件和服务品牌，五大洲团队
+  business: 游戏外设、Razer Gold 游戏支付等业务，全球用户
+  growth: Razer Gold 商户和内容合作持续扩展
+  ownership: BD 实习参与商户入驻、市场调研、合作方协调全流程
+  risk: 已退市，最新财务数据不公开
+  sources:
+    - https://en.wikipedia.org/wiki/Razer_Inc.
+    - https://www.linkedin.com/jobs/view/4499093797/

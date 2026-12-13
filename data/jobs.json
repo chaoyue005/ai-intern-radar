@@ -1,53 +1,53 @@
 {
  "stats": {
-  "updated_at": "2026-12-13T21:39:26+00:00",
-  "total": 381,
+  "updated_at": "2026-12-13T21:58:04+00:00",
+  "total": 388,
   "crawled_at": "2026-12-13T21:35:17+00:00",
-  "remote": 72,
-  "china_onsite": 306,
-  "ai_list": 368,
-  "web3_list": 13,
+  "remote": 77,
+  "china_onsite": 308,
+  "ai_list": 371,
+  "web3_list": 17,
   "top_picks": [
    "ee909c9c85a9",
    "eab3540dbbce",
    "bf4aa075cb17",
+   "edd15522fabd",
    "d968370ef324",
    "a33b35e8e22a",
    "5e59c6f50b25",
+   "6c6c9f4d01ae",
+   "be76e8b680bf",
    "c381ba27bb51",
    "e76b073f9066",
    "b7b3d744c97c",
    "de9265f52095",
    "efeddb4df8ea",
    "9b1ee78cdea7",
-   "5aa69d549497",
    "eced89ea8100",
    "c0602b8f3ffa",
    "ea39b3f17b78",
    "1adb026e9a19",
-   "4b25fd63bd2d",
-   "8a900d90b714",
-   "2475261e8b78"
+   "4b25fd63bd2d"
   ],
   "startup_list": 56,
   "overseas_list": 4,
-  "big_tech_list": 194,
+  "big_tech_list": 196,
   "other_list": 87,
-  "sme_list": 27,
+  "sme_list": 28,
   "overseas_onsite": 3,
-  "vetted_companies": 35,
+  "vetted_companies": 38,
   "trust_levels": {
    "mid": 26,
    "low": 25,
    "unverified": 154,
-   "high": 176
+   "high": 183
   },
   "older_shown": 0,
   "older_hidden": 213,
-  "posted_7d": 209,
+  "posted_7d": 213,
   "by_source": {
    "shixiseng": 331,
-   "linkedin": 25,
+   "linkedin": 32,
    "himalayas": 7,
    "x": 6,
    "nowcoder": 4,
@@ -56,9 +56,9 @@
    "ashby": 2,
    "dejob": 1
   },
-  "added_today": 6,
+  "added_today": 13,
   "removed_7d": 289,
-  "companies": 214,
+  "companies": 218,
   "sources": []
  },
  "jobs": [
@@ -922,7 +922,7 @@
    "score": 206.0,
    "older": false,
    "list": "startup",
-   "top_pick": 15,
+   "top_pick": 17,
    "pick_reasons": [
     "靠谱度 中",
     "AI 初创",
@@ -7133,7 +7133,7 @@
    "score": 139.3,
    "older": false,
    "list": "overseas",
-   "top_pick": 14,
+   "top_pick": 16,
    "pick_reasons": [
     "靠谱度 中",
     "海外 AI 初创",
@@ -7161,6 +7161,96 @@
      "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
     }
    ]
+  },
+  {
+   "id": "da601dc4213c",
+   "title": "Meitu Campus Ambassador (Marketing Track)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4478509175/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "Hong Kong (Remote)",
+   "lane": "remote",
+   "china_city": "Hong Kong",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "Remote Work, Part-time, Internship。招募校园连接人：了解不同背景同学（含国际学生）的内容偏好，策划和制作社媒内容并与校园创作者合作，策划和支持校园推广活动。",
+   "company_intro": "美图是港股上市公司（1357.HK），做美图秀秀等 AI 影像和设计产品。",
+   "contact_email": null,
+   "company": {
+    "name": "美图 Meitu",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "香港 / 远程",
+     "dims": {
+      "funding": "港交所上市（1357.HK）",
+      "team": "美图秀秀、美颜相机、Wink 等 AI 影像产品，员工数千人",
+      "business": "订阅制 AI 影像和设计工具，付费用户规模大",
+      "growth": "AI 设计和视频工具持续扩张",
+      "ownership": "校园大使是远程兼职，以内容和校园活动为主",
+      "risk": "这是校园大使（兼职），不是全职实习，含金量低于正式实习"
+     },
+     "sources": [
+      "https://en.wikipedia.org/wiki/Meitu",
+      "https://www.linkedin.com/jobs/view/4478509175/"
+     ],
+     "contacts": [],
+     "why": [
+      "港交所上市（1357.HK）",
+      "订阅制 AI 影像和设计工具，付费用户规模大"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 138.7,
+   "older": false,
+   "list": "bigtech"
   },
   {
    "id": "088a67d9b852",
@@ -13586,7 +13676,7 @@
    "score": 108.7,
    "older": false,
    "list": "web3",
-   "top_pick": 16,
+   "top_pick": 18,
    "pick_reasons": [
     "靠谱度 中",
     "Web3",
@@ -13961,7 +14051,7 @@
    "score": 106.0,
    "older": false,
    "list": "web3",
-   "top_pick": 18,
+   "top_pick": 20,
    "pick_reasons": [
     "靠谱度 中",
     "Web3",
@@ -15764,6 +15854,108 @@
    "list": "startup"
   },
   {
+   "id": "6c6c9f4d01ae",
+   "title": "Binance Accelerator Program - Growth Operations (BigPay)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499339481/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程（香港 / 新加坡）",
+   "lane": "remote",
+   "china_city": "香港",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "0",
+   "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout Binance Accelerator Program\n\nBinance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's leading blockchain ecosystem. As part of your internship in the BAP, there will also be opportunities for networking and development, which will expand your professional network and build transferable skills to propel you forward in your career. Learn about the BAP Program HERE.\n\nWho May Apply\n\nCurrent university students and recent graduates.\n\nTerms of employment/ engagement shall be subject to contract and local applicable laws.\n\nWhat You’ll Do\n\nProvide operational support for marketing initiatives and communications, among other program tasks.\nMonitor marketing performance using data analysis and user feedback to ensure campaign effectiveness and user experience.\nAssist in the tracking of competitor updates and community feedback.\nCreating educational content including but not limited to blog posts, emails, video scripts and social posts.\nMaintain tutorial content to make sure new updates are reflected timely.\nAssist in preparing educational campaigns such as webinars and community events.\n\nWhat We’re Looking For\n\nFresh graduate or final-year student in Business, Marketing, Finance, Economics, or a related field.\nFundamental to immediate knowledge in digital marketing (growth campaign management, content writing, SEO, GEO, paid ads, PR, etc.) is a bonus.\nAbility to turn data and information into actionable insights and drive execution.\nAbility to handle a fast-paced environment and multiple priorities simultaneously.\nStrong ownership and accountability for the assigned tasks.\nStrong communication and stakeholder management skills.\nBilingual English/Mandarin is required to be able to coordinate with overseas partners and stakeholders.\nProficiency with Excel (Pivot, Vlookup) / Google Sheets / other data analysis tools.\nAble to commit to a full-time for 6 months\n\nNice To Haves\n\nDemonstrated use of AI tools to build workflows and improve personal productivity.\nStrong interest and knowledge about crypto, blockchain technology, and the Binance ecosystem are desirable.\nPrevious experience in start-up or marketing agency is a plus.\n\nWhy Binance\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "company_intro": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users.",
+   "contact_email": null,
+   "company": {
+    "name": "Binance 币安",
+    "site": "binance.com",
+    "one_liner": null,
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "Competitive salary"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 98.7,
+   "older": false,
+   "list": "web3",
+   "top_pick": 8,
+   "pick_reasons": [
+    "靠谱度 高",
+    "Web3",
+    "可远程",
+    "来源 领英"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.linkedin.com/jobs/view/4499339481/",
+     "source": null,
+     "note": "来源 领英"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Binance%20%E5%B8%81%E5%AE%89%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Binance%20%E5%B8%81%E5%AE%89%20head%20of%20growth",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
    "id": "f5ea333baef5",
    "title": "Chief of Staff Intern",
    "apply_url": "https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c",
@@ -16169,6 +16361,156 @@
    "list": "startup"
   },
   {
+   "id": "d6f7c9b4cffe",
+   "title": "Binance Accelerator Program - Affiliate Operations",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480734909/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程（新加坡）",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "100",
+   "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout Binance Accelerator Program\n\nBinance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's leading blockchain ecosystem. As part of your internship in the BAP, there will also be opportunities for networking and development, which will expand your professional network and build transferable skills to propel you forward in your career. Learn about the BAP Program HERE.\n\nWho May Apply\n\nCurrent university students and recent graduates.\n\nTerms of employment/ engagement shall be subject to contract and local applicable laws.\n\nResponsibilities\n\nManaging follow-up communications with external stakeholders to ensure proposed actions are effectively implemented.\nBuilding detailed reports to monitor progress, and implementing a systematic tracking system for better transparency and productivity.\nDesigning and developing innovative marketing campaigns to promote Binance's offerings and enhance its market presence.\nPerforming internal audits of business development activities to ensure compliance and efficiency, and to identify opportunities for process improvement.\nConducting comprehensive analysis of the data collected from Binance's extensive affiliate network.\nDeriving actionable strategies and recommendations based on insights gleaned from the data analysis.\n\nRequirements\n\nCurrently pursuing a bachelor's degree or a recent graduate with up to 1 year of experience.\nA data-centric individual capable of analyzing large quantities of data and making informed decisions based on the insights derived.\nDemonstrates an understanding of and interest in the cryptocurrency sector.\nPossesses strong communication skills, enabling effective engagement with internal stakeholders.\nPersistent with a keen attention to detail.\nDisplays a preference for action over conversation and has a results-oriented mindset.\nEmbraces a hands-on approach to tasks and problem-solving.\nProven ability to express the impact of work quantitatively and advocates for leading by example rather than providing generic instructions.\n\nWhy Binance\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "company_intro": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users.",
+   "contact_email": null,
+   "company": {
+    "name": "Binance 币安",
+    "site": "binance.com",
+    "one_liner": null,
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-03",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-09",
+   "pay": {
+    "text": "Competitive salary"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 96.7,
+   "older": false,
+   "list": "web3"
+  },
+  {
+   "id": "ad753cdf0e90",
+   "title": "Binance Accelerator Program - Paid Ads (Greater China)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480997547/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "strategy",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": 98,
+   "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout Binance Accelerator Program\n\nBinance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's leading blockchain ecosystem. As part of your internship in the BAP, there will also be opportunities for networking and development, which will expand your professional network and build transferable skills to propel you forward in your career. Learn about the BAP Program HERE.\n\nWho May Apply\n\nCurrent university students and recent graduates.\n\nTerms of employment/ engagement shall be subject to contract and local applicable laws.\n\nResponsibilities\n\nSupport the Regional Paid Ads Team in managing and optimizing paid social campaigns across TikTok, Meta, Twitter, and Reddit. ；协助区域付费广告团队管理并优化 TikTok、Meta、Twitter、Reddit 各平台的付费社交广告活动。\nAssist with campaign setup, monitoring, and daily performance tracking. ；协助广告活动的搭建、监控及每日效果跟踪。\nHelp gather and organize campaign data for reporting and analysis. ；协助收集整理广告数据，用于报告与分析。\nLearn and apply best practices for paid social advertising under mentorship. ；在指导下学习并应用付费社交广告的最佳实践。\nSupport documentation of workflows, processes, and campaign learnings. ；协助梳理并记录工作流程、业务规范及广告活动经验总结。\nCollaborate with creative and campaign teams to ensure timely asset delivery. ；与创意团队及广告活动团队协作，确保素材按时交付。\nParticipate in team meetings and training sessions to build paid ads knowledge. ；参加团队会议与培训，积累付费广告相关知识。\nAssist with ad copy and creative testing initiatives. ；协助进行广告文案及创意素材的测试工作。\nProvide general administrative support to the paid ads team as needed. ；按需为付费广告团队提供日常行政支持。\nProactively identify opportunities to improve campaign performance and team efficiency. ；主动发掘提升广告效果与团队效率的优化机会。\n\nRequirements\n\nCurrently pursuing or recently completed a degree in Marketing, Communications, Business, or related field preferred. ；市场营销、传播、工商管理或相关专业在读或应届毕业者优先。\nStrong interest in digital marketing and paid social advertising. ；对数字营销及付费社交广告有浓厚兴趣。\nPrevious internship or coursework related to digital marketing or advertising is a plus. ；有数字营销或广告相关实习经历或课程背景者加分。\nSelf-motivated and eager to learn in a fast-paced environment. ；自驱力强，乐于在快节奏环境中学习成长。\nBasic understanding of social media platforms and paid advertising concepts. ；对社交媒体平台及付费广告概念有基本了解。\nGood analytical and problem-solving skills. ；具备良好的分析与问题解决能力。\nStrong attention to detail and organizational skills. ；注重细节，条理性强。\nAbility to work collaboratively within a team. ；具备良好的团队协作能力。\nGood communication skills, both written and verbal. ；具备良好的书面与口头表达能力。\nComfortable working with data and learning new tools. ；乐于处理数据并学习新工具。\n\nWhy Binance\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "company_intro": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.",
+   "contact_email": null,
+   "company": {
+    "name": "Binance 币安",
+    "site": "binance.com",
+    "one_liner": null,
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "5001-10000 位员工",
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-02",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": "Competitive salary"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 96.3,
+   "older": false,
+   "list": "web3"
+  },
+  {
    "id": "aca6acdd1c5d",
    "title": "AI导演",
    "apply_url": "https://www.shixiseng.com/intern/inn_0u0p4wnf10un",
@@ -16247,6 +16589,81 @@
    "score": 96.3,
    "older": false,
    "list": "startup"
+  },
+  {
+   "id": "967c79163459",
+   "title": "Binance Accelerator Program - Affiliate BD (Greater China)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480990733/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "远程（香港 中西區）",
+   "lane": "remote",
+   "china_city": "香港",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": "70",
+   "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout Binance Accelerator Program\n\nBinance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's leading blockchain ecosystem. As part of your internship in the BAP, there will also be opportunities for networking and development, which will expand your professional network and build transferable skills to propel you forward in your career. Learn about the BAP Program HERE.\n\nWho May Apply\n\nCurrent university students and recent graduates.\n\nTerms of employment/ engagement shall be subject to contract and local applicable laws.\n\nAbout The Role\n\nWant to start your Binance journey?\n\nIf you dare to dream, you must dare to act!\n\nWe are looking for Affiliate Business Development early career talents!\n\n想要开启币安人生？\n\n敢想就要敢来！\n\n我们需要商务拓展BD实习生～\n\nResponsibilities\n\nBe proactive with a strong self-drive to improve yourself! ;积极主动，且有强烈的自驱力想要变得更好！\nEnjoy online chatting, actively engage with KOLs and communities across social media platforms, and assist in answering their questions; 喜欢线上聊天，能通过各社媒平台与KOL、社区积极互动，并协助解答其疑问\nAdapt to flexible working hours and handle multiple tasks simultaneously; 能适应灵活的工作时间，并处理多任务并行的情况\nUnderstand cryptocurrency-related terms and trends, and help optimize product and event marketing strategies; 了解加密货币相关术语和趋势，并帮助优化产品和活动营销策略\n\nRequirements\n\nHave excellent social skills, strong communication abilities, and a vibrant, energetic attitude; 社交能力极强，擅长沟通，有蓬勃朝气\nBe quick-thinking, have the ability to identify and solve problems; 思维敏捷，能发现问题，解决问题\nHave top-notch execution skills, capable of handling complex issues with ease; 执行顶级，能处理复杂问题，能庖丁解牛\nHave strong stress resistance and a proactive mindset; 抗压能力强，积极主动\nPossess a strong sense of responsibility and a long-term commitment mindset; 有强烈的责任感，长期主义\nSkills > Degree; 能力>学历\n\nWhy Binance\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "company_intro": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.",
+   "contact_email": null,
+   "company": {
+    "name": "Binance 币安",
+    "site": "binance.com",
+    "one_liner": null,
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "5001-10000 位员工",
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-01",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-06",
+   "pay": {
+    "text": "Competitive salary"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 96.0,
+   "older": false,
+   "list": "web3"
   },
   {
    "id": "34a645737cd1",
@@ -18208,7 +18625,7 @@
    "score": 84.3,
    "older": false,
    "list": "startup",
-   "top_pick": 17,
+   "top_pick": 19,
    "pick_reasons": [
     "靠谱度 中",
     "AI 初创",
@@ -30986,35 +31403,7 @@
    "status": "open",
    "score": 43.3,
    "older": false,
-   "list": "startup",
-   "top_pick": 20,
-   "pick_reasons": [
-    "靠谱度 中",
-    "AI 初创",
-    "上海线下",
-    "来源 领英",
-    "注意：2021 年之后没有新的融资消息"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.linkedin.com/jobs/view/4496833545/",
-     "source": null,
-     "note": "来源 领英"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Lemonbox%20AI%20Nutrition%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Lemonbox%20AI%20Nutrition%20head%20of%20operations",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "startup"
   },
   {
    "id": "faf63bec19dc",
@@ -31953,7 +32342,7 @@
    "score": 41.7,
    "older": false,
    "list": "sme",
-   "top_pick": 4,
+   "top_pick": 5,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -32633,7 +33022,7 @@
    "score": 37.0,
    "older": false,
    "list": "sme",
-   "top_pick": 7,
+   "top_pick": 10,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -32749,7 +33138,7 @@
    "score": 36.3,
    "older": false,
    "list": "sme",
-   "top_pick": 11,
+   "top_pick": 14,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -33536,35 +33925,7 @@
    "status": "open",
    "score": 34.3,
    "older": false,
-   "list": "sme",
-   "top_pick": 19,
-   "pick_reasons": [
-    "靠谱度 中",
-    "中小厂",
-    "上海线下",
-    "来源 实习僧",
-    "注意：营收和人数都只有第三方估算；2026 年 5 月在美国伊利诺伊州因环保宣传被起诉；不是 AI 公司"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.shixiseng.com/intern/inn_myf8wldyqbcv",
-     "source": null,
-     "note": "来源 实习僧"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=CASETiFY%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=CASETiFY%20head%20of%20marketing",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "sme"
   },
   {
    "id": "a6826c5377f2",
@@ -34460,7 +34821,7 @@
    "score": 34.0,
    "older": false,
    "list": "bigtech",
-   "top_pick": 8,
+   "top_pick": 11,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -35627,10 +35988,25 @@
     "funding_text": "已上市",
     "trust": {
      "level": "high",
-     "vetted": false,
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "香港 / 远程",
+     "dims": {
+      "funding": "港交所上市（1357.HK）",
+      "team": "美图秀秀、美颜相机、Wink 等 AI 影像产品，员工数千人",
+      "business": "订阅制 AI 影像和设计工具，付费用户规模大",
+      "growth": "AI 设计和视频工具持续扩张",
+      "ownership": "校园大使是远程兼职，以内容和校园活动为主",
+      "risk": "这是校园大使（兼职），不是全职实习，含金量低于正式实习"
+     },
+     "sources": [
+      "https://en.wikipedia.org/wiki/Meitu",
+      "https://www.linkedin.com/jobs/view/4478509175/"
+     ],
+     "contacts": [],
      "why": [
-      "大厂 / 上市公司：资金和商业化没有疑问",
-      "实习能参与多深取决于具体团队"
+      "港交所上市（1357.HK）",
+      "订阅制 AI 影像和设计工具，付费用户规模大"
      ]
     }
    },
@@ -35666,7 +36042,34 @@
    "score": 33.7,
    "also_cities": [],
    "older": false,
-   "list": "bigtech"
+   "list": "bigtech",
+   "top_pick": 4,
+   "pick_reasons": [
+    "靠谱度 高",
+    "大厂",
+    "深圳线下",
+    "来源 实习僧"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.shixiseng.com/intern/inn_ldtf5geozqyp",
+     "source": null,
+     "note": "来源 实习僧"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%BE%8E%E5%9B%BE%E5%85%AC%E5%8F%B8%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%BE%8E%E5%9B%BE%E5%85%AC%E5%8F%B8%20head%20of%20operations",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
   },
   {
    "id": "f56e3f415067",
@@ -35918,7 +36321,7 @@
    "score": 33.7,
    "older": false,
    "list": "sme",
-   "top_pick": 5,
+   "top_pick": 6,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -36339,7 +36742,7 @@
    "also_cities": [],
    "older": false,
    "list": "bigtech",
-   "top_pick": 9,
+   "top_pick": 12,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -38031,7 +38434,7 @@
    "score": 32.0,
    "older": false,
    "list": "bigtech",
-   "top_pick": 10,
+   "top_pick": 13,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -66493,7 +66896,7 @@
    "posted_at": "2026-12-04",
    "deadline": null,
    "first_seen": "2026-12-06",
-   "last_verified_at": "2026-12-06",
+   "last_verified_at": "2026-12-14",
    "pay": {
     "text": null
    },
@@ -67563,7 +67966,7 @@
    "score": 6.0,
    "older": false,
    "list": "web3",
-   "top_pick": 6,
+   "top_pick": 7,
    "pick_reasons": [
     "靠谱度 高",
     "Web3",
@@ -70313,6 +70716,123 @@
    "score": -10.7,
    "older": false,
    "list": "bigtech"
+  },
+  {
+   "id": "be76e8b680bf",
+   "title": "Business Development Intern",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499093797/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "支持 Razer Gold 商务拓展团队：商户和内容方入驻（文档、协调、跟进、上线准备）、市场与商户调研、合作方协调和日常 BD 运营。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Razer",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "深圳",
+     "dims": {
+      "funding": "2017 年港交所上市，2022 年私有化退市",
+      "team": "全球游戏硬件和服务品牌，五大洲团队",
+      "business": "游戏外设、Razer Gold 游戏支付等业务，全球用户",
+      "growth": "Razer Gold 商户和内容合作持续扩展",
+      "ownership": "BD 实习参与商户入驻、市场调研、合作方协调全流程",
+      "risk": "已退市，最新财务数据不公开"
+     },
+     "sources": [
+      "https://en.wikipedia.org/wiki/Razer_Inc.",
+      "https://www.linkedin.com/jobs/view/4499093797/"
+     ],
+     "contacts": [],
+     "why": [
+      "2017 年港交所上市，2022 年私有化退市",
+      "游戏外设、Razer Gold 游戏支付等业务，全球用户"
+     ]
+    }
+   },
+   "posted_at": "2026-12-09",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": -11.3,
+   "older": false,
+   "list": "sme",
+   "top_pick": 9,
+   "pick_reasons": [
+    "靠谱度 高",
+    "中小厂",
+    "深圳线下",
+    "来源 领英"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.linkedin.com/jobs/view/4499093797/",
+     "source": null,
+     "note": "来源 领英"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Razer%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Razer%20head%20of%20business%20development",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
   },
   {
    "id": "8f588b84179b",
@@ -77839,10 +78359,25 @@
     "funding_text": null,
     "trust": {
      "level": "high",
-     "vetted": false,
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "香港 / 远程",
+     "dims": {
+      "funding": "港交所上市（1357.HK）",
+      "team": "美图秀秀、美颜相机、Wink 等 AI 影像产品，员工数千人",
+      "business": "订阅制 AI 影像和设计工具，付费用户规模大",
+      "growth": "AI 设计和视频工具持续扩张",
+      "ownership": "校园大使是远程兼职，以内容和校园活动为主",
+      "risk": "这是校园大使（兼职），不是全职实习，含金量低于正式实习"
+     },
+     "sources": [
+      "https://en.wikipedia.org/wiki/Meitu",
+      "https://www.linkedin.com/jobs/view/4478509175/"
+     ],
+     "contacts": [],
      "why": [
-      "大厂 / 上市公司：资金和商业化没有疑问",
-      "实习能参与多深取决于具体团队"
+      "港交所上市（1357.HK）",
+      "订阅制 AI 影像和设计工具，付费用户规模大"
      ]
     }
    },
@@ -84571,34 +85106,7 @@
    "score": -31.0,
    "also_cities": [],
    "older": false,
-   "list": "bigtech",
-   "top_pick": 13,
-   "pick_reasons": [
-    "靠谱度 高",
-    "大厂",
-    "深圳线下",
-    "来源 实习僧"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.shixiseng.com/intern/inn_qjbmcyzympvq",
-     "source": null,
-     "note": "来源 实习僧"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=OPPO%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=OPPO%20head%20of%20operations",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "bigtech"
   },
   {
    "id": "1027452450e3",
@@ -84761,7 +85269,7 @@
    "score": -31.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 12,
+   "top_pick": 15,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -85655,6 +86163,83 @@
    },
    "days_text": "3天/周",
    "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": -36.0,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
+   "id": "41d3c3018ac5",
+   "title": "Hongkong Category Associate Intern",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498377614/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（线下）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "要求 2027 年及以后毕业、粤语和英语工作语言、香港线下。职责：支持品牌商务谈判和合同执行、对接供应商争取促销资源、跟踪香港竞品价格和汇率关税物流成本并出价格监控报告、跟进门店销售执行和 KPI、参与品类组合优化和新品引入。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "京东 JD.COM",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-10",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
    "days_per_week": null,
    "duration_months": null,
    "duties_zh": [],

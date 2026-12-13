@@ -1931,7 +1931,7 @@
     size: 10001+ 位员工
     site: https://jobs.bytedance.com
   apply_method: linkedin
-  verified_at: '2026-12-06'
+  verified_at: '2026-12-14'
 - company: Binance
   title: Binance Accelerator Program - Affiliate BD (Greater China)
   apply_url: https://www.linkedin.com/jobs/view/4480990733/
@@ -2950,8 +2950,6 @@
   apply_method: linkedin
   verified_at: '2026-12-07'
   is_remote: true
-
-# —— 巡检收录 2026-12-09 ——
 - company: 西羊石（艾造科技）
   title: 公众号编辑实习生（AI 方向）
   apply_url: https://x.com/xitang_ai/status/2130498628426834392
@@ -3266,7 +3264,7 @@
     us.'
   applicants: '0'
   apply_method: linkedin
-  verified_at: '2026-12-09'
+  verified_at: '2026-12-14'
   is_remote: true
 - company: Binance
   title: Binance Accelerator Program - Affiliate Operations
@@ -3739,3 +3737,34 @@
     表现优秀者可转正为正式员工。'
   apply_method: linkedin
   verified_at: '2026-12-09'
+- company: 京东 JD.COM
+  title: Hongkong Category Associate Intern
+  apply_url: https://www.linkedin.com/jobs/view/4498377614/
+  source: linkedin
+  location: 香港（线下）
+  posted_at: '2026-12-10'
+  description: 要求 2027 年及以后毕业、粤语和英语工作语言、香港线下。职责：支持品牌商务谈判和合同执行、对接供应商争取促销资源、跟踪香港竞品价格和汇率关税物流成本并出价格监控报告、跟进门店销售执行和
+    KPI、参与品类组合优化和新品引入。
+  apply_method: linkedin
+  verified_at: '2026-12-14'
+- company: 美图 Meitu
+  title: Meitu Campus Ambassador (Marketing Track)
+  apply_url: https://www.linkedin.com/jobs/view/4478509175/
+  source: linkedin
+  location: Hong Kong (Remote)
+  posted_at: '2026-12-09'
+  sector: ai
+  company_intro: 美图是港股上市公司（1357.HK），做美图秀秀等 AI 影像和设计产品。
+  description: Remote Work, Part-time, Internship。招募校园连接人：了解不同背景同学（含国际学生）的内容偏好，策划和制作社媒内容并与校园创作者合作，策划和支持校园推广活动。
+  apply_method: linkedin
+  verified_at: '2026-12-14'
+  is_remote: true
+- company: Razer
+  title: Business Development Intern
+  apply_url: https://www.linkedin.com/jobs/view/4499093797/
+  source: linkedin
+  location: 深圳
+  posted_at: '2026-12-09'
+  description: 支持 Razer Gold 商务拓展团队：商户和内容方入驻（文档、协调、跟进、上线准备）、市场与商户调研、合作方协调和日常 BD 运营。
+  apply_method: linkedin
+  verified_at: '2026-12-14'
