@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T10:11:59+00:00",
+ "at": "2026-12-13T08:50:17+00:00",
  "items": [
   {
    "key": "ats_error",
@@ -7,7 +7,7 @@
   },
   {
    "key": "ats_raw",
-   "value": 122
+   "value": 121
   },
   {
    "key": "yc_companies",
@@ -27,15 +27,15 @@
   },
   {
    "key": "shixiseng_candidates",
-   "value": 1240
+   "value": 1235
   },
   {
    "key": "shixiseng_details_opened",
-   "value": 109
+   "value": 525
   },
   {
    "key": "shixiseng_raw",
-   "value": 1211
+   "value": 1206
   },
   {
    "key": "eleduck_seen",
@@ -75,11 +75,11 @@
   },
   {
    "key": "himalayas_seen",
-   "value": 380
+   "value": 385
   },
   {
    "key": "himalayas_got",
-   "value": 9
+   "value": 12
   },
   {
    "key": "weworkremotely_seen",
@@ -87,7 +87,7 @@
   },
   {
    "key": "weworkremotely_got",
-   "value": 1
+   "value": 0
   },
   {
    "key": "remoteok_seen",
@@ -99,61 +99,61 @@
   },
   {
    "key": "remote_boards_raw",
-   "value": 10
+   "value": 12
   },
   {
    "key": "funding_leads",
-   "value": 6
+   "value": 5
   },
   {
    "key": "enrich_skipped",
-   "value": "1244 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1256 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-11T10:11:59+00:00",
-    "total": 437,
-    "crawled_at": "2026-12-11T10:11:59+00:00",
-    "remote": 121,
-    "china_onsite": 316,
-    "ai_list": 416,
+    "updated_at": "2026-12-13T08:50:17+00:00",
+    "total": 435,
+    "crawled_at": "2026-12-13T08:50:17+00:00",
+    "remote": 124,
+    "china_onsite": 311,
+    "ai_list": 414,
     "web3_list": 21,
     "top_picks": [
      "7c61d091dc2b",
      "57fe1cf927ff",
      "5a556179c802",
-     "f9fe8c483c93",
+     "ddfd7940d384",
      "088a67d9b852",
      "9d1139dd9397",
      "6827045fd81c",
      "3198bc675234",
-     "e3f1db005380",
-     "d76c29051b99"
+     "eced89ea8100",
+     "e3f1db005380"
     ],
-    "startup_list": 116,
-    "overseas_list": 2,
-    "big_tech_list": 177,
-    "other_list": 121,
-    "older_shown": 61,
-    "older_hidden": 155,
-    "posted_7d": 209,
+    "startup_list": 107,
+    "overseas_list": 3,
+    "big_tech_list": 181,
+    "other_list": 123,
+    "older_shown": 56,
+    "older_hidden": 145,
+    "posted_7d": 206,
     "by_source": {
-     "shixiseng": 378,
-     "linkedin": 26,
+     "shixiseng": 375,
+     "linkedin": 25,
      "x": 10,
+     "himalayas": 6,
      "dejob": 5,
      "seed": 4,
-     "himalayas": 4,
      "nowcoder": 4,
      "jobsdb": 3,
      "ashby": 1,
      "greenhouse": 1,
      "lever": 1
     },
-    "added_today": 75,
-    "removed_7d": 270,
-    "companies": 253,
+    "added_today": 36,
+    "removed_7d": 233,
+    "companies": 249,
     "sources": [
      "ashby",
      "dejob",
@@ -176,7 +176,7 @@
   },
   {
    "key": "seconds",
-   "value": 1145
+   "value": 2236
   }
  ]
 }

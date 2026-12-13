@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-11T10:11:59+00:00",
+ "updated_at": "2026-12-13T08:50:17+00:00",
  "patrol_date": "2026-12-09",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 378,
+   "shown": 375,
    "status": "ok",
    "note": "",
-   "at": "2026-12-11T10:11:59+00:00",
-   "seen": 1240,
-   "collected": 1211
+   "at": "2026-12-13T08:50:17+00:00",
+   "seen": 1235,
+   "collected": 1206
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
@@ -18,9 +18,9 @@
    "shown": 3,
    "status": "ok",
    "note": "",
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "seen": null,
-   "collected": 122
+   "collected": 121
   },
   "yc": {
    "name": "YC Work at a Startup",
@@ -28,7 +28,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "seen": 865,
    "collected": 2
   },
@@ -38,7 +38,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "seen": null,
    "collected": 9
   },
@@ -48,35 +48,35 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "seen": 150,
    "collected": 3
   },
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
-   "shown": 4,
-   "at": "2026-12-11T10:11:59+00:00",
+   "shown": 6,
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
-   "seen": 380,
-   "collected": 9,
+   "seen": 385,
+   "collected": 12,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
    "seen": 100,
-   "collected": 1,
+   "collected": 0,
    "note": ""
   },
   "remoteok": {
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 0,
@@ -93,7 +93,7 @@
    "name": "web3.career",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
    "seen": 85,
    "collected": 43,
@@ -103,7 +103,7 @@
    "name": "Dejob（华语 Web3）",
    "kind": "auto",
    "shown": 5,
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
    "seen": 250,
    "collected": 250,
@@ -113,7 +113,7 @@
    "name": "HashKey 官网",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-11T10:11:59+00:00",
+   "at": "2026-12-13T08:50:17+00:00",
    "status": "ok",
    "seen": 9,
    "collected": 9,
@@ -132,7 +132,7 @@
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 26,
+   "shown": 25,
    "status": "ok",
    "note": "Experience=Internship、Past week、按最新；地点参数仍被忽略，把城市写进关键词（Hong Kong/Shanghai/Shenzhen/Beijing/Hangzhou/United Kingdom/United States/Singapore）切换，加 f_WT=2 时地点锁定香港。收录 Binance BAP 两条（远程）、MEXC 理财运营（远程）、Climind、Lummory、Lemonbox、Goods4Fans（领英误挂 WeRide）、theInterna 英国远程 GTM、同道猎聘、途家、洛必德。越疆 JD 与标题不符（快消产品+硕士）、OtterHalf 新加坡办公室混合办公、HR Plus 等未收。其中 Climind 网站已有，本次为刷新核实",
    "at": "2026-12-09",
