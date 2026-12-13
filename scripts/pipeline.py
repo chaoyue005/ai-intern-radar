@@ -101,29 +101,62 @@ def _company(job: dict, idx: dict) -> dict:
 OFFICIAL = {"ashby", "greenhouse", "lever", "workable", "smartrecruiters", "recruitee", "yc", "hashkey", "exchange"}
 
 
+VETTING_FILE = DATA / "vetting.yaml"
+_VET: dict | None = None
+
+
+def vetting_for(name: str) -> dict | None:
+    """人工核查档案（data/vetting.yaml）。按公司名和别名匹配。"""
+    global _VET
+    if _VET is None:
+        _VET = {}
+        for v in (yaml.safe_load(VETTING_FILE.read_text(encoding="utf-8")) if VETTING_FILE.exists() else None) or []:
+            for n in [v["name"], *(v.get("aliases") or [])]:
+                _VET[norm_company(n)] = v
+    return _VET.get(norm_company(name))
+
+
+LARGE_SIZE = re.compile(r"2000人以上|1000-9999|1001-5000|5001-10000|10001|10000人以上")
+EARLY_STAGE = re.compile(r"天使|种子|pre-?a|^a轮|^a\+", re.I)
+
+
+def _size_min(size: str | None) -> int | None:
+    m = re.search(r"(\d+)", (size or "").replace(",", ""))
+    if not m:
+        return None
+    return 0 if re.search(r"少于|以下", size) else int(m.group(1))
+
+
 def trust_of(rec: dict) -> dict:
-    """靠谱程度（规则打分，why 是理由）：high 高 / mid 中 / check 待核实。"""
+    """靠谱度：high 高 / mid 中 / low 低 / unverified 未核实。
+    有人工核查档案的以档案为准；没有档案的只按招聘平台信息初筛，最高只给「中」，并写明未逐项核实。"""
     c = rec["company"]
-    why_hi = [x for x in [
-        "融资有公开来源" if c["tier"] == "A" else None,
-        "YC 投资" if c.get("batch") or (c.get("funding") or {}).get("status") == "yc_only" else None,
-        "官网招聘系统直接发布" if rec.get("source") in OFFICIAL else None,
-        "大厂 / 上市公司" if c.get("big_tech") else None] if x]
-    if why_hi:
-        return {"level": "high", "why": why_hi}
-    risk = [x for x in [
-        "猎头代发" if re.search(r"headhunter|猎头|人力资源服务", c["name"], re.I) else None,
-        "没有公司介绍" if len(rec.get("company_intro") or "") < 30 and not c.get("one_liner") else None] if x]
-    size = c.get("size") or ""
-    small = bool(re.match(r"\s*(少于|1-|0-)", size)) or not size
-    why_mid = [x for x in [
-        f"规模 {size}" if size and not small else None,
-        f"融资阶段 {c['funding_text']}" if c.get("funding_text") else None,
-        "有官网" if c.get("site") else None,
-        "有公司介绍" if len(rec.get("company_intro") or "") >= 30 else None] if x]
-    if not risk and (len(why_mid) >= 2 or (size and not small)):
-        return {"level": "mid", "why": why_mid}
-    return {"level": "check", "why": risk + (why_mid or ["只有招聘平台信息"])}
+    v = vetting_for(c["name"])
+    if v:
+        dims = {k: v.get(k) for k in ("funding", "team", "business", "growth", "ownership", "risk") if v.get(k)}
+        return {"level": v["rating"], "vetted": True, "checked": str(v.get("checked") or ""),
+                "region": v.get("region"), "dims": dims, "sources": v.get("sources") or [],
+                "why": [x for x in [v.get("funding"), v.get("business")] if x][:2]}
+    size, ft = c.get("size") or "", c.get("funding_text") or ""
+    if c.get("big_tech"):
+        if rec.get("lane") == "remote" and rec.get("source") == "shixiseng":
+            return {"level": "unverified", "vetted": False,
+                    "why": ["大厂极少开放远程实习，招聘平台上的「远程线上实习」帖常是外包或代招，请先在公司官方招聘站确认"]}
+        return {"level": "high", "vetted": False,
+                "why": ["大厂 / 上市公司：资金和商业化没有疑问", "实习能参与多深取决于具体团队"]}
+    low = [x for x in [
+        "猎头 / 人力资源公司代发" if re.search(r"headhunter|猎头|人力资源服务|人才服务", c["name"], re.I) else None,
+        f"团队 {size}" if (_size_min(size) is not None and _size_min(size) < 15) else None,
+        "招聘平台显示未融资，且规模很小" if "未融资" in ft and (_size_min(size) or 0) < 50 else None,
+    ] if x]
+    if low:
+        return {"level": "low", "vetted": False, "why": low}
+    if re.search(r"上市|D轮及以上|C轮", ft) or LARGE_SIZE.search(size) or c["tier"] == "A":
+        return {"level": "mid", "vetted": False,
+                "why": [x for x in [ft or None, size or None, "融资有公开来源" if c["tier"] == "A" else None] if x]
+                + ["只按招聘平台信息初筛，团队和商业化还没有逐项核实"]}
+    return {"level": "unverified", "vetted": False,
+            "why": [x for x in [ft or None, size or None] if x] + ["还没有逐项核实融资、团队和商业化"]}
 
 
 def _lane(cls: dict) -> str | None:
@@ -214,19 +247,37 @@ DOMESTIC_SOURCES = {"shixiseng", "eleduck", "boss", "dejob", "jike", "nowcoder",
 
 
 def list_of(r: dict) -> str:
-    """网站上的列表：web3 / bigtech / overseas（海外 AI 初创，可远程）/ startup（国内 / 华人 AI 初创）/ other。"""
-    if r.get("sector") == "web3":
-        return "web3"
-    if r["company"].get("big_tech"):
-        return "bigtech"
-    if r.get("sector") != "ai":
-        return "other"
+    """网站上的列表：web3 / bigtech 大厂 / sme 中小厂 / overseas 海外 AI 初创 / startup 国内或华人 AI 初创 / other。
+    有核查档案的按档案里的类别；否则按规模、融资阶段判断。"""
+    c = r["company"]
+    v = vetting_for(c["name"])
+    cat = v.get("category") if v else None
     head = f"{r['title']} {(r.get('description') or '')[:600]}"
     cjk = len(re.findall(r"[\u4e00-\u9fff]", head)) / max(1, len(head))
-    if (r["lane"] == "remote" and not r.get("china_city") and not r["company"]["chinese_team"]
-            and r.get("source") not in DOMESTIC_SOURCES and cjk < 0.1):
-        return "overseas"
-    return "startup"
+    overseas = r["lane"] == "overseas_onsite" or (
+        r["lane"] == "remote" and not r.get("china_city") and not c["chinese_team"]
+        and r.get("source") not in DOMESTIC_SOURCES and cjk < 0.1)
+    if cat == "web3" or (not cat and r.get("sector") == "web3"):
+        return "web3"
+    if cat == "bigtech":
+        return "bigtech"
+    if cat == "sme":
+        return "sme"
+    if cat == "ai_startup":
+        return "overseas" if overseas or (v.get("region") or "").startswith(("北美", "欧洲")) else "startup"
+    size, ft = c.get("size") or "", c.get("funding_text") or ""
+    n = _size_min(size)
+    if c.get("big_tech") or LARGE_SIZE.search(size) or (re.search(r"上市", ft) and (n is None or n >= 500) and not re.search(r"500-2000", size)):
+        return "bigtech"
+    if r.get("sector") == "ai":
+        if overseas:
+            return "overseas"
+        if n is not None and n >= 50 and not EARLY_STAGE.search(ft):
+            return "sme"
+        return "startup"
+    if n is not None and 15 <= n < 2000:
+        return "sme"
+    return "other"
 
 
 def apply_fresh_window(rows: list[dict]) -> None:
@@ -249,72 +300,79 @@ def apply_fresh_window(rows: list[dict]) -> None:
             r["status"] = "older_hidden"
 
 
+RATING_ZH = {"high": "高", "mid": "中", "low": "低", "unverified": "未核实"}
+LIST_ZH = {"startup": "AI 初创", "overseas": "海外 AI 初创", "sme": "中小厂", "bigtech": "大厂", "web3": "Web3", "other": "其他"}
+
+
 def top_picks(visible: list[dict]) -> list[dict]:
-    """定向投递 Top N：方向贴合 + 新鲜 + 公司质量 + 可投递性，按规则打分，附上理由。"""
+    """定向投递 10–15 个：公司必须靠谱度「高」（不够 10 个时才用「中」补，并写明缺什么）；
+    方向对口、可远程或国内线下；每家公司一个；AI 初创 / 海外 / 中小厂 / 大厂 / Web3 都要覆盖。"""
     cfg = criteria()["top_pick"]
     fams = set(cfg["families"])
-    scored = []
+    off = rx(cfg["exclude_title"])
+    n_max, n_min = cfg.get("count", 15), cfg.get("min_count", 10)
+    per_list_max, bigtech_max = cfg.get("max_per_list", 4), cfg.get("bigtech_max", 3)
+    cands = []
     for r in visible:
-        if r["company"].get("big_tech"):   # 定向投递只推 AI 初创 / Web3 / 中小公司，大厂在大厂列表里看
+        t = r["company"]["trust"]
+        if t["level"] not in ("high", "mid") or r["lane"] not in ("remote", "china_onsite"):
             continue
-        reasons, s = [], 0.0
+        if r["role_family"] not in fams or off.search(r["title"]) or r.get("entry_level") or r.get("semi_technical"):
+            continue
         age = _age(r)
-        if age is not None and age <= 7:
-            s += 40; reasons.append(f"{age} 天内发布" if age else "今天发布")
-        elif age is not None and age <= 14:
-            s += 20; reasons.append("两周内发布")
-        if r["role_family"] in fams:
-            s += 30; reasons.append(FAMILY_ZH.get(r["role_family"], r["role_family"]))
-        if r.get("sector") == "ai":
-            s += 25; reasons.append("AI 公司")
-        elif r.get("sector") == "web3":
-            s += 15; reasons.append("Web3")
-        if r["company"]["chinese_team"]:
-            s += 10; reasons.append("华人团队/出海")
-        if r["lane"] == "remote":
-            s += 20; reasons.append("可远程")
-        elif r.get("china_city"):
-            s += 10; reasons.append(f"{r['china_city']}线下")
-        if r["company"]["tier"] == "A":
-            s += 15; reasons.append("融资有公开来源")
-        elif r["company"].get("big_tech") or r["company"]["tier"] == "B":
-            s += 8
-        if r["pay"].get("min"):
-            s += 5; reasons.append("写了薪资")
-        if r.get("contact_email"):
-            s += 10; reasons.append("有招聘邮箱")
-        if r.get("entry_level") or r.get("semi_technical"):
-            s -= 15
-        scored.append((s, r, reasons))
-    scored.sort(key=lambda x: -x[0])
-    n, src_cap, quota = cfg.get("count", 10), cfg.get("max_per_source", 4), cfg.get("min_overseas_or_web3", 2)
-    picks, per_company, per_source = [], Counter(), Counter()
+        s = (100 if t["level"] == "high" else 0) + (15 if t.get("vetted") else 0)
+        s += 20 if age is not None and age <= 7 else (10 if age is not None and age <= 14 else 0)
+        s += 15 if r["lane"] == "remote" else 0
+        s += 3 if r["pay"].get("min") else 0
+        s += 10 if re.search(r"\bAI\b|AIGC|智能体|agent|大模型", r["title"], re.I) else 0
+        cands.append((s, r))
+    cands.sort(key=lambda x: (-x[0], x[1]["company"]["name"]))
+    picks, seen, per_list = [], set(), Counter()
 
-    def take(s, r, reasons):
-        per_company[r["company"]["name"]] += 1
-        per_source[r["source"]] += 1
-        r["pick_reasons"] = reasons + [f"来源 {SOURCE_ZH.get(r['source'], r['source'])}"]
-        picks.append((s, r))
+    def can(r):
+        lst = r["list"]
+        return (r["company"]["name"] not in seen and per_list[lst] < (bigtech_max if lst == "bigtech" else per_list_max))
 
-    def ok(r):   # 每家公司只推一个；同一来源最多 4 个，保证渠道多样
-        return per_company[r["company"]["name"]] < 1 and per_source[r["source"]] < src_cap
+    def take(r):
+        seen.add(r["company"]["name"]); per_list[r["list"]] += 1; picks.append(r)
 
-    # 先保证至少 2 个海外 AI 初创 / Web3（当期有合格岗位时）
-    for s, r, reasons in scored:
-        if sum(list_of(x) in ("overseas", "web3") for _, x in picks) >= quota:
+    # 第一轮：每个类别先各取 2 个「高」（有的话），保证覆盖面
+    for lst in ("overseas", "startup", "sme", "bigtech", "web3"):
+        for s, r in cands:
+            if per_list[lst] >= 2:
+                break
+            if r["list"] == lst and r["company"]["trust"]["level"] == "high" and can(r):
+                take(r)
+    # 第二轮：剩下的「高」按分数补到上限
+    for s, r in cands:
+        if len(picks) >= n_max:
             break
-        if list_of(r) in ("overseas", "web3") and ok(r) and s >= 60:
-            take(s, r, reasons)
-    for s, r, reasons in scored:
-        if len(picks) >= n:
+        if r["company"]["trust"]["level"] == "high" and can(r):
+            take(r)
+    # 第三轮：某个类别不到 2 个「高」时，用该类别最好的「中」补到 2 个（卡片写明缺什么）
+    for lst in ("overseas", "startup", "sme", "web3"):
+        for s, r in cands:
+            if per_list[lst] >= 2 or len(picks) >= n_max:
+                break
+            if r["list"] == lst and can(r):
+                take(r)
+    # 第四轮：总数不够 10 个时再用「中」补
+    for s, r in cands:
+        if len(picks) >= n_min:
             break
-        if r in [x for _, x in picks] or not ok(r):
-            continue
-        take(s, r, reasons)
-    picks.sort(key=lambda x: -x[0])
-    for i, (_, r) in enumerate(picks, 1):
+        if can(r):
+            take(r)
+    score = {r["id"]: s for s, r in cands}
+    picks.sort(key=lambda r: (r["company"]["trust"]["level"] != "high", -score[r["id"]]))
+    for i, r in enumerate(picks, 1):
+        t = r["company"]["trust"]
         r["top_pick"] = i
-    return [r for _, r in picks]
+        r["pick_reasons"] = [f"靠谱度 {RATING_ZH[t['level']]}", LIST_ZH.get(r["list"], r["list"]),
+                             "可远程" if r["lane"] == "remote" else f"{r.get('china_city') or ''}线下",
+                             f"来源 {SOURCE_ZH.get(r['source'], r['source'])}"]
+        if t["level"] == "mid" and (t.get("dims") or {}).get("risk"):
+            r["pick_reasons"].append(f"注意：{t['dims']['risk']}")
+    return picks
 
 
 SOURCE_ZH = {"shixiseng": "实习僧", "boss": "Boss 直聘", "linkedin": "领英", "x": "X", "dejob": "Dejob",
@@ -369,7 +427,7 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         if bad:
             cls["reasons"] += bad
             cls["keep"] = False
-        soft = {"overseas_onsite", "region_limited"}  # 这两项可能被 AI 改判
+        soft = {"overseas_onsite", "region_limited", "us_only"}  # 可能被 AI 改判，或作为海外线下岗位保留
         if cls["keep"] or set(cls["reasons"]) <= soft:
             staged.append((j, cls, comp))
         else:
@@ -383,6 +441,11 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     for j, cls, comp in staged:
         _apply_ai(j, cls)
         lane = _lane(cls)
+        # 海外 AI 公司官网发布的非技术实习（线下 / 限地区 / 需当地工作许可）：保留在「海外 AI 初创」里供参考，
+        # 标明需要当地工作许可，不进定向投递
+        if not cls["keep"] and j.get("source") in OFFICIAL and not cls["china_city"] \
+                and set(cls["reasons"]) <= {"overseas_onsite", "region_limited", "us_only"}:
+            cls["keep"], cls["reasons"], lane = True, [], "overseas_onsite"
         if cls["keep"] and lane is None:
             cls["reasons"].append("no_lane")
             cls["keep"] = False
@@ -481,6 +544,10 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         "overseas_list": sum(r["list"] == "overseas" for r in visible),
         "big_tech_list": sum(r["list"] == "bigtech" for r in visible),
         "other_list": sum(r["list"] == "other" for r in visible),
+        "sme_list": sum(r["list"] == "sme" for r in visible),
+        "overseas_onsite": sum(r["lane"] == "overseas_onsite" for r in visible),
+        "vetted_companies": len({r["company"]["name"] for r in visible if r["company"]["trust"].get("vetted")}),
+        "trust_levels": dict(Counter(r["company"]["trust"]["level"] for r in visible)),
         "older_shown": sum(bool(r.get("older")) for r in visible),
         "older_hidden": sum(r["status"] == "older_hidden" for r in out),
         "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
@@ -524,6 +591,8 @@ CHANNELS = [
     ("exchange", "交易所官网（Bitget / Gate / KuCoin / HTX）", "patrol", None, ["exchange"]),
     ("cryptojobslist", "Web3 招聘站（cryptojobslist 等，程序被拒）", "patrol", None, ["cryptojobslist", "web3_board"]),
     ("vc_board", "加密 VC 投资组合招聘板", "patrol", None, ["vc_board"]),
+    ("incubator_boards", "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed、General Catalyst、Antler）", "patrol", None, ["incubator_boards"]),
+    ("linkedin_na", "领英北美远程（只收对英国 / 欧洲开放的）", "patrol", None, ["linkedin_na"]),
 ]
 SKIP_NOTE = {"remotive": "网站 robots.txt 禁止程序访问它的接口，按规矩不抓"}
 

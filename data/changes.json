@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-14",
+  "type": "added",
+  "id": "f5ea333baef5",
+  "company": "OpusClip",
+  "title": "Chief of Staff Intern",
+  "url": "https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "added",
+  "id": "9155e559eda8",
+  "company": "Bybit",
+  "title": "EU Legal Intern",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073257101"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "added",
+  "id": "abe3c41658b2",
+  "company": "Etched",
+  "title": "Datapath Architecture Intern",
+  "url": "https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "added",
+  "id": "0b314045b2f5",
+  "company": "Rilla",
+  "title": "Creator in Residence",
+  "url": "https://jobs.ashbyhq.com/rilla/79c9caf4-d757-41bd-a0d6-c3aec4a7554f"
+ },
+ {
   "date": "2026-12-13",
   "type": "removed",
   "id": "55665c772a09",

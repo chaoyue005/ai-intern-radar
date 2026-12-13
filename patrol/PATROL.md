@@ -34,6 +34,16 @@
 | 7 | 小红书网页版（不登录） | `xiaohongshu` 关键词，出现登录弹窗就记录并跳过 |
 | 8 | 交易所官网 | `exchanges` 里的链接，每个只打开招聘首页看一眼（前 4 次都没有实习，HTX 的页面打不开）。没有 intern 字样就记录 `empty`，不翻页 |
 
+### 北美 / 海外 AI 初创专项（孵化器与 VC 招聘板）
+程序已经自动抓了约 80 家海外 AI 公司的官网招聘系统。**巡检补充孵化器和 VC 的投资组合招聘板**，这些板只收有机构投资的公司，靠谱度有保障：
+
+| 渠道 | 怎么搜 |
+|---|---|
+| 孵化器 / VC 招聘板 | `incubator_boards` 里的链接：在页面搜索框输入 intern，筛选 Remote（有这个选项时），只看非技术岗（marketing、growth、community、operations、BD、GTM、content、chief of staff）。需要登录就记录 `login_required` 并跳过 |
+| LinkedIn 北美 | `linkedin_na` 关键词，地点选 United States，勾选 Remote，Experience level = Internship。只收写了全球远程、或者对英国 / 欧洲开放的岗位；只限美国的不收 |
+
+收录时 `source` 填 `vc_board` 或 `linkedin`，`company_intro` 写上投资方（招聘板页面上通常有）。
+
 ### Web3 / 加密专项（Web3 列表目标 30–40 个，只收实习或兼职）
 程序已经自动抓了 Dejob、web3.career、HashKey，以及币安、OKX、Bybit、Kraken、Crypto.com 等官网。**巡检只补程序抓不到的**：
 
@@ -58,7 +68,7 @@ Web3 岗位的 `sector` 填 `web3`。**只收实习或兼职**，专员、Associ
     "applicants": "页面上写了申请人数就填数字，没有就不填"}
    ```
 2. 再写 `patrol/inbox/YYYY-MM-DD.report.json`。**表格里每个渠道都要有一项**，没做的也要写原因：
-   `{"x": {"status": "ok|login_required|captcha|blocked|empty|error", "seen": 0, "opened": 0, "collected": 0, "note": "卡点或说明"}, "linkedin": {...}, "boss": {...}, ...}`
+   `{"x": {"status": "ok|login_required|captcha|blocked|empty|error", "seen": 0, "opened": 0, "collected": 0, "note": "卡点或说明"}, "linkedin": {...}, "boss": {...}, "incubator_boards": {...}, "linkedin_na": {...}, ...}`
 3. 运行：`.venv/bin/python -m scripts.inbox patrol/inbox/今天.json --auto`。按和网站同样的规则自动收录新岗位，已经收录过的刷新核实日期。
 4. 运行：`git add data/manual_jobs.yaml patrol/inbox && git commit -m "巡检收录 今天日期" && git pull --rebase && git push`。推送后网站会在几分钟内自动更新，「渠道报告」页签会显示这次的结果。
 5. 最后用中文给用户发一段汇报：

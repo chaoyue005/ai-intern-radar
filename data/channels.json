@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T08:50:17+00:00",
+ "updated_at": "2026-12-13T20:48:46+00:00",
  "patrol_date": "2026-12-09",
  "channels": {
   "shixiseng": {
@@ -15,7 +15,7 @@
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 3,
+   "shown": 7,
    "status": "ok",
    "note": "",
    "at": "2026-12-13T08:50:17+00:00",
@@ -248,6 +248,26 @@
    "at": "2026-12-09",
    "seen": 140,
    "collected": 0
+  },
+  "incubator_boards": {
+   "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed、General Catalyst、Antler）",
+   "kind": "patrol",
+   "shown": 0,
+   "at": "2026-12-09",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
+  },
+  "linkedin_na": {
+   "name": "领英北美远程（只收对英国 / 欧洲开放的）",
+   "kind": "patrol",
+   "shown": 0,
+   "at": "2026-12-09",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
   }
  }
 }

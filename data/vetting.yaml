@@ -1,0 +1,434 @@
+# 公司背景核查档案（人工逐家核实，每条写来源和核查日期）
+#
+# rating（靠谱度）：
+#   high 高   融资（A 轮及以上，或知名 VC 投资，或上市 / 自负盈亏且有营收规模）、团队、商业化三项都有公开来源
+#   mid  中   三项里有一项缺公开证据，或存在需要提醒的风险（亏损、两年以上没有新融资等）
+#   low  低   查不到融资也查不到营收规模，或有明确风险信号（同一份 JD 换多个公司名发布、外包工作室、用户大量投诉等）
+#   unverified 未核实   公开渠道查不到足够信息，不能判断
+# 定向投递只从 high 里选；high 不够 10 家时才用 mid 补，并在卡片上写明缺哪一项。low 和 unverified 一律不进定向投递。
+#
+# category：ai_startup AI 初创 / sme 中小厂（含中型） / bigtech 大厂 / web3
+# 字段：funding 融资与资金、team 团队、business 商业化与客户、growth 增长空间、ownership 实习能参与多深、risk 风险
+
+- name: Meshy
+  category: ai_startup
+  region: 北美（硅谷总部）
+  rating: high
+  checked: 2026-12-13
+  funding: 2026 年 7 月 B 轮约 4 亿美元，估值 15 亿美元；投资方含红杉、Granite Asia
+  team: 团队来自 MIT、斯坦福、伯克利和微软（官网招聘页自述）
+  business: 公司称 2026 年 9 月 ARR 超过 1 亿美元，注册用户 1500 万以上，B 端客户为游戏和 3D 开发者
+  growth: AI 3D 生成赛道头部，ARR 两年增长约 100 倍（公司披露）
+  ownership: 欧洲 B2B 活动与增长实习，远程，直接负责活动和增长线索
+  risk: 营收数字为公司自报，未见第三方审计
+  sources:
+    - https://www.newswire.ca/news-releases/meshy-raises-nearly-400-million-at-a-1-5-billion-valuation-the-largest-round-to-date-in-ai-3d-844952693.html
+    - https://macaubusiness.com/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years/
+
+- name: LatticeFlow
+  category: ai_startup
+  region: 欧洲（苏黎世），岗位面向北美市场
+  rating: mid
+  checked: 2026-12-13
+  funding: 2022 年 10 月 A 轮 1200 万美元，Atlantic Bridge、OpenOcean 领投，FPV Ventures 参投；2025 年另有约 850 万美元一轮，仅见于 CB Insights，未核实
+  team: 苏黎世联邦理工（ETH）AI 研究者创办
+  business: 面向企业的 AI 治理与风险评估平台；没有找到公开的客户数量
+  growth: 欧盟 AI 法案推动企业 AI 合规需求
+  ownership: 北美外呼增长实习，远程，直接做线索开发
+  risk: 能确认的最近一轮融资在 2022 年；客户规模没有公开数据
+  sources:
+    - https://latticeflow.ai/latticeflow-secures-12-million
+    - https://www.cbinsights.com/company/latticeflow/financials
+
+- name: NemoVideo
+  category: ai_startup
+  region: 中国团队出海
+  rating: mid
+  checked: 2026-12-13
+  funding: 天使轮加 Pre-A 轮合计近 1000 万美元，Pre-A 由 IDG 资本独家领投
+  team: 前 TikTok 创意团队负责人 Jin Li、Evy Liu，加上前源码资本董事总经理
+  business: AI 视频剪辑 Agent，2026 年 2 月上线专业版，付费订阅；付费用户数未公开
+  growth: 海外创作者视频工具赛道
+  ownership: 海外内容运营，远程，参与 AIGC 内容生产与增长
+  risk: 融资还在 Pre-A 阶段；付费规模没有公开数据
+  sources:
+    - https://pandaily.com/former-tik-tok-creative-leaders-launch-nemo-video-raise-nearly-10-m-led-by-idg-to-build-a-video-creation-agent-platform
+    - https://dealroom.co/companies/nemovideo/
+
+- name: Amber Group（AMBR / MIA Agent）
+  aliases: [AMBR, Amber International, Amber Group]
+  category: web3
+  region: 香港
+  rating: high
+  checked: 2026-12-13
+  funding: 子公司 Amber International 于 2025 年 3 月通过 SPAC 在纳斯达克上市（AMBR）
+  team: 加密金融服务集团 Amber Group 旗下
+  business: 2026 年第三季度 AI Agent 收入 900 万美元，约占总收入三分之二；MIA 营销 Agent 已对外服务企业客户
+  growth: 从加密金融服务转向 AI Agent，第三季度环比增长 22%
+  ownership: MIA Agent 媒体与广告实习，直接参与 Agent 产品的市场工作
+  risk: 业务正在转型；上市主体规模较小
+  sources:
+    - https://www.theblock.co/news/business/2025-03-14-amber-groups-subsidiary-goes-public-on-nasdaq-via-spac-merger-346286
+    - https://finviz.com/news/428245/amber-international-holding-limited-reports-third-quarter-2026-unaudited-results-agentic-revenue-grew-22-qoq-to-two-thirds-of-total-revenue-record-operating-income-announces-up-to-us200-million-share-repurchase-program
+
+- name: MEXC
+  category: web3
+  region: 全球（远程）
+  rating: mid
+  checked: 2026-12-13
+  funding: 自有资金运营的头部交易所，没有外部融资记录
+  team: 2018 年成立；核心团队公开信息很少
+  business: TokenInsight 2026 年第一季度报告显示现货市场份额 7.88%，全球第二；公司称用户 4000 万以上
+  growth: 两年内市场份额翻倍（CoinGecko）
+  ownership: 数字营销和理财运营实习，远程
+  risk: 注册地塞舌尔，没有英美一线牌照；2023 年被加拿大不列颠哥伦比亚省、奥地利、德国监管机构警告
+  sources:
+    - https://www.aap.com.au/aapreleases/cision20260430ae46542/
+    - https://coinbureau.com/review/mexc-review
+
+- name: 脉脉（北京淘友天下技术有限公司）
+  aliases: [脉脉, 淘友天下]
+  category: sme
+  region: 北京
+  rating: high
+  checked: 2026-12-13
+  funding: D 轮及以上；公司 2016 年底宣布盈亏平衡
+  team: 第三方统计约 380 人（Revelio Labs，2026 年 3 月）
+  business: 截至 2025 年底注册用户 1.161 亿；第三方估算 2025 年营收 26–30 亿元
+  growth: 职场社交与招聘平台，AI 岗位招聘数据常被引用
+  ownership: AI 内容策划与运营，参与内容生产全流程
+  risk: 营收为第三方估算，公司没有披露
+  sources:
+    - https://www.reveliolabs.com/companies/mai-mai/employees
+    - https://finance.sina.cn/tech/2026-10-14/detail-iniveqvi7771468.d.html
+
+- name: 帆软软件
+  aliases: [帆软]
+  category: sme
+  region: 南京（岗位可远程）
+  rating: high
+  checked: 2026-12-13
+  funding: 不依赖外部融资，靠自身营收发展
+  team: 国内 BI 软件厂商龙头，具体员工数没有公开
+  business: 2025 年销售额 17.4 亿元，累计服务 4.3 万家企业，其中中国 500 强 378 家
+  growth: 赛迪数据显示国内 BI 市场占有率连续 9 年第一；正在推广 AI 产品
+  ownership: AI 产品商务拓展，直接联系企业客户、推动试用，有明确的业务结果
+  risk: 岗位以电话和微信外联为主，比较偏执行
+  sources:
+    - https://m.gelonghui.com/p/6622629
+
+- name: 长桥证券 Longbridge（Longbridge AI）
+  aliases: [Longbridge, 长桥证券, 长桥]
+  category: sme
+  region: 深圳
+  rating: high
+  checked: 2026-12-13
+  funding: 获得大型金融及投资机构战略投资超过 1.5 亿美元（公司自述）
+  team: 2019 年成立，管理层来自金融和互联网行业；在美国、新加坡、香港等地持有 22 张牌照或资质
+  business: 持牌互联网券商，有经纪交易收入；新加坡主体受新加坡金融管理局监管（牌照号 CMS101211）
+  growth: 正在搭建 AI 投研 Agent 和插件生态
+  ownership: AI Agent 产品运营，从插件接入测试到第一批用户运营
+  risk: 融资金额为公司自述
+  sources:
+    - https://www.linkedin.com/jobs/view/4497134852/
+
+- name: Deepglint格灵深瞳
+  aliases: [格灵深瞳, DeepGlint]
+  category: sme
+  region: 北京（岗位远程）
+  rating: mid
+  checked: 2026-12-13
+  funding: 科创板上市（688207）
+  team: 计算机视觉与多模态大模型公司
+  business: 2025 年营收约 1.55 亿元（审计报告）；客户从中国农业银行扩展到城市管理等领域
+  growth: 智慧金融和城市管理两条主线
+  ownership: 品牌市场实习，远程，由实习生主导搭建一套用 AI 做舆情监测的工作流，ownership 高
+  risk: 连续亏损，2025 年预计归母净利润为 -1.7 亿至 -2.4 亿元
+  sources:
+    - https://static.cninfo.com.cn/finalpage/2026-04-25/1225195467.PDF
+    - https://www.cs.com.cn/ssgs/gsxw/202508/t20250825_6508763.html
+
+- name: Lemonbox AI Nutrition
+  aliases: [LemonBox, Lemonbox, 柠檬盒子]
+  category: ai_startup
+  region: 上海
+  rating: mid
+  checked: 2026-12-13
+  funding: YC 孵化；2020 年 Pre-A 轮由熊猫资本领投；2021 年 11 月近千万美元 A 轮
+  team: 获 YC 投资；具体团队背景没有核实
+  business: 定制维生素品牌，直接面向消费者，有付费用户
+  growth: 个性化营养
+  ownership: CRM 和私域运营，参与会员营销
+  risk: 2021 年之后没有新的融资消息
+  sources:
+    - https://www.36kr.com/p/992277079766916
+    - https://news.pedaily.cn/202111/480431.shtml
+
+- name: lemlist
+  category: sme
+  region: 巴黎
+  rating: high
+  checked: 2026-12-13
+  funding: 没有外部融资，靠自身盈利发展；2026 年有一笔 9000 万美元的老股转让
+  team: 巴黎的销售外联 SaaS 公司
+  business: ARR 约 6500 万美元，约 2 万家付费客户，持续盈利
+  growth: 年增长约 30%
+  ownership: BDR 实习，直接做销售线索开发
+  risk: 巴黎线下岗位，需要欧盟工作许可
+  sources:
+    - https://dealroom.co/news/180639-bootstrapped-lemlist-lands-90m-secondary-at-65m-arr/
+
+- name: OpusClip
+  category: ai_startup
+  region: 北美（硅谷 Mountain View）
+  rating: mid
+  checked: 2026-12-13
+  funding: 2025 年 3 月 2000 万美元，软银愿景二期领投，估值 2.15 亿美元；DCM 参投
+  team: 华人创始团队，总部硅谷
+  business: AI 长视频切短视频，付费订阅；营收没有独立核实
+  growth: 创作者工具赛道
+  ownership: 有 AI 产品经理实习和 Chief of Staff 实习，都是线下岗位
+  risk: Mountain View 线下，需要美国工作许可
+  sources:
+    - https://www.opus.pro/blog/opusclip-raises-a-new-round-of-funding-from-softbank-and-launches-opussearch
+
+- name: Etched
+  category: ai_startup
+  region: 北美（San Jose）
+  rating: high
+  checked: 2026-12-13
+  funding: 2026 年 7 月 C 轮 3 亿美元，红杉领投，a16z 参投；8 月再融 7 亿美元，估值 210 亿美元
+  team: AI 推理芯片团队
+  business: 芯片订单超过 10 亿美元（远期合同）
+  growth: AI 推理芯片
+  ownership: 增长运营实习，线下
+  risk: San Jose 线下，需要美国工作许可；芯片还没有大规模出货
+  sources:
+    - https://siliconangle.com/2026/07/23/ai-chip-startup-etched-doubles-valuation-10-3b-new-300m-round/
+
+- name: Agentio
+  category: ai_startup
+  region: 北美（纽约）
+  rating: mid
+  checked: 2026-12-13
+  funding: 2025 年 11 月 B 轮 4000 万美元，Forerunner 领投，Benchmark 参投，估值 3.4 亿美元
+  team: 2026 年计划从 35 人扩到 100 人以上
+  business: AI 创作者广告平台，有品牌广告主付费；具体数字没有公开
+  growth: 计划从 YouTube 扩展到 Meta 等平台
+  ownership: 创作者合作实习，线下
+  risk: 纽约线下，需要美国工作许可
+  sources:
+    - https://www.antler.co/press-releases/agentio-raises-40m-series-b-to-scale-ai-native-platform-for-creator-led-advertising
+
+- name: Creatify
+  category: ai_startup
+  region: 北美（Mountain View）
+  rating: mid
+  checked: 2026-12-13
+  funding: 2025 年 5 月 A 轮 1550 万美元，WndrCo 和 Kindred Ventures 联合领投，累计 2300 万美元
+  team: 华人团队
+  business: AI 视频广告生成；营收没有公开
+  ownership: 产品经理实习，线下
+  risk: 线下岗位，需要美国工作许可
+  sources:
+    - https://seedtable.com/companies/creatify-ai/funding-rounds/series-a-2025-05
+
+# —— 不进定向投递：低 / 未核实 ——
+- name: 北京洛必德科技
+  aliases: [洛必德]
+  category: ai_startup
+  rating: mid
+  checked: 2026-12-13
+  funding: 36 氪项目库记录：2020 年 A 轮千万级，2022 年 B 轮亿元级，2024 年 B+ 轮（金额和投资方未披露）
+  team: 2018 年成立；没有核实到团队规模
+  business: 主业是商用服务机器人；家庭机器人方向没有公开报道
+  risk: 2024 年之后没有新的融资和业务报道；有用户反馈团队规模很小，和历史融资记录对不上。不推荐，等补充证据后再看
+  sources:
+    - https://pitchhub.36kr.com/project/1678537681138690
+
+- name: 啾啾科技
+  aliases: [Snowie AI]
+  category: ai_startup
+  rating: unverified
+  checked: 2026-12-13
+  funding: 公开渠道查不到任何融资记录
+  team: JD 自述有帝国理工背景的导师；查不到创始人公开信息
+  business: JD 自述服务全球 20 万以上用户（Snowie AI）；Product Hunt 页面关注很少
+  risk: 融资和团队都无法核实
+  sources:
+    - https://www.producthunt.com/p/snowie-ai
+
+- name: Goods4Fans（领英挂在 WeRide 名下，来源猎聘）
+  aliases: [Goods4Fans]
+  category: ai_startup
+  rating: unverified
+  checked: 2026-12-13
+  funding: 查不到；JD 只说由「知名跨境电商平台」孵化，没有写是哪家
+  team: 查不到
+  business: JD 自述在北美有数千人的二次元社群，复购稳定；没有第三方数据
+  risk: 领英把它挂在文远知行（WeRide）名下，是转载猎聘职位时的错误关联，和文远知行无关
+  sources:
+    - https://www.linkedin.com/jobs/view/4497919054/
+
+- name: PicWiz AI
+  aliases: [Picwiz AI, 炫图AI, Leap Tech, 上海不得不说科技有限公司]
+  category: ai_startup
+  rating: low
+  checked: 2026-12-13
+  funding: 查不到；App Store 上的开发者是上海楚进创越信息科技有限公司
+  business: AI 修图 App，提供订阅
+  risk: PicWiz、Leap Tech、上海不得不说科技用同一份 JD（「团队来自字节、百度、清华 AI 研究院、港大」）分别招聘，说明是同一个小团队用多个名字发帖
+  sources:
+    - https://apps.apple.com/us/app/picwiz-ai/id6475798979
+
+- name: 卢浮智能
+  category: sme
+  rating: low
+  checked: 2026-12-13
+  business: JD 自述主业是为美国初创公司做软件外包，AI 产品还在探索阶段
+  risk: 不是 AI 初创公司；岗位要求实习生自己找项目、写商业计划，缺少成型业务
+  sources:
+    - https://www.shixiseng.com/intern/inn_c4kwrnz9vnei
+
+- name: 西羊石（艾造科技）
+  aliases: [西羊石, 艾造科技]
+  category: ai_startup
+  rating: low
+  checked: 2026-12-13
+  business: AI 公众号内容团队，收入来自商单
+  risk: 内容工作室，没有融资，也没有自己的 AI 产品
+  sources:
+    - https://x.com/xitang_ai/status/2130498628426834392
+
+- name: 构知智能（AlphaTest）
+  aliases: [AlphaTest, 构知智能]
+  category: ai_startup
+  rating: low
+  checked: 2026-12-13
+  funding: 牛客企业信息写「未融资」；公开渠道查不到融资
+  business: 美国 SAT 备考 App，有付费；JD 自述「北美头部」，没有第三方数据
+  risk: 没有融资，营收规模也无法核实
+  sources:
+    - https://apps.apple.com/us/app/sat-prep-2025-26-alphatest/id6744876814
+
+- name: 雨舟科技（深圳）有限公司
+  aliases: [雨舟科技]
+  category: ai_startup
+  rating: low
+  checked: 2026-12-13
+  funding: 牛客企业信息写「未融资」
+  risk: 没有融资，也查不到营收证据
+  sources:
+    - https://www.nowcoder.com/jobs/detail/462072
+
+- name: Swie Robotics
+  category: ai_startup
+  rating: unverified
+  checked: 2026-12-13
+  funding: JD 自述完成天使轮；公开报道里查不到
+  risk: 融资只有公司自述
+  sources: []
+
+- name: 唯智灵犀
+  category: ai_startup
+  rating: unverified
+  checked: 2026-12-13
+  funding: JD 自述完成天使轮；公开报道里查不到
+  risk: 融资只有公司自述
+  sources: []
+
+- name: KCEX
+  category: web3
+  rating: low
+  checked: 2026-12-13
+  funding: 查不到
+  team: 2021 年成立，注册地塞舌尔
+  risk: 牌照声明无法核实；Trustpilot 上有大量提现困难、账户被冻结的投诉
+  sources:
+    - https://coingecko.com/en/exchanges/kcex
+    - https://ie.trustpilot.com/review/kcex.com
+
+- name: HOTCOIN
+  aliases: [Hotcoin]
+  category: web3
+  rating: low
+  checked: 2026-12-13
+  funding: 查不到
+  team: 2017 年成立；查不到任何具名的创始人或高管
+  business: 公司称有 500 万用户（2022 年）
+  risk: 注册地有说澳大利亚、有说塞舌尔，说法不一；牌照信息主要来自公司自己的宣传稿
+  sources:
+    - https://www.coingecko.com/en/exchanges/hotcoin-global
+    - https://tradingbrokers.com/is-hotcoin-legit/
+
+- name: Davion Labs
+  aliases: [DavionLabs]
+  category: web3
+  rating: low
+  checked: 2026-12-13
+  funding: 查不到
+  business: 2022 年成立的加密项目孵化器（自述）
+  risk: 规模小，没有可核实的资金或业务数据
+  sources:
+    - https://dejob.ai/jobDetail?id=7655
+
+- name: Loopring
+  category: web3
+  rating: mid
+  checked: 2026-12-13
+  funding: 以太坊二层项目，2017 年起有代币和融资
+  team: 11–50 人（招聘平台数据）
+  risk: 这份社媒实习常年挂在第三方招聘站上，官网找不到；链接是第三方站点，要先核实是否仍在招
+  sources:
+    - https://builtin.com/job/social-media-marketing-intern-paid/6202463
+
+- name: Simular
+  category: ai_startup
+  region: 北美（硅谷）
+  rating: mid
+  checked: 2026-12-13
+  funding: 2025 年 12 月 A 轮 2150 万美元，Felicis 领投，英伟达旗下 NVentures 参投；种子轮约 500 万美元，Basis Set 领投
+  team: 联合创始人 Ang Li、Jiachen，前 DeepMind 研究员
+  business: 电脑操作 AI Agent（macOS 版已上线）；入选微软 Windows 365 for Agents 计划；营收和客户数没有公开
+  ownership: GTM 内容实习，远程
+  risk: 商业化还没有公开数据
+  sources:
+    - https://techcrunch.com/2025/12/02/simular-releases-mac-os-ai-agent-raises-21-5m-from-felicis-with-windows-coming-soon
+
+- name: Carousell Group
+  aliases: [Carousell]
+  category: sme
+  region: 香港
+  rating: high
+  checked: 2026-12-13
+  funding: 独角兽，投资方含 Telenor、Rakuten Ventures、Naver、500 Global、Peak XV；2021 年估值 11 亿美元
+  team: 新加坡二手交易平台，员工 501–1000 人
+  business: 2025 财年营收 1.41 亿美元，同比增长 18%，EBITDA 转正；二手回收业务增长 40%
+  growth: 二手回收业务占比上升
+  ownership: 品类管理运营，线下
+  risk: 估值数据停留在 2021 年
+  sources:
+    - https://technode.global/2026/07/07/singapores-recommerce-platform-carousell-reaches-ebitda-profitability-as-revenue-hits-141m/
+
+- name: 石墨文档
+  category: sme
+  region: 北京（岗位远程）
+  rating: mid
+  checked: 2026-12-13
+  funding: 2018 年 B 轮近亿元，今日头条领投；2020 年 B+ 轮数千万美元，宽带资本、方广资本领投
+  team: 2014 年成立
+  business: 2020 年官方数据：注册用户 2800 万以上，企业用户 37 万以上；有个人和企业两种付费版本
+  risk: 2020 年之后没有新的融资和营收披露
+  sources:
+    - https://www.donews.com/news/detail/2/3083489.html
+
+- name: Climind
+  category: ai_startup
+  region: 香港
+  rating: low
+  checked: 2026-12-13
+  funding: 只有天使投资和香港科技园、TSSSU+ 等资助，没有达到 A 轮或知名 VC 的门槛
+  business: 气候数据平台，客户包括美年健康、香港大学等
+  risk: 资金规模小
+  sources:
+    - https://www.startmeup.hk/case-studies/climinda-climate-ripe-for-innovation/

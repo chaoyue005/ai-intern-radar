@@ -94,6 +94,10 @@ ranking:
 # 定向投递 Top 7：贴合方向的岗位族
 top_pick:
   families: [growth, gtm, pmm, marketing, content, social, community, ops, bd, founders_office, pm, strategy]
-  count: 10
-  max_per_source: 4          # 同一来源最多 4 个，保证渠道多样
-  min_overseas_or_web3: 2    # 至少 2 个海外 AI 初创或 Web3（当期有合格岗位时）
+  count: 15                  # 最多 15 个
+  min_count: 10              # 「高」不够 10 个时才用「中」补
+  max_per_list: 4            # 每个类别（AI 初创 / 海外 / 中小厂 / Web3）最多 4 个
+  bigtech_max: 3             # 大厂最多 3 个
+  # 方向不对的岗位（股权 / 投资 / 证券研究、行政、财务、猎头顾问等）不进定向投递
+  exclude_title: '股权|投资|投研|行业研究|证券|基金|二级市场|研究员|资产|财务|会计|审计|行政|前台|助理|猎头|顾问|equity|investment|analyst|accounts? payable|finance intern'
+

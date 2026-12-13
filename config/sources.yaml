@@ -123,6 +123,14 @@ patrol:
   linkedin_locations: [Remote, Hong Kong, Shanghai, Shenzhen]
   # 海外 AI 初创（只收可远程的）
   linkedin_overseas: [AI startup marketing intern, AI startup growth intern, startup operations intern, GTM intern, community intern AI, founder's associate intern]
+  linkedin_na: [AI startup marketing intern remote, AI startup growth intern remote, GTM intern remote, chief of staff intern AI]
+  incubator_boards:
+    - https://www.workatastartup.com/jobs?role=marketing&jobType=internship
+    - https://jobs.a16z.com/jobs?q=intern
+    - https://jobs.sequoiacap.com/jobs?q=intern
+    - https://jobs.lsvp.com/jobs?q=intern
+    - https://jobs.generalcatalyst.com/jobs?q=intern
+    - https://careers.antler.co/jobs?q=intern
   x_overseas:
     - '("we''re hiring" OR hiring) (intern OR internship) (AI OR "AI startup") remote -filter:replies'
     - '(founding OR "first hire") (intern OR internship) AI (growth OR marketing OR GTM OR ops)'

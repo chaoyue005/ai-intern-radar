@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import {
   CITIES, FAMILY, GOAL, REPO, SOURCE, STATUS, SUBMIT, TIER, cityOf, daysSince, daysUntil, domainOf, fresh, groupCompanies,
   money, siteUrl, store, tierLabel,
@@ -76,6 +76,7 @@ function FundingLine({ c }) {
 }
 
 function laneLabel(j) {
+  if (j.lane === 'overseas_onsite') return { text: `${(j.location || '海外').slice(0, 24)} 线下 · 需当地工作许可`, cls: 'text-red-700 border-red-500/30 bg-red-500/10' }
   if (j.lane === 'remote') return { text: j.remote === 'remote_ok' ? '远程' : '远程待确认', cls: 'text-mint border-mint/30 bg-mint/10' }
   const cities = [cityOf(j), ...(j.also_cities || [])].filter(Boolean).join(' / ')
   return { text: cities || '线下', cls: 'text-amber border-amber/30 bg-amber/10' }
@@ -85,6 +86,7 @@ function laneLabel(j) {
 
 function JobRow({ j, mine, setMine, showCompany, onCompany }) {
   const [open, setOpen] = useState(false)
+  const [vet, setVet] = useState(false)
   const m = mine[j.id]
   const lane = laneLabel(j)
   const fr = fresh(j)
@@ -127,7 +129,9 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
             {j.skills?.length > 0 && <span>能力：{j.skills.join(' · ')}</span>}
             {j.contact_email && <a href={`mailto:${j.contact_email}`} className="text-brand hover:underline">{j.contact_email}</a>}
             {hasDetail ? <button onClick={() => setOpen(!open)} className="text-brand hover:underline">{open ? '收起' : '查看 JD 原文'}</button> : null}
+            <button onClick={() => setVet(!vet)} className="text-brand hover:underline">{vet ? '收起背景核查' : '公司背景核查'}</button>
           </div>
+          {vet && <Vetting t={j.company.trust} />}
           {open && (
             <div className="mt-3 space-y-3 rounded-lg border border-ink-800 bg-ink-950/60 p-3 text-sm leading-relaxed text-ink-100">
               {j.company_intro && <div><div className="mb-1 text-xs text-ink-400">公司介绍（原文）</div><p className="whitespace-pre-wrap">{j.company_intro}</p></div>}
@@ -312,24 +316,49 @@ function Empty({ title, body }) {
 // 列表划分：AI 初创（AI 公司且非大厂）/ 大厂 / 其他公司（非 AI、非大厂）/ Web3；公司库看全部
 // 列表由后台统一划分（j.list）：startup 国内/华人 AI 初创、overseas 海外 AI 初创（可远程）、bigtech、other、web3
 function inTab(j, tab) {
-  if (['startup', 'overseas', 'bigtech', 'other', 'web3'].includes(tab)) return j.list === tab
+  if (['startup', 'overseas', 'sme', 'bigtech', 'other', 'web3'].includes(tab)) return j.list === tab
   return true
 }
 
 const TRUST = {
   high: { label: '靠谱度 高', cls: 'border-mint/30 bg-mint/10 text-mint' },
   mid: { label: '靠谱度 中', cls: 'border-sky-500/30 bg-sky-500/10 text-sky-700' },
-  check: { label: '靠谱度 待核实', cls: 'border-red-500/30 bg-red-500/10 text-red-700' },
+  low: { label: '靠谱度 低', cls: 'border-red-500/30 bg-red-500/10 text-red-700' },
+  unverified: { label: '靠谱度 未核实', cls: 'border-amber/30 bg-amber/10 text-amber' },
+}
+const DIMS = [['funding', '融资与资金'], ['team', '团队'], ['business', '商业化与客户'], ['growth', '增长空间'], ['ownership', '实习参与深度'], ['risk', '风险']]
+
+// 公司背景核查：人工核查过的公司显示五个维度和来源；没核查过的写明只是按招聘平台信息初筛
+function Vetting({ t }) {
+  if (!t) return null
+  const tl = TRUST[t.level] || TRUST.unverified
+  return (
+    <div className="mt-2 rounded-lg border border-ink-800 bg-ink-950/60 p-3 text-xs leading-relaxed text-ink-200">
+      <div className="mb-1.5 flex flex-wrap items-center gap-2">
+        <Pill className={tl.cls}>{tl.label}</Pill>
+        <span className="text-ink-400">{t.vetted ? `人工逐项核查 · ${t.checked}` : '未逐项核查，只按招聘平台信息初筛'}</span>
+      </div>
+      {t.vetted ? (
+        <dl className="grid grid-cols-1 gap-x-3 gap-y-1 sm:grid-cols-[7rem_1fr]">
+          {DIMS.filter(([k]) => t.dims?.[k]).map(([k, label]) => (
+            <Fragment key={k}><dt className={k === 'risk' ? 'text-red-700' : 'text-ink-400'}>{label}</dt><dd className={k === 'risk' ? 'text-red-700' : ''}>{t.dims[k]}</dd></Fragment>
+          ))}
+        </dl>
+      ) : <ul className="list-disc pl-4">{(t.why || []).map((w, i) => <li key={i}>{w}</li>)}</ul>}
+      {t.sources?.length > 0 && <div className="mt-1.5 flex flex-wrap gap-x-3">{t.sources.map((u, i) => <a key={u} href={u} target="_blank" rel="noreferrer" className="text-brand hover:underline">来源 {i + 1}</a>)}</div>}
+    </div>
+  )
 }
 
 function CompanyFacts({ c }) {
   const t = TRUST[c.trust?.level]
   const f = c.funding || {}
-  const fund = c.tier === 'A' ? [f.round, money(f)].filter(Boolean).join(' ') || '融资已核实'
+  const vf = c.trust?.vetted && c.trust.dims?.funding ? c.trust.dims.funding.split(/[；;]/)[0].slice(0, 28) : null
+  const fund = vf ? vf : c.tier === 'A' ? [f.round, money(f)].filter(Boolean).join(' ') || '融资已核实'
     : c.funding_text || (f.status === 'yc_only' ? `YC ${c.batch || ''}` : c.big_tech ? '大厂 / 上市' : null)
   return (
     <>
-      {t && <Pill className={t.cls} title={(c.trust.why || []).join('；')}>{t.label}</Pill>}
+      <Pill className={(t || TRUST.unverified).cls} title={(c.trust?.why || []).join('；')}>{(t || TRUST.unverified).label}</Pill>
       <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="融资情况">{fund ? `融资 ${fund}` : '融资未知'}</Pill>
       <Pill className="border-ink-700 bg-ink-800 text-ink-300" title="公司规模">规模 {c.size || '未知'}</Pill>
     </>
@@ -411,7 +440,7 @@ function Welcome({ stats, onEnter }) {
         <p className="mt-3 font-display text-sm font-light tracking-[0.3em] text-ink-400 sm:text-base">AI 初创实习</p>
         <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-300">有融资的 AI 初创公司，以及大厂、Web3 正在招的非技术实习。远程和国内六城线下，每 2 天更新。</p>
         <button onClick={onEnter} className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-display text-[15px] font-normal tracking-wide text-white shadow-[0_8px_30px_-8px_#e8775a99] transition hover:brightness-105">查看岗位<span aria-hidden>→</span></button>
-        {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 大厂 {stats.big_tech_list ?? '-'} · Web3 {stats.web3_list ?? 0} 个在招</p>}
+        {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 中小厂 {stats.sme_list ?? 0} · 大厂 {stats.big_tech_list ?? '-'} · Web3 {stats.web3_list ?? 0} 个在招</p>}
       </div>
     </div>
   )
@@ -422,7 +451,7 @@ export default function App() {
   const [changes, setChanges] = useState([])
   const [channels, setChannels] = useState(null)
   const [err, setErr] = useState(null)
-  const [tab, setTab] = useState(() => { const t = store.get('tab3', 'picks'); return ['picks', 'startup', 'overseas', 'bigtech', 'other', 'web3', 'companies', 'activity', 'channels', 'tracker'].includes(t) ? t : 'picks' })
+  const [tab, setTab] = useState(() => { const t = store.get('tab3', 'picks'); return ['picks', 'startup', 'overseas', 'sme', 'bigtech', 'other', 'web3', 'companies', 'activity', 'channels', 'tracker'].includes(t) ? t : 'picks' })
   const [f, setFRaw] = useState(() => ({ ...DEFAULT_F, ...store.get('filters3', {}), q: '' }))
   const [page, setPage] = useState(0)
   const setF = v => { setFRaw(v); setPage(0) }
@@ -476,8 +505,8 @@ export default function App() {
   const allCompanies = useMemo(() => groupCompanies(live), [live])
   const panelCo = openCo && allCompanies.find(c => c.name === openCo)
   const s = data?.stats
-  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['overseas', '海外 AI 初创'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['channels', '渠道报告'], ['tracker', '我的投递']]
-  const isList = ['startup', 'overseas', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
+  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['overseas', '海外 AI 初创'], ['sme', '中小厂'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['channels', '渠道报告'], ['tracker', '我的投递']]
+  const isList = ['startup', 'overseas', 'sme', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
   const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
   if (welcome) return <Welcome stats={data?.stats} onEnter={enter} />
@@ -527,7 +556,7 @@ export default function App() {
         {data && tab === 'picks' && (
           <>
             <div className="mb-4 rounded-xl border border-brand/30 bg-brand-soft px-4 py-3 text-sm text-ink-100">
-              今天最值得定向投递的 {picks.length} 个岗位：方向贴合、发布新、公司靠谱、能远程或在目标城市。每家公司只推一个，同一渠道最多 4 个，尽量包含海外 AI 初创和 Web3。建议逐个准备简历和冷邮件。
+              今天定向投递的 {picks.length} 个岗位，覆盖 AI 初创、海外、中小厂、大厂和 Web3。公司都逐家核查过融资、团队、商业化、增长和实习能参与多深：只推靠谱度「高」的；某个类别没有「高」时，才用「中」补上，并写明缺哪一项。每家公司只推一个。点「公司背景核查」可以看到每一项的依据和来源链接。
             </div>
             {picks.length
               ? <div className="space-y-2.5">{picks.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>
@@ -567,6 +596,8 @@ export default function App() {
                 </div>
               )}
             </div>
+            {tab === 'sme' && <p className="mb-4 rounded-xl border border-ink-800 bg-ink-900/60 px-4 py-2.5 text-sm text-ink-300">中小厂：不是大厂，也不是早期初创。员工大约 15–2000 人，或者已经核实有稳定营收和客户（比如帆软、脉脉、长桥、Carousell）。每家都标了靠谱度；「未核实」和「低」的公司请先点「公司背景核查」再决定投不投。</p>}
+            {tab === 'overseas' && <p className="mb-4 rounded-xl border border-ink-800 bg-ink-900/60 px-4 py-2.5 text-sm text-ink-300">海外 AI 初创里有北美、欧洲公司的远程岗，也有标着「需当地工作许可」的线下岗。线下岗（硅谷、纽约、巴黎）只作参考，因为没有当地工作许可不能入职，所以不会进定向投递。</p>}
             {f.lane === 'china_onsite' && <p className="mb-4 rounded-xl border border-amber/20 bg-amber/5 px-4 py-2.5 text-sm text-amber">线下岗位适合 4 月中旬回国后到岗。很多公司滚动招聘，可以提前投递沟通到岗时间。</p>}
             <div className="mb-3 flex items-center justify-between text-sm text-ink-400">
               <span>{tab === 'companies' ? `${companies.length} 家公司 · ${filtered.length} 个岗位` : `共 ${filtered.length} 个岗位 · 第 ${page + 1} 页`}</span>
