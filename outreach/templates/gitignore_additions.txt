@@ -1,0 +1,9 @@
+# Outreach module: private data must never be committed
+private/
+outreach_private/
+**/evidence_bank.md
+**/people.jsonl
+**/outreach_log.csv
+**/gmail_token*.json
+**/client_secret*.json
+.env

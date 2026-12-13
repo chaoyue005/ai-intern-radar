@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Outreach person record",
+  "type": "object",
+  "required": ["id","name","title","company","company_evidence","ai_achievements","signals","fit_reason","evidence_ids","score","contact","status","created_at"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "title": {"type": "string"},
+    "company": {"type": "string"},
+    "company_evidence": {"type": "object", "required": ["type","detail","sources"], "properties": {"type": {"enum": ["funding","sme_scale"]}, "detail": {"type": "string"}, "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}}}},
+    "ai_achievements": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["claim","sources"], "properties": {"claim": {"type": "string"}, "sources": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/source"}}}}},
+    "signals": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "remote_ok": {"type": "boolean"},
+    "no_public_role": {"type": "boolean"},
+    "fit_reason": {"type": "string"},
+    "evidence_ids": {"type": "array", "items": {"type": "string"}},
+    "score": {"type": "object", "required": ["total"], "properties": {"ai_achievement": {"type": "number", "maximum": 25}, "company": {"type": "number", "maximum": 20}, "signals": {"type": "number", "maximum": 20}, "direction_fit": {"type": "number", "maximum": 15}, "evidence_fit": {"type": "number", "maximum": 10}, "contactability": {"type": "number", "maximum": 10}, "total": {"type": "number", "minimum": 65, "maximum": 100}}},
+    "contact": {"type": "object", "required": ["channel"], "properties": {"channel": {"enum": ["email","linkedin_dm","x_dm"]}, "email": {"type": "string"}, "email_source_url": {"type": "string"}}},
+    "draft_path": {"type": "string"},
+    "status": {"enum": ["待确认","已发送","已回复","面试","婉拒","无回复"]},
+    "created_at": {"type": "string", "format": "date"}
+  },
+  "$defs": {"source": {"type": "object", "required": ["url","accessed"], "properties": {"url": {"type": "string"}, "accessed": {"type": "string", "format": "date"}, "note": {"type": "string"}}}}
+}
