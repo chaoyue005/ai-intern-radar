@@ -343,9 +343,14 @@ def top_picks(visible: list[dict]) -> list[dict]:
                 break
             if r["list"] == lst and r["company"]["trust"]["level"] == "high" and can(r):
                 take(r)
-    # 第二轮：剩下的「高」按分数补到上限
+    # 给第三轮留位置：某类别「高」不到 2 个、但有可用的「中」时，先预留名额，避免被别的类别的「高」挤掉覆盖面
+    reserved = 0
+    for lst in ("overseas", "startup", "sme", "web3"):
+        avail = len({ckey(r) for s, r in cands if r["list"] == lst and can(r)})
+        reserved += min(max(0, 2 - per_list[lst]), avail)
+    # 第二轮：剩下的「高」按分数补到上限（扣除预留）
     for s, r in cands:
-        if len(picks) >= n_max:
+        if len(picks) >= n_max - reserved:
             break
         if r["company"]["trust"]["level"] == "high" and can(r):
             take(r)

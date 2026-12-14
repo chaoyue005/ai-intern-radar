@@ -571,3 +571,83 @@
   sources:
     - https://en.wikipedia.org/wiki/Razer_Inc.
     - https://www.linkedin.com/jobs/view/4499093797/
+
+- name: Manus AI
+  aliases: [Manus, 蝴蝶效应 Butterfly Effect]
+  category: ai_startup
+  region: 中国 / 新加坡
+  rating: high
+  checked: 2026-12-14
+  funding: 2026 年 10 月融资超过 5 亿美元，博裕资本、IDG 领投，腾讯、红杉中国（HSG）、真格跟投；彭博报道估值约 40 亿美元（公司未披露）
+  team: 通用 AI Agent 产品 Manus 的团队（母公司蝴蝶效应），此前获 Benchmark 投资
+  business: 面向全球用户的付费 AI Agent 产品；Meta 收购被叫停后独立运营
+  growth: 头部 AI Agent 公司，报道称在考虑香港上市
+  ownership: AI 产品与研究实习（Boss直聘，日薪 490–500 元）
+  risk: 估值数字来自媒体报道；被 Meta 收购后又分拆，股权和监管变化较多
+  sources:
+    - https://techcrunch.com/2026/10/08/chinas-manus-raises-over-500m-in-first-funding-round-since-split-with-meta/
+    - https://siliconangle.com/2026/10/08/ai-agent-developer-manus-raises-500m-at-reported-4b-valuation/
+
+- name: MiniMax
+  aliases: [稀宇科技, MiniMax 稀宇]
+  category: ai_startup
+  region: 中国（上海）
+  rating: high
+  checked: 2026-12-14
+  funding: 2026 年 1 月 9 日香港上市，募资约 6.2 亿美元；阿里巴巴、阿布扎比投资方参与基石
+  team: 国内「AI 六小虎」之一，自研大模型（海螺视频、Talkie 等产品）
+  business: 2025 年营收约 7900 万美元，同比增长 159%，七成以上来自海外；2026 年 2 月 ARR 超过 1.5 亿美元（公司披露）
+  growth: 海外收入占比高，适合海外市场方向
+  ownership: 海外市场实习生（上海，牛客）
+  risk: 仍在亏损，累计亏损较大
+  sources:
+    - https://siliconangle.com/2026/01/08/minimax-raises-619m-hong-kong-ipo-investor-appetite-generative-ai-remains-strong/
+    - https://kr-asia.com/minimaxs-arr-tops-usd-150-million-as-it-pivots-toward-an-ai-platform-model
+
+- name: 月之暗面 Kimi
+  aliases: [月之暗面, Moonshot AI, Kimi]
+  category: ai_startup
+  region: 中国（北京）
+  rating: high
+  checked: 2026-12-14
+  funding: 2026 年 5 月融资约 20 亿美元、估值超过 200 亿美元（美团龙珠领投）；7 月再融约 35 亿美元，报道估值约 350 亿美元
+  team: Kimi 大模型团队，国内「AI 六小虎」之一
+  business: 2026 年 4 月 ARR 超过 2 亿美元（报道）
+  growth: 路透报道 2026 年 9 月已秘密递交香港上市申请
+  ownership: AI 商务拓展实习（Boss直聘）
+  risk: 估值数字多为媒体报道；上市进度未定
+  sources:
+    - https://techcrunch.com/2026/05/07/chinas-moonshot-ai-raises-2b-at-20b-valuation-as-demand-for-open-source-ai-skyrockets
+    - https://technode.com/2026/06/08/kimi-reaches-30-billion-valuation-after-sixfold-increase-in-half-a-year/
+
+- name: 阶跃星辰
+  aliases: [StepFun]
+  category: ai_startup
+  region: 中国（上海）
+  rating: high
+  checked: 2026-12-14
+  funding: 2026 年 1 月 B+ 轮超过 50 亿元人民币（约 7.2 亿美元），腾讯、启明等老股东跟投；5 月报道再融约 25 亿美元，准备香港上市
+  team: 国内「AI 六小虎」之一；旷视联合创始人印奇出任董事长
+  business: 基础大模型和终端 Agent（与车企、手机厂商合作）
+  growth: 融资额在国内大模型公司中领先
+  ownership: 海外达人营销实习（Boss直聘）
+  risk: 5 月那轮融资尚未由公司确认
+  sources:
+    - https://technode.com/2026/01/26/shanghai-ai-unicorn-stepfun-raises-over-718-million-in-b-round/
+    - https://www.yicaiglobal.com/news/stepfun-to-raise-nearly-usd25-billion-as-chinese-ai-startup-advances-hong-kong-ipo
+
+- name: 爱诗科技 PixVerse
+  aliases: [爱诗科技, PixVerse, Aishi Technology]
+  category: ai_startup
+  region: 中国（北京），产品面向海外
+  rating: high
+  checked: 2026-12-14
+  funding: 2026 年 C 轮累计约 4.39 亿美元，估值超过 20 亿美元，阿里巴巴、鼎晖等参与
+  team: AI 视频生成模型团队，产品 PixVerse 主要面向海外用户
+  business: 2025 年底 ARR 超过 4000 万美元（公司披露）
+  growth: AI 视频赛道国内融资规模领先，海外增长岗位多
+  ownership: 海外增长运营实习（Boss直聘）
+  risk: 营收规模明显小于可灵等竞品；最新营收数据停在 2025 年底
+  sources:
+    - https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/
+    - https://equalocean.com/news/2026031221788-aishi-technology-secures-300m-chinas-biggest-ai-video-funding-round
