@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T13:45:00+00:00",
+ "updated_at": "2026-12-14T13:45:21+00:00",
  "patrol_date": "2026-12-14",
  "channels": {
   "shixiseng": {
@@ -143,21 +143,21 @@
    "name": "X（推特）",
    "kind": "patrol",
    "shown": 6,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "ok",
+   "note": "（12-13 检索）4 组搜索式（英文 hiring/intern/AI、founding/YC intern、中文 招聘实习 AI、web3）切「最新」+ since:2026-11-30。结果多为岗位聚合号转发、印度/尼日利亚/巴黎线下岗，或已评为低的公司（Hotcoin、PicWiz、KCEX），无可收",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 80,
+   "collected": 0
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
    "shown": 32,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "ok",
+   "note": "（12-13 检索）上海 / 香港 / 深圳 × AI 实习关键词，Internship + 过去两周 + 按最新；国内结果大多与实习僧重复。新收：Binance 增长运营（香港远程）、字节 BytePlus 战略实习（香港）、京东香港品类实习、美图校园大使（远程兼职）、Razer BD 实习（深圳）。英国远程结果多为中介（theInterna、Apply4U），不收",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 160,
+   "collected": 5
   },
   "boss": {
    "name": "Boss 直聘",
@@ -173,11 +173,11 @@
    "name": "Wellfound",
    "kind": "patrol",
    "shown": 0,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "login_required",
+   "note": "（12-13 检索）未登录，无法筛选实习",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 0,
+   "collected": 0
   },
   "jobsdb": {
    "name": "JobsDB 香港",
@@ -193,11 +193,11 @@
    "name": "CTgoodjobs 香港",
    "kind": "patrol",
    "shown": 0,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "captcha",
+   "note": "（12-13 检索）沿用上次：人机验证，按规则不尝试",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 0,
+   "collected": 0
   },
   "jike": {
    "name": "即刻",
@@ -233,11 +233,11 @@
    "name": "小红书",
    "kind": "patrol",
    "shown": 0,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "login_required",
+   "note": "（12-13 检索）未登录（跳转 rednote.com 国际版）",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 0,
+   "collected": 0
   },
   "exchange": {
    "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
@@ -263,11 +263,11 @@
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
    "shown": 1,
-   "status": "missing",
-   "note": "巡检报告里没有这个渠道",
+   "status": "not_run",
+   "note": "（12-13 检索）本次补跑未覆盖",
    "at": "2026-12-14",
-   "seen": null,
-   "collected": null
+   "seen": 0,
+   "collected": 0
   },
   "incubator_boards": {
    "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed、General Catalyst、Antler）",
@@ -284,10 +284,10 @@
    "kind": "patrol",
    "shown": 0,
    "at": "2026-12-14",
-   "status": "missing",
-   "seen": null,
-   "collected": null,
-   "note": "巡检报告里没有这个渠道"
+   "status": "ok",
+   "seen": 70,
+   "collected": 0,
+   "note": "（12-13 检索）英国 / 全球远程 + 过去 1–2 周：多为中介或伦敦线下非 AI 公司，无可收"
   }
  }
 }
