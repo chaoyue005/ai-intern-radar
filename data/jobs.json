@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated_at": "2026-12-13T21:58:49+00:00",
+  "updated_at": "2026-12-14T13:44:59+00:00",
   "total": 388,
   "crawled_at": "2026-12-13T21:35:17+00:00",
   "remote": 77,
@@ -29,10 +29,10 @@
    "1adb026e9a19",
    "4b25fd63bd2d"
   ],
-  "startup_list": 56,
+  "startup_list": 57,
   "overseas_list": 4,
   "big_tech_list": 196,
-  "other_list": 87,
+  "other_list": 86,
   "sme_list": 28,
   "overseas_onsite": 3,
   "vetted_companies": 38,
@@ -43,20 +43,21 @@
    "high": 183
   },
   "older_shown": 0,
-  "older_hidden": 213,
-  "posted_7d": 213,
+  "older_hidden": 203,
+  "posted_7d": 211,
   "by_source": {
-   "shixiseng": 331,
+   "shixiseng": 330,
    "linkedin": 32,
-   "himalayas": 7,
+   "himalayas": 6,
    "x": 6,
+   "jobsdb": 4,
    "nowcoder": 4,
-   "jobsdb": 3,
    "greenhouse": 2,
    "ashby": 2,
-   "dejob": 1
+   "dejob": 1,
+   "vc_board": 1
   },
-  "added_today": 13,
+  "added_today": 14,
   "removed_7d": 289,
   "companies": 218,
   "sources": []
@@ -153,7 +154,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.7,
+   "score": 221.3,
    "also_cities": [
     "广州"
    ],
@@ -251,7 +252,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.7,
+   "score": 221.3,
    "older": false,
    "list": "startup"
   },
@@ -346,7 +347,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.7,
+   "score": 221.3,
    "also_cities": [
     "杭州"
    ],
@@ -444,7 +445,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.7,
+   "score": 221.3,
    "older": false,
    "list": "startup"
   },
@@ -539,7 +540,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.7,
+   "score": 221.3,
    "older": false,
    "list": "startup"
   },
@@ -634,7 +635,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.3,
+   "score": 221.0,
    "older": false,
    "list": "startup"
   },
@@ -729,7 +730,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.3,
+   "score": 221.0,
    "older": false,
    "list": "startup"
   },
@@ -824,7 +825,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 221.3,
+   "score": 221.0,
    "older": false,
    "list": "startup"
   },
@@ -919,7 +920,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 206.0,
+   "score": 205.7,
    "older": false,
    "list": "startup",
    "top_pick": 17,
@@ -1027,7 +1028,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 199.7,
+   "score": 199.3,
    "older": false,
    "list": "startup"
   },
@@ -1107,7 +1108,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 199.3,
+   "score": 199.0,
    "older": false,
    "list": "startup"
   },
@@ -1187,7 +1188,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 199.0,
+   "score": 198.7,
    "older": false,
    "list": "startup"
   },
@@ -1267,7 +1268,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 198.7,
+   "score": 198.3,
    "older": false,
    "list": "startup"
   },
@@ -1347,7 +1348,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 198.3,
+   "score": 198.0,
    "older": false,
    "list": "startup"
   },
@@ -1435,7 +1436,7 @@
     ]
    },
    "status": "open",
-   "score": 196.3,
+   "score": 196.0,
    "older": false,
    "list": "startup"
   },
@@ -1523,7 +1524,7 @@
     ]
    },
    "status": "open",
-   "score": 196.3,
+   "score": 196.0,
    "also_cities": [
     "上海"
    ],
@@ -1614,7 +1615,7 @@
     ]
    },
    "status": "open",
-   "score": 196.3,
+   "score": 196.0,
    "also_cities": [
     "杭州"
    ],
@@ -1705,7 +1706,7 @@
     ]
    },
    "status": "open",
-   "score": 196.3,
+   "score": 196.0,
    "also_cities": [
     "杭州"
    ],
@@ -1788,7 +1789,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 196.3,
+   "score": 196.0,
    "older": false,
    "list": "startup"
   },
@@ -1868,168 +1869,8 @@
     ]
    },
    "status": "older_hidden",
-   "score": 195.7,
+   "score": 195.3,
    "older": false,
-   "list": "startup"
-  },
-  {
-   "id": "ee799449d49f",
-   "title": "Business Development & Marketing Intern /业务增长与市场营销实习",
-   "apply_url": "https://www.shixiseng.com/intern/inn_mtlz0qgsstin",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海 远程",
-   "lane": "remote",
-   "china_city": "上海",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "growth",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": 403,
-   "description": "An Opportunity to Build Something New\nMost internships let you learn about an organisation. This one lets you help grow a real consulting business.\nYou will support Advance Consulting with target-company research, content, visibility, professional events and outreach.\nAbout Advance Consulting\nFor more than 20 years, Advance Consulting has helped organisations and professionals communicate, collaborate and perform more effectively across China and Asia.\nWe have supported 150+ organisations, including LVMH, Sony and Morgan Stanley, and worked on Masters and MBA programs with Fudan University.\nWhy This Opportunity?\n· Work directly with the founder of Advance Consulting and a bilingual executive coach and facilitator with 20+ years' experience in China and Asia.\n· See how a consulting business develops clients and creates opportunities.\n· Produce real outputs including research, content and event support.\n· Gain exposure to multinational organisations and HR/L&D audiences.\nWhat You Will Do\n1. Target Companies & Business Development\n· Research target companies and relevant HR, L&D and business contacts.\n· Help organise and improve our CRM/contact database.\n· Prepare background research for outreach.\n2. Content & Visibility\n· Turn consulting ideas and workshop insights into useful content.\n· Support LinkedIn, WeChat and other digital content.\n· Repurpose existing materials into posts and short-form content.\n· Use AI tools to improve research and productivity.\n3. Events & Outreach\n· Help prepare targeted events for HR and business audiences.\n· Support attendee research, invitations, registration and follow-up.\nWho We Are Looking For？\nEligibility / 申请条件\nMust be currently enrolled at a university in mainland China and remain a registered student throughout the internship.\n申请者须为中国大陆高校在读学生，并在整个实习期间保持在校生身份。\n· Current university students, final-year students or recent graduates.\n· Curious about business, communication, leadership, marketing or entrepreneurship.\n· Proactive, organised and comfortable working independently.\n· Native Chinese communication skills; good working English preferred.\nInternship Details\n· Start: End November 2026\n· Duration: Initial 3 months\n· Remote and flexible\n· Approx. 2 days per week / 15–20 hours\n· Paid internship\nShortlisted candidates will be invited to complete a short practical task at the next stage of the application process.",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "AdvanceConsulting",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": "15人以下",
-    "funding_text": null,
-    "trust": {
-     "level": "low",
-     "vetted": false,
-     "why": [
-      "团队 15人以下"
-     ]
-    }
-   },
-   "posted_at": "2026-11-12",
-   "deadline": "2026-12-13",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "120-150/天",
-    "min": 120.0,
-    "max": 150.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "3天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "zombie",
-   "score": 195.0,
-   "list": "startup"
-  },
-  {
-   "id": "5f29a560fed6",
-   "title": "AI销售猎头实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_npt2axvawquj",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "广州 远程",
-   "lane": "remote",
-   "china_city": "广州",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "gtm",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": 929,
-   "description": "你将深度参与：\n客户需求解码：与企业客户对接，拆解AI/科技领域的高端人才画像，理解商业决策背后的真实逻辑；\n人才猎寻与评估：运用数据库、社交网络及AI智能推荐工具，主动寻访候选人，参与专业面试与背景调研；\n全流程推进：协调客户与候选人的沟通节奏，跟进薪酬洽谈及入职衔接（全程由导师带教，无需独立承担最终责任）；\n行业深耕：持续追踪AI/科技前沿趋势，积累细分领域人才地图，建立自己的行业洞察坐标系；\n智能工具实战：熟练使用自研AI Agent工具，用算法提升人才匹配效率，让技术成为你的竞争力杠杆。\n这不是一份普通的实习——\n✖ 不复制粘贴、不端茶倒水、不做透明人\n✖ 不设“安全区”任务，每天都有新关卡\n✖ 不让你在沉默中度过每一天\n我们给你的，是真正的“实战舱”：\n🔥 认知破圈——直接参与AI与商业决策的碰撞现场，旁观CEO战略推演，听CTO拆解技术拐点，你的视野将被反复刷新。\n🛠 AI武装到指尖——用ChatGPT训练商业敏感度，用智能工具生成人才报告，让AI成为你的第二大脑，提前掌握未来职场的核心技能。\n🎯 真实挑战——独立操盘人才Mapping，设计面试策略，你的方案有机会直达企业高管桌面。失败？那是成长的加速包。\n💡 快乐成长——高强度用脑，也讲究工作与生活平衡。你带走的不只是时薪，更是认知资产、行业人脉和可迁移的能力体系。\n我们寻找这样的你：\n✅ 对商业逻辑有“吃不饱”的好奇心\n✅ 善于在海量信息中快速抓取关键价值\n✅ 把解决复杂问题当成天然乐趣\n✅ 相信AI能放大个人能力，并愿意亲手验证\n温馨提示：如果你只想安稳度日，这里可能不适合——因为每一分钟，都在为你的履历加注未来溢价。\n即刻投递，开启你的“非典型”实习之旅。\n（工作地点：佛山/深圳/广州，每周至少到岗3天，持续3个月以上优先）",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "TTC",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": "150-500人",
-    "funding_text": "A轮",
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "A轮",
-      "150-500人",
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-07-31",
-   "deadline": "2026-12-13",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "150-300/天",
-    "min": 150.0,
-    "max": 300.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "zombie",
-   "score": 195.0,
    "list": "startup"
   },
   {
@@ -2104,7 +1945,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 194.7,
+   "score": 194.3,
    "older": false,
    "list": "startup"
   },
@@ -2192,7 +2033,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 194.0,
+   "score": 193.7,
    "also_cities": [],
    "older": false,
    "list": "startup"
@@ -2281,7 +2122,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 194.0,
+   "score": 193.7,
    "older": false,
    "list": "startup"
   },
@@ -2370,7 +2211,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 191.3,
+   "score": 191.0,
    "older": false,
    "list": "sme"
   },
@@ -2534,9 +2375,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 190.0,
-   "older": false,
    "list": "startup"
   },
   {
@@ -2627,7 +2467,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 189.3,
+   "score": 189.0,
    "older": false,
    "list": "overseas"
   },
@@ -2720,7 +2560,7 @@
     ]
    },
    "status": "open",
-   "score": 183.7,
+   "score": 183.3,
    "older": false,
    "list": "startup"
   },
@@ -2800,7 +2640,7 @@
     ]
    },
    "status": "open",
-   "score": 183.3,
+   "score": 183.0,
    "older": false,
    "list": "startup"
   },
@@ -2890,7 +2730,7 @@
     ]
    },
    "status": "open",
-   "score": 183.0,
+   "score": 182.7,
    "older": false,
    "list": "sme"
   },
@@ -2970,7 +2810,7 @@
     ]
    },
    "status": "open",
-   "score": 182.0,
+   "score": 181.7,
    "older": false,
    "list": "startup"
   },
@@ -3058,7 +2898,7 @@
     ]
    },
    "status": "open",
-   "score": 181.7,
+   "score": 181.3,
    "older": false,
    "list": "startup"
   },
@@ -3153,7 +2993,7 @@
     ]
    },
    "status": "open",
-   "score": 180.7,
+   "score": 180.3,
    "older": false,
    "list": "sme",
    "top_pick": 2,
@@ -3260,7 +3100,7 @@
     ]
    },
    "status": "open",
-   "score": 180.7,
+   "score": 180.3,
    "older": false,
    "list": "startup"
   },
@@ -3340,7 +3180,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 179.7,
+   "score": 179.3,
    "older": false,
    "list": "startup"
   },
@@ -3428,7 +3268,7 @@
     ]
    },
    "status": "open",
-   "score": 176.3,
+   "score": 176.0,
    "also_cities": [
     "北京"
    ],
@@ -3507,7 +3347,7 @@
     ]
    },
    "status": "open",
-   "score": 175.7,
+   "score": 175.3,
    "older": false,
    "list": "startup"
   },
@@ -3588,6 +3428,85 @@
     ]
    },
    "status": "zombie",
+   "score": 175.0,
+   "list": "startup"
+  },
+  {
+   "id": "ee799449d49f",
+   "title": "Business Development & Marketing Intern /业务增长与市场营销实习",
+   "apply_url": "https://www.shixiseng.com/intern/inn_mtlz0qgsstin",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海 远程",
+   "lane": "remote",
+   "china_city": "上海",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": 403,
+   "description": "An Opportunity to Build Something New\nMost internships let you learn about an organisation. This one lets you help grow a real consulting business.\nYou will support Advance Consulting with target-company research, content, visibility, professional events and outreach.\nAbout Advance Consulting\nFor more than 20 years, Advance Consulting has helped organisations and professionals communicate, collaborate and perform more effectively across China and Asia.\nWe have supported 150+ organisations, including LVMH, Sony and Morgan Stanley, and worked on Masters and MBA programs with Fudan University.\nWhy This Opportunity?\n· Work directly with the founder of Advance Consulting and a bilingual executive coach and facilitator with 20+ years' experience in China and Asia.\n· See how a consulting business develops clients and creates opportunities.\n· Produce real outputs including research, content and event support.\n· Gain exposure to multinational organisations and HR/L&D audiences.\nWhat You Will Do\n1. Target Companies & Business Development\n· Research target companies and relevant HR, L&D and business contacts.\n· Help organise and improve our CRM/contact database.\n· Prepare background research for outreach.\n2. Content & Visibility\n· Turn consulting ideas and workshop insights into useful content.\n· Support LinkedIn, WeChat and other digital content.\n· Repurpose existing materials into posts and short-form content.\n· Use AI tools to improve research and productivity.\n3. Events & Outreach\n· Help prepare targeted events for HR and business audiences.\n· Support attendee research, invitations, registration and follow-up.\nWho We Are Looking For？\nEligibility / 申请条件\nMust be currently enrolled at a university in mainland China and remain a registered student throughout the internship.\n申请者须为中国大陆高校在读学生，并在整个实习期间保持在校生身份。\n· Current university students, final-year students or recent graduates.\n· Curious about business, communication, leadership, marketing or entrepreneurship.\n· Proactive, organised and comfortable working independently.\n· Native Chinese communication skills; good working English preferred.\nInternship Details\n· Start: End November 2026\n· Duration: Initial 3 months\n· Remote and flexible\n· Approx. 2 days per week / 15–20 hours\n· Paid internship\nShortlisted candidates will be invited to complete a short practical task at the next stage of the application process.",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "AdvanceConsulting",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "15人以下",
+    "funding_text": null,
+    "trust": {
+     "level": "low",
+     "vetted": false,
+     "why": [
+      "团队 15人以下"
+     ]
+    }
+   },
+   "posted_at": "2026-11-12",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "120-150/天",
+    "min": 120.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "3天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "closed",
    "score": 175.0,
    "list": "startup"
   },
@@ -3746,6 +3665,87 @@
     ]
    },
    "status": "zombie",
+   "score": 175.0,
+   "list": "startup"
+  },
+  {
+   "id": "5f29a560fed6",
+   "title": "AI销售猎头实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_npt2axvawquj",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "广州 远程",
+   "lane": "remote",
+   "china_city": "广州",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": 929,
+   "description": "你将深度参与：\n客户需求解码：与企业客户对接，拆解AI/科技领域的高端人才画像，理解商业决策背后的真实逻辑；\n人才猎寻与评估：运用数据库、社交网络及AI智能推荐工具，主动寻访候选人，参与专业面试与背景调研；\n全流程推进：协调客户与候选人的沟通节奏，跟进薪酬洽谈及入职衔接（全程由导师带教，无需独立承担最终责任）；\n行业深耕：持续追踪AI/科技前沿趋势，积累细分领域人才地图，建立自己的行业洞察坐标系；\n智能工具实战：熟练使用自研AI Agent工具，用算法提升人才匹配效率，让技术成为你的竞争力杠杆。\n这不是一份普通的实习——\n✖ 不复制粘贴、不端茶倒水、不做透明人\n✖ 不设“安全区”任务，每天都有新关卡\n✖ 不让你在沉默中度过每一天\n我们给你的，是真正的“实战舱”：\n🔥 认知破圈——直接参与AI与商业决策的碰撞现场，旁观CEO战略推演，听CTO拆解技术拐点，你的视野将被反复刷新。\n🛠 AI武装到指尖——用ChatGPT训练商业敏感度，用智能工具生成人才报告，让AI成为你的第二大脑，提前掌握未来职场的核心技能。\n🎯 真实挑战——独立操盘人才Mapping，设计面试策略，你的方案有机会直达企业高管桌面。失败？那是成长的加速包。\n💡 快乐成长——高强度用脑，也讲究工作与生活平衡。你带走的不只是时薪，更是认知资产、行业人脉和可迁移的能力体系。\n我们寻找这样的你：\n✅ 对商业逻辑有“吃不饱”的好奇心\n✅ 善于在海量信息中快速抓取关键价值\n✅ 把解决复杂问题当成天然乐趣\n✅ 相信AI能放大个人能力，并愿意亲手验证\n温馨提示：如果你只想安稳度日，这里可能不适合——因为每一分钟，都在为你的履历加注未来溢价。\n即刻投递，开启你的“非典型”实习之旅。\n（工作地点：佛山/深圳/广州，每周至少到岗3天，持续3个月以上优先）",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "TTC",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "150-500人",
+    "funding_text": "A轮",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "A轮",
+      "150-500人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-07-31",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "150-300/天",
+    "min": 150.0,
+    "max": 300.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "closed",
    "score": 175.0,
    "list": "startup"
   },
@@ -4235,7 +4235,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 174.0,
+   "score": 173.7,
    "older": false,
    "list": "startup"
   },
@@ -4311,7 +4311,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 172.3,
+   "score": 172.0,
    "also_cities": [
     "上海"
    ],
@@ -4390,7 +4390,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 171.0,
+   "score": 170.7,
    "older": false,
    "list": "startup"
   },
@@ -4466,7 +4466,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 171.0,
+   "score": 170.7,
    "older": false,
    "list": "startup"
   },
@@ -4542,7 +4542,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 171.0,
+   "score": 170.7,
    "older": false,
    "list": "startup"
   },
@@ -4844,7 +4844,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 163.7,
+   "score": 163.3,
    "older": false,
    "list": "web3"
   },
@@ -4923,7 +4923,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 163.3,
+   "score": 163.0,
    "older": false,
    "list": "startup"
   },
@@ -5005,7 +5005,7 @@
     "unverified": []
    },
    "status": "closed",
-   "score": 158.3,
+   "score": 158.0,
    "list": "other"
   },
   {
@@ -5097,7 +5097,7 @@
     "unverified": []
    },
    "status": "closed",
-   "score": 153.3,
+   "score": 153.0,
    "list": "startup"
   },
   {
@@ -5176,7 +5176,7 @@
     ]
    },
    "status": "open",
-   "score": 152.7,
+   "score": 152.3,
    "older": false,
    "list": "other"
   },
@@ -5256,7 +5256,7 @@
     ]
    },
    "status": "open",
-   "score": 152.0,
+   "score": 151.7,
    "older": false,
    "list": "sme"
   },
@@ -5336,7 +5336,7 @@
     ]
    },
    "status": "open",
-   "score": 150.7,
+   "score": 150.3,
    "older": false,
    "list": "other"
   },
@@ -5416,7 +5416,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 149.7,
+   "score": 149.3,
    "older": false,
    "list": "other"
   },
@@ -5496,7 +5496,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 149.3,
+   "score": 149.0,
    "older": false,
    "list": "sme"
   },
@@ -5574,7 +5574,7 @@
     ]
    },
    "status": "open",
-   "score": 148.7,
+   "score": 148.3,
    "older": false,
    "list": "web3"
   },
@@ -5656,7 +5656,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 148.7,
+   "score": 148.3,
    "older": false,
    "list": "web3"
   },
@@ -5736,7 +5736,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 148.7,
+   "score": 148.3,
    "older": false,
    "list": "other"
   },
@@ -5817,7 +5817,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 148.7,
+   "score": 148.3,
    "older": false,
    "list": "other"
   },
@@ -5911,7 +5911,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 147.3,
+   "score": 147.0,
    "older": false,
    "list": "web3"
   },
@@ -5987,7 +5987,7 @@
     ]
    },
    "status": "open",
-   "score": 147.0,
+   "score": 146.7,
    "older": false,
    "list": "other"
   },
@@ -6063,7 +6063,7 @@
     ]
    },
    "status": "open",
-   "score": 145.7,
+   "score": 145.3,
    "older": false,
    "list": "other"
   },
@@ -6141,7 +6141,7 @@
     ]
    },
    "status": "open",
-   "score": 145.7,
+   "score": 145.3,
    "older": false,
    "list": "sme"
   },
@@ -6322,85 +6322,6 @@
    "list": "web3"
   },
   {
-   "id": "0880c8e3bd2c",
-   "title": "市场部实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_38yrum1kmxj7",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海",
-   "lane": "remote",
-   "china_city": "上海",
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "marketing",
-   "semi_technical": false,
-   "sector": "other",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "🏢公司介绍\nNEXUS Automotive International SA 总部位于瑞士日内瓦，是全球最大的汽车独立后市场国际采购集团。\n•集团合并营业额：560 亿欧元（约 4200 亿人民币） \n•集团由全球各市场头部汽车后市场经销商企业联合组建，以全球资源共享、行业圈关系拓展、区域中心采销，及技术投资、线上线下技术培训、数据整合等其他增值服务业务为主要核心点，吸引全球汽车后市场同行加入\n•业务覆盖全球 146 个国家，拥有 4100 + 会员企业，与 100 余家国际知名汽车零部件供应商（如博世，采埃孚，马勒，舍弗勒等）深度合作\n•在巴黎、达拉斯、上海、迪拜、圣保罗等设立区域办公室，团队来自 20 余个国家，国际化氛围浓厚\nNEXMENTO 为集团中国分部，主要负责亚洲区域业务拓展、品牌建设及各类市场活动落地。\n📍岗位基础信息\n•工作地点：上海｜虹桥核心商务区，近虹桥火车站地铁站\n•薪资待遇：200元 / 天 + 餐补 20 元 / 天 + 交通补贴 10 元 / 天，按实际出勤核算，按月发放\n•预计入职：2026 年 10 月\n•出勤要求：每周线下到岗≥3 天，实习最少 3 - 6 个月，可长期实习优先；除特殊情况，不支持远程办公\n📋工作职责\n1.宣传物料支持：市场宣传物料、活动素材修改排版，完成基础设计相关工作\n2.市场活动执行：协助线上 / 线下市场活动筹备与落地，包含资料准备、现场协调、会后资料整理\n3.业务数据处理：季度收集校验客户采购业务数据，完成整理归档与系统上传\n4.业务跟踪：协助业务开发同事进行业务跟踪，需要时联系客户\n5.项目协同支持：协助纳学苑、纳川、纳途等内部项目的筹备及执行工作\n✅任职要求\n1.本科 / 硕士在校学生；市场营销、广告、设计、商务类相关专业优先，有汽车行 \n2.具备基础文案能力，熟练各类工具处理资料；有新媒体、市场活动实习经历优先\n3.英语可熟练读写商务邮件，可对接海外总部，CET‑6 优先\n4.Office 办公软件熟练，Excel 基础操作扎实，工作细心，具备信息整理、基础分析能力\n5.沟通表达良好，主动好学，团队协作强，可同时处理多项任务\n6.适配小团队节奏，独立工作也能保持高效\n7.可接受少量国内短途出差（频次低，差旅按公司制度报销）\n🎁实习收获\n✅ 国际化平台：接触欧洲成熟市场工作模式，对接多国同事，获取汽车后市场一手行业资讯\n✅ 全流程项目历练：深度参与新媒体、市场活动、跨区域项目，跟进从策划到落地完整链路\n✅ 多元能力实操：新媒体运营、活动执行、中英文商务沟通、数据处理、跨团队协同\n✅ 行业人脉积累：对接行业资深从业者，拓宽行业视野\n✅ 实习保障：开具正式实习证明；表现优秀可参与转正评估（转正以公司 HC 编制为准）\n✅ 轻松包容的团队氛围",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "Nexmento",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-12",
-   "deadline": "2026-12-13",
-   "first_seen": "2026-12-10",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "180-250/天",
-    "min": 180.0,
-    "max": 250.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "3天/周",
-   "months_text": "6个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [
-     "远程/签证由描述推断"
-    ],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "zombie",
-   "score": 145.0,
-   "list": "other"
-  },
-  {
    "id": "094aa6bd2eed",
    "title": "内容运营",
    "apply_url": "https://www.shixiseng.com/intern/inn_u4czlepvacjv",
@@ -6565,7 +6486,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 144.0,
+   "score": 143.7,
    "older": false,
    "list": "web3"
   },
@@ -6656,7 +6577,7 @@
     ]
    },
    "status": "open",
-   "score": 143.7,
+   "score": 143.3,
    "older": false,
    "list": "startup"
   },
@@ -6734,7 +6655,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 142.7,
+   "score": 142.3,
    "older": false,
    "list": "web3"
   },
@@ -6810,7 +6731,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 142.7,
+   "score": 142.3,
    "also_cities": [],
    "older": false,
    "list": "other"
@@ -6887,9 +6808,83 @@
     ]
    },
    "status": "older_hidden",
-   "score": 142.3,
+   "score": 142.0,
    "older": false,
    "list": "other"
+  },
+  {
+   "id": "8ab412b7b33f",
+   "title": "Digital Marketing Intern",
+   "apply_url": "https://hk.jobsdb.com/job/96464311",
+   "apply_method": "jobsdb",
+   "source": "jobsdb",
+   "location": "Hong Kong SAR (Remote)",
+   "lane": "remote",
+   "china_city": "Hong Kong",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "面向跑步者、跑步教练和跑鞋品牌 / 零售商的营销实习：社媒内容创作；SEO、SEM、GEO、ASO 提升可见度；支持 PPC、Google Ads、Meta 投放；制定并执行 B2B 获客策略；参与市场活动。JD 写明「不是打杂」。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Movaia Tech",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-14",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 140.0,
+   "older": false,
+   "list": "startup"
   },
   {
    "id": "23322e746a01",
@@ -7038,7 +7033,7 @@
     ]
    },
    "status": "open",
-   "score": 139.7,
+   "score": 139.3,
    "older": false,
    "list": "overseas"
   },
@@ -7130,7 +7125,7 @@
     ]
    },
    "status": "open",
-   "score": 139.3,
+   "score": 139.0,
    "older": false,
    "list": "overseas",
    "top_pick": 16,
@@ -7248,7 +7243,7 @@
     ]
    },
    "status": "open",
-   "score": 138.7,
+   "score": 138.3,
    "older": false,
    "list": "bigtech"
   },
@@ -7332,7 +7327,7 @@
     ]
    },
    "status": "open",
-   "score": 138.7,
+   "score": 138.3,
    "older": false,
    "list": "startup"
   },
@@ -7404,7 +7399,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 138.3,
+   "score": 138.0,
    "older": false,
    "list": "other"
   },
@@ -7484,7 +7479,7 @@
     ]
    },
    "status": "open",
-   "score": 134.3,
+   "score": 134.0,
    "older": false,
    "list": "other"
   },
@@ -7564,7 +7559,7 @@
     ]
    },
    "status": "open",
-   "score": 134.0,
+   "score": 133.7,
    "older": false,
    "list": "other"
   },
@@ -7644,7 +7639,7 @@
     ]
    },
    "status": "open",
-   "score": 134.0,
+   "score": 133.7,
    "older": false,
    "list": "other"
   },
@@ -7724,7 +7719,7 @@
     ]
    },
    "status": "open",
-   "score": 134.0,
+   "score": 133.7,
    "older": false,
    "list": "other"
   },
@@ -7804,7 +7799,7 @@
     ]
    },
    "status": "open",
-   "score": 133.7,
+   "score": 133.3,
    "older": false,
    "list": "other"
   },
@@ -7884,7 +7879,7 @@
     ]
    },
    "status": "open",
-   "score": 133.7,
+   "score": 133.3,
    "also_cities": [
     "广州",
     "北京"
@@ -7968,7 +7963,7 @@
     ]
    },
    "status": "open",
-   "score": 133.7,
+   "score": 133.3,
    "older": false,
    "list": "other"
   },
@@ -8050,7 +8045,7 @@
     ]
    },
    "status": "open",
-   "score": 133.3,
+   "score": 133.0,
    "older": false,
    "list": "sme"
   },
@@ -8124,7 +8119,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 133.0,
+   "score": 132.7,
    "older": false,
    "list": "overseas"
   },
@@ -8200,7 +8195,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 132.0,
+   "score": 131.7,
    "older": false,
    "list": "overseas"
   },
@@ -8276,7 +8271,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 132.0,
+   "score": 131.7,
    "older": false,
    "list": "overseas"
   },
@@ -8352,7 +8347,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 132.0,
+   "score": 131.7,
    "older": false,
    "list": "overseas"
   },
@@ -8432,7 +8427,7 @@
     ]
    },
    "status": "open",
-   "score": 132.0,
+   "score": 131.7,
    "older": false,
    "list": "sme"
   },
@@ -8512,7 +8507,7 @@
     ]
    },
    "status": "open",
-   "score": 131.7,
+   "score": 131.3,
    "older": false,
    "list": "other"
   },
@@ -8592,7 +8587,7 @@
     ]
    },
    "status": "open",
-   "score": 131.3,
+   "score": 131.0,
    "older": false,
    "list": "other"
   },
@@ -8672,7 +8667,7 @@
     ]
    },
    "status": "open",
-   "score": 131.3,
+   "score": 131.0,
    "older": false,
    "list": "other"
   },
@@ -8752,7 +8747,7 @@
     ]
    },
    "status": "open",
-   "score": 130.7,
+   "score": 130.3,
    "older": false,
    "list": "other"
   },
@@ -8832,7 +8827,7 @@
     ]
    },
    "status": "open",
-   "score": 130.7,
+   "score": 130.3,
    "older": false,
    "list": "other"
   },
@@ -8914,7 +8909,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 129.0,
+   "score": 128.7,
    "older": false,
    "list": "sme"
   },
@@ -8990,7 +8985,7 @@
     ]
    },
    "status": "open",
-   "score": 129.0,
+   "score": 128.7,
    "older": false,
    "list": "other"
   },
@@ -9066,7 +9061,7 @@
     ]
    },
    "status": "open",
-   "score": 129.0,
+   "score": 128.7,
    "also_cities": [
     "杭州"
    ],
@@ -9145,7 +9140,7 @@
     ]
    },
    "status": "open",
-   "score": 129.0,
+   "score": 128.7,
    "older": false,
    "list": "other"
   },
@@ -9225,7 +9220,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 128.7,
+   "score": 128.3,
    "older": false,
    "list": "other"
   },
@@ -9305,7 +9300,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 128.7,
+   "score": 128.3,
    "older": false,
    "list": "other"
   },
@@ -9381,7 +9376,7 @@
     ]
    },
    "status": "open",
-   "score": 128.3,
+   "score": 128.0,
    "older": false,
    "list": "other"
   },
@@ -9458,7 +9453,7 @@
     ]
    },
    "status": "open",
-   "score": 127.7,
+   "score": 127.3,
    "older": false,
    "list": "sme"
   },
@@ -9539,7 +9534,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 127.7,
+   "score": 127.3,
    "older": false,
    "list": "other"
   },
@@ -9779,6 +9774,85 @@
     ]
    },
    "status": "zombie",
+   "score": 125.0,
+   "list": "other"
+  },
+  {
+   "id": "0880c8e3bd2c",
+   "title": "市场部实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_38yrum1kmxj7",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海",
+   "lane": "remote",
+   "china_city": "上海",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "🏢公司介绍\nNEXUS Automotive International SA 总部位于瑞士日内瓦，是全球最大的汽车独立后市场国际采购集团。\n•集团合并营业额：560 亿欧元（约 4200 亿人民币） \n•集团由全球各市场头部汽车后市场经销商企业联合组建，以全球资源共享、行业圈关系拓展、区域中心采销，及技术投资、线上线下技术培训、数据整合等其他增值服务业务为主要核心点，吸引全球汽车后市场同行加入\n•业务覆盖全球 146 个国家，拥有 4100 + 会员企业，与 100 余家国际知名汽车零部件供应商（如博世，采埃孚，马勒，舍弗勒等）深度合作\n•在巴黎、达拉斯、上海、迪拜、圣保罗等设立区域办公室，团队来自 20 余个国家，国际化氛围浓厚\nNEXMENTO 为集团中国分部，主要负责亚洲区域业务拓展、品牌建设及各类市场活动落地。\n📍岗位基础信息\n•工作地点：上海｜虹桥核心商务区，近虹桥火车站地铁站\n•薪资待遇：200元 / 天 + 餐补 20 元 / 天 + 交通补贴 10 元 / 天，按实际出勤核算，按月发放\n•预计入职：2026 年 10 月\n•出勤要求：每周线下到岗≥3 天，实习最少 3 - 6 个月，可长期实习优先；除特殊情况，不支持远程办公\n📋工作职责\n1.宣传物料支持：市场宣传物料、活动素材修改排版，完成基础设计相关工作\n2.市场活动执行：协助线上 / 线下市场活动筹备与落地，包含资料准备、现场协调、会后资料整理\n3.业务数据处理：季度收集校验客户采购业务数据，完成整理归档与系统上传\n4.业务跟踪：协助业务开发同事进行业务跟踪，需要时联系客户\n5.项目协同支持：协助纳学苑、纳川、纳途等内部项目的筹备及执行工作\n✅任职要求\n1.本科 / 硕士在校学生；市场营销、广告、设计、商务类相关专业优先，有汽车行 \n2.具备基础文案能力，熟练各类工具处理资料；有新媒体、市场活动实习经历优先\n3.英语可熟练读写商务邮件，可对接海外总部，CET‑6 优先\n4.Office 办公软件熟练，Excel 基础操作扎实，工作细心，具备信息整理、基础分析能力\n5.沟通表达良好，主动好学，团队协作强，可同时处理多项任务\n6.适配小团队节奏，独立工作也能保持高效\n7.可接受少量国内短途出差（频次低，差旅按公司制度报销）\n🎁实习收获\n✅ 国际化平台：接触欧洲成熟市场工作模式，对接多国同事，获取汽车后市场一手行业资讯\n✅ 全流程项目历练：深度参与新媒体、市场活动、跨区域项目，跟进从策划到落地完整链路\n✅ 多元能力实操：新媒体运营、活动执行、中英文商务沟通、数据处理、跨团队协同\n✅ 行业人脉积累：对接行业资深从业者，拓宽行业视野\n✅ 实习保障：开具正式实习证明；表现优秀可参与转正评估（转正以公司 HC 编制为准）\n✅ 轻松包容的团队氛围",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Nexmento",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-12",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-10",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "180-250/天",
+    "min": 180.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "3天/周",
+   "months_text": "6个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [
+     "远程/签证由描述推断"
+    ],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "closed",
    "score": 125.0,
    "list": "other"
   },
@@ -12387,7 +12461,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 121.7,
+   "score": 121.3,
    "older": false,
    "list": "other"
   },
@@ -13069,7 +13143,7 @@
     ]
    },
    "status": "open",
-   "score": 119.7,
+   "score": 119.3,
    "older": false,
    "list": "bigtech"
   },
@@ -13307,7 +13381,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 113.3,
+   "score": 113.0,
    "older": false,
    "list": "overseas"
   },
@@ -13399,7 +13473,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 113.3,
+   "score": 113.0,
    "older": false,
    "list": "overseas"
   },
@@ -13491,7 +13565,7 @@
     ]
    },
    "status": "open",
-   "score": 112.7,
+   "score": 112.3,
    "older": false,
    "list": "web3"
   },
@@ -13583,7 +13657,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 110.0,
+   "score": 109.7,
    "older": false,
    "list": "web3"
   },
@@ -13673,7 +13747,7 @@
     ]
    },
    "status": "open",
-   "score": 108.7,
+   "score": 108.3,
    "older": false,
    "list": "web3",
    "top_pick": 18,
@@ -13787,7 +13861,7 @@
     ]
    },
    "status": "open",
-   "score": 108.0,
+   "score": 107.7,
    "older": false,
    "list": "web3"
   },
@@ -13877,7 +13951,7 @@
     ]
    },
    "status": "open",
-   "score": 108.0,
+   "score": 107.7,
    "older": false,
    "list": "web3"
   },
@@ -13963,7 +14037,7 @@
     ]
    },
    "status": "open",
-   "score": 106.0,
+   "score": 105.7,
    "older": false,
    "list": "web3"
   },
@@ -14048,7 +14122,7 @@
     ]
    },
    "status": "open",
-   "score": 106.0,
+   "score": 105.7,
    "older": false,
    "list": "web3",
    "top_pick": 20,
@@ -14235,7 +14309,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 104.0,
+   "score": 103.7,
    "older": false,
    "list": "web3"
   },
@@ -14309,7 +14383,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 103.7,
+   "score": 103.3,
    "older": false,
    "list": "web3"
   },
@@ -14383,7 +14457,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 103.3,
+   "score": 103.0,
    "older": false,
    "list": "web3"
   },
@@ -14463,7 +14537,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 103.0,
+   "score": 102.7,
    "older": false,
    "list": "bigtech"
   },
@@ -14543,7 +14617,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 103.0,
+   "score": 102.7,
    "older": false,
    "list": "bigtech"
   },
@@ -14631,7 +14705,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 102.0,
+   "score": 101.7,
    "older": false,
    "list": "web3"
   },
@@ -14711,7 +14785,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 102.0,
+   "score": 101.7,
    "older": false,
    "list": "bigtech"
   },
@@ -14789,7 +14863,7 @@
     ]
    },
    "status": "open",
-   "score": 101.7,
+   "score": 101.3,
    "older": false,
    "list": "startup"
   },
@@ -14867,7 +14941,7 @@
     ]
    },
    "status": "open",
-   "score": 100.7,
+   "score": 100.3,
    "older": false,
    "list": "startup"
   },
@@ -15697,6 +15771,242 @@
    "list": "web3"
   },
   {
+   "id": "57231d0ea5c8",
+   "title": "AI Intern",
+   "apply_url": "https://www.shixiseng.com/intern/inn_jfznuhwpm9d1",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "工作描述\n1. 支持应用经理基于业务场景探索、落地AI相关解决方案。\n2. 协助进行AI工具测试、提示词优化、数据整理，赋能内部销售与应用工具。\n3. 利用AI、脚本等数字化手段开展数据处理、流程自动化、原型验证等工作，提升部门工作效率。\n4. 直属经理安排的其他AI相关技术调研、开发和验证工作。\n要求和技能\n1、本科以上，英语能力良好，2027年毕业的大学生/研究生优先；生命科学，医学，药学和大健康、计算机相关专业优先。\n2、较强的自我驱动力，勤奋认真，对待工作细心，执行力较强。可熟练使用Office等办公软件，具备AI工具使用经验，拥有AI相关项目/开发实践经验者优先。\n3、一周有不少于三天可以到岗实习。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Tecan",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-27",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "150-300/天",
+    "min": 150.0,
+    "max": 300.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "3天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": 99.3,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "a103417ee0d1",
+   "title": "产业投资部实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_7tpcjfwgos5s",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": 1251,
+   "description": "岗位职责：\n1.行业研究与分析：针对生物医药、新材料、半导体、计算机、人工智能等相关重点领域进行行业研究；负责信息收集、数据整理与分析、估值建模，并参与撰写研究报告。\n2.综合支持：完成部门安排的其他研究、会议支持及相关行政协助工作。\n3.投后项目管理：协助收集、追踪与分析被投基金及项目的业务进展、财务数据及运营表现，支持定期报告编制。\n任职要求：\n1.能保证每周至少出勤3天，连续实习期不少于3个月。\n2.研究生以上学历，本科专业为理工科的优先。\n3.拥有良好的沟通协调能力与团队协作精神，熟练使用办公软件，具备出色的信息搜集、逻辑分析与书面表达能力。\n4.具有证券投行、行业研究、基金等相关领域实习经验者优先。\n实习地点：中国北京市",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "中信资本",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "150-500人",
+    "funding_text": "不需要融资",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "不需要融资",
+      "150-500人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-27",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "100-150/天",
+    "min": 100.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": 99.3,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "6bee7ccdc552",
+   "title": "AI导演/剪辑培训生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_7mjlqqt8esrj",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "杭州",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "工作方式：前期线上，后期需要到线下实习\n招聘人数：计划招募百位创作者\n职位描述\n【我们是谁】\n我们是一家专注海外市场的 AI 短剧制作公司及短剧流媒体平台，致力于用快节奏、强冲突、高共鸣的内容吸引全球观众。现启动「新人创作者培养计划」，寻找热爱短剧、乐于钻研视频创意、希望在影视后期与 AI 内容制作领域成长的你。\n【你将获得】\n✅ 专业培训：入选后可参加系统培训，学习海外短剧广告素材的创意、剪辑与制作方法。\n✅ 导师指导：由资深团队成员带教，参与实际项目并获得创作反馈。\n✅ 成长机会：完善的职级体系，明确的学习成长与晋升路径，优秀培训生提供转正机会。\n✅ 灵活工作模式：前期支持线上；表现优异者后续有机会转为线下。\n【岗位职责】\n1、负责 Facebook、TikTok 等海外广告渠道的短剧推广视频素材制作，包括片段选取、视频剪辑及必要的图片制作。\n2、浏览和分析竞品广告素材，提炼创意方向，并运用到视频素材中。\n3、关注素材表现与投放反馈，定期复盘优质素材的内容方向和创意特点。\n4、配合团队沟通制作环节，根据反馈优化视频品质与创意表达。\n5、了解海外用户的审美偏好和文化习惯，持续提升素材与目标受众的契合度。\n6、关注 AIGC 行业发展，尝试将 AI 工具运用于短剧素材创作与制作流程。\n7、参与海外短剧原片的全流程制作。\n【任职要求】\n1、专科及以上学历，专业不限；在校生、应届毕业生、已毕业同学均可投递，有剪辑经验者优先。\n2、对短剧内容和广告素材有兴趣，了解短剧叙事逻辑，对节奏、爽点和创意表达有一定敏感度。\n3、具备良好的审美意识、原创能力和视觉表达能力，能够主动学习并根据反馈改进作品。\n4、熟悉剪映、Premiere、Photoshop 等剪辑或设计软件；有主流 AIGC 工具使用经验者优先。\n5、工作认真负责、有耐心，具备团队合作精神、沟通能力和执行力，愿意接受系统培训与考核。\n【加分项】\n1、美术设计、动画、数字媒体、影视后期、编导等相关专业背景。\n2、有短视频剪辑、影视作品、广告素材、AIGC作品或账号运营经验。\n3、熟悉美剧、英剧、欧美电影或海外短剧，对海外用户喜好有一定了解。\n4、对 AI 与影视创作的结合有热情，愿意主动探索新工具和创作方式。\n【应聘流程】\n提交简历及作品 → 试剪小测 → 面试 → 入选「新人创作者培养计划」→ 开启创作之旅。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "微幕光影",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-27",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "100-180/天",
+    "min": 100.0,
+    "max": 180.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": 99.3,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "812c86d982e9",
    "title": "AI产品 海外内容运营",
    "apply_url": "https://www.shixiseng.com/intern/inn_k0hhsqmyjczb",
@@ -15770,7 +16080,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 99.7,
+   "score": 99.3,
    "older": false,
    "list": "startup"
   },
@@ -15849,7 +16159,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 99.3,
+   "score": 99.0,
    "older": false,
    "list": "startup"
   },
@@ -15924,7 +16234,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 98.7,
+   "score": 98.3,
    "older": false,
    "list": "web3",
    "top_pick": 8,
@@ -16044,7 +16354,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 98.7,
+   "score": 98.3,
    "older": false,
    "list": "overseas"
   },
@@ -16122,7 +16432,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 98.7,
+   "score": 98.3,
    "older": false,
    "list": "startup"
   },
@@ -16200,7 +16510,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 98.3,
+   "score": 98.0,
    "older": false,
    "list": "startup"
   },
@@ -16278,7 +16588,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 97.3,
+   "score": 97.0,
    "older": false,
    "list": "startup"
   },
@@ -16356,7 +16666,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 97.3,
+   "score": 97.0,
    "older": false,
    "list": "startup"
   },
@@ -16431,7 +16741,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 96.7,
+   "score": 96.3,
    "older": false,
    "list": "web3"
   },
@@ -16506,7 +16816,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 96.3,
+   "score": 96.0,
    "older": false,
    "list": "web3"
   },
@@ -16586,7 +16896,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 96.3,
+   "score": 96.0,
    "older": false,
    "list": "startup"
   },
@@ -16661,7 +16971,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 96.0,
+   "score": 95.7,
    "older": false,
    "list": "web3"
   },
@@ -16815,9 +17125,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 95.0,
-   "older": false,
    "list": "startup"
   },
   {
@@ -16967,7 +17276,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 92.3,
+   "score": 92.0,
    "older": false,
    "list": "startup"
   },
@@ -17132,9 +17441,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 90.0,
-   "older": false,
    "list": "startup"
   },
   {
@@ -17209,7 +17517,7 @@
     ]
    },
    "status": "open",
-   "score": 89.7,
+   "score": 89.3,
    "older": false,
    "list": "other"
   },
@@ -17291,7 +17599,7 @@
     ]
    },
    "status": "open",
-   "score": 89.7,
+   "score": 89.3,
    "older": false,
    "list": "bigtech"
   },
@@ -17381,7 +17689,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 89.3,
+   "score": 89.0,
    "older": false,
    "list": "overseas"
   },
@@ -17457,7 +17765,7 @@
     ]
    },
    "status": "open",
-   "score": 89.0,
+   "score": 88.7,
    "older": false,
    "list": "other"
   },
@@ -17539,7 +17847,7 @@
     ]
    },
    "status": "open",
-   "score": 88.0,
+   "score": 87.7,
    "older": false,
    "list": "bigtech"
   },
@@ -17621,7 +17929,7 @@
     ]
    },
    "status": "open",
-   "score": 88.0,
+   "score": 87.7,
    "older": false,
    "list": "bigtech"
   },
@@ -17703,7 +18011,7 @@
     ]
    },
    "status": "open",
-   "score": 88.0,
+   "score": 87.7,
    "older": false,
    "list": "bigtech"
   },
@@ -17779,7 +18087,7 @@
     ]
    },
    "status": "open",
-   "score": 87.3,
+   "score": 87.0,
    "older": false,
    "list": "other"
   },
@@ -17855,7 +18163,7 @@
     ]
    },
    "status": "open",
-   "score": 87.3,
+   "score": 87.0,
    "older": false,
    "list": "other"
   },
@@ -17937,7 +18245,7 @@
     ]
    },
    "status": "open",
-   "score": 87.0,
+   "score": 86.7,
    "older": false,
    "list": "bigtech"
   },
@@ -18012,8 +18320,8 @@
      "融资未核实"
     ]
    },
-   "status": "open",
-   "score": 85.3,
+   "status": "older_hidden",
+   "score": 85.0,
    "older": false,
    "list": "other"
   },
@@ -18175,9 +18483,8 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 85.0,
-   "older": false,
    "list": "overseas"
   },
   {
@@ -18254,7 +18561,7 @@
     ]
    },
    "status": "open",
-   "score": 85.0,
+   "score": 84.7,
    "older": false,
    "list": "bigtech"
   },
@@ -18330,7 +18637,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 84.7,
+   "score": 84.3,
    "older": false,
    "list": "other"
   },
@@ -18424,7 +18731,7 @@
     ]
    },
    "status": "open",
-   "score": 84.3,
+   "score": 84.0,
    "older": false,
    "list": "sme",
    "top_pick": 1,
@@ -18529,7 +18836,7 @@
     ]
    },
    "status": "open",
-   "score": 84.3,
+   "score": 84.0,
    "older": false,
    "list": "startup"
   },
@@ -18622,7 +18929,7 @@
     ]
    },
    "status": "open",
-   "score": 84.3,
+   "score": 84.0,
    "older": false,
    "list": "startup",
    "top_pick": 19,
@@ -18730,7 +19037,7 @@
     ]
    },
    "status": "open",
-   "score": 84.3,
+   "score": 84.0,
    "older": false,
    "list": "startup"
   },
@@ -18808,7 +19115,7 @@
     ]
    },
    "status": "open",
-   "score": 84.3,
+   "score": 84.0,
    "older": false,
    "list": "bigtech"
   },
@@ -18886,7 +19193,7 @@
     ]
    },
    "status": "open",
-   "score": 84.0,
+   "score": 83.7,
    "older": false,
    "list": "startup"
   },
@@ -18964,7 +19271,7 @@
     ]
    },
    "status": "open",
-   "score": 84.0,
+   "score": 83.7,
    "older": false,
    "list": "startup"
   },
@@ -19042,7 +19349,7 @@
     ]
    },
    "status": "open",
-   "score": 84.0,
+   "score": 83.7,
    "older": false,
    "list": "startup"
   },
@@ -19120,7 +19427,7 @@
     ]
    },
    "status": "open",
-   "score": 84.0,
+   "score": 83.7,
    "older": false,
    "list": "startup"
   },
@@ -19198,7 +19505,7 @@
     ]
    },
    "status": "open",
-   "score": 84.0,
+   "score": 83.7,
    "older": false,
    "list": "startup"
   },
@@ -19276,7 +19583,7 @@
     ]
    },
    "status": "open",
-   "score": 83.7,
+   "score": 83.3,
    "older": false,
    "list": "startup"
   },
@@ -19354,7 +19661,7 @@
     ]
    },
    "status": "open",
-   "score": 83.7,
+   "score": 83.3,
    "older": false,
    "list": "startup"
   },
@@ -19432,7 +19739,7 @@
     ]
    },
    "status": "open",
-   "score": 83.7,
+   "score": 83.3,
    "older": false,
    "list": "startup"
   },
@@ -19510,7 +19817,7 @@
     ]
    },
    "status": "open",
-   "score": 83.7,
+   "score": 83.3,
    "older": false,
    "list": "startup"
   },
@@ -19588,7 +19895,7 @@
     ]
    },
    "status": "open",
-   "score": 83.7,
+   "score": 83.3,
    "older": false,
    "list": "startup"
   },
@@ -19666,7 +19973,7 @@
     ]
    },
    "status": "open",
-   "score": 83.3,
+   "score": 83.0,
    "older": false,
    "list": "startup"
   },
@@ -19744,7 +20051,7 @@
     ]
    },
    "status": "open",
-   "score": 83.0,
+   "score": 82.7,
    "older": false,
    "list": "startup"
   },
@@ -19824,7 +20131,7 @@
     ]
    },
    "status": "open",
-   "score": 83.0,
+   "score": 82.7,
    "older": false,
    "list": "startup"
   },
@@ -19904,7 +20211,7 @@
     ]
    },
    "status": "open",
-   "score": 83.0,
+   "score": 82.7,
    "older": false,
    "list": "bigtech"
   },
@@ -19982,7 +20289,7 @@
     ]
    },
    "status": "open",
-   "score": 82.3,
+   "score": 82.0,
    "older": false,
    "list": "startup"
   },
@@ -20058,7 +20365,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.3,
+   "score": 82.0,
    "older": false,
    "list": "other"
   },
@@ -20134,7 +20441,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20210,7 +20517,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20286,7 +20593,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20362,7 +20669,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20438,7 +20745,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20514,7 +20821,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "other"
   },
@@ -20592,7 +20899,7 @@
     ]
    },
    "status": "open",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "startup"
   },
@@ -20672,7 +20979,7 @@
     ]
    },
    "status": "open",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "sme"
   },
@@ -20750,7 +21057,7 @@
     ]
    },
    "status": "open",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "bigtech"
   },
@@ -20828,7 +21135,7 @@
     ]
    },
    "status": "open",
-   "score": 82.0,
+   "score": 81.7,
    "older": false,
    "list": "startup"
   },
@@ -20914,7 +21221,7 @@
     ]
    },
    "status": "open",
-   "score": 81.7,
+   "score": 81.3,
    "older": false,
    "list": "startup"
   },
@@ -20992,7 +21299,7 @@
     ]
    },
    "status": "open",
-   "score": 81.3,
+   "score": 81.0,
    "older": false,
    "list": "startup"
   },
@@ -21072,7 +21379,7 @@
     ]
    },
    "status": "open",
-   "score": 81.3,
+   "score": 81.0,
    "older": false,
    "list": "bigtech"
   },
@@ -21150,7 +21457,7 @@
     ]
    },
    "status": "open",
-   "score": 81.3,
+   "score": 81.0,
    "older": false,
    "list": "startup"
   },
@@ -21228,7 +21535,7 @@
     ]
    },
    "status": "open",
-   "score": 81.0,
+   "score": 80.7,
    "older": false,
    "list": "startup"
   },
@@ -21306,7 +21613,7 @@
     ]
    },
    "status": "open",
-   "score": 80.7,
+   "score": 80.3,
    "older": false,
    "list": "startup"
   },
@@ -21384,7 +21691,7 @@
     ]
    },
    "status": "open",
-   "score": 80.7,
+   "score": 80.3,
    "older": false,
    "list": "startup"
   },
@@ -21462,7 +21769,7 @@
     ]
    },
    "status": "open",
-   "score": 80.7,
+   "score": 80.3,
    "older": false,
    "list": "startup"
   },
@@ -21542,87 +21849,9 @@
     ]
    },
    "status": "open",
-   "score": 80.7,
-   "older": false,
-   "list": "sme"
-  },
-  {
-   "id": "789c12e801a5",
-   "title": "AI 智能硬件实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_chjg7qpwlhpm",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "杭州",
-   "lane": "china_onsite",
-   "china_city": "杭州",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "strategy",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "岗位描述\n1、参与 AI 科创产品、开源硬件项目的方案调研、原型开发与调试，配合完成硬件选型、嵌入式基础开发与功能验证。\n2、跟踪国内外开源硬件、创意科创产品与 K12 教育类智能硬件新品，收集产品方案、课堂玩法、输出竞品调研与创新玩法方案。\n3、协助完成样机的功能测试、稳定性测试与课堂场景适配测试，记录问题并参与问题复盘，整理测试报告、BOM 清单与项目归档资料。\n4、基于 Arduino、ESP32、行空板等开源硬件开展二次开发与课程化改造，输出适合中小学科创课堂与 PBL 项目落地的创意方案。\n5、配合研发、产品与教研团队同步项目进度，沟通硬件、功能与教学适配问题，支撑硬件产品配套课程与实验案例落地。\n6、协助样机演示、样品准备与开发过程记录，整理硬件配套实验手册与学生操作指引。\n7、配合教研团队验证硬件方案在中小学课堂的可行性，收集教师与学生的试用反馈，参与硬件交互与难度设计的优化。\n任职要求：\n1、理工科在读（自动化、电子信息、物联网、电气工程、计算机、人工智能、测控技术、机器人工程等相关专业优先），本科及以上。\n2、具备基础硬件知识，了解嵌入式开发，熟悉 Arduino、行空板、ESP32、树莓派中至少一类开源硬件，能看懂简单电路原理图，会使用万用表等基础工具。\n3、热爱科创，对 AI 智能硬件、科创教具、教育机器人与青少年科创套件有浓厚兴趣，平时有折腾开源项目、DIY 电子制作的习惯。\n4、学习能力强、主动性高，遇到问题愿意自主查阅资料研究，善于复盘总结，能独立完成小模块的验证工作。\n5、沟通表达清晰，能准确说明自己的想法与判断；有科创项目、电子竞赛、DIY 作品或校内科创社团经历者优先。\n加分项（具备以下任一经历者优先考虑）：\n1、掌握 Tinkercad、Fusion360、SolidWorks 等三维建模工具，能完成外壳与结构件的建模及打印。\n2、熟悉传感器、舵机、电机、显示模块等外设调试，具备 Python 或 C/C++ 基础代码能力。\n3、有青少年科创授课、校内科创社团助教或研学带队经验。\n4、了解 K12 信息科技课程标准，熟悉青少年科技创新大赛、信息素养大赛等科创赛事。\n实习安排于应聘方式\n1、工作地点：杭州市西湖区文三路华星发展大厦 A 座 633 室。\n2、实习周期：不少于 3 个月，每周到岗 3天及以上优先，可协商寒暑假连续实习。\n3、工作时间：工作日 9:30—19:00，午休 1.5 小时，不安排无意义的加班。\n4、薪酬待遇：面议，按个人能力与到岗频次确定。\n5、投递要求：简历请附 DIY 作品、项目链接、科创作品照片或作品介绍文档；如有 GitHub、B 站作品集、竞赛证书可一并附上，并建议在简历中简要说明 1—2 个感兴趣的教育硬件方向。",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "神气兜兜教育科技",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-29",
-   "deadline": "2026-12-30",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "120-180/天",
-    "min": 120.0,
-    "max": 180.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
    "score": 80.3,
    "older": false,
-   "list": "startup"
+   "list": "sme"
   },
   {
    "id": "d2b75d678d2c",
@@ -21700,167 +21929,9 @@
    "list": "other"
   },
   {
-   "id": "57231d0ea5c8",
-   "title": "AI Intern",
-   "apply_url": "https://www.shixiseng.com/intern/inn_jfznuhwpm9d1",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海",
-   "lane": "china_onsite",
-   "china_city": "上海",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "gtm",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "工作描述\n1. 支持应用经理基于业务场景探索、落地AI相关解决方案。\n2. 协助进行AI工具测试、提示词优化、数据整理，赋能内部销售与应用工具。\n3. 利用AI、脚本等数字化手段开展数据处理、流程自动化、原型验证等工作，提升部门工作效率。\n4. 直属经理安排的其他AI相关技术调研、开发和验证工作。\n要求和技能\n1、本科以上，英语能力良好，2027年毕业的大学生/研究生优先；生命科学，医学，药学和大健康、计算机相关专业优先。\n2、较强的自我驱动力，勤奋认真，对待工作细心，执行力较强。可熟练使用Office等办公软件，具备AI工具使用经验，拥有AI相关项目/开发实践经验者优先。\n3、一周有不少于三天可以到岗实习。",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "Tecan",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-27",
-   "deadline": "2026-12-28",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "150-300/天",
-    "min": 150.0,
-    "max": 300.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "3天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "older_hidden",
-   "score": 79.7,
-   "older": false,
-   "list": "startup"
-  },
-  {
-   "id": "a103417ee0d1",
-   "title": "产业投资部实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_7tpcjfwgos5s",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京",
-   "lane": "china_onsite",
-   "china_city": "北京",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "ops",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": 1251,
-   "description": "岗位职责：\n1.行业研究与分析：针对生物医药、新材料、半导体、计算机、人工智能等相关重点领域进行行业研究；负责信息收集、数据整理与分析、估值建模，并参与撰写研究报告。\n2.综合支持：完成部门安排的其他研究、会议支持及相关行政协助工作。\n3.投后项目管理：协助收集、追踪与分析被投基金及项目的业务进展、财务数据及运营表现，支持定期报告编制。\n任职要求：\n1.能保证每周至少出勤3天，连续实习期不少于3个月。\n2.研究生以上学历，本科专业为理工科的优先。\n3.拥有良好的沟通协调能力与团队协作精神，熟练使用办公软件，具备出色的信息搜集、逻辑分析与书面表达能力。\n4.具有证券投行、行业研究、基金等相关领域实习经验者优先。\n实习地点：中国北京市",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "中信资本",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": "150-500人",
-    "funding_text": "不需要融资",
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "不需要融资",
-      "150-500人",
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-27",
-   "deadline": "2026-12-28",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "100-150/天",
-    "min": 100.0,
-    "max": 150.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "older_hidden",
-   "score": 79.7,
-   "older": false,
-   "list": "sme"
-  },
-  {
-   "id": "6bee7ccdc552",
-   "title": "AI导演/剪辑培训生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_7mjlqqt8esrj",
+   "id": "789c12e801a5",
+   "title": "AI 智能硬件实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_chjg7qpwlhpm",
    "apply_method": "shixiseng",
    "source": "shixiseng",
    "location": "杭州",
@@ -21868,18 +21939,18 @@
    "china_city": "杭州",
    "remote": "onsite",
    "work_auth": "none_stated",
-   "role_family": "content",
+   "role_family": "strategy",
    "semi_technical": false,
    "sector": "ai",
    "entry_level": false,
    "remote_scope": null,
    "views": null,
    "applicants": null,
-   "description": "工作方式：前期线上，后期需要到线下实习\n招聘人数：计划招募百位创作者\n职位描述\n【我们是谁】\n我们是一家专注海外市场的 AI 短剧制作公司及短剧流媒体平台，致力于用快节奏、强冲突、高共鸣的内容吸引全球观众。现启动「新人创作者培养计划」，寻找热爱短剧、乐于钻研视频创意、希望在影视后期与 AI 内容制作领域成长的你。\n【你将获得】\n✅ 专业培训：入选后可参加系统培训，学习海外短剧广告素材的创意、剪辑与制作方法。\n✅ 导师指导：由资深团队成员带教，参与实际项目并获得创作反馈。\n✅ 成长机会：完善的职级体系，明确的学习成长与晋升路径，优秀培训生提供转正机会。\n✅ 灵活工作模式：前期支持线上；表现优异者后续有机会转为线下。\n【岗位职责】\n1、负责 Facebook、TikTok 等海外广告渠道的短剧推广视频素材制作，包括片段选取、视频剪辑及必要的图片制作。\n2、浏览和分析竞品广告素材，提炼创意方向，并运用到视频素材中。\n3、关注素材表现与投放反馈，定期复盘优质素材的内容方向和创意特点。\n4、配合团队沟通制作环节，根据反馈优化视频品质与创意表达。\n5、了解海外用户的审美偏好和文化习惯，持续提升素材与目标受众的契合度。\n6、关注 AIGC 行业发展，尝试将 AI 工具运用于短剧素材创作与制作流程。\n7、参与海外短剧原片的全流程制作。\n【任职要求】\n1、专科及以上学历，专业不限；在校生、应届毕业生、已毕业同学均可投递，有剪辑经验者优先。\n2、对短剧内容和广告素材有兴趣，了解短剧叙事逻辑，对节奏、爽点和创意表达有一定敏感度。\n3、具备良好的审美意识、原创能力和视觉表达能力，能够主动学习并根据反馈改进作品。\n4、熟悉剪映、Premiere、Photoshop 等剪辑或设计软件；有主流 AIGC 工具使用经验者优先。\n5、工作认真负责、有耐心，具备团队合作精神、沟通能力和执行力，愿意接受系统培训与考核。\n【加分项】\n1、美术设计、动画、数字媒体、影视后期、编导等相关专业背景。\n2、有短视频剪辑、影视作品、广告素材、AIGC作品或账号运营经验。\n3、熟悉美剧、英剧、欧美电影或海外短剧，对海外用户喜好有一定了解。\n4、对 AI 与影视创作的结合有热情，愿意主动探索新工具和创作方式。\n【应聘流程】\n提交简历及作品 → 试剪小测 → 面试 → 入选「新人创作者培养计划」→ 开启创作之旅。",
+   "description": "岗位描述\n1、参与 AI 科创产品、开源硬件项目的方案调研、原型开发与调试，配合完成硬件选型、嵌入式基础开发与功能验证。\n2、跟踪国内外开源硬件、创意科创产品与 K12 教育类智能硬件新品，收集产品方案、课堂玩法、输出竞品调研与创新玩法方案。\n3、协助完成样机的功能测试、稳定性测试与课堂场景适配测试，记录问题并参与问题复盘，整理测试报告、BOM 清单与项目归档资料。\n4、基于 Arduino、ESP32、行空板等开源硬件开展二次开发与课程化改造，输出适合中小学科创课堂与 PBL 项目落地的创意方案。\n5、配合研发、产品与教研团队同步项目进度，沟通硬件、功能与教学适配问题，支撑硬件产品配套课程与实验案例落地。\n6、协助样机演示、样品准备与开发过程记录，整理硬件配套实验手册与学生操作指引。\n7、配合教研团队验证硬件方案在中小学课堂的可行性，收集教师与学生的试用反馈，参与硬件交互与难度设计的优化。\n任职要求：\n1、理工科在读（自动化、电子信息、物联网、电气工程、计算机、人工智能、测控技术、机器人工程等相关专业优先），本科及以上。\n2、具备基础硬件知识，了解嵌入式开发，熟悉 Arduino、行空板、ESP32、树莓派中至少一类开源硬件，能看懂简单电路原理图，会使用万用表等基础工具。\n3、热爱科创，对 AI 智能硬件、科创教具、教育机器人与青少年科创套件有浓厚兴趣，平时有折腾开源项目、DIY 电子制作的习惯。\n4、学习能力强、主动性高，遇到问题愿意自主查阅资料研究，善于复盘总结，能独立完成小模块的验证工作。\n5、沟通表达清晰，能准确说明自己的想法与判断；有科创项目、电子竞赛、DIY 作品或校内科创社团经历者优先。\n加分项（具备以下任一经历者优先考虑）：\n1、掌握 Tinkercad、Fusion360、SolidWorks 等三维建模工具，能完成外壳与结构件的建模及打印。\n2、熟悉传感器、舵机、电机、显示模块等外设调试，具备 Python 或 C/C++ 基础代码能力。\n3、有青少年科创授课、校内科创社团助教或研学带队经验。\n4、了解 K12 信息科技课程标准，熟悉青少年科技创新大赛、信息素养大赛等科创赛事。\n实习安排于应聘方式\n1、工作地点：杭州市西湖区文三路华星发展大厦 A 座 633 室。\n2、实习周期：不少于 3 个月，每周到岗 3天及以上优先，可协商寒暑假连续实习。\n3、工作时间：工作日 9:30—19:00，午休 1.5 小时，不安排无意义的加班。\n4、薪酬待遇：面议，按个人能力与到岗频次确定。\n5、投递要求：简历请附 DIY 作品、项目链接、科创作品照片或作品介绍文档；如有 GitHub、B 站作品集、竞赛证书可一并附上，并建议在简历中简要说明 1—2 个感兴趣的教育硬件方向。",
    "company_intro": "",
    "contact_email": null,
    "company": {
-    "name": "微幕光影",
+    "name": "神气兜兜教育科技",
     "site": null,
     "one_liner": "",
     "chinese_team": true,
@@ -21902,13 +21973,13 @@
      ]
     }
    },
-   "posted_at": "2026-11-27",
-   "deadline": "2026-12-28",
+   "posted_at": "2026-11-29",
+   "deadline": "2026-12-30",
    "first_seen": "2026-12-01",
    "last_verified_at": "2026-12-14",
    "pay": {
-    "text": "100-180/天",
-    "min": 100.0,
+    "text": "120-180/天",
+    "min": 120.0,
     "max": 180.0,
     "currency": "CNY",
     "unit": "day"
@@ -21931,7 +22002,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 79.7,
+   "score": 80.0,
    "older": false,
    "list": "startup"
   },
@@ -22009,7 +22080,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 79.3,
+   "score": 79.0,
    "older": false,
    "list": "startup"
   },
@@ -22083,7 +22154,7 @@
     ]
    },
    "status": "open",
-   "score": 79.0,
+   "score": 78.7,
    "older": false,
    "list": "startup"
   },
@@ -22157,7 +22228,7 @@
     ]
    },
    "status": "open",
-   "score": 78.7,
+   "score": 78.3,
    "older": false,
    "list": "startup"
   },
@@ -22235,7 +22306,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 78.7,
+   "score": 78.3,
    "older": false,
    "list": "startup"
   },
@@ -22313,7 +22384,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 78.0,
+   "score": 77.7,
    "older": false,
    "list": "startup"
   },
@@ -22393,7 +22464,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 77.3,
+   "score": 77.0,
    "older": false,
    "list": "bigtech"
   },
@@ -22473,7 +22544,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 77.3,
+   "score": 77.0,
    "older": false,
    "list": "sme"
   },
@@ -22551,7 +22622,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 77.0,
+   "score": 76.7,
    "older": false,
    "list": "startup"
   },
@@ -22625,85 +22696,7 @@
     ]
    },
    "status": "open",
-   "score": 76.0,
-   "older": false,
-   "list": "startup"
-  },
-  {
-   "id": "6e9b10c5a8f7",
-   "title": "AIGC视频创意制作实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_cmmfnc1kphjc",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海",
-   "lane": "china_onsite",
-   "china_city": "上海",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "growth",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "【岗位职责】\n1、短视频剪辑产出：负责海外社媒短视频、广告投流素材、产品展示视频全流程剪辑制作，熟练使用剪辑工具把控视频节奏、画面衔接、配乐字幕，适配高频量产节奏，稳定完成日产 5-10 条素材量产指标。\n2、素材二次剪辑：针对海外 KOL 原生素材做二次剪辑、改编精修，优化画面结构与剪辑逻辑，迭代成片效果，贴合海外平台传播与广告投流使用需求。\n3、数据驱动剪辑迭代：结合海外广告投放数据、用户观看喜好与平台热点趋势，调整视频剪辑节奏、转场、色调及叙事方式，不断优化成片质量，提高素材引流效果与广告投放 ROI。\n4、AI 视觉配套制作：使用 AI 设计工具完成短视频封面、首图设计排版，规范品牌视觉风格，提升视频整体观感与点击转化。\n5、实习期间表现优异者，可参与 AIGC 素材全流程制作工作，包括借助 AI 工具完成视频选题脚本、素材生成、画面重构改编、提示词优化迭代等相关内容创作。\n【岗位要求】\n1、熟练使用剪映、Premiere 等主流剪辑软件，精通剪辑剪辑、调色、字幕配乐全流程实操，出片效率高、成片质量稳定，可适应高频量产、快速迭代的工作模式。\n2、熟悉 TikTok、Instagram 等海外短视频平台流量规则、内容风格，了解欧美用户审美与内容偏好，对短视频镜头语言、画面质感有较好把控。\n3、英语可作为日常工作用语，能够使用海外 AI 工具，可独立撰写简易英文短视频文案。\n4、接触过即梦、可灵、Midjourney、PS 等 AI 视频 / 图像工具者优先，具备基础提示词编写能力更佳。\n5、每周出勤不少于 4 天，实习期不少于 3 个月。\n加分项：\n熟练使用 Figma 搭建视觉组件库、素材模板，有 Playable Ad 试玩卡视觉设计相关经验优先。",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "星河觉醒",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-14",
-   "deadline": "2027-11-15",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "180-250/天",
-    "min": 180.0,
-    "max": 250.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "4天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "older_hidden",
-   "score": 75.3,
+   "score": 75.7,
    "older": false,
    "list": "startup"
   },
@@ -24484,6 +24477,84 @@
    "list": "startup"
   },
   {
+   "id": "6e9b10c5a8f7",
+   "title": "AIGC视频创意制作实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_cmmfnc1kphjc",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "【岗位职责】\n1、短视频剪辑产出：负责海外社媒短视频、广告投流素材、产品展示视频全流程剪辑制作，熟练使用剪辑工具把控视频节奏、画面衔接、配乐字幕，适配高频量产节奏，稳定完成日产 5-10 条素材量产指标。\n2、素材二次剪辑：针对海外 KOL 原生素材做二次剪辑、改编精修，优化画面结构与剪辑逻辑，迭代成片效果，贴合海外平台传播与广告投流使用需求。\n3、数据驱动剪辑迭代：结合海外广告投放数据、用户观看喜好与平台热点趋势，调整视频剪辑节奏、转场、色调及叙事方式，不断优化成片质量，提高素材引流效果与广告投放 ROI。\n4、AI 视觉配套制作：使用 AI 设计工具完成短视频封面、首图设计排版，规范品牌视觉风格，提升视频整体观感与点击转化。\n5、实习期间表现优异者，可参与 AIGC 素材全流程制作工作，包括借助 AI 工具完成视频选题脚本、素材生成、画面重构改编、提示词优化迭代等相关内容创作。\n【岗位要求】\n1、熟练使用剪映、Premiere 等主流剪辑软件，精通剪辑剪辑、调色、字幕配乐全流程实操，出片效率高、成片质量稳定，可适应高频量产、快速迭代的工作模式。\n2、熟悉 TikTok、Instagram 等海外短视频平台流量规则、内容风格，了解欧美用户审美与内容偏好，对短视频镜头语言、画面质感有较好把控。\n3、英语可作为日常工作用语，能够使用海外 AI 工具，可独立撰写简易英文短视频文案。\n4、接触过即梦、可灵、Midjourney、PS 等 AI 视频 / 图像工具者优先，具备基础提示词编写能力更佳。\n5、每周出勤不少于 4 天，实习期不少于 3 个月。\n加分项：\n熟练使用 Figma 搭建视觉组件库、素材模板，有 Playable Ad 试玩卡视觉设计相关经验优先。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "星河觉醒",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-14",
+   "deadline": "2027-11-15",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "180-250/天",
+    "min": 180.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "4天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": 75.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "af12a8422684",
    "title": "具身智能数据采集员",
    "apply_url": "https://www.shixiseng.com/intern/inn_d7gpvqgzkj2s",
@@ -26038,7 +26109,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 74.0,
+   "score": 73.7,
    "older": false,
    "list": "sme"
   },
@@ -26112,7 +26183,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 71.3,
+   "score": 71.0,
    "older": false,
    "list": "startup"
   },
@@ -26648,7 +26719,7 @@
     ]
    },
    "status": "open",
-   "score": 68.3,
+   "score": 68.0,
    "older": false,
    "list": "bigtech"
   },
@@ -26730,7 +26801,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 64.7,
+   "score": 64.3,
    "older": false,
    "list": "bigtech"
   },
@@ -26808,7 +26879,7 @@
     ]
    },
    "status": "open",
-   "score": 64.3,
+   "score": 64.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -26883,7 +26954,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 64.0,
+   "score": 63.7,
    "older": false,
    "list": "web3"
   },
@@ -26961,7 +27032,7 @@
     ]
    },
    "status": "open",
-   "score": 64.0,
+   "score": 63.7,
    "older": false,
    "list": "bigtech"
   },
@@ -27039,7 +27110,7 @@
     ]
    },
    "status": "open",
-   "score": 61.7,
+   "score": 61.3,
    "older": false,
    "list": "bigtech"
   },
@@ -27577,7 +27648,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 59.3,
+   "score": 59.0,
    "older": false,
    "list": "bigtech"
   },
@@ -27732,7 +27803,7 @@
     ]
    },
    "status": "open",
-   "score": 54.0,
+   "score": 53.7,
    "older": false,
    "list": "other"
   },
@@ -27810,7 +27881,7 @@
     ]
    },
    "status": "open",
-   "score": 53.7,
+   "score": 53.3,
    "older": false,
    "list": "other"
   },
@@ -27888,7 +27959,7 @@
     ]
    },
    "status": "open",
-   "score": 53.3,
+   "score": 53.0,
    "older": false,
    "list": "other"
   },
@@ -27966,7 +28037,7 @@
     ]
    },
    "status": "open",
-   "score": 53.0,
+   "score": 52.7,
    "older": false,
    "list": "other"
   },
@@ -28046,7 +28117,7 @@
     ]
    },
    "status": "open",
-   "score": 52.0,
+   "score": 51.7,
    "older": false,
    "list": "bigtech"
   },
@@ -28124,7 +28195,7 @@
     ]
    },
    "status": "open",
-   "score": 51.7,
+   "score": 51.3,
    "older": false,
    "list": "other"
   },
@@ -28202,7 +28273,7 @@
     ]
    },
    "status": "open",
-   "score": 51.3,
+   "score": 51.0,
    "older": false,
    "list": "other"
   },
@@ -28280,7 +28351,7 @@
     ]
    },
    "status": "open",
-   "score": 51.3,
+   "score": 51.0,
    "older": false,
    "list": "other"
   },
@@ -28360,7 +28431,7 @@
     ]
    },
    "status": "open",
-   "score": 51.0,
+   "score": 50.7,
    "older": false,
    "list": "bigtech"
   },
@@ -28438,7 +28509,7 @@
     ]
    },
    "status": "open",
-   "score": 50.7,
+   "score": 50.3,
    "older": false,
    "list": "other"
   },
@@ -28516,7 +28587,7 @@
     ]
    },
    "status": "open",
-   "score": 50.7,
+   "score": 50.3,
    "older": false,
    "list": "other"
   },
@@ -28566,7 +28637,7 @@
      ]
     }
    },
-   "posted_at": "2026-03-18",
+   "posted_at": "2026-03-19",
    "deadline": null,
    "first_seen": "2026-12-14",
    "last_verified_at": "2026-12-14",
@@ -28597,6 +28668,85 @@
    "status": "zombie",
    "score": 50.0,
    "list": "overseas"
+  },
+  {
+   "id": "1d0ebbf33d8c",
+   "title": "战略分析实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_ccrstymr01rm",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "strategy",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": 156,
+   "description": "岗位职责：\n1.行业研究与分析\n-跟踪全球电动舷外机、电动船艇行业的最新动态、政策法规及市场变化\n-分析竞品公司的产品线、市场布局、业务模式和财务数据，跟踪进展，定期更新维护数据库\n2.政府申报\n-协助编写科技专项、人才补贴等政府项目的申报书、汇报材料\n-配合整理申报所需的财务数据、研发投入台账、知识产权清单等佐证材料\n3.海外业务拓展支持\n-分析不同应用场景，及目标用户的需求、行为及偏好\n-协助筛选、对接潜在用户，收集并整理市场反馈\n4.其他运营支持工作\n-根据业务需要，协助完成总经办其他运营支持工作\n 任职要求：\n1.本科及以上学历，专业不限，金融学、经济学、法学、管理学、会计学、财务管理、统计学、工程类、环境科学等相关专业优先。\n2.技能要求：\n-具备流利的英文沟通能力，能够熟练运用英文进行工作交流\n-具备较强的数据挖掘和分析能力，熟练使用Excel、PPT等办公软件，掌握Capital IQ, Pitchbook等数据库优先。\n-熟练运用AI工具辅助研究、分析和内容产出，能够主动探索和应用新工具、新技术提升工作效率\n-具备良好的逻辑思维能力和商业敏感度，能够快速理解行业动态和商业模式。\n3.个人素质：\n-对数字敏感，注重细节，追求准确度\n-对新能源行业和技术有浓厚兴趣和好奇心，愿意深入了解行业动态。\n-对新工具、新技术和新事物保持强烈好奇心，具备持续学习能力和快速适应能力。\n-具备良好的团队合作精神，能够与不同部门有效沟通。\n4.加分项：\n-有咨询公司、投行、投资机构、FA、能源行业实习经验者优先。\n-有创业公司实习或项目经验者优先。\n无住宿提供，每周至少可工作3天，可线下实习的优先\n接受应届毕业生投递简历",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "ExploMar",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "50-150人",
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "50-150人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-27",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-01",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "150-180/天",
+    "min": 150.0,
+    "max": 180.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "3天/周",
+   "months_text": "3个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": 49.3,
+   "older": false,
+   "list": "sme"
   },
   {
    "id": "c1d450e67446",
@@ -28672,7 +28822,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 49.7,
+   "score": 49.3,
    "older": false,
    "list": "other"
   },
@@ -28752,7 +28902,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 49.3,
+   "score": 49.0,
    "older": false,
    "list": "sme"
   },
@@ -28832,7 +28982,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 49.3,
+   "score": 49.0,
    "older": false,
    "list": "sme"
   },
@@ -28910,7 +29060,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 49.0,
+   "score": 48.7,
    "older": false,
    "list": "other"
   },
@@ -28985,7 +29135,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 48.7,
+   "score": 48.3,
    "older": false,
    "list": "bigtech"
   },
@@ -29063,7 +29213,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 48.3,
+   "score": 48.0,
    "older": false,
    "list": "other"
   },
@@ -29138,7 +29288,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 48.0,
+   "score": 47.7,
    "older": false,
    "list": "bigtech"
   },
@@ -29216,7 +29366,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 48.0,
+   "score": 47.7,
    "older": false,
    "list": "other"
   },
@@ -29294,7 +29444,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 47.0,
+   "score": 46.7,
    "older": false,
    "list": "other"
   },
@@ -29372,7 +29522,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 47.0,
+   "score": 46.7,
    "older": false,
    "list": "other"
   },
@@ -29450,7 +29600,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 47.0,
+   "score": 46.7,
    "older": false,
    "list": "other"
   },
@@ -29528,7 +29678,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 47.0,
+   "score": 46.7,
    "older": false,
    "list": "other"
   },
@@ -29606,7 +29756,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 46.7,
+   "score": 46.3,
    "older": false,
    "list": "other"
   },
@@ -29684,7 +29834,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 46.7,
+   "score": 46.3,
    "older": false,
    "list": "other"
   },
@@ -30448,84 +30598,6 @@
    "status": "zombie",
    "score": 45.0,
    "list": "web3"
-  },
-  {
-   "id": "33e815573a3e",
-   "title": "体育赛事商务实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_aylawjq1veel",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "北京",
-   "lane": "china_onsite",
-   "china_city": "北京",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "bd",
-   "semi_technical": false,
-   "sector": "other",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "职位描述：\n1、协助组织和执行合作品牌营销活动活动。\n2、协助管理客户关系，包括客户信息的收集、整理和更新。\n3、协助商务团队进行市场调研，分析体育赛事市场趋势和潜在赞助商。\n4、协助准备相关商业提案和报告。\n5、协助处理日常商务运营任务，如数据整理、文档管理和会议记录。\n6、执行赛事现场的商务支持工作，如赞助商物料检查、拍摄等。\n任职要求：\n1、目前就读于市场营销、商务管理、体育管理或相关专业的本科生或研究生。\n2、对体育行业有浓厚兴趣，对体育赛事的运作模式有基本了解。\n3、具备一定的线下活动执行经验，能够协助管理赛事现场的商务运营和赞助商服务。\n4、具备良好的沟通能力和团队合作精神。\n5、能够独立完成交代的工作，在高强度和快节奏的赛期工作环境中保持积极态度。\n6、能接受短期出差和不规律的工作时间（赛期）。\n7、熟练使用办公软件，如Excel、PowerPoint、Word等。\n8、持有有效的驾驶执照，能够熟练驾驶。\n9、有市场调研、商务实习或体育赛事相关经验者优先。\n实习日期：11月23日至12月18日（根据具体情况可能延迟一至两周结束）\n 12月初苏州出差实习约一周",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "众辉致跑",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-13",
-   "deadline": "2026-12-13",
-   "first_seen": "2026-12-05",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "150/天",
-    "min": 150.0,
-    "max": 150.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "5天/周",
-   "months_text": "1个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "older_hidden",
-   "score": 45.0,
-   "older": false,
-   "list": "other"
   },
   {
    "id": "912b1bccfec8",
@@ -31307,7 +31379,7 @@
     ]
    },
    "status": "open",
-   "score": 43.7,
+   "score": 43.3,
    "older": false,
    "list": "startup"
   },
@@ -31401,7 +31473,7 @@
     ]
    },
    "status": "open",
-   "score": 43.3,
+   "score": 43.0,
    "older": false,
    "list": "startup"
   },
@@ -31479,7 +31551,7 @@
     ]
    },
    "status": "open",
-   "score": 43.3,
+   "score": 43.0,
    "older": false,
    "list": "startup"
   },
@@ -31572,7 +31644,7 @@
     ]
    },
    "status": "open",
-   "score": 43.0,
+   "score": 42.7,
    "older": false,
    "list": "bigtech",
    "top_pick": 3,
@@ -31693,7 +31765,7 @@
     ]
    },
    "status": "open",
-   "score": 42.7,
+   "score": 42.3,
    "older": false,
    "list": "sme"
   },
@@ -31771,7 +31843,7 @@
     ]
    },
    "status": "open",
-   "score": 42.3,
+   "score": 42.0,
    "older": false,
    "list": "startup"
   },
@@ -31849,7 +31921,7 @@
     ]
    },
    "status": "open",
-   "score": 42.3,
+   "score": 42.0,
    "older": false,
    "list": "startup"
   },
@@ -31927,7 +31999,7 @@
     ]
    },
    "status": "open",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "startup"
   },
@@ -32001,7 +32073,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "other"
   },
@@ -32081,7 +32153,7 @@
     ]
    },
    "status": "open",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "bigtech"
   },
@@ -32155,7 +32227,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "other"
   },
@@ -32245,7 +32317,7 @@
     ]
    },
    "status": "open",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "startup"
   },
@@ -32339,7 +32411,7 @@
     ]
    },
    "status": "open",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "sme",
    "top_pick": 5,
@@ -32454,7 +32526,7 @@
     ]
    },
    "status": "open",
-   "score": 41.7,
+   "score": 41.3,
    "older": false,
    "list": "startup"
   },
@@ -32533,7 +32605,7 @@
     ]
    },
    "status": "open",
-   "score": 41.3,
+   "score": 41.0,
    "older": false,
    "list": "sme"
   },
@@ -32611,7 +32683,7 @@
     ]
    },
    "status": "open",
-   "score": 40.7,
+   "score": 40.3,
    "older": false,
    "list": "startup"
   },
@@ -32690,7 +32762,7 @@
     ]
    },
    "status": "open",
-   "score": 40.7,
+   "score": 40.3,
    "older": false,
    "list": "bigtech"
   },
@@ -32768,7 +32840,81 @@
     ]
    },
    "status": "older_hidden",
-   "score": 40.0,
+   "score": 39.7,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "feeba7559e17",
+   "title": "Corporate Development Intern",
+   "apply_url": "https://jobs.ashbyhq.com/thatgamecompany/f961c284-8866-4f98-8c1b-61964c0f6e6e",
+   "apply_method": "vc_board",
+   "source": "vc_board",
+   "location": "上海（线下）",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "上海线下。职责：支持游戏评估、商业分析和尽调；协助发行、Game Jam、合作伙伴等战略项目；设计、搭建并迭代 AI 原生的系统和工作流。要求：热爱游戏、文化敏感度高、能独立形成观点、有主人翁意识；游戏、战略、投行或 PE/VC 经验加分。",
+   "company_intro": "thatgamecompany 是《风之旅人》《光·遇》开发商，红杉投资组合公司（来源：红杉投资组合招聘板）。",
+   "contact_email": null,
+   "company": {
+    "name": "thatgamecompany",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-10",
+   "deadline": null,
+   "first_seen": "2026-12-14",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 38.7,
    "older": false,
    "list": "startup"
   },
@@ -32844,7 +32990,7 @@
     ]
    },
    "status": "open",
-   "score": 37.0,
+   "score": 36.7,
    "older": false,
    "list": "bigtech"
   },
@@ -32930,7 +33076,7 @@
     ]
    },
    "status": "open",
-   "score": 37.0,
+   "score": 36.7,
    "older": false,
    "list": "startup"
   },
@@ -33019,7 +33165,7 @@
     ]
    },
    "status": "open",
-   "score": 37.0,
+   "score": 36.7,
    "older": false,
    "list": "sme",
    "top_pick": 10,
@@ -33135,7 +33281,7 @@
     ]
    },
    "status": "open",
-   "score": 36.3,
+   "score": 36.0,
    "older": false,
    "list": "sme",
    "top_pick": 14,
@@ -33251,7 +33397,7 @@
     ]
    },
    "status": "open",
-   "score": 36.3,
+   "score": 36.0,
    "older": false,
    "list": "sme"
   },
@@ -33327,7 +33473,7 @@
     ]
    },
    "status": "open",
-   "score": 36.3,
+   "score": 36.0,
    "older": false,
    "list": "overseas"
   },
@@ -33751,7 +33897,7 @@
     ]
    },
    "status": "open",
-   "score": 34.7,
+   "score": 34.3,
    "older": false,
    "list": "other"
   },
@@ -33829,7 +33975,7 @@
     ]
    },
    "status": "open",
-   "score": 34.7,
+   "score": 34.3,
    "older": false,
    "list": "other"
   },
@@ -33923,7 +34069,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "sme"
   },
@@ -34001,7 +34147,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "other"
   },
@@ -34079,7 +34225,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "other"
   },
@@ -34172,7 +34318,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "sme"
   },
@@ -34265,7 +34411,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "sme"
   },
@@ -34343,7 +34489,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "other"
   },
@@ -34421,7 +34567,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "other"
   },
@@ -34499,7 +34645,7 @@
     ]
    },
    "status": "open",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "other"
   },
@@ -34583,7 +34729,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 34.3,
+   "score": 34.0,
    "older": false,
    "list": "startup"
   },
@@ -34661,7 +34807,7 @@
     ]
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "other"
   },
@@ -34739,7 +34885,7 @@
     ]
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "other"
   },
@@ -34818,7 +34964,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "bigtech",
    "top_pick": 11,
@@ -34924,7 +35070,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "bigtech"
   },
@@ -35003,7 +35149,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "bigtech"
   },
@@ -35081,7 +35227,7 @@
     ]
    },
    "status": "open",
-   "score": 34.0,
+   "score": 33.7,
    "older": false,
    "list": "other"
   },
@@ -35159,7 +35305,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35237,7 +35383,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35315,7 +35461,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35393,7 +35539,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35472,7 +35618,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "bigtech"
   },
@@ -35551,7 +35697,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "bigtech"
   },
@@ -35629,7 +35775,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35707,7 +35853,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -35786,7 +35932,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -35866,7 +36012,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "sme"
   },
@@ -35945,7 +36091,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "sme"
   },
@@ -36039,7 +36185,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech",
@@ -36145,7 +36291,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "other"
   },
@@ -36223,7 +36369,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "also_cities": [],
    "older": false,
    "list": "other"
@@ -36318,7 +36464,7 @@
     ]
    },
    "status": "open",
-   "score": 33.7,
+   "score": 33.3,
    "older": false,
    "list": "sme",
    "top_pick": 6,
@@ -36423,7 +36569,7 @@
     ]
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "other"
   },
@@ -36502,7 +36648,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "bigtech"
   },
@@ -36580,7 +36726,7 @@
     ]
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "other"
   },
@@ -36659,7 +36805,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "bigtech"
   },
@@ -36738,7 +36884,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech",
@@ -36845,7 +36991,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "bigtech"
   },
@@ -36925,7 +37071,7 @@
     ]
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "sme"
   },
@@ -37003,7 +37149,7 @@
     ]
    },
    "status": "open",
-   "score": 33.3,
+   "score": 33.0,
    "older": false,
    "list": "other"
   },
@@ -37081,7 +37227,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37159,7 +37305,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37237,7 +37383,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37315,7 +37461,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37393,7 +37539,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37473,7 +37619,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "sme"
   },
@@ -37552,7 +37698,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "bigtech"
   },
@@ -37631,7 +37777,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "bigtech"
   },
@@ -37710,7 +37856,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "bigtech"
   },
@@ -37789,7 +37935,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "bigtech"
   },
@@ -37867,7 +38013,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -37945,7 +38091,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -38024,7 +38170,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -38103,7 +38249,7 @@
     ]
    },
    "status": "open",
-   "score": 33.0,
+   "score": 32.7,
    "older": false,
    "list": "other"
   },
@@ -38181,7 +38327,7 @@
     ]
    },
    "status": "open",
-   "score": 32.0,
+   "score": 31.7,
    "older": false,
    "list": "other"
   },
@@ -38259,7 +38405,7 @@
     ]
    },
    "status": "open",
-   "score": 32.0,
+   "score": 31.7,
    "older": false,
    "list": "other"
   },
@@ -38338,7 +38484,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 32.0,
+   "score": 31.7,
    "older": false,
    "list": "bigtech"
   },
@@ -38431,7 +38577,7 @@
     ]
    },
    "status": "open",
-   "score": 32.0,
+   "score": 31.7,
    "older": false,
    "list": "bigtech",
    "top_pick": 13,
@@ -38536,7 +38682,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -38614,7 +38760,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -38692,7 +38838,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "sme"
   },
@@ -38771,7 +38917,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "bigtech"
   },
@@ -38850,7 +38996,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "bigtech"
   },
@@ -38929,7 +39075,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -39008,7 +39154,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -39086,7 +39232,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -39164,7 +39310,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -39242,7 +39388,7 @@
     ]
    },
    "status": "open",
-   "score": 31.7,
+   "score": 31.3,
    "older": false,
    "list": "other"
   },
@@ -39320,7 +39466,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "other"
   },
@@ -39398,7 +39544,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "other"
   },
@@ -39478,7 +39624,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -39556,7 +39702,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "other"
   },
@@ -39635,7 +39781,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -39714,7 +39860,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -39793,7 +39939,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -39871,7 +40017,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "other"
   },
@@ -39949,7 +40095,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "other"
   },
@@ -40028,7 +40174,7 @@
     ]
    },
    "status": "open",
-   "score": 31.3,
+   "score": 31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -40106,7 +40252,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -40184,7 +40330,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -40262,7 +40408,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -40340,7 +40486,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -40418,7 +40564,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -40498,7 +40644,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "sme"
   },
@@ -40577,7 +40723,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -40657,7 +40803,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -40737,7 +40883,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -40816,7 +40962,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -40896,7 +41042,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -40975,7 +41121,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -41053,7 +41199,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -41132,7 +41278,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -41211,7 +41357,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "bigtech"
   },
@@ -41289,7 +41435,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -41367,7 +41513,7 @@
     ]
    },
    "status": "open",
-   "score": 31.0,
+   "score": 30.7,
    "older": false,
    "list": "other"
   },
@@ -41445,7 +41591,7 @@
     ]
    },
    "status": "open",
-   "score": 30.7,
+   "score": 30.3,
    "older": false,
    "list": "other"
   },
@@ -41524,7 +41670,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 30.7,
+   "score": 30.3,
    "older": false,
    "list": "bigtech"
   },
@@ -41603,7 +41749,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 30.7,
+   "score": 30.3,
    "older": false,
    "list": "bigtech"
   },
@@ -41933,88 +42079,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 30.0,
-   "older": false,
-   "list": "sme"
-  },
-  {
-   "id": "1d0ebbf33d8c",
-   "title": "战略分析实习生",
-   "apply_url": "https://www.shixiseng.com/intern/inn_ccrstymr01rm",
-   "apply_method": "shixiseng",
-   "source": "shixiseng",
-   "location": "上海",
-   "lane": "china_onsite",
-   "china_city": "上海",
-   "remote": "onsite",
-   "work_auth": "none_stated",
-   "role_family": "strategy",
-   "semi_technical": false,
-   "sector": "other",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": 156,
-   "description": "岗位职责：\n1.行业研究与分析\n-跟踪全球电动舷外机、电动船艇行业的最新动态、政策法规及市场变化\n-分析竞品公司的产品线、市场布局、业务模式和财务数据，跟踪进展，定期更新维护数据库\n2.政府申报\n-协助编写科技专项、人才补贴等政府项目的申报书、汇报材料\n-配合整理申报所需的财务数据、研发投入台账、知识产权清单等佐证材料\n3.海外业务拓展支持\n-分析不同应用场景，及目标用户的需求、行为及偏好\n-协助筛选、对接潜在用户，收集并整理市场反馈\n4.其他运营支持工作\n-根据业务需要，协助完成总经办其他运营支持工作\n 任职要求：\n1.本科及以上学历，专业不限，金融学、经济学、法学、管理学、会计学、财务管理、统计学、工程类、环境科学等相关专业优先。\n2.技能要求：\n-具备流利的英文沟通能力，能够熟练运用英文进行工作交流\n-具备较强的数据挖掘和分析能力，熟练使用Excel、PPT等办公软件，掌握Capital IQ, Pitchbook等数据库优先。\n-熟练运用AI工具辅助研究、分析和内容产出，能够主动探索和应用新工具、新技术提升工作效率\n-具备良好的逻辑思维能力和商业敏感度，能够快速理解行业动态和商业模式。\n3.个人素质：\n-对数字敏感，注重细节，追求准确度\n-对新能源行业和技术有浓厚兴趣和好奇心，愿意深入了解行业动态。\n-对新工具、新技术和新事物保持强烈好奇心，具备持续学习能力和快速适应能力。\n-具备良好的团队合作精神，能够与不同部门有效沟通。\n4.加分项：\n-有咨询公司、投行、投资机构、FA、能源行业实习经验者优先。\n-有创业公司实习或项目经验者优先。\n无住宿提供，每周至少可工作3天，可线下实习的优先\n接受应届毕业生投递简历",
-   "company_intro": "",
-   "contact_email": null,
-   "company": {
-    "name": "ExploMar",
-    "site": null,
-    "one_liner": "",
-    "chinese_team": true,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": "50-150人",
-    "funding_text": null,
-    "trust": {
-     "level": "unverified",
-     "vetted": false,
-     "why": [
-      "50-150人",
-      "还没有逐项核实融资、团队和商业化"
-     ]
-    }
-   },
-   "posted_at": "2026-11-27",
-   "deadline": "2026-12-28",
-   "first_seen": "2026-12-01",
-   "last_verified_at": "2026-12-14",
-   "pay": {
-    "text": "150-180/天",
-    "min": 150.0,
-    "max": 180.0,
-    "currency": "CNY",
-    "unit": "day"
-   },
-   "days_text": "3天/周",
-   "months_text": "3个月",
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "older_hidden",
-   "score": 29.7,
-   "older": false,
    "list": "sme"
   },
   {
@@ -42093,7 +42159,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.7,
+   "score": 29.3,
    "older": false,
    "list": "bigtech"
   },
@@ -42171,7 +42237,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.7,
+   "score": 29.3,
    "older": false,
    "list": "other"
   },
@@ -42250,7 +42316,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.7,
+   "score": 29.3,
    "older": false,
    "list": "bigtech"
   },
@@ -42329,7 +42395,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42408,7 +42474,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42487,7 +42553,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42566,7 +42632,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42645,7 +42711,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "also_cities": [
     "北京"
    ],
@@ -42727,7 +42793,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "also_cities": [
     "北京"
    ],
@@ -42809,7 +42875,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42888,7 +42954,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -42967,7 +43033,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -43047,7 +43113,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -43127,7 +43193,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.3,
+   "score": 29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -43205,7 +43271,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.0,
+   "score": 28.7,
    "older": false,
    "list": "other"
   },
@@ -43283,7 +43349,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.0,
+   "score": 28.7,
    "older": false,
    "list": "other"
   },
@@ -43358,7 +43424,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 29.0,
+   "score": 28.7,
    "older": false,
    "list": "bigtech"
   },
@@ -43436,7 +43502,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.0,
+   "score": 28.7,
    "older": false,
    "list": "other"
   },
@@ -43516,7 +43582,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 29.0,
+   "score": 28.7,
    "older": false,
    "list": "sme"
   },
@@ -43594,7 +43660,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "other"
   },
@@ -43669,7 +43735,7 @@
     ]
    },
    "status": "open",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "sme"
   },
@@ -43745,7 +43811,7 @@
     ]
    },
    "status": "open",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "bigtech"
   },
@@ -43823,7 +43889,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "other"
   },
@@ -43902,7 +43968,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "bigtech"
   },
@@ -43976,7 +44042,7 @@
     ]
    },
    "status": "open",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "other"
   },
@@ -44054,7 +44120,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.7,
+   "score": 28.3,
    "older": false,
    "list": "other"
   },
@@ -44132,7 +44198,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "other"
   },
@@ -44212,7 +44278,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44287,7 +44353,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44366,7 +44432,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44446,7 +44512,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44526,7 +44592,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "sme"
   },
@@ -44605,7 +44671,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 28.3,
+   "score": 28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44683,7 +44749,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.3,
+   "score": 27.0,
    "older": false,
    "list": "other"
   },
@@ -44761,7 +44827,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.3,
+   "score": 27.0,
    "older": false,
    "list": "other"
   },
@@ -44841,7 +44907,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.3,
+   "score": 27.0,
    "older": false,
    "list": "bigtech"
   },
@@ -44919,7 +44985,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.3,
+   "score": 27.0,
    "older": false,
    "list": "other"
   },
@@ -44997,7 +45063,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.3,
+   "score": 27.0,
    "older": false,
    "list": "other"
   },
@@ -45075,7 +45141,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.0,
+   "score": 26.7,
    "older": false,
    "list": "other"
   },
@@ -45153,7 +45219,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 27.0,
+   "score": 26.7,
    "older": false,
    "list": "other"
   },
@@ -45227,7 +45293,7 @@
     ]
    },
    "status": "open",
-   "score": 26.7,
+   "score": 26.3,
    "older": false,
    "list": "other"
   },
@@ -45302,7 +45368,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 26.7,
+   "score": 26.3,
    "also_cities": [
     "深圳"
    ],
@@ -45383,7 +45449,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "older": false,
    "list": "other"
   },
@@ -45462,7 +45528,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "older": false,
    "list": "bigtech"
   },
@@ -45541,7 +45607,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "older": false,
    "list": "bigtech"
   },
@@ -45619,7 +45685,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "older": false,
    "list": "other"
   },
@@ -45698,7 +45764,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "older": false,
    "list": "bigtech"
   },
@@ -45776,7 +45842,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.3,
+   "score": 26.0,
    "also_cities": [],
    "older": false,
    "list": "other"
@@ -45855,7 +45921,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "other"
   },
@@ -45933,7 +45999,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "other"
   },
@@ -46011,7 +46077,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "other"
   },
@@ -46091,7 +46157,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "sme"
   },
@@ -46166,7 +46232,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "bigtech"
   },
@@ -46244,7 +46310,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 26.0,
+   "score": 25.7,
    "older": false,
    "list": "other"
   },
@@ -49647,6 +49713,83 @@
    "list": "bigtech"
   },
   {
+   "id": "33e815573a3e",
+   "title": "体育赛事商务实习生",
+   "apply_url": "https://www.shixiseng.com/intern/inn_aylawjq1veel",
+   "apply_method": "shixiseng",
+   "source": "shixiseng",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "职位描述：\n1、协助组织和执行合作品牌营销活动活动。\n2、协助管理客户关系，包括客户信息的收集、整理和更新。\n3、协助商务团队进行市场调研，分析体育赛事市场趋势和潜在赞助商。\n4、协助准备相关商业提案和报告。\n5、协助处理日常商务运营任务，如数据整理、文档管理和会议记录。\n6、执行赛事现场的商务支持工作，如赞助商物料检查、拍摄等。\n任职要求：\n1、目前就读于市场营销、商务管理、体育管理或相关专业的本科生或研究生。\n2、对体育行业有浓厚兴趣，对体育赛事的运作模式有基本了解。\n3、具备一定的线下活动执行经验，能够协助管理赛事现场的商务运营和赞助商服务。\n4、具备良好的沟通能力和团队合作精神。\n5、能够独立完成交代的工作，在高强度和快节奏的赛期工作环境中保持积极态度。\n6、能接受短期出差和不规律的工作时间（赛期）。\n7、熟练使用办公软件，如Excel、PowerPoint、Word等。\n8、持有有效的驾驶执照，能够熟练驾驶。\n9、有市场调研、商务实习或体育赛事相关经验者优先。\n实习日期：11月23日至12月18日（根据具体情况可能延迟一至两周结束）\n 12月初苏州出差实习约一周",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "众辉致跑",
+    "site": null,
+    "one_liner": "",
+    "chinese_team": true,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-11-13",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-05",
+   "last_verified_at": "2026-12-14",
+   "pay": {
+    "text": "150/天",
+    "min": 150.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": "5天/周",
+   "months_text": "1个月",
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "closed",
+   "score": 25.0,
+   "list": "other"
+  },
+  {
    "id": "a292da711373",
    "title": "数字设计实习生",
    "apply_url": "https://www.shixiseng.com/intern/inn_3cylkwnlj9de",
@@ -51653,9 +51796,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 25.0,
-   "older": false,
    "list": "other"
   },
   {
@@ -56840,9 +56982,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 25.0,
-   "older": false,
    "list": "other"
   },
   {
@@ -58929,9 +59070,8 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 25.0,
-   "older": false,
    "list": "bigtech"
   },
   {
@@ -59243,9 +59383,8 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 25.0,
-   "older": false,
    "list": "bigtech"
   },
   {
@@ -63557,7 +63696,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 24.3,
+   "score": 24.0,
    "older": false,
    "list": "bigtech"
   },
@@ -63632,7 +63771,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 24.3,
+   "score": 24.0,
    "older": false,
    "list": "bigtech"
   },
@@ -63706,7 +63845,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 24.0,
+   "score": 23.7,
    "older": false,
    "list": "other"
   },
@@ -63782,7 +63921,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 24.0,
+   "score": 23.7,
    "older": false,
    "list": "sme"
   },
@@ -63858,7 +63997,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 24.0,
+   "score": 23.7,
    "older": false,
    "list": "sme"
   },
@@ -63933,7 +64072,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 23.3,
+   "score": 23.0,
    "older": false,
    "list": "bigtech"
   },
@@ -64008,7 +64147,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 23.3,
+   "score": 23.0,
    "older": false,
    "list": "bigtech"
   },
@@ -64082,7 +64221,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 23.3,
+   "score": 23.0,
    "older": false,
    "list": "other"
   },
@@ -64157,7 +64296,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 21.3,
+   "score": 21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -64232,7 +64371,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 21.3,
+   "score": 21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -64307,7 +64446,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 21.3,
+   "score": 21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -64382,7 +64521,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": 21.0,
+   "score": 20.7,
    "also_cities": [
     "深圳"
    ],
@@ -64459,7 +64598,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 21.0,
+   "score": 20.7,
    "older": false,
    "list": "other"
   },
@@ -65879,7 +66018,7 @@
     ]
    },
    "status": "open",
-   "score": 19.3,
+   "score": 19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -65960,7 +66099,7 @@
     ]
    },
    "status": "open",
-   "score": 18.7,
+   "score": 18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -66041,7 +66180,7 @@
     ]
    },
    "status": "open",
-   "score": 18.7,
+   "score": 18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -66122,7 +66261,7 @@
     ]
    },
    "status": "open",
-   "score": 18.3,
+   "score": 18.0,
    "older": false,
    "list": "bigtech"
   },
@@ -66203,7 +66342,7 @@
     ]
    },
    "status": "open",
-   "score": 18.0,
+   "score": 17.7,
    "older": false,
    "list": "bigtech"
   },
@@ -66284,7 +66423,7 @@
     ]
    },
    "status": "open",
-   "score": 17.0,
+   "score": 16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -66365,7 +66504,7 @@
     ]
    },
    "status": "open",
-   "score": 16.7,
+   "score": 16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -66446,7 +66585,7 @@
     ]
    },
    "status": "open",
-   "score": 16.7,
+   "score": 16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -66527,7 +66666,7 @@
     ]
    },
    "status": "open",
-   "score": 16.3,
+   "score": 16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -66608,7 +66747,7 @@
     ]
    },
    "status": "open",
-   "score": 16.3,
+   "score": 16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -66762,7 +66901,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 14.3,
+   "score": 14.0,
    "older": false,
    "list": "bigtech"
   },
@@ -66843,7 +66982,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 13.3,
+   "score": 13.0,
    "older": false,
    "list": "bigtech"
   },
@@ -66920,7 +67059,7 @@
     ]
    },
    "status": "open",
-   "score": 12.0,
+   "score": 11.7,
    "older": false,
    "list": "bigtech"
   },
@@ -67001,7 +67140,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": 12.0,
+   "score": 11.7,
    "older": false,
    "list": "bigtech"
   },
@@ -67078,7 +67217,7 @@
     ]
    },
    "status": "open",
-   "score": 11.3,
+   "score": 11.0,
    "older": false,
    "list": "bigtech"
   },
@@ -67155,7 +67294,7 @@
     ]
    },
    "status": "open",
-   "score": 10.7,
+   "score": 10.3,
    "older": false,
    "list": "bigtech"
   },
@@ -67797,9 +67936,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": 10.0,
-   "older": false,
    "list": "bigtech"
   },
   {
@@ -67873,7 +68011,7 @@
     ]
    },
    "status": "open",
-   "score": 8.0,
+   "score": 7.7,
    "older": false,
    "list": "web3"
   },
@@ -67963,7 +68101,7 @@
     ]
    },
    "status": "open",
-   "score": 6.0,
+   "score": 5.7,
    "older": false,
    "list": "web3",
    "top_pick": 7,
@@ -68070,7 +68208,7 @@
     ]
    },
    "status": "open",
-   "score": 6.0,
+   "score": 5.7,
    "older": false,
    "list": "web3"
   },
@@ -68144,7 +68282,7 @@
     ]
    },
    "status": "open",
-   "score": 5.7,
+   "score": 5.3,
    "older": false,
    "list": "web3"
   },
@@ -69363,7 +69501,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 1.0,
+   "score": 0.7,
    "older": false,
    "list": "bigtech"
   },
@@ -69442,7 +69580,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 0.7,
+   "score": 0.3,
    "older": false,
    "list": "bigtech"
   },
@@ -69521,7 +69659,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": 0.7,
+   "score": 0.3,
    "older": false,
    "list": "bigtech"
   },
@@ -69572,7 +69710,7 @@
      ]
     }
    },
-   "posted_at": "2025-12-13",
+   "posted_at": "2025-12-14",
    "deadline": null,
    "first_seen": "2026-12-14",
    "last_verified_at": "2026-12-14",
@@ -69675,7 +69813,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -0.7,
+   "score": -1.0,
    "older": false,
    "list": "bigtech"
   },
@@ -69754,7 +69892,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -1.0,
+   "score": -1.3,
    "older": false,
    "list": "bigtech"
   },
@@ -69829,7 +69967,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -1.3,
+   "score": -1.7,
    "older": false,
    "list": "bigtech"
   },
@@ -69904,7 +70042,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -2.0,
+   "score": -2.3,
    "older": false,
    "list": "bigtech"
   },
@@ -69993,7 +70131,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -3.0,
+   "score": -3.3,
    "older": false,
    "list": "overseas"
   },
@@ -70068,7 +70206,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -3.3,
+   "score": -3.7,
    "older": false,
    "list": "bigtech"
   },
@@ -70143,7 +70281,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -3.3,
+   "score": -3.7,
    "older": false,
    "list": "bigtech"
   },
@@ -70218,7 +70356,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -3.7,
+   "score": -4.0,
    "older": false,
    "list": "bigtech"
   },
@@ -70551,7 +70689,7 @@
     ]
    },
    "status": "open",
-   "score": -7.7,
+   "score": -8.0,
    "older": false,
    "list": "bigtech"
   },
@@ -70632,7 +70770,7 @@
     ]
    },
    "status": "open",
-   "score": -10.7,
+   "score": -11.0,
    "older": false,
    "list": "bigtech"
   },
@@ -70713,7 +70851,7 @@
     ]
    },
    "status": "open",
-   "score": -10.7,
+   "score": -11.0,
    "older": false,
    "list": "bigtech"
   },
@@ -70803,7 +70941,7 @@
     ]
    },
    "status": "open",
-   "score": -11.3,
+   "score": -11.7,
    "older": false,
    "list": "sme",
    "top_pick": 9,
@@ -70911,7 +71049,7 @@
     ]
    },
    "status": "open",
-   "score": -11.3,
+   "score": -11.7,
    "older": false,
    "list": "bigtech"
   },
@@ -70990,7 +71128,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.0,
+   "score": -15.3,
    "older": false,
    "list": "bigtech"
   },
@@ -71069,7 +71207,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71148,7 +71286,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71227,7 +71365,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71306,7 +71444,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71385,7 +71523,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71464,7 +71602,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71543,7 +71681,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71622,7 +71760,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71701,7 +71839,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71780,7 +71918,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71859,7 +71997,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -71938,7 +72076,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -72018,7 +72156,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -72097,7 +72235,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -72176,7 +72314,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -72256,7 +72394,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "older": false,
    "list": "bigtech"
   },
@@ -72335,7 +72473,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -15.7,
+   "score": -16.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -72415,7 +72553,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.0,
+   "score": -16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -72494,7 +72632,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.0,
+   "score": -16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -72573,7 +72711,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.0,
+   "score": -16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -72652,7 +72790,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.0,
+   "score": -16.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -72732,7 +72870,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.0,
+   "score": -16.3,
    "older": false,
    "list": "bigtech"
   },
@@ -72811,7 +72949,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -72890,7 +73028,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -72969,7 +73107,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73048,7 +73186,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73127,7 +73265,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -73207,7 +73345,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73286,7 +73424,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73365,7 +73503,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73444,7 +73582,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.3,
+   "score": -16.7,
    "older": false,
    "list": "bigtech"
   },
@@ -73523,7 +73661,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73602,7 +73740,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73681,7 +73819,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73760,7 +73898,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73839,7 +73977,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73918,7 +74056,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -73997,7 +74135,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -16.7,
+   "score": -17.0,
    "older": false,
    "list": "bigtech"
   },
@@ -74076,7 +74214,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74155,7 +74293,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74234,7 +74372,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74313,7 +74451,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74392,7 +74530,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74471,7 +74609,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74550,7 +74688,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74629,7 +74767,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -17.0,
+   "score": -17.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74708,7 +74846,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.0,
+   "score": -18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74787,7 +74925,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.0,
+   "score": -18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74866,7 +75004,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.0,
+   "score": -18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -74945,7 +75083,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.0,
+   "score": -18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -75024,7 +75162,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.0,
+   "score": -18.3,
    "older": false,
    "list": "bigtech"
   },
@@ -75103,7 +75241,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.3,
+   "score": -18.7,
    "older": false,
    "list": "bigtech"
   },
@@ -75182,7 +75320,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.3,
+   "score": -18.7,
    "older": false,
    "list": "bigtech"
   },
@@ -75261,7 +75399,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.3,
+   "score": -18.7,
    "older": false,
    "list": "bigtech"
   },
@@ -75342,7 +75480,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -18.3,
+   "score": -18.7,
    "older": false,
    "list": "bigtech"
   },
@@ -75421,7 +75559,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.3,
+   "score": -18.7,
    "older": false,
    "list": "bigtech"
   },
@@ -75500,7 +75638,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75579,7 +75717,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75658,7 +75796,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75737,7 +75875,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75816,7 +75954,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75895,7 +76033,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -75974,7 +76112,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "older": false,
    "list": "bigtech"
   },
@@ -76053,7 +76191,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -18.7,
+   "score": -19.0,
    "also_cities": [
     "杭州"
    ],
@@ -76135,7 +76273,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.0,
+   "score": -19.3,
    "older": false,
    "list": "bigtech"
   },
@@ -76214,7 +76352,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.0,
+   "score": -19.3,
    "older": false,
    "list": "bigtech"
   },
@@ -76293,7 +76431,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.0,
+   "score": -19.3,
    "older": false,
    "list": "bigtech"
   },
@@ -76372,7 +76510,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.3,
+   "score": -19.7,
    "older": false,
    "list": "bigtech"
   },
@@ -76451,7 +76589,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.3,
+   "score": -19.7,
    "older": false,
    "list": "bigtech"
   },
@@ -76530,7 +76668,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.3,
+   "score": -19.7,
    "older": false,
    "list": "bigtech"
   },
@@ -76609,7 +76747,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.3,
+   "score": -19.7,
    "older": false,
    "list": "bigtech"
   },
@@ -76688,7 +76826,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -19.3,
+   "score": -19.7,
    "older": false,
    "list": "bigtech"
   },
@@ -76922,7 +77060,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.3,
+   "score": -20.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77001,7 +77139,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.3,
+   "score": -20.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77080,7 +77218,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.3,
+   "score": -20.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77159,7 +77297,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.7,
+   "score": -21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -77238,7 +77376,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.7,
+   "score": -21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -77317,7 +77455,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.7,
+   "score": -21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -77392,7 +77530,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -20.7,
+   "score": -21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -77471,7 +77609,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -20.7,
+   "score": -21.0,
    "older": false,
    "list": "bigtech"
   },
@@ -77546,7 +77684,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -21.0,
+   "score": -21.3,
    "older": false,
    "list": "bigtech"
   },
@@ -77621,7 +77759,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -21.3,
+   "score": -21.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77696,7 +77834,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -21.3,
+   "score": -21.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77771,7 +77909,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -21.3,
+   "score": -21.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77850,7 +77988,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -21.3,
+   "score": -21.7,
    "older": false,
    "list": "bigtech"
   },
@@ -77929,7 +78067,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -21.7,
+   "score": -22.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78004,7 +78142,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -21.7,
+   "score": -22.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78083,7 +78221,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -21.7,
+   "score": -22.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78162,7 +78300,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -21.7,
+   "score": -22.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78237,7 +78375,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -22.0,
+   "score": -22.3,
    "older": false,
    "list": "bigtech"
   },
@@ -78316,7 +78454,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -22.7,
+   "score": -23.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78410,7 +78548,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -22.7,
+   "score": -23.0,
    "older": false,
    "list": "bigtech"
   },
@@ -78489,7 +78627,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -23.0,
+   "score": -23.3,
    "older": false,
    "list": "bigtech"
   },
@@ -78568,7 +78706,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -23.0,
+   "score": -23.3,
    "older": false,
    "list": "bigtech"
   },
@@ -78647,7 +78785,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -23.3,
+   "score": -23.7,
    "older": false,
    "list": "bigtech"
   },
@@ -78726,7 +78864,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -23.3,
+   "score": -23.7,
    "older": false,
    "list": "bigtech"
   },
@@ -78805,7 +78943,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -23.3,
+   "score": -23.7,
    "older": false,
    "list": "bigtech"
   },
@@ -78880,7 +79018,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -24.0,
+   "score": -24.3,
    "older": false,
    "list": "bigtech"
   },
@@ -78959,7 +79097,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -24.0,
+   "score": -24.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -79035,7 +79173,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -24.3,
+   "score": -24.7,
    "older": false,
    "list": "bigtech"
   },
@@ -79110,7 +79248,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -24.3,
+   "score": -24.7,
    "older": false,
    "list": "bigtech"
   },
@@ -79185,7 +79323,7 @@
     "unverified": []
    },
    "status": "open",
-   "score": -24.3,
+   "score": -24.7,
    "older": false,
    "list": "bigtech"
   },
@@ -84104,7 +84242,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -25.7,
+   "score": -26.0,
    "older": false,
    "list": "bigtech"
   },
@@ -84179,7 +84317,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -25.7,
+   "score": -26.0,
    "older": false,
    "list": "bigtech"
   },
@@ -84254,7 +84392,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -26.7,
+   "score": -27.0,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -84330,7 +84468,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -26.7,
+   "score": -27.0,
    "older": false,
    "list": "bigtech"
   },
@@ -84405,7 +84543,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -27.7,
+   "score": -28.0,
    "older": false,
    "list": "bigtech"
   },
@@ -84480,7 +84618,7 @@
     "unverified": []
    },
    "status": "older_hidden",
-   "score": -28.7,
+   "score": -29.0,
    "older": false,
    "list": "bigtech"
   },
@@ -84857,7 +84995,7 @@
     ]
    },
    "status": "open",
-   "score": -30.7,
+   "score": -31.0,
    "also_cities": [
     "北京"
    ],
@@ -84941,7 +85079,7 @@
     ]
    },
    "status": "open",
-   "score": -30.7,
+   "score": -31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -85022,7 +85160,7 @@
     ]
    },
    "status": "open",
-   "score": -30.7,
+   "score": -31.0,
    "older": false,
    "list": "bigtech"
   },
@@ -85103,7 +85241,7 @@
     ]
    },
    "status": "open",
-   "score": -31.0,
+   "score": -31.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -85185,7 +85323,7 @@
     ]
    },
    "status": "open",
-   "score": -31.3,
+   "score": -31.7,
    "older": false,
    "list": "bigtech"
   },
@@ -85266,7 +85404,7 @@
     ]
    },
    "status": "open",
-   "score": -31.7,
+   "score": -32.0,
    "older": false,
    "list": "bigtech",
    "top_pick": 15,
@@ -85374,7 +85512,7 @@
     ]
    },
    "status": "open",
-   "score": -32.0,
+   "score": -32.3,
    "also_cities": [],
    "older": false,
    "list": "bigtech"
@@ -85456,7 +85594,7 @@
     ]
    },
    "status": "open",
-   "score": -32.0,
+   "score": -32.3,
    "older": false,
    "list": "bigtech"
   },
@@ -85537,7 +85675,7 @@
     ]
    },
    "status": "open",
-   "score": -32.0,
+   "score": -32.3,
    "older": false,
    "list": "bigtech"
   },
@@ -85618,7 +85756,7 @@
     ]
    },
    "status": "open",
-   "score": -33.3,
+   "score": -33.7,
    "older": false,
    "list": "bigtech"
   },
@@ -85699,7 +85837,7 @@
     ]
    },
    "status": "open",
-   "score": -33.7,
+   "score": -34.0,
    "older": false,
    "list": "bigtech"
   },
@@ -85780,7 +85918,7 @@
     ]
    },
    "status": "open",
-   "score": -33.7,
+   "score": -34.0,
    "older": false,
    "list": "bigtech"
   },
@@ -85861,7 +85999,7 @@
     ]
    },
    "status": "open",
-   "score": -34.0,
+   "score": -34.3,
    "older": false,
    "list": "bigtech"
   },
@@ -85942,7 +86080,7 @@
     ]
    },
    "status": "open",
-   "score": -34.0,
+   "score": -34.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86023,7 +86161,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -35.3,
+   "score": -35.7,
    "older": false,
    "list": "bigtech"
   },
@@ -86104,7 +86242,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -35.7,
+   "score": -36.0,
    "older": false,
    "list": "bigtech"
   },
@@ -86181,7 +86319,7 @@
     ]
    },
    "status": "open",
-   "score": -36.0,
+   "score": -36.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86258,7 +86396,7 @@
     ]
    },
    "status": "open",
-   "score": -36.0,
+   "score": -36.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86339,7 +86477,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -36.0,
+   "score": -36.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86420,7 +86558,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -36.3,
+   "score": -36.7,
    "older": false,
    "list": "bigtech"
   },
@@ -86501,7 +86639,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -36.7,
+   "score": -37.0,
    "older": false,
    "list": "bigtech"
   },
@@ -86582,7 +86720,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -36.7,
+   "score": -37.0,
    "older": false,
    "list": "bigtech"
   },
@@ -86659,7 +86797,7 @@
     ]
    },
    "status": "open",
-   "score": -37.0,
+   "score": -37.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86740,7 +86878,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -37.7,
+   "score": -38.0,
    "older": false,
    "list": "bigtech"
   },
@@ -86821,7 +86959,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -38.0,
+   "score": -38.3,
    "older": false,
    "list": "bigtech"
   },
@@ -86898,7 +87036,7 @@
     ]
    },
    "status": "open",
-   "score": -38.3,
+   "score": -38.7,
    "older": false,
    "list": "bigtech"
   },
@@ -86979,7 +87117,7 @@
     ]
    },
    "status": "older_hidden",
-   "score": -38.3,
+   "score": -38.7,
    "older": false,
    "list": "bigtech"
   },
@@ -87056,7 +87194,7 @@
     ]
    },
    "status": "open",
-   "score": -39.3,
+   "score": -39.7,
    "older": false,
    "list": "bigtech"
   },
@@ -88737,9 +88875,8 @@
      "融资未核实"
     ]
    },
-   "status": "older_hidden",
+   "status": "zombie",
    "score": -40.0,
-   "older": false,
    "list": "bigtech"
   },
   {

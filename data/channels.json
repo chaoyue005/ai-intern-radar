@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-13T21:58:49+00:00",
- "patrol_date": "2026-12-13",
+ "updated_at": "2026-12-14T13:45:00+00:00",
+ "patrol_date": "2026-12-14",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 331,
+   "shown": 330,
    "status": "ok",
    "note": "",
    "at": "2026-12-13T21:35:17+00:00",
@@ -55,7 +55,7 @@
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
-   "shown": 7,
+   "shown": 6,
    "at": "2026-12-13T21:35:17+00:00",
    "status": "ok",
    "seen": 777,
@@ -143,29 +143,29 @@
    "name": "X（推特）",
    "kind": "patrol",
    "shown": 6,
-   "status": "ok",
-   "note": "4 组搜索式（英文 hiring/intern/AI、founding/YC intern、中文 招聘实习 AI、web3）切「最新」+ since:2026-11-30。结果多为岗位聚合号转发、印度/尼日利亚/巴黎线下岗，或已评为低的公司（Hotcoin、PicWiz、KCEX），无可收",
-   "at": "2026-12-13",
-   "seen": 80,
-   "collected": 0
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
    "shown": 32,
-   "status": "ok",
-   "note": "上海 / 香港 / 深圳 × AI 实习关键词，Internship + 过去两周 + 按最新；国内结果大多与实习僧重复。新收：Binance 增长运营（香港远程）、字节 BytePlus 战略实习（香港）、京东香港品类实习、美图校园大使（远程兼职）、Razer BD 实习（深圳）。英国远程结果多为中介（theInterna、Apply4U），不收",
-   "at": "2026-12-13",
-   "seen": 160,
-   "collected": 5
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "Chrome 里未登录：首页显示手机号 + 验证码登录框，搜索页卡在「加载中」",
-   "at": "2026-12-13",
+   "note": "12-14 复查仍未登录（跳转手机号 + 验证码登录页）",
+   "at": "2026-12-14",
    "seen": 0,
    "collected": 0
   },
@@ -173,39 +173,39 @@
    "name": "Wellfound",
    "kind": "patrol",
    "shown": 0,
-   "status": "login_required",
-   "note": "未登录，无法筛选实习",
-   "at": "2026-12-13",
-   "seen": 0,
-   "collected": 0
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 3,
-   "status": "not_run",
-   "note": "本次补跑未覆盖",
-   "at": "2026-12-13",
-   "seen": 0,
-   "collected": 0
+   "shown": 4,
+   "status": "ok",
+   "note": "AI intern 香港，14 天内按最新：大多是算法/研发岗；收 Movaia Tech 数字营销实习（香港远程）",
+   "at": "2026-12-14",
+   "seen": 30,
+   "collected": 1
   },
   "ctgoodjobs": {
    "name": "CTgoodjobs 香港",
    "kind": "patrol",
    "shown": 0,
-   "status": "captcha",
-   "note": "沿用上次：人机验证，按规则不尝试",
-   "at": "2026-12-13",
-   "seen": 0,
-   "collected": 0
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "jike": {
    "name": "即刻",
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "未登录，跳转扫码登录页",
-   "at": "2026-12-13",
+   "note": "12-14 复查仍是扫码登录页",
+   "at": "2026-12-14",
    "seen": 0,
    "collected": 0
   },
@@ -214,8 +214,8 @@
    "kind": "patrol",
    "shown": 4,
    "status": "login_required",
-   "note": "未登录，弹出登录框",
-   "at": "2026-12-13",
+   "note": "12-14 复查仍弹出登录框",
+   "at": "2026-12-14",
    "seen": 0,
    "collected": 0
   },
@@ -224,8 +224,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "login_required",
-   "note": "未登录，首页显示「登录/注册」",
-   "at": "2026-12-13",
+   "note": "12-14 复查仍显示「登录/注册」",
+   "at": "2026-12-14",
    "seen": 0,
    "collected": 0
   },
@@ -233,61 +233,61 @@
    "name": "小红书",
    "kind": "patrol",
    "shown": 0,
-   "status": "login_required",
-   "note": "未登录（跳转 rednote.com 国际版）",
-   "at": "2026-12-13",
-   "seen": 0,
-   "collected": 0
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "exchange": {
    "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "本次补跑未覆盖",
-   "at": "2026-12-13",
-   "seen": 0,
+   "status": "empty",
+   "note": "Bitget / Gate / KuCoin 招聘页没有实习",
+   "at": "2026-12-14",
+   "seen": 3,
    "collected": 0
   },
   "cryptojobslist": {
    "name": "Web3 招聘站（cryptojobslist 等，程序被拒）",
    "kind": "patrol",
    "shown": 0,
-   "status": "not_run",
-   "note": "本次补跑未覆盖",
-   "at": "2026-12-13",
-   "seen": 0,
+   "status": "ok",
+   "note": "cryptojobslist /internship：只有技术、财务、研究实习；remote3 实习页停在 2025 年 9 月，已过期",
+   "at": "2026-12-14",
+   "seen": 15,
    "collected": 0
   },
   "vc_board": {
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
-   "shown": 0,
-   "status": "not_run",
-   "note": "本次补跑未覆盖",
-   "at": "2026-12-13",
-   "seen": 0,
-   "collected": 0
+   "shown": 1,
+   "status": "missing",
+   "note": "巡检报告里没有这个渠道",
+   "at": "2026-12-14",
+   "seen": null,
+   "collected": null
   },
   "incubator_boards": {
    "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed、General Catalyst、Antler）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2026-12-13",
-   "status": "not_run",
-   "seen": 0,
-   "collected": 0,
-   "note": "本次补跑未覆盖"
+   "at": "2026-12-14",
+   "status": "ok",
+   "seen": 1900,
+   "collected": 1,
+   "note": "a16z（318 个实习）、Lightspeed（587 个实习）、红杉（215）、General Catalyst、Antler（686）、YC Work at a Startup 营销实习。14 天内的非技术实习几乎全是美国、印度、柏林、慕尼黑、首尔、雅加达等地线下，或只限美国远程；只收红杉投资的 thatgamecompany 上海企业发展实习"
   },
   "linkedin_na": {
    "name": "领英北美远程（只收对英国 / 欧洲开放的）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2026-12-13",
-   "status": "ok",
-   "seen": 70,
-   "collected": 0,
-   "note": "英国 / 全球远程 + 过去 1–2 周：多为中介或伦敦线下非 AI 公司，无可收"
+   "at": "2026-12-14",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
   }
  }
 }

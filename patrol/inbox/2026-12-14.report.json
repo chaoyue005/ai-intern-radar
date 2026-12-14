@@ -1,0 +1,58 @@
+{
+ "incubator_boards": {
+  "status": "ok",
+  "seen": 1900,
+  "opened": 3,
+  "collected": 1,
+  "note": "a16z（318 个实习）、Lightspeed（587 个实习）、红杉（215）、General Catalyst、Antler（686）、YC Work at a Startup 营销实习。14 天内的非技术实习几乎全是美国、印度、柏林、慕尼黑、首尔、雅加达等地线下，或只限美国远程；只收红杉投资的 thatgamecompany 上海企业发展实习"
+ },
+ "jobsdb": {
+  "status": "ok",
+  "seen": 30,
+  "opened": 1,
+  "collected": 1,
+  "note": "AI intern 香港，14 天内按最新：大多是算法/研发岗；收 Movaia Tech 数字营销实习（香港远程）"
+ },
+ "exchange": {
+  "status": "empty",
+  "seen": 3,
+  "opened": 3,
+  "collected": 0,
+  "note": "Bitget / Gate / KuCoin 招聘页没有实习"
+ },
+ "cryptojobslist": {
+  "status": "ok",
+  "seen": 15,
+  "opened": 0,
+  "collected": 0,
+  "note": "cryptojobslist /internship：只有技术、财务、研究实习；remote3 实习页停在 2025 年 9 月，已过期"
+ },
+ "boss": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "12-14 复查仍未登录（跳转手机号 + 验证码登录页）"
+ },
+ "jike": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "12-14 复查仍是扫码登录页"
+ },
+ "maimai": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "12-14 复查仍显示「登录/注册」"
+ },
+ "nowcoder": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "12-14 复查仍弹出登录框"
+ }
+}
