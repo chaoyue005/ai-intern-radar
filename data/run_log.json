@@ -1,14 +1,10 @@
 {
- "at": "2026-12-14T14:45:45+00:00",
+ "at": "2026-12-14T14:46:09+00:00",
  "items": [
-  {
-   "key": "enrich_skipped",
-   "value": "1276 条（未设置 ANTHROPIC_API_KEY）"
-  },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-14T14:45:45+00:00",
+    "updated_at": "2026-12-14T14:46:09+00:00",
     "total": 432,
     "crawled_at": "2026-12-13T21:35:17+00:00",
     "remote": 80,
@@ -74,7 +70,7 @@
   },
   {
    "key": "seconds",
-   "value": 5
+   "value": 6
   }
  ]
 }
