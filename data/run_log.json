@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T16:55:11+00:00",
+ "at": "2026-12-15T17:37:04+00:00",
  "items": [
   {
    "key": "ats_error",
@@ -71,11 +71,11 @@
   },
   {
    "key": "himalayas_seen",
-   "value": 775
+   "value": 774
   },
   {
    "key": "himalayas_got",
-   "value": 33
+   "value": 34
   },
   {
    "key": "weworkremotely_seen",
@@ -111,7 +111,7 @@
   },
   {
    "key": "remote_boards_raw",
-   "value": 33
+   "value": 34
   },
   {
    "key": "funding_leads",
@@ -124,9 +124,9 @@
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-15T16:55:11+00:00",
+    "updated_at": "2026-12-15T17:37:04+00:00",
     "total": 477,
-    "crawled_at": "2026-12-15T16:55:11+00:00",
+    "crawled_at": "2026-12-15T17:37:04+00:00",
     "remote": 93,
     "china_onsite": 380,
     "ai_list": 452,
@@ -156,14 +156,14 @@
     "startup_list": 94,
     "overseas_list": 5,
     "big_tech_list": 231,
-    "other_list": 92,
-    "sme_list": 30,
+    "other_list": 93,
+    "sme_list": 29,
     "overseas_onsite": 4,
     "vetted_companies": 44,
     "trust_levels": {
      "mid": 25,
-     "low": 32,
-     "unverified": 192,
+     "low": 31,
+     "unverified": 193,
      "high": 228
     },
     "older_shown": 0,
@@ -184,7 +184,7 @@
     },
     "added_today": 98,
     "removed_7d": 305,
-    "companies": 262,
+    "companies": 263,
     "sources": [
      "ashby",
      "dejob",
@@ -209,7 +209,7 @@
   },
   {
    "key": "seconds",
-   "value": 2497
+   "value": 2464
   }
  ]
 }
