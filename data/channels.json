@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-15T09:28:29+00:00",
+ "updated_at": "2026-12-15T16:55:11+00:00",
  "patrol_date": "2026-12-15",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 301,
+   "shown": 365,
    "status": "ok",
    "note": "",
-   "at": "2026-12-13T21:35:17+00:00",
-   "seen": 1230,
-   "collected": 1201
+   "at": "2026-12-15T16:55:11+00:00",
+   "seen": 1242,
+   "collected": 1213
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 4,
+   "shown": 7,
    "status": "ok",
    "note": "",
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "seen": null,
-   "collected": 121
+   "collected": 134
   },
   "yc": {
    "name": "YC Work at a Startup",
@@ -28,8 +28,8 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-13T21:35:17+00:00",
-   "seen": 865,
+   "at": "2026-12-15T16:55:11+00:00",
+   "seen": 864,
    "collected": 2
   },
   "hn": {
@@ -38,35 +38,35 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "seen": null,
-   "collected": 9
+   "collected": 10
   },
   "eleduck": {
    "name": "电鸭（远程）",
    "kind": "auto",
    "shown": 0,
-   "status": "failed",
-   "note": "HTTPSConnectionPool(host='svc.eleduck.com', port=443): Max retries exceeded with url: /api/v1/posts?category=5&page=1 (Caused by NameResolutionError(\"HTTPSConnection(host='svc.eleduck.com', port=443):",
-   "at": "2026-12-13T21:35:17+00:00",
-   "seen": null,
-   "collected": null
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-15T16:55:11+00:00",
+   "seen": 150,
+   "collected": 3
   },
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
-   "shown": 6,
-   "at": "2026-12-13T21:35:17+00:00",
+   "shown": 10,
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
-   "seen": 777,
-   "collected": 32,
+   "seen": 775,
+   "collected": 33,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 0,
@@ -76,7 +76,7 @@
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 0,
@@ -86,9 +86,9 @@
    "name": "Jobicy（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
-   "seen": 600,
+   "seen": 590,
    "collected": 0,
    "note": ""
   },
@@ -96,9 +96,9 @@
    "name": "Working Nomads（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
-   "seen": 37,
+   "seen": 39,
    "collected": 0,
    "note": ""
   },
@@ -113,7 +113,7 @@
    "name": "web3.career",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
    "seen": 85,
    "collected": 43,
@@ -123,7 +123,7 @@
    "name": "Dejob（华语 Web3）",
    "kind": "auto",
    "shown": 1,
-   "at": "2026-12-13T21:35:17+00:00",
+   "at": "2026-12-15T16:55:11+00:00",
    "status": "ok",
    "seen": 250,
    "collected": 250,
@@ -133,11 +133,11 @@
    "name": "HashKey 官网",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-13T21:35:17+00:00",
-   "status": "ok",
-   "seen": 9,
-   "collected": 9,
-   "note": ""
+   "at": "2026-12-15T16:55:11+00:00",
+   "status": "failed",
+   "seen": null,
+   "collected": null,
+   "note": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/"
   },
   "x": {
    "name": "X（推特）",
