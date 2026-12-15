@@ -1,0 +1,107 @@
+{
+ "x": {
+  "status": "ok",
+  "seen": 254,
+  "opened": 9,
+  "collected": 3,
+  "note": "已登录。10 组搜索（x_overseas 4 组、x 4 组、web3_x 的 #web3jobs / #cryptojobs 2 组；web3_x 前两组与 x 第 3、4 组基本重合），均切「最新」。收 Flick（YC F25，AI 电影，远程社媒创意实习 $20–30/时）、Hotcoin SEO 与品牌内容运营实习（远程，Web3）、PicWiz AI 产品运营实习（远程）。未收：Elfina（班加罗尔线下）、GAO Group（gmail 投递、无薪资信息）、MEXC 理财运营实习（之前已收）、KCEX BD（注册邀请链接，KCEX 已收）、Applied Work / Firedrill（技术岗、只限美国）"
+ },
+ "linkedin": {
+  "status": "ok",
+  "seen": 123,
+  "opened": 3,
+  "collected": 3,
+  "note": "领英新版搜索页会忽略网址里的 location / f_E 参数，改用自然语言搜索（如 “AI marketing internship in Shanghai”），过去一周、按最新。覆盖上海、深圳、香港、新加坡、英国远程、Web3 香港 / 新加坡。新收：Ai.Frame 人形机器人社区运营实习（上海）、westOeast 远程新媒体运营实习（150/天）、深圳市人工智能与机器人研究院市场运营实习。香港结果多为已收（Climind、Wizpresso、币安 BAP、MEXC）；伦敦 Odin 增长实习不在目标城市"
+ },
+ "linkedin_na": {
+  "status": "ok",
+  "seen": 11,
+  "opened": 2,
+  "collected": 0,
+  "note": "美国远程 AI 初创营销 / 增长 / Chief of Staff 实习：Together AI、Goodie AI、OpusClip、Tacto 均为美国线下或混合；Pressd（一人学生项目，未写薪资）和 WelGPT（2 人团队，未写薪资）不收"
+ },
+ "boss": {
+  "status": "ok",
+  "seen": 210,
+  "opened": 10,
+  "collected": 5,
+  "note": "已登录。8 次搜索（AI运营实习 / 海外运营 / 海外增长 全国，新媒体运营 AI 上海，Web3 运营 / 区块链 / 交易所运营 / 远程实习 AI 全国）。收 云赛思创海外增长（A 轮 AI，接受远程）、提客出海海外增长（天使轮 AI，深圳）、比特幻境 GTM 助理（AI 眼镜，深圳）、二四AI 活页产品运营（A 轮，全程远程）、量云之境 Panda AI 海外增长与 BD（A 轮，上海）。未收：磁湖（需写代码）、群核 Aholo3D（需日语）、爱无止境 Hoenir（按转化计酬的创作者计划）。Web3 / 区块链 / 交易所关键词在 Boss 上几乎只返回无关岗位"
+ },
+ "wellfound": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "未登录，角色 / 实习筛选链接被重定向到 /remote 全职热门岗位列表，无法按实习筛选"
+ },
+ "jobsdb": {
+  "status": "ok",
+  "seen": 64,
+  "opened": 1,
+  "collected": 0,
+  "note": "AI intern marketing / marketing intern / web3 intern，14 天内按最新。Wizpresso、Movaia、China Mobile HK 等之前已收；Kodifly BD 实习要求工程学位、未写薪资，不收；其余为技术岗或非 AI 公司"
+ },
+ "ctgoodjobs": {
+  "status": "captcha",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "打开一次即跳转「我们需要确认您是人类」人机验证，按规则跳过"
+ },
+ "jike": {
+  "status": "ok",
+  "seen": 22,
+  "opened": 0,
+  "collected": 0,
+  "note": "已登录。关键词搜索按相关度排序，结果都是旧帖（最新 10/18）；「招聘发布市场」只加载出 2 条今日帖子，均为全职"
+ },
+ "nowcoder": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "今天未登录：搜索页显示「未找到相关结果」，实习广场职位列表为空"
+ },
+ "maimai": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "跳转到登录页"
+ },
+ "xiaohongshu": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "网页版搜索弹出「登录后查看搜索结果」"
+ },
+ "exchange": {
+  "status": "empty",
+  "seen": 5,
+  "opened": 5,
+  "collected": 0,
+  "note": "Bitget / Gate / KuCoin 招聘页没有 intern 字样；HTX 招聘页 404；MEXC 招聘页跳转 404"
+ },
+ "incubator_boards": {
+  "status": "ok",
+  "seen": 60,
+  "opened": 0,
+  "collected": 0,
+  "note": "YC Work at a Startup：营销实习都在旧金山或只限美国远程（Flick GTM Intern 只限美国）；a16z：Operations / Growth / Marketing 实习在旧金山、印度、新加坡（一个月前）；红杉：Brand Intern 日本、Marketing Intern 丹麦（30+ 天）；Lightspeed、General Catalyst 搜索框输入后结果未筛选（仍显示全部 1.7–2 万岗位）；Antler：首尔、柏林、雅加达、斯德哥尔摩线下"
+ },
+ "cryptojobslist": {
+  "status": "ok",
+  "seen": 40,
+  "opened": 0,
+  "collected": 0,
+  "note": "cryptojobslist 实习页 11 条：Amber AI 研究、CertiK 安全、Coinbase 会计等，无非技术运营岗；crypto.jobs 只有 Ritual 研究实习；cryptojobs.com 无实习；remote3 实习页停在 4 个月前；BeInCrypto 招聘页无岗位"
+ },
+ "vc_board": {
+  "status": "ok",
+  "seen": 60,
+  "opened": 0,
+  "collected": 0,
+  "note": "Polychain 24 条实习（Lattica 佣金制、Crusoe 旧金山）；Dragonfly 18 条（Bybit 巴基斯坦远程社媒、维也纳法务等）；Multicoin 6 条（技术岗、伦敦）；Solana 只有 SkyTrade 营销实习但已发布 6 个月以上；Pantera 0；Sui 无实习；Paradigm 招聘板跳转到 paradigm.xyz/careers；TON 招聘板跳转到 ton.org 首页（已下线）"
+ }
+}
