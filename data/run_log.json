@@ -1,26 +1,25 @@
 {
- "at": "2026-12-14T14:46:42+00:00",
+ "at": "2026-12-15T09:28:29+00:00",
  "items": [
   {
    "key": "enrich_skipped",
-   "value": "1320 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1328 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-14T14:46:42+00:00",
-    "total": 432,
+    "updated_at": "2026-12-15T09:28:29+00:00",
+    "total": 406,
     "crawled_at": "2026-12-13T21:35:17+00:00",
-    "remote": 80,
-    "china_onsite": 349,
-    "ai_list": 411,
+    "remote": 78,
+    "china_onsite": 325,
+    "ai_list": 385,
     "web3_list": 21,
     "top_picks": [
      "ee909c9c85a9",
      "39e7dd646443",
      "3ff111a11eb8",
-     "eab3540dbbce",
-     "bf4aa075cb17",
+     "b5e610fd7824",
      "d968370ef324",
      "a33b35e8e22a",
      "f8a824b2738c",
@@ -35,46 +34,47 @@
      "b7b3d744c97c",
      "55e6cdb10b8e",
      "f4687a143af9",
+     "9dd7d65c0500",
      "eced89ea8100"
     ],
-    "startup_list": 85,
+    "startup_list": 83,
     "overseas_list": 4,
-    "big_tech_list": 208,
-    "other_list": 86,
-    "sme_list": 28,
+    "big_tech_list": 193,
+    "other_list": 78,
+    "sme_list": 27,
     "overseas_onsite": 3,
-    "vetted_companies": 43,
+    "vetted_companies": 44,
     "trust_levels": {
-     "mid": 26,
-     "low": 25,
-     "unverified": 178,
-     "high": 203
+     "mid": 25,
+     "low": 27,
+     "unverified": 166,
+     "high": 188
     },
     "older_shown": 0,
-    "older_hidden": 203,
-    "posted_7d": 255,
+    "older_hidden": 232,
+    "posted_7d": 220,
     "by_source": {
-     "shixiseng": 330,
+     "shixiseng": 301,
+     "boss": 37,
      "linkedin": 36,
-     "boss": 33,
-     "jobsdb": 7,
      "x": 7,
      "nowcoder": 7,
+     "jobsdb": 6,
      "himalayas": 6,
      "greenhouse": 2,
      "ashby": 2,
      "dejob": 1,
      "vc_board": 1
     },
-    "added_today": 58,
-    "removed_7d": 289,
-    "companies": 249,
+    "added_today": 9,
+    "removed_7d": 271,
+    "companies": 237,
     "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 5
+   "value": 9
   }
  ]
 }
