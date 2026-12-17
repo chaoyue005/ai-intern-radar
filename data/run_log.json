@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T17:37:04+00:00",
+ "at": "2026-12-17T23:26:46+00:00",
  "items": [
   {
    "key": "ats_error",
@@ -7,11 +7,11 @@
   },
   {
    "key": "ats_raw",
-   "value": 134
+   "value": 132
   },
   {
    "key": "yc_companies",
-   "value": 864
+   "value": 868
   },
   {
    "key": "yc_raw",
@@ -23,19 +23,19 @@
   },
   {
    "key": "hn_raw",
-   "value": 10
+   "value": 11
   },
   {
    "key": "shixiseng_candidates",
-   "value": 1242
+   "value": 1239
   },
   {
    "key": "shixiseng_details_opened",
-   "value": 592
+   "value": 183
   },
   {
    "key": "shixiseng_raw",
-   "value": 1213
+   "value": 1211
   },
   {
    "key": "eleduck_seen",
@@ -46,12 +46,8 @@
    "value": 3
   },
   {
-   "key": "web3career_seen",
-   "value": 85
-  },
-  {
-   "key": "web3career_got",
-   "value": 43
+   "key": "web3career_failed",
+   "value": "HTTPSConnectionPool(host='web3.career', port=443): Read timed out. (read timeout=20)"
   },
   {
    "key": "dejob_seen",
@@ -67,15 +63,15 @@
   },
   {
    "key": "web3_raw",
-   "value": 293
+   "value": 250
   },
   {
    "key": "himalayas_seen",
-   "value": 774
+   "value": 769
   },
   {
    "key": "himalayas_got",
-   "value": 34
+   "value": 37
   },
   {
    "key": "weworkremotely_seen",
@@ -95,7 +91,7 @@
   },
   {
    "key": "jobicy_seen",
-   "value": 590
+   "value": 592
   },
   {
    "key": "jobicy_got",
@@ -103,7 +99,7 @@
   },
   {
    "key": "workingnomads_seen",
-   "value": 39
+   "value": 43
   },
   {
    "key": "workingnomads_got",
@@ -111,80 +107,80 @@
   },
   {
    "key": "remote_boards_raw",
-   "value": 34
+   "value": 37
   },
   {
    "key": "funding_leads",
-   "value": 7
+   "value": 4
   },
   {
    "key": "enrich_skipped",
-   "value": "1355 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1330 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-15T17:37:04+00:00",
-    "total": 477,
-    "crawled_at": "2026-12-15T17:37:04+00:00",
-    "remote": 93,
-    "china_onsite": 380,
-    "ai_list": 452,
-    "web3_list": 25,
+    "updated_at": "2026-12-17T23:26:46+00:00",
+    "total": 444,
+    "crawled_at": "2026-12-17T23:26:46+00:00",
+    "remote": 90,
+    "china_onsite": 350,
+    "ai_list": 424,
+    "web3_list": 20,
     "top_picks": [
      "ee909c9c85a9",
+     "584494ef59a8",
      "39e7dd646443",
      "3ff111a11eb8",
      "b1ba6573de06",
      "d968370ef324",
      "f8a824b2738c",
-     "5e59c6f50b25",
      "085bf5764be2",
-     "be76e8b680bf",
      "b6398d359508",
      "e39e66d85365",
      "c381ba27bb51",
      "ed0259a13024",
      "3d1e88169ffb",
      "e76b073f9066",
+     "ed2249b04a79",
      "a763af2bd11b",
      "fe928c2aeca0",
-     "b7b3d744c97c",
-     "efeddb4df8ea",
-     "eced89ea8100"
+     "be76e8b680bf",
+     "eced89ea8100",
+     "ea39b3f17b78"
     ],
-    "startup_list": 94,
+    "startup_list": 90,
     "overseas_list": 5,
-    "big_tech_list": 231,
-    "other_list": 93,
-    "sme_list": 29,
+    "big_tech_list": 214,
+    "other_list": 87,
+    "sme_list": 28,
     "overseas_onsite": 4,
-    "vetted_companies": 44,
+    "vetted_companies": 36,
     "trust_levels": {
-     "mid": 25,
-     "low": 31,
-     "unverified": 193,
-     "high": 228
+     "low": 26,
+     "unverified": 188,
+     "mid": 17,
+     "high": 213
     },
     "older_shown": 0,
-    "older_hidden": 206,
-    "posted_7d": 310,
+    "older_hidden": 241,
+    "posted_7d": 274,
     "by_source": {
-     "shixiseng": 365,
+     "shixiseng": 341,
      "boss": 37,
-     "linkedin": 36,
-     "himalayas": 10,
-     "x": 7,
+     "linkedin": 28,
+     "himalayas": 12,
      "nowcoder": 7,
-     "jobsdb": 6,
-     "greenhouse": 5,
-     "ashby": 2,
+     "greenhouse": 6,
+     "jobsdb": 5,
+     "x": 5,
      "dejob": 1,
+     "ashby": 1,
      "vc_board": 1
     },
-    "added_today": 98,
-    "removed_7d": 305,
-    "companies": 263,
+    "added_today": 66,
+    "removed_7d": 310,
+    "companies": 240,
     "sources": [
      "ashby",
      "dejob",
@@ -209,7 +205,7 @@
   },
   {
    "key": "seconds",
-   "value": 2464
+   "value": 1190
   }
  ]
 }
