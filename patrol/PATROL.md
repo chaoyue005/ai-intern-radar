@@ -1,7 +1,7 @@
 # Chrome 巡检说明（定时任务每 2 天 09:00 执行，按 Mac 本地时间）
 
 > 在**用户已经登录的 Chrome**里，用 Claude in Chrome 工具巡检需要登录的渠道，把岗位**直接收录**到网站，不再等用户审核。
-> 项目目录：`/Users/chaoyuechen/Documents/AI-Intern-Radar/ai-intern-radar`
+> 项目目录：本仓库根目录
 > 用户的要求：**下面表格里的每个渠道都必须实际打开、实际检索**，不能跳过。访问不了的，要在报告里写清楚卡在哪一步。
 
 ## 必须遵守
@@ -50,7 +50,7 @@
 完整清单在 `patrol/CHANNELS.md`。上面表格之外的渠道也要逐个打开检索，关键词用 `extra_keywords_zh`（国内站）或 `extra_keywords_en`（海外站），只看 7 天内、非技术的实习或兼职。每个渠道都要在 `.report.json` 里写一条状态，访问不了要写明卡点。
 
 ### 公司官网直查（中小型 AI 初创）
-`data/startup_watchlist.yaml` 里的公司逐家打开官网招聘页，找非技术实习。名单里没有的公司，在别的渠道看到合适的就补进名单。`source` 填 `company_site`。
+`data/companies.yaml` 里带 `ats` 字段的公司由每日流水线自动读取官网招聘页；没有标准招聘系统的（国内飞书招聘、Moka、北森）逐家打开官网招聘页，找非技术实习。名单里没有的公司，在别的渠道看到合适的就补进名单。`source` 填 `company_site`。
 
 ## 输出（按顺序做完）
 1. 写 `patrol/inbox/YYYY-MM-DD.json`，日期用今天，格式是数组，每条：

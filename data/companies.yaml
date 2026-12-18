@@ -134,3 +134,63 @@
 - {sector: web3, name: MoonPay, site: moonpay.com, ats: {type: lever, slug: moonpay}, notable: true, funding: {status: unverified}}
 - {sector: web3, name: Kraken, site: kraken.com, ats: {type: ashby, slug: kraken.com}, notable: true, funding: {status: unverified}}
 - {sector: web3, name: Crypto.com, site: crypto.com, ats: {type: lever, slug: crypto}, notable: true, funding: {status: unverified}}
+
+# —— 官网直查名单扩充（2026-12-18，公开招聘页接口已验证可访问） ——
+- {name: AirOps, one_liner_zh: AI 内容增长平台, ats: {type: ashby, slug: airops}, funding: {status: unverified}}
+- {name: Artisan, one_liner_zh: AI 销售员工, ats: {type: ashby, slug: artisan}, funding: {status: unverified}}
+- {name: Circleback, one_liner_zh: AI 会议纪要, ats: {type: ashby, slug: circleback}, funding: {status: unverified}}
+- {name: Cline, one_liner_zh: 开源 AI 编程助手, ats: {type: greenhouse, slug: cline}, funding: {status: unverified}}
+- {name: Cluely, one_liner_zh: AI 实时助手, ats: {type: ashby, slug: cluely}, funding: {status: unverified}}
+- {name: CodeRabbit, one_liner_zh: AI 代码评审, ats: {type: ashby, slug: coderabbit}, funding: {status: unverified}}
+- {name: Cresta, one_liner_zh: 客服中心 AI, ats: {type: greenhouse, slug: cresta}, funding: {status: unverified}}
+- {name: Crosby, one_liner_zh: AI 法律服务, ats: {type: ashby, slug: crosby}, funding: {status: unverified}}
+- {name: Daydream, one_liner_zh: AI 购物搜索, ats: {type: ashby, slug: daydream}, funding: {status: unverified}}
+- {name: Dust, one_liner_zh: 企业 AI 智能体平台, ats: {type: ashby, slug: dust}, funding: {status: unverified}}
+- {name: E2B, one_liner_zh: AI 智能体云沙箱, ats: {type: ashby, slug: e2b}, funding: {status: unverified}}
+- {name: Exa, one_liner_zh: 面向 AI 的搜索引擎, ats: {type: ashby, slug: exa}, funding: {status: unverified}}
+- {name: Factory, one_liner_zh: AI 软件开发智能体, ats: {type: ashby, slug: factory}, funding: {status: unverified}}
+- {name: Fathom, one_liner_zh: AI 会议记录, ats: {type: ashby, slug: fathom}, funding: {status: unverified}}
+- {name: Forethought, one_liner_zh: AI 客服, ats: {type: ashby, slug: forethought}, funding: {status: unverified}}
+- {name: Greptile, one_liner_zh: AI 代码评审, ats: {type: ashby, slug: greptile}, funding: {status: unverified}}
+- {name: Gumloop, one_liner_zh: AI 自动化工作流, ats: {type: ashby, slug: gumloop}, funding: {status: unverified}}
+- {name: Juicebox, one_liner_zh: AI 招聘搜索, ats: {type: ashby, slug: juicebox}, funding: {status: unverified}}
+- {name: Labelbox, one_liner_zh: AI 数据标注平台, ats: {type: greenhouse, slug: labelbox}, funding: {status: unverified}}
+- {name: Legora, one_liner_zh: 法律 AI, ats: {type: ashby, slug: legora}, funding: {status: unverified}}
+- {name: Letta, one_liner_zh: 有记忆的 AI 智能体, ats: {type: ashby, slug: letta}, funding: {status: unverified}}
+- {name: Loora, one_liner_zh: AI 英语口语教练, ats: {type: ashby, slug: loora}, funding: {status: unverified}}
+- {name: Mem0, one_liner_zh: AI 记忆层, ats: {type: ashby, slug: mem0}, funding: {status: unverified}}
+- {name: Metaview, one_liner_zh: AI 面试记录, ats: {type: ashby, slug: metaview}, funding: {status: unverified}}
+- {name: Nabla, one_liner_zh: 医疗 AI 助手, ats: {type: ashby, slug: nabla}, funding: {status: unverified}}
+- {name: Nooks, one_liner_zh: AI 销售助手, ats: {type: ashby, slug: nooks}, funding: {status: unverified}}
+- {name: Numeral, one_liner_zh: AI 销售税自动化, ats: {type: ashby, slug: numeral}, funding: {status: unverified}}
+- {name: Odyssey, one_liner_zh: AI 世界模型, ats: {type: ashby, slug: odyssey}, funding: {status: unverified}}
+- {name: Orum, one_liner_zh: AI 销售通话, ats: {type: ashby, slug: orum}, funding: {status: unverified}}
+- {name: Paraform, one_liner_zh: 招聘撮合平台, ats: {type: ashby, slug: paraform}, funding: {status: unverified}}
+- {name: Parloa, one_liner_zh: AI 语音客服, ats: {type: ashby, slug: parloa}, funding: {status: unverified}}
+- {name: Peec AI, one_liner_zh: AI 搜索可见度分析, ats: {type: ashby, slug: peec}, funding: {status: unverified}}
+- {name: Photoroom, one_liner_zh: AI 商品图编辑, ats: {type: ashby, slug: photoroom}, funding: {status: unverified}}
+- {name: PolyAI, one_liner_zh: AI 语音客服, ats: {type: greenhouse, slug: polyai}, funding: {status: unverified}}
+- {name: Poolside, one_liner_zh: AI 编程模型, ats: {type: ashby, slug: poolside}, funding: {status: unverified}}
+- {name: PostHog, one_liner_zh: 产品分析工具, ats: {type: ashby, slug: posthog}, funding: {status: unverified}}
+- {name: Profound, one_liner_zh: AI 搜索可见度平台, ats: {type: ashby, slug: profound}, funding: {status: unverified}}
+- {name: Recraft, one_liner_zh: AI 设计工具, ats: {type: ashby, slug: recraft}, funding: {status: unverified}}
+- {name: Relevance AI, one_liner_zh: AI 智能体团队平台, ats: {type: ashby, slug: relevanceai}, funding: {status: unverified}}
+- {name: Resend, one_liner_zh: 开发者邮件服务, ats: {type: ashby, slug: resend}, funding: {status: unverified}}
+- {name: Rillet, one_liner_zh: AI 财务系统, ats: {type: ashby, slug: rillet}, funding: {status: unverified}}
+- {name: Rime, one_liner_zh: AI 语音合成, ats: {type: ashby, slug: rime}, funding: {status: unverified}}
+- {name: Rogo, one_liner_zh: 金融 AI 分析, ats: {type: ashby, slug: rogo}, funding: {status: unverified}}
+- {name: Scrunch AI, one_liner_zh: AI 搜索品牌监测, ats: {type: ashby, slug: scrunch}, funding: {status: unverified}}
+- {name: Speak, one_liner_zh: AI 口语学习, ats: {type: ashby, slug: speak}, funding: {status: unverified}}
+- {name: Suki, one_liner_zh: 医疗 AI 语音助手, ats: {type: greenhouse, slug: suki}, funding: {status: unverified}}
+- {name: Supabase, one_liner_zh: 开源后端平台, ats: {type: ashby, slug: supabase}, funding: {status: unverified}}
+- {name: Tavily, one_liner_zh: 面向 AI 智能体的搜索, ats: {type: greenhouse, slug: tavily}, funding: {status: unverified}}
+- {name: Tennr, one_liner_zh: 医疗流程 AI, ats: {type: ashby, slug: tennr}, funding: {status: unverified}}
+- {name: tldraw, one_liner_zh: 白板 SDK, ats: {type: ashby, slug: tldraw}, funding: {status: unverified}}
+- {name: Udio, one_liner_zh: AI 音乐生成, ats: {type: greenhouse, slug: udio}, funding: {status: unverified}}
+- {name: Unify, one_liner_zh: AI 销售增长平台, ats: {type: ashby, slug: unify}, funding: {status: unverified}}
+- {name: Warp, one_liner_zh: AI 终端, ats: {type: ashby, slug: warp}, funding: {status: unverified}}
+- {name: World Labs, one_liner_zh: 空间智能 AI, ats: {type: ashby, slug: worldlabs}, funding: {status: unverified}}
+- {name: Linear, one_liner_zh: 产品研发管理工具, ats: {type: ashby, slug: linear}, funding: {status: unverified}}
+- {name: Duolingo, one_liner_zh: 语言学习 App, ats: {type: greenhouse, slug: duolingo}, funding: {status: unverified}}
+- {name: Intercom, one_liner_zh: AI 客服平台, ats: {type: greenhouse, slug: intercom}, funding: {status: unverified}}
+- {name: Handshake, one_liner_zh: 校招平台与 AI 数据, ats: {type: ashby, slug: handshake}, funding: {status: unverified}}

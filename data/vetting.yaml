@@ -651,3 +651,189 @@
   sources:
     - https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/
     - https://equalocean.com/news/2026031221788-aishi-technology-secures-300m-chinas-biggest-ai-video-funding-round
+
+- name: Pika
+  aliases: [Pika Labs, Pika Art]
+  category: ai_startup
+  region: 美国（帕洛阿尔托）
+  rating: high
+  checked: 2026-12-18
+  funding: 2024 年 6 月 B 轮 8000 万美元，Spark Capital 领投，估值约 4.7 亿美元；累计融资约 1.35 亿美元
+  team: 斯坦福 AI 实验室博士生创立，华人团队
+  business: AI 视频生成，免费加订阅模式；营收只有第三方估算（Dealroom 估 100–1000 万美元区间），公司未披露
+  growth: AI 视频赛道头部产品之一，有消费级 App
+  ownership: 增长分析实习（帕洛阿尔托总部，官网招聘页）
+  risk: 岗位在美国线下，需要美国工作许可；最近一轮融资停在 2024 年
+  sources:
+    - https://www.bloomberg.com/news/articles/2024-06-05/spark-capital-jared-leto-back-ai-video-startup-pika
+    - https://techcrunch.com/2023/11/28/pika-labs-which-is-building-ai-tools-to-generate-and-edit-videos-raises-55m
+- name: Adzuna
+  category: sme
+  region: 英国（伦敦）
+  rating: high
+  checked: 2026-12-18
+  funding: 2018 年 C 轮 800 万英镑（Smedvig Capital），累计约 1600 万美元；此后靠营收运营
+  team: 2011 年成立，创始人 Doug Monro、Andrew Hunter；约 100–200 人，业务覆盖 19 个国家
+  business: 职位搜索引擎，按点击向招聘方收费；2018 年披露月营收超过 100 万英镑，近年收购 Work In Startups、Getwork
+  growth: 成熟的中型公司，岗位要求动手用 AI 工具（Claude、ChatGPT、Cursor）
+  ownership: 毕业生产品营销实习（伦敦，混合办公，年薪约 3.2 万英镑）
+  risk: 最近一轮融资在 2018 年；各数据库的营收和人数估算差别大
+  sources:
+    - https://en.wikipedia.org/wiki/Adzuna
+    - https://www.cbinsights.com/company/adzuna/financials
+- name: 越疆科技
+  aliases: [Dobot, 越疆, 越疆科技有限公司]
+  category: sme
+  region: 中国（深圳）
+  rating: high
+  checked: 2026-12-18
+  funding: 2024 年 12 月港交所上市（02432.HK）；2026 年 7 月深交所创业板 IPO 过会，拟募资 12 亿元
+  team: 协作机器人公司，按销量 2025 年全球市占率 13.2%，连续两年第一（灼识咨询）
+  business: 2025 年收入 4.93 亿元；2026 年上半年收入 3.16 亿元，同比增长 106.6%
+  growth: 具身智能业务上半年收入同比增长 20 倍，海外市场是重点
+  ownership: 海外市场营销实习（深圳，领英转载猎聘）
+  risk: 仍在亏损，2026 年上半年亏损扩大到 1.08 亿元
+  sources:
+    - https://finance.ifeng.com/c/8uv3Ljdylcc
+    - https://www.sfccn.com/2026/7-23/5OMDE1MjBfMjE4ODI5OQ.html
+- name: 香港科技园公司 HKSTP
+  aliases: [HKSTP, Hong Kong Science and Technology Parks Corporation, 香港科技园]
+  category: sme
+  region: 中国香港
+  rating: high
+  checked: 2026-12-18
+  funding: 香港特区政府设立的法定机构，不靠融资
+  team: 运营香港科学园，园区内有两千多家科技公司
+  business: 园区租赁与孵化服务，资金来自政府和园区收入
+  growth: 能接触香港创科生态里的大量初创公司
+  ownership: 2027 暑期实习计划（香港，领英）
+  risk: 是园区运营机构，不是 AI 创业公司；具体岗位方向要看分配
+  sources:
+    - https://www.hkstp.org/
+- name: Wizpresso
+  aliases: [Wizpresso 濃說, 濃說]
+  category: ai_startup
+  region: 中国香港
+  rating: mid
+  checked: 2026-12-18
+  funding: 有天使和种子轮投资（未披露投资方）；2022 年计划融 500 万美元 Pre-A，查不到是否完成（缺这一项）
+  team: 2018 年成立，创始人 Calvin Cheng，数码港孵化计划毕业
+  business: 用 AI 给金融机构做研究和合规流程自动化，客户有国际投行和律所（InvestHK 客户案例）
+  growth: 香港 IPO 文件自动化方向有媒体报道
+  ownership: 2027 暑期增长与产品开发实习（香港）
+  risk: 融资金额没有公开确认
+  sources:
+    - https://hkmb.hktdc.com/en/1X0ALZEP/article/wizz-through-the-paperwork
+    - https://investhk.gov.hk/en/client-profiles/wizpresso-limited
+- name: Juno
+  aliases: [Juno Chat]
+  category: ai_startup
+  region: 英国伦敦 / 美国旧金山
+  rating: mid
+  checked: 2026-12-18
+  funding: Y Combinator 2026 春季批次；融资金额没有公开（缺这一项）
+  team: 创始人 Isaac Tolley、Marshall Gould，本人都是慢性病患者；UCL 校友参与
+  business: YC 发布页披露月经常性收入 7 万美元，服务 9 万多名患者
+  growth: 2025 年 10 月上线，增长快
+  ownership: 社媒与内容实习，直接负责 TikTok、Instagram 增长
+  risk: 岗位页写明只收美国公民或已有美国签证的人，投递前先确认伦敦是否可行
+  sources:
+    - https://www.ycombinator.com/launches/QT7-juno-ai-health-assistant-for-chronic-illness
+    - https://www.ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influential-business-accelerator
+- name: Klaimee
+  category: ai_startup
+  region: 美国（旧金山）
+  rating: mid
+  checked: 2026-12-18
+  funding: 2026 年 7 月种子轮 550 万美元，FundersClub 领投，Y Combinator、Robinhood Ventures、Kima Ventures 等参与
+  team: Y Combinator 2026 春季批次
+  business: 给 AI 智能体做责任保险和性能保修；查不到营收或客户数（缺这一项）
+  growth: 新品类，暂时没有直接对手
+  ownership: 创始团队 GTM 实习，直接和创始人工作
+  risk: 岗位在旧金山或美国远程，需要美国工作许可；公司很早期
+  sources:
+    - https://fintech.global/2026/07/22/klaimee-lands-5-5m-to-insure-autonomous-ai-agents/
+    - https://coverager.com/klaimee-raises-5-5-million/
+- name: Soren
+  category: ai_startup
+  region: 美国（旧金山）
+  rating: mid
+  checked: 2026-12-18
+  funding: Y Combinator 2025 秋季批次；第三方数据库显示累计约 50 万美元（Abstraction Capital 参与），金额未经官方确认
+  team: 创始人 Kevin Xie（MIT，AI 与数学）
+  business: 给受监管行业做私有 AI 部署；查不到营收或客户（缺这一项）
+  growth: 企业 AI 落地方向
+  ownership: 2027 春季增长实习，月薪 6000–10000 美元
+  risk: 旧金山现场办公，需要美国工作许可；融资规模小，公司很早期
+  sources:
+    - https://www.ycombinator.com/companies/soren
+    - https://www.cbinsights.com/company/soren
+- name: TraceRoot
+  aliases: [TraceRoot.AI]
+  category: ai_startup
+  region: 美国（旧金山）
+  rating: mid
+  checked: 2026-12-18
+  funding: Y Combinator 2025 夏季批次；单一来源称种子轮 50 万美元，未经官方确认（缺这一项）
+  team: 开源 AI 智能体调试与可观测工具，核心代码 Apache 2.0 开源
+  business: 开源核心加企业版；查不到营收
+  growth: 增长靠开发者口碑
+  ownership: 开发者营销实习，负责全部对外内容
+  risk: 只开放美国和加拿大远程；公司很早期
+  sources:
+    - https://www.ycombinator.com/companies/traceroot-ai
+- name: A2B2.ai
+  aliases: [Equora, Equora AI Limited, A2B2]
+  category: ai_startup
+  region: 中国香港
+  rating: low
+  checked: 2026-12-18
+  funding: 创始人自己出资，没有外部融资（南华早报报道）
+  team: 创始人 Trista Sun，前汇丰董事总经理
+  business: AI 财富管理订阅平台，月费 3–90 美元；刚起步，查不到用户或营收
+  growth: 计划先做香港和美国，再做新加坡
+  ownership: 产品与增长实习（香港，可兼职）
+  risk: 没有外部融资也没有营收数据；属于财富管理方向
+  sources:
+    - https://www.privatebankerinternational.com/news/former-hsbc-executive-starts-ai-driven-wealth-firm-report
+- name: Tadreamk Limited
+  aliases: [TadReamk, Tadreamk]
+  category: ai_startup
+  region: 中国香港
+  rating: unverified
+  checked: 2026-12-18
+  funding: 查不到融资信息
+  team: 2023 年 2 月成立，2023 年 7 月进入香港科技园孵化计划；团队介绍称有教授和博士生
+  business: 商标 AI（侵权检测、图像比对）；查不到客户或营收
+  growth: 信息不足
+  ownership: 技术销售与市场实习（香港）
+  risk: 只有园区名录信息，没有官网和媒体报道
+  sources:
+    - https://hkstp.org/directory/information-communications-technology/tadreamk-limited
+- name: Fantasktic EdTech
+  aliases: [Fantasktic EdTech Limited, Fantasktic]
+  category: ai_startup
+  region: 中国香港
+  rating: unverified
+  checked: 2026-12-18
+  funding: 入选城大 HK Tech 300 种子基金团队，金额未披露；查不到其他融资
+  team: 2021 年理大初创，团队来自理大电子及资讯工程学系
+  business: 给老师用的智能作业与自动批改平台；查不到营收
+  growth: 信息不足
+  ownership: 数字营销与运营实习（香港）
+  risk: 公开信息只有高校初创名录
+  sources:
+    - https://www.polyu.edu.hk/kteo/entrepreneurship/start-ups/polyu-start-ups-list/mf/2021/fantasktic-edtech-limited
+- name: Mailaverse
+  aliases: [Mailaverse Limited, 郵宇賞]
+  category: ai_startup
+  region: 中国香港
+  rating: unverified
+  checked: 2026-12-18
+  funding: 查不到
+  team: 查不到
+  business: 自称 AI 定位广告与奖赏平台；公开渠道搜不到公司报道
+  growth: 信息不足
+  ownership: 市场与商务拓展实习（香港）
+  risk: 搜索不到任何第三方信息
+  sources: []

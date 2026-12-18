@@ -1,19 +1,15 @@
 {
- "at": "2026-12-18T22:40:23+00:00",
+ "at": "2026-12-18T23:13:52+00:00",
  "items": [
-  {
-   "key": "enrich_skipped",
-   "value": "1369 条（未设置 ANTHROPIC_API_KEY）"
-  },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-18T22:40:23+00:00",
-    "total": 142,
+    "updated_at": "2026-12-18T23:13:52+00:00",
+    "total": 156,
     "crawled_at": "2026-12-18T21:40:41+00:00",
-    "remote": 1,
-    "china_onsite": 141,
-    "ai_list": 142,
+    "remote": 4,
+    "china_onsite": 150,
+    "ai_list": 156,
     "web3_list": 0,
     "top_picks": [
      "584494ef59a8",
@@ -21,49 +17,57 @@
      "3ff111a11eb8",
      "b1ba6573de06",
      "f8a824b2738c",
+     "c61db6037584",
+     "4eecb94bae1b",
      "b6398d359508",
      "e39e66d85365",
+     "c148480f03ea",
      "ed0259a13024",
      "3d1e88169ffb",
      "1c82addef93d",
      "ed2249b04a79",
      "a763af2bd11b",
-     "fe928c2aeca0",
+     "7c19dffbc4b9",
      "eced89ea8100",
-     "1adb026e9a19",
+     "17eca259d209",
      "8a900d90b714",
      "7ff154a112c1"
     ],
-    "startup_list": 6,
-    "overseas_list": 1,
-    "big_tech_list": 130,
+    "startup_list": 10,
+    "overseas_list": 3,
+    "big_tech_list": 135,
     "other_list": 0,
-    "sme_list": 5,
-    "overseas_onsite": 0,
-    "vetted_companies": 11,
+    "sme_list": 8,
+    "overseas_onsite": 2,
+    "vetted_companies": 21,
     "trust_levels": {
-     "mid": 5,
-     "high": 137
+     "mid": 10,
+     "high": 146
     },
     "older_shown": 0,
     "older_hidden": 415,
-    "trust_hidden": 125,
-    "posted_7d": 142,
+    "trust_hidden": 127,
+    "posted_7d": 156,
     "by_source": {
      "shixiseng": 124,
      "boss": 15,
+     "linkedin": 5,
+     "yc": 4,
+     "lagou": 3,
      "nowcoder": 2,
-     "himalayas": 1
+     "himalayas": 1,
+     "ashby": 1,
+     "indeed": 1
     },
-    "added_today": 15,
+    "added_today": 28,
     "removed_7d": 314,
-    "companies": 35,
+    "companies": 45,
     "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 5
+   "value": 7
   }
  ]
 }

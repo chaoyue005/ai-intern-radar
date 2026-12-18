@@ -61,4 +61,4 @@
 YC、a16z、红杉、Lightspeed、General Catalyst、Antler（巡检）；Index、Accel、Benchmark 系、奇绩创坛、真格、红杉中国、高瓴创投、IDG（待接入）。
 
 ## 公司官网直查
-`data/startup_watchlist.yaml`：中小型 AI 初创名单，逐家打开官网招聘页。海外约 80 家的 Greenhouse / Ashby / Lever 页面已自动抓取；国内（飞书招聘、Moka、北森）和没有标准招聘系统的要巡检。
+`data/companies.yaml` 里带 `ats` 字段的公司就是官网直查名单（2026-12-18 扩到 138 家）。海外的 Greenhouse / Ashby / Lever 页面已自动抓取；国内（飞书招聘、Moka、北森）和没有标准招聘系统的要巡检。

@@ -1,11 +1,11 @@
 {
  "stats": {
-  "updated_at": "2026-12-18T22:40:23+00:00",
-  "total": 142,
+  "updated_at": "2026-12-18T23:13:52+00:00",
+  "total": 156,
   "crawled_at": "2026-12-18T21:40:41+00:00",
-  "remote": 1,
-  "china_onsite": 141,
-  "ai_list": 142,
+  "remote": 4,
+  "china_onsite": 150,
+  "ai_list": 156,
   "web3_list": 0,
   "top_picks": [
    "584494ef59a8",
@@ -13,43 +13,51 @@
    "3ff111a11eb8",
    "b1ba6573de06",
    "f8a824b2738c",
+   "c61db6037584",
+   "4eecb94bae1b",
    "b6398d359508",
    "e39e66d85365",
+   "c148480f03ea",
    "ed0259a13024",
    "3d1e88169ffb",
    "1c82addef93d",
    "ed2249b04a79",
    "a763af2bd11b",
-   "fe928c2aeca0",
+   "7c19dffbc4b9",
    "eced89ea8100",
-   "1adb026e9a19",
+   "17eca259d209",
    "8a900d90b714",
    "7ff154a112c1"
   ],
-  "startup_list": 6,
-  "overseas_list": 1,
-  "big_tech_list": 130,
+  "startup_list": 10,
+  "overseas_list": 3,
+  "big_tech_list": 135,
   "other_list": 0,
-  "sme_list": 5,
-  "overseas_onsite": 0,
-  "vetted_companies": 11,
+  "sme_list": 8,
+  "overseas_onsite": 2,
+  "vetted_companies": 21,
   "trust_levels": {
-   "mid": 5,
-   "high": 137
+   "mid": 10,
+   "high": 146
   },
   "older_shown": 0,
   "older_hidden": 415,
-  "trust_hidden": 125,
-  "posted_7d": 142,
+  "trust_hidden": 127,
+  "posted_7d": 156,
   "by_source": {
    "shixiseng": 124,
    "boss": 15,
+   "linkedin": 5,
+   "yc": 4,
+   "lagou": 3,
    "nowcoder": 2,
-   "himalayas": 1
+   "himalayas": 1,
+   "ashby": 1,
+   "indeed": 1
   },
-  "added_today": 15,
+  "added_today": 28,
   "removed_7d": 314,
-  "companies": 35,
+  "companies": 45,
   "sources": []
  },
  "jobs": [
@@ -7784,6 +7792,130 @@
    "list": "other"
   },
   {
+   "id": "7c19dffbc4b9",
+   "title": "Social Media & Content Intern",
+   "apply_url": "https://www.ycombinator.com/companies/juno-chat/jobs/4VLpYxw-social-media-content-intern",
+   "apply_method": "yc",
+   "source": "yc",
+   "location": "伦敦 / 旧金山 / 美国远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "负责 Juno 在 TikTok、Instagram 等社交渠道的增长：策划选题、拍摄剪辑短视频、做真实有共鸣的健康与慢性病内容。岗位页标注签证要求：仅限美国公民或已有签证。",
+   "company_intro": "Juno（YC P26）：面向慢性病患者的 AI 个人健康助手。",
+   "contact_email": null,
+   "company": {
+    "name": "Juno",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": "Y Combinator P26",
+    "trust": {
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "英国伦敦 / 美国旧金山",
+     "dims": {
+      "funding": "Y Combinator 2026 春季批次；融资金额没有公开（缺这一项）",
+      "team": "创始人 Isaac Tolley、Marshall Gould，本人都是慢性病患者；UCL 校友参与",
+      "business": "YC 发布页披露月经常性收入 7 万美元，服务 9 万多名患者",
+      "growth": "2025 年 10 月上线，增长快",
+      "ownership": "社媒与内容实习，直接负责 TikTok、Instagram 增长",
+      "risk": "岗位页写明只收美国公民或已有美国签证的人，投递前先确认伦敦是否可行"
+     },
+     "sources": [
+      "https://www.ycombinator.com/launches/QT7-juno-ai-health-assistant-for-chronic-illness",
+      "https://www.ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influential-business-accelerator"
+     ],
+     "contacts": [],
+     "why": [
+      "Y Combinator 2026 春季批次；融资金额没有公开（缺这一项）",
+      "YC 发布页披露月经常性收入 7 万美元，服务 9 万多名患者"
+     ]
+    }
+   },
+   "posted_at": "2026-12-15",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": "$2K-$3K/月",
+    "min": 2000.0,
+    "max": 3000.0,
+    "currency": "USD",
+    "unit": "month"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "官方招聘页"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 144.0,
+   "older": false,
+   "list": "startup",
+   "top_pick": 16,
+   "pick_reasons": [
+    "靠谱度 中",
+    "AI 初创",
+    "可远程",
+    "来源 YC",
+    "注意：岗位页写明只收美国公民或已有美国签证的人，投递前先确认伦敦是否可行"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.ycombinator.com/companies/juno-chat/jobs/4VLpYxw-social-media-content-intern",
+     "source": null,
+     "note": "来源 YC"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Juno%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Juno%20head%20of%20content",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
    "id": "d9edc4ea690d",
    "title": "新媒体运营实习生（内容与数据方向・远程办公）",
    "apply_url": "https://www.linkedin.com/jobs/view/4498378801/",
@@ -8512,6 +8644,97 @@
    "list": "other"
   },
   {
+   "id": "2daf67280f4d",
+   "title": "Developer Marketing Intern",
+   "apply_url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+   "apply_method": "yc",
+   "source": "yc",
+   "location": "旧金山 / 美国、加拿大远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": true,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "负责 TraceRoot 面向开发者的全部对外内容：文章、发布、文档、演示。是给喜欢软件的人的写作岗位，不要求是工程师，但需要懂一点技术。",
+   "company_intro": "TraceRoot（YC）：面向开发者的开源工具。",
+   "contact_email": null,
+   "company": {
+    "name": "TraceRoot",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": "Y Combinator",
+    "trust": {
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "美国（旧金山）",
+     "dims": {
+      "funding": "Y Combinator 2025 夏季批次；单一来源称种子轮 50 万美元，未经官方确认（缺这一项）",
+      "team": "开源 AI 智能体调试与可观测工具，核心代码 Apache 2.0 开源",
+      "business": "开源核心加企业版；查不到营收",
+      "growth": "增长靠开发者口碑",
+      "ownership": "开发者营销实习，负责全部对外内容",
+      "risk": "只开放美国和加拿大远程；公司很早期"
+     },
+     "sources": [
+      "https://www.ycombinator.com/companies/traceroot-ai"
+     ],
+     "contacts": [],
+     "why": [
+      "Y Combinator 2025 夏季批次；单一来源称种子轮 50 万美元，未经官方确认（缺这一项）",
+      "开源核心加企业版；查不到营收"
+     ]
+    }
+   },
+   "posted_at": "2026-12-18",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "官方招聘页"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 140.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "23322e746a01",
    "title": "B 端商务拓展（BD）与客户洞察实习生（远程）",
    "apply_url": "https://www.shixiseng.com/intern/inn_7j99cywwx7b2",
@@ -9121,6 +9344,126 @@
    "list": "bigtech"
   },
   {
+   "id": "17eca259d209",
+   "title": "GTM Intern (Founding Team)",
+   "apply_url": "https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team",
+   "apply_method": "yc",
+   "source": "yc",
+   "location": "旧金山 / 美国远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "直接和创始人一起做市场进入（GTM）：第一款产品是 AI agent 故障保修，由 A 级百慕大保险伙伴承保。",
+   "company_intro": "Klaimee（YC P26）：为 AI agent 的失误和故障提供保险，已融资 550 万美元。",
+   "contact_email": null,
+   "company": {
+    "name": "Klaimee",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": "Y Combinator P26，已融资 550 万美元",
+    "trust": {
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "美国（旧金山）",
+     "dims": {
+      "funding": "2026 年 7 月种子轮 550 万美元，FundersClub 领投，Y Combinator、Robinhood Ventures、Kima Ventures 等参与",
+      "team": "Y Combinator 2026 春季批次",
+      "business": "给 AI 智能体做责任保险和性能保修；查不到营收或客户数（缺这一项）",
+      "growth": "新品类，暂时没有直接对手",
+      "ownership": "创始团队 GTM 实习，直接和创始人工作",
+      "risk": "岗位在旧金山或美国远程，需要美国工作许可；公司很早期"
+     },
+     "sources": [
+      "https://fintech.global/2026/07/22/klaimee-lands-5-5m-to-insure-autonomous-ai-agents/",
+      "https://coverager.com/klaimee-raises-5-5-million/"
+     ],
+     "contacts": [],
+     "why": [
+      "2026 年 7 月种子轮 550 万美元，FundersClub 领投，Y Combinator、Robinhood Ventures、Kima Ventures 等参与",
+      "给 AI 智能体做责任保险和性能保修；查不到营收或客户数（缺这一项）"
+     ]
+    }
+   },
+   "posted_at": "2026-12-11",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "官方招聘页"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 137.7,
+   "older": false,
+   "list": "startup",
+   "top_pick": 18,
+   "pick_reasons": [
+    "靠谱度 中",
+    "AI 初创",
+    "可远程",
+    "来源 YC",
+    "注意：岗位在旧金山或美国远程，需要美国工作许可；公司很早期"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team",
+     "source": null,
+     "note": "来源 YC"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Klaimee%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Klaimee%20head%20of%20GTM",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
    "id": "eced89ea8100",
    "title": "Outbound Growth Intern (NAM)",
    "apply_url": "https://himalayas.app/companies/latticeflow/jobs/outbound-growth-intern-nam",
@@ -9211,7 +9554,7 @@
    "score": 137.7,
    "older": false,
    "list": "overseas",
-   "top_pick": 14,
+   "top_pick": 17,
    "pick_reasons": [
     "靠谱度 中",
     "海外 AI 初创",
@@ -19335,7 +19678,7 @@
    "score": 93.7,
    "older": false,
    "list": "startup",
-   "top_pick": 7,
+   "top_pick": 9,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -22709,35 +23052,7 @@
    "status": "open",
    "score": 82.7,
    "older": false,
-   "list": "startup",
-   "top_pick": 15,
-   "pick_reasons": [
-    "靠谱度 中",
-    "AI 初创",
-    "上海线下",
-    "来源 实习僧",
-    "注意：缺口：查不到付费客户和营收规模，投资方未公开"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.shixiseng.com/intern/inn_kuotdfban8ge",
-     "source": null,
-     "note": "来源 实习僧"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%B7%B1%E5%BC%8F%E7%A7%91%E6%8A%80%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%B7%B1%E5%BC%8F%E7%A7%91%E6%8A%80%20head%20of%20product",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "startup"
   },
   {
    "id": "bcbbdccfd324",
@@ -29706,13 +30021,13 @@
    "id": "84f2c205d83c",
    "title": "Growth Analytics Intern, Applied AI",
    "apply_url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
-   "apply_method": "ats",
+   "apply_method": "ashby",
    "source": "ashby",
-   "location": "Palo Alto HQ",
+   "location": "美国帕洛阿尔托（总部）",
    "lane": "overseas_onsite",
    "china_city": null,
-   "remote": "region_limited",
-   "work_auth": "us_only",
+   "remote": "onsite",
+   "work_auth": "none_stated",
    "role_family": "growth",
    "semi_technical": false,
    "sector": "ai",
@@ -29720,8 +30035,8 @@
    "remote_scope": null,
    "views": null,
    "applicants": null,
-   "description": "Internship only · Creative & Growth · Palo Alto, CA on-site preferred, or remote in US time zones · 30–40 hrs/week preferred (15 hrs minimum) · Starting January 2027 (flexible length)\n\n\n\nAbout Pika\nPika is a creative AI company building video and image generation tools at the frontier of generative media, used by solo creators, marketing teams, and developers around the world. We ship constantly, which means there is always a fresh question in the data and a direct line from analysis to action.\n\n\n\nAbout the Role\nWe grow through paid ads, search, landing pages, and product launches, and each one leaves a trail in the numbers. Your job is to read that trail, figure out what is actually working, and recommend what we should do next.\n\nYou'll work directly with our Growth team alongside Creative, Product, and Engineering. Much of the team comes from creative and product backgrounds, so you'll bring the quantitative rigor. We expect end-to-end ownership: frame the question, pull and verify the data, run the analysis, make a clear recommendation, and track whether it worked.\n\nAI tools can accelerate parts of this work, but they can't replace judgment. We expect you to use tools like Claude and ChatGPT to move fast—and then apply your own scrutiny. No unverified AI output: if you share a number or recommendation, you've checked it, understand it, and stand behind it.\n\nAds run every day and launches move fast, so expect a regular cadence of performance reviews alongside quick-turn launch reads. We're flexible on hours and care most about output, as long as you have enough time each week to finish what you pick up while it still matters.\n\n\nWhat You'll Do\n\n - Measure growth ROI: Follow each ad and launch post from click to sign-up to paying user, calculate return across efforts, and recommend where budget should go next.\n\n - Diagnose ad performance: Separate the pull of the creative from the landing page it leads to, and from whether the product delivers on what the ad promised.\n\n - Study the market: Use public ad libraries, search data, and traffic estimates to see what is working for other AI video products and where we have gaps.\n\n - Improve discovery and conversion: Benchmark our landing pages, SEO, and visibility in AI assistants against the best in the category, then design and test targeted improvements.\n\n - Audit the numbers: Check whether A/B test math holds up, catch broken tracking or data bugs, and communicate how confident we should be in a result.\n\n - Automate repeat work: Build lightweight scripts and AI workflows that monitor campaigns and flag what needs human attention.\n\n - Make decisions easy: Turn your findings into short recaps with clear charts and concrete recommendations, and present them to the team.\n\n\nWhat We're Looking For\n\n - Strong quantitative foundation: Studying data science, statistics, math, computer science, economics, or another quantitative field (or equivalent hands-on experience).\n\n - High attention to detail: You verify the source, definition, and date range before sharing a number—and you've caught metrics that looked right but weren't. You can trace the user journey end to end to spot funnel leakage.\n\n - High ownership: You finish what you take on, flag issues early, and fix your own mistakes.\n\n - Critical AI judgment: You use AI tools daily and can explain and defend anything they helped you produce. You pressure-test results, separate signal from noise, and don't confuse correlation with causation.\n\n - Action-oriented thinking: You turn analysis into a prioritized plan—what to change in ads or web strategy, what to tackle first, and how to measure whether it worked.\n\n - Clear communication: You write crisply and can explain your reasoning and recommendations to teammates who won't read the underlying analysis.\n\n\nNice to Have\n\n - Hands-on experience with SQL and Python on real-world datasets\n\n - Experience with product or web analytics tools such as PostHog, Similarweb, or Google Analytics\n\n - Experience with Meta Ads, Google Ads, or A/B testing\n\n - Something you've built or grown yourself (an app, newsletter, channel, etc.)\n\n - A habit of making things with AI video or image tools\n\n\nWhat You'll Get\n\n - Real, high-stakes questions—your work will directly shape what we launch, how we launch it, and where we spend.\n\n - A seat next to the people building, launching, and marketing the product.\n\n - A front-row view of how one of the fastest-moving categories in AI grows.\n\n\nHow We Hire\n\n 1. A short intro call.\n\n 2. A short take-home project: analyze a product's web traffic using outside data and recommend how to improve it.\n\n 3. A walkthrough conversation covering your report and how you verified your numbers.\n\n\nHow to Apply\nSend your resume along with a few sentences about a time you questioned a number—and what you found.",
-   "company_intro": "",
+   "description": "增长分析实习（应用 AI 方向），帕洛阿尔托总部。在 Lightspeed 招聘板和公司官网招聘页同时发布。",
+   "company_intro": "Pika：AI 视频生成公司，B 轮融资 8000 万美元。",
    "contact_email": null,
    "company": {
     "name": "Pika",
@@ -29740,10 +30055,26 @@
     "size": null,
     "funding_text": null,
     "trust": {
-     "level": "unverified",
-     "vetted": false,
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "美国（帕洛阿尔托）",
+     "dims": {
+      "funding": "2024 年 6 月 B 轮 8000 万美元，Spark Capital 领投，估值约 4.7 亿美元；累计融资约 1.35 亿美元",
+      "team": "斯坦福 AI 实验室博士生创立，华人团队",
+      "business": "AI 视频生成，免费加订阅模式；营收只有第三方估算（Dealroom 估 100–1000 万美元区间），公司未披露",
+      "growth": "AI 视频赛道头部产品之一，有消费级 App",
+      "ownership": "增长分析实习（帕洛阿尔托总部，官网招聘页）",
+      "risk": "岗位在美国线下，需要美国工作许可；最近一轮融资停在 2024 年"
+     },
+     "sources": [
+      "https://www.bloomberg.com/news/articles/2024-06-05/spark-capital-jared-leto-back-ai-video-startup-pika",
+      "https://techcrunch.com/2023/11/28/pika-labs-which-is-building-ai-tools-to-generate-and-edit-videos-raises-55m"
+     ],
+     "contacts": [],
      "why": [
-      "还没有逐项核实融资、团队和商业化"
+      "2024 年 6 月 B 轮 8000 万美元，Spark Capital 领投，估值约 4.7 亿美元；累计融资约 1.35 亿美元",
+      "AI 视频生成，免费加订阅模式；营收只有第三方估算（Dealroom 估 100–1000 万美元区间），公司未披露"
      ]
     }
    },
@@ -29771,7 +30102,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "trust_hidden",
+   "status": "open",
    "score": 55.0,
    "older": false,
    "list": "overseas"
@@ -30561,34 +30892,7 @@
    "status": "open",
    "score": 53.7,
    "older": false,
-   "list": "bigtech",
-   "top_pick": 13,
-   "pick_reasons": [
-    "靠谱度 高",
-    "大厂",
-    "北京线下",
-    "来源 实习僧"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.shixiseng.com/intern/inn_kbz0npgj7lgc",
-     "source": null,
-     "note": "来源 实习僧"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%99%BE%E5%BA%A6%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%99%BE%E5%BA%A6%20head%20of%20marketing",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "bigtech"
   },
   {
    "id": "7ff154a112c1",
@@ -30669,7 +30973,7 @@
    "score": 53.7,
    "older": false,
    "list": "sme",
-   "top_pick": 17,
+   "top_pick": 20,
    "pick_reasons": [
     "靠谱度 中",
     "中小厂",
@@ -44109,6 +44413,102 @@
    "list": "startup"
   },
   {
+   "id": "6740974dedac",
+   "title": "Growth Intern (Spring 2027)",
+   "apply_url": "https://www.ycombinator.com/companies/soren/jobs/OmBbQJY-growth-intern-spring-2027",
+   "apply_method": "yc",
+   "source": "yc",
+   "location": "旧金山（现场）",
+   "lane": "overseas_onsite",
+   "china_city": null,
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "2027 春季增长实习，旧金山现场办公。公司使命是把前沿 AI 模型的能力真正用到企业业务里。",
+   "company_intro": "Soren（YC F25）：帮企业落地 AI 的 AI 转型公司。",
+   "contact_email": null,
+   "company": {
+    "name": "Soren",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": "Y Combinator F25",
+    "trust": {
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "美国（旧金山）",
+     "dims": {
+      "funding": "Y Combinator 2025 秋季批次；第三方数据库显示累计约 50 万美元（Abstraction Capital 参与），金额未经官方确认",
+      "team": "创始人 Kevin Xie（MIT，AI 与数学）",
+      "business": "给受监管行业做私有 AI 部署；查不到营收或客户（缺这一项）",
+      "growth": "企业 AI 落地方向",
+      "ownership": "2027 春季增长实习，月薪 6000–10000 美元",
+      "risk": "旧金山现场办公，需要美国工作许可；融资规模小，公司很早期"
+     },
+     "sources": [
+      "https://www.ycombinator.com/companies/soren",
+      "https://www.cbinsights.com/company/soren"
+     ],
+     "contacts": [],
+     "why": [
+      "Y Combinator 2025 秋季批次；第三方数据库显示累计约 50 万美元（Abstraction Capital 参与），金额未经官方确认",
+      "给受监管行业做私有 AI 部署；查不到营收或客户（缺这一项）"
+     ]
+    }
+   },
+   "posted_at": "2026-12-14",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": "$6K-$10K/月",
+    "min": 6000.0,
+    "max": 10000.0,
+    "currency": "USD",
+    "unit": "month"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "官方招聘页"
+    ],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 43.7,
+   "older": false,
+   "list": "overseas"
+  },
+  {
    "id": "ddf5beb0304a",
    "title": "AI产品与生态运营实习生",
    "apply_url": "https://www.shixiseng.com/intern/inn_ca67hjoupm0g",
@@ -44365,6 +44765,7 @@
    },
    "status": "older_hidden",
    "score": 41.7,
+   "also_cities": [],
    "older": false,
    "list": "startup"
   },
@@ -44790,6 +45191,711 @@
    "list": "startup"
   },
   {
+   "id": "57f242e0c19a",
+   "title": "Product & Growth Intern",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503999871/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（混合办公，兼职）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "产品与增长团队实习，混合办公，可兼职。领英过去一周内发布。",
+   "company_intro": "雇主 Equora AI Limited（香港），品牌名 A2B2.ai，做财富管理智能与服务平台。",
+   "contact_email": null,
+   "company": {
+    "name": "A2B2.ai",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "low",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "创始人自己出资，没有外部融资（南华早报报道）",
+      "team": "创始人 Trista Sun，前汇丰董事总经理",
+      "business": "AI 财富管理订阅平台，月费 3–90 美元；刚起步，查不到用户或营收",
+      "growth": "计划先做香港和美国，再做新加坡",
+      "ownership": "产品与增长实习（香港，可兼职）",
+      "risk": "没有外部融资也没有营收数据；属于财富管理方向"
+     },
+     "sources": [
+      "https://www.privatebankerinternational.com/news/former-hsbc-executive-starts-ai-driven-wealth-firm-report"
+     ],
+     "contacts": [],
+     "why": [
+      "创始人自己出资，没有外部融资（南华早报报道）",
+      "AI 财富管理订阅平台，月费 3–90 美元；刚起步，查不到用户或营收"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 40.3,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "4eecb94bae1b",
+   "title": "Marketing Intern",
+   "apply_url": "https://hk.indeed.com/viewjob?jk=c99a4e8ab8afb6bd",
+   "apply_method": "indeed",
+   "source": "indeed",
+   "location": "香港",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "Indeed 香港，7 天内发布的市场实习。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Carousell",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "香港",
+     "dims": {
+      "funding": "独角兽，投资方含 Telenor、Rakuten Ventures、Naver、500 Global、Peak XV；2021 年估值 11 亿美元",
+      "team": "新加坡二手交易平台，员工 501–1000 人",
+      "business": "2025 财年营收 1.41 亿美元，同比增长 18%，EBITDA 转正；二手回收业务增长 40%",
+      "growth": "二手回收业务占比上升",
+      "ownership": "品类管理运营，线下",
+      "risk": "估值数据停留在 2021 年"
+     },
+     "sources": [
+      "https://technode.global/2026/07/07/singapores-recommerce-platform-carousell-reaches-ebitda-profitability-as-revenue-hits-141m/"
+     ],
+     "contacts": [],
+     "why": [
+      "独角兽，投资方含 Telenor、Rakuten Ventures、Naver、500 Global、Peak XV；2021 年估值 11 亿美元",
+      "2025 财年营收 1.41 亿美元，同比增长 18%，EBITDA 转正；二手回收业务增长 40%"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 40.3,
+   "older": false,
+   "list": "sme",
+   "top_pick": 7,
+   "pick_reasons": [
+    "靠谱度 高",
+    "中小厂",
+    "香港线下",
+    "来源 Indeed"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://hk.indeed.com/viewjob?jk=c99a4e8ab8afb6bd",
+     "source": null,
+     "note": "来源 Indeed"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Carousell%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Carousell%20head%20of%20marketing",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
+   "id": "c2c194bd9f52",
+   "title": "Technical Sales & Marketing Intern (AI)",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502115741/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港（现场办公）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "为现有产品做营收和品牌增长：跑营销活动、直接对接客户，每天用 LLM agent 搭提示词链和自动化工作流，完成更大团队的工作量。领英过去一周内发布。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Tadreamk Limited",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "查不到融资信息",
+      "team": "2023 年 2 月成立，2023 年 7 月进入香港科技园孵化计划；团队介绍称有教授和博士生",
+      "business": "商标 AI（侵权检测、图像比对）；查不到客户或营收",
+      "growth": "信息不足",
+      "ownership": "技术销售与市场实习（香港）",
+      "risk": "只有园区名录信息，没有官网和媒体报道"
+     },
+     "sources": [
+      "https://hkstp.org/directory/information-communications-technology/tadreamk-limited"
+     ],
+     "contacts": [],
+     "why": [
+      "查不到融资信息",
+      "商标 AI（侵权检测、图像比对）；查不到客户或营收"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 40.3,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "c61db6037584",
+   "title": "抖音电商内容运营实习生（需附作品集）",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503051636/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "上海闵行",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "抖音电商内容运营实习，需附作品集。领英过去一周内发布。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "哈啰出行",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "上海",
+     "dims": {
+      "funding": "蚂蚁集团等投资的成熟平台公司，2016 年成立",
+      "team": "国内头部两轮出行 + 顺风车平台，员工数千人",
+      "business": "共享单车、助力车、顺风车、酒旅等多条业务线，用户规模过亿",
+      "growth": "业务成熟，增长项目（好物频道、骑行权益）在扩张",
+      "ownership": "渠道增长岗从素材制作、投放上线到数据复盘全流程参与",
+      "risk": "注意：同公司在实习僧以「哈啰」名义发的「Purrrr 海外运营实习生」是按点赞计奖励的创作者招募，不是正式实习，不推荐"
+     },
+     "sources": [
+      "https://www.linkedin.com/company/hellobike/"
+     ],
+     "contacts": [],
+     "why": [
+      "蚂蚁集团等投资的成熟平台公司，2016 年成立",
+      "共享单车、助力车、顺风车、酒旅等多条业务线，用户规模过亿"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 40.3,
+   "older": false,
+   "list": "bigtech",
+   "top_pick": 6,
+   "pick_reasons": [
+    "靠谱度 高",
+    "大厂",
+    "上海线下",
+    "来源 领英"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.linkedin.com/jobs/view/4503051636/",
+     "source": null,
+     "note": "来源 领英"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%93%88%E5%95%B0%E5%87%BA%E8%A1%8C%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%93%88%E5%95%B0%E5%87%BA%E8%A1%8C%20head%20of%20content",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
+   "id": "a193ff9339f6",
+   "title": "策略运营实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502085656/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "上海闵行",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "策略运营实习。领英过去一周内发布。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "哈啰出行",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "上海",
+     "dims": {
+      "funding": "蚂蚁集团等投资的成熟平台公司，2016 年成立",
+      "team": "国内头部两轮出行 + 顺风车平台，员工数千人",
+      "business": "共享单车、助力车、顺风车、酒旅等多条业务线，用户规模过亿",
+      "growth": "业务成熟，增长项目（好物频道、骑行权益）在扩张",
+      "ownership": "渠道增长岗从素材制作、投放上线到数据复盘全流程参与",
+      "risk": "注意：同公司在实习僧以「哈啰」名义发的「Purrrr 海外运营实习生」是按点赞计奖励的创作者招募，不是正式实习，不推荐"
+     },
+     "sources": [
+      "https://www.linkedin.com/company/hellobike/"
+     ],
+     "contacts": [],
+     "why": [
+      "蚂蚁集团等投资的成熟平台公司，2016 年成立",
+      "共享单车、助力车、顺风车、酒旅等多条业务线，用户规模过亿"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 40.3,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
+   "id": "c148480f03ea",
+   "title": "海外市场营销实习生",
+   "apply_url": "https://www.linkedin.com/jobs/view/4501107473/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "全球各渠道销售线索的清洗、分类、录入与分配；用邮件或电话做线索孵化；维护市场数据看板；收集海外竞品情报；协助客户接待和展厅讲解。要求本科在读，市场营销、国际贸易、商务英语等专业优先，有 To B 实习经验优先。来源猎聘（领英转载）。",
+   "company_intro": "越疆科技（Dobot），协作机器人公司，港交所上市。",
+   "contact_email": null,
+   "company": {
+    "name": "越疆科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国（深圳）",
+     "dims": {
+      "funding": "2024 年 12 月港交所上市（02432.HK）；2026 年 7 月深交所创业板 IPO 过会，拟募资 12 亿元",
+      "team": "协作机器人公司，按销量 2025 年全球市占率 13.2%，连续两年第一（灼识咨询）",
+      "business": "2025 年收入 4.93 亿元；2026 年上半年收入 3.16 亿元，同比增长 106.6%",
+      "growth": "具身智能业务上半年收入同比增长 20 倍，海外市场是重点",
+      "ownership": "海外市场营销实习（深圳，领英转载猎聘）",
+      "risk": "仍在亏损，2026 年上半年亏损扩大到 1.08 亿元"
+     },
+     "sources": [
+      "https://finance.ifeng.com/c/8uv3Ljdylcc",
+      "https://www.sfccn.com/2026/7-23/5OMDE1MjBfMjE4ODI5OQ.html"
+     ],
+     "contacts": [],
+     "why": [
+      "2024 年 12 月港交所上市（02432.HK）；2026 年 7 月深交所创业板 IPO 过会，拟募资 12 亿元",
+      "2025 年收入 4.93 亿元；2026 年上半年收入 3.16 亿元，同比增长 106.6%"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 40.3,
+   "older": false,
+   "list": "sme",
+   "top_pick": 10,
+   "pick_reasons": [
+    "靠谱度 高",
+    "中小厂",
+    "深圳线下",
+    "来源 领英"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.linkedin.com/jobs/view/4501107473/",
+     "source": null,
+     "note": "来源 领英"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E8%B6%8A%E7%96%86%E7%A7%91%E6%8A%80%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E8%B6%8A%E7%96%86%E7%A7%91%E6%8A%80%20head%20of%20marketing",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
+   "id": "aca9a6d6a805",
+   "title": "HKSTP Summer Internship Programme 2027",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495261522/",
+   "apply_method": "linkedin",
+   "source": "linkedin",
+   "location": "香港",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "other",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "2027 暑期实习计划：在香港最大的创科生态里参与实际项目。领英过去一周内发布。",
+   "company_intro": "香港科技园公司，香港最大的创新科技园区运营方（政府设立的法定机构）。",
+   "contact_email": null,
+   "company": {
+    "name": "香港科技园公司 HKSTP",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "香港特区政府设立的法定机构，不靠融资",
+      "team": "运营香港科学园，园区内有两千多家科技公司",
+      "business": "园区租赁与孵化服务，资金来自政府和园区收入",
+      "growth": "能接触香港创科生态里的大量初创公司",
+      "ownership": "2027 暑期实习计划（香港，领英）",
+      "risk": "是园区运营机构，不是 AI 创业公司；具体岗位方向要看分配"
+     },
+     "sources": [
+      "https://www.hkstp.org/"
+     ],
+     "contacts": [],
+     "why": [
+      "香港特区政府设立的法定机构，不靠融资",
+      "园区租赁与孵化服务，资金来自政府和园区收入"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 40.3,
+   "older": false,
+   "list": "sme"
+  },
+  {
    "id": "0d1ed73a43b5",
    "title": "AI短视频实习生",
    "apply_url": "https://www.linkedin.com/jobs/view/4495459007/",
@@ -44863,6 +45969,182 @@
     ]
    },
    "status": "older_hidden",
+   "score": 40.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "b1fff42650da",
+   "title": "Digital Marketing & Operation Intern",
+   "apply_url": "https://hk.jobsdb.com/job/96560812",
+   "apply_method": "jobsdb",
+   "source": "jobsdb",
+   "location": "香港",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "为智能学习平台做曝光和增长：调研、策划、设计并执行各类数字营销内容，同时维持创业公司日常运营。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Fantasktic EdTech",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "入选城大 HK Tech 300 种子基金团队，金额未披露；查不到其他融资",
+      "team": "2021 年理大初创，团队来自理大电子及资讯工程学系",
+      "business": "给老师用的智能作业与自动批改平台；查不到营收",
+      "growth": "信息不足",
+      "ownership": "数字营销与运营实习（香港）",
+      "risk": "公开信息只有高校初创名录"
+     },
+     "sources": [
+      "https://www.polyu.edu.hk/kteo/entrepreneurship/start-ups/polyu-start-ups-list/mf/2021/fantasktic-edtech-limited"
+     ],
+     "contacts": [],
+     "why": [
+      "入选城大 HK Tech 300 种子基金团队，金额未披露；查不到其他融资",
+      "给老师用的智能作业与自动批改平台；查不到营收"
+     ]
+    }
+   },
+   "posted_at": "2026-12-18",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 40.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "42a9af91fc02",
+   "title": "Intern – Marketing & Business Development",
+   "apply_url": "https://hk.jobsdb.com/job/96560809",
+   "apply_method": "jobsdb",
+   "source": "jobsdb",
+   "location": "香港",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "支持香港 AI 驱动的定位广告与奖赏平台（Mailaverse.io / 郵宇賞 iOS 与 Android 应用）的增长和市场推广。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "Mailaverse",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "查不到",
+      "team": "查不到",
+      "business": "自称 AI 定位广告与奖赏平台；公开渠道搜不到公司报道",
+      "growth": "信息不足",
+      "ownership": "市场与商务拓展实习（香港）",
+      "risk": "搜索不到任何第三方信息"
+     },
+     "sources": [],
+     "contacts": [],
+     "why": [
+      "查不到",
+      "自称 AI 定位广告与奖赏平台；公开渠道搜不到公司报道"
+     ]
+    }
+   },
+   "posted_at": "2026-12-18",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
    "score": 40.0,
    "older": false,
    "list": "startup"
@@ -46489,14 +47771,14 @@
     "靠谱度 高",
     "AI 初创",
     "上海线下",
-    "来源 nowcoder"
+    "来源 牛客"
    ],
    "outreach": [
     {
      "type": "官方投递入口",
      "value": "https://www.nowcoder.com/jobs/detail/429279",
      "source": null,
-     "note": "来源 nowcoder"
+     "note": "来源 牛客"
     },
     {
      "type": "领英：找招聘负责人",
@@ -46624,10 +47906,26 @@
     "size": null,
     "funding_text": null,
     "trust": {
-     "level": "unverified",
-     "vetted": false,
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-18",
+     "region": "中国香港",
+     "dims": {
+      "funding": "有天使和种子轮投资（未披露投资方）；2022 年计划融 500 万美元 Pre-A，查不到是否完成（缺这一项）",
+      "team": "2018 年成立，创始人 Calvin Cheng，数码港孵化计划毕业",
+      "business": "用 AI 给金融机构做研究和合规流程自动化，客户有国际投行和律所（InvestHK 客户案例）",
+      "growth": "香港 IPO 文件自动化方向有媒体报道",
+      "ownership": "2027 暑期增长与产品开发实习（香港）",
+      "risk": "融资金额没有公开确认"
+     },
+     "sources": [
+      "https://hkmb.hktdc.com/en/1X0ALZEP/article/wizz-through-the-paperwork",
+      "https://investhk.gov.hk/en/client-profiles/wizpresso-limited"
+     ],
+     "contacts": [],
      "why": [
-      "还没有逐项核实融资、团队和商业化"
+      "有天使和种子轮投资（未披露投资方）；2022 年计划融 500 万美元 Pre-A，查不到是否完成（缺这一项）",
+      "用 AI 给金融机构做研究和合规流程自动化，客户有国际投行和律所（InvestHK 客户案例）"
      ]
     }
    },
@@ -46655,7 +47953,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "open",
    "score": 38.7,
    "older": false,
    "list": "startup"
@@ -47341,7 +48639,7 @@
    "score": 38.7,
    "older": false,
    "list": "startup",
-   "top_pick": 6,
+   "top_pick": 8,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -47835,7 +49133,7 @@
    "score": 38.7,
    "older": false,
    "list": "startup",
-   "top_pick": 8,
+   "top_pick": 11,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -48562,6 +49860,164 @@
    "list": "startup"
   },
   {
+   "id": "427adf649a71",
+   "title": "新媒体增长运营实习生-飞书商业化",
+   "apply_url": "https://www.lagou.com/wn/jobs/12216966.html",
+   "apply_method": "lagou",
+   "source": "lagou",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "拉勾网岗位，性质：实习。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "字节跳动",
+    "site": "bytedance.com",
+    "one_liner": "抖音、TikTok 母公司",
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "2000人以上",
+    "funding_text": "D轮及以上",
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-19",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": "2k-3k",
+    "min": 2.0,
+    "max": 3.0,
+    "currency": "",
+    "unit": ""
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 35.3,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
+   "id": "912fca27ad19",
+   "title": "行业运营实习生-生活服务",
+   "apply_url": "https://www.lagou.com/wn/jobs/12224634.html",
+   "apply_method": "lagou",
+   "source": "lagou",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "拉勾网岗位，性质：实习。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "字节跳动",
+    "site": "bytedance.com",
+    "one_liner": "抖音、TikTok 母公司",
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "2000人以上",
+    "funding_text": "D轮及以上",
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-19",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": "2k-3k",
+    "min": 2.0,
+    "max": 3.0,
+    "currency": "",
+    "unit": ""
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 35.3,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
    "id": "c381ba27bb51",
    "title": "AI Agent 产品运营实习生",
    "apply_url": "https://www.linkedin.com/jobs/view/4497134852/",
@@ -49230,7 +50686,7 @@
    "score": 35.0,
    "older": false,
    "list": "bigtech",
-   "top_pick": 10,
+   "top_pick": 13,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -50302,7 +51758,7 @@
    "score": 34.3,
    "older": false,
    "list": "bigtech",
-   "top_pick": 11,
+   "top_pick": 14,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -52292,7 +53748,7 @@
    "score": 33.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 12,
+   "top_pick": 15,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -53185,6 +54641,85 @@
    "list": "bigtech"
   },
   {
+   "id": "577f014bce85",
+   "title": "大模型应用实习生-内容质量与数据服务平台",
+   "apply_url": "https://www.lagou.com/wn/jobs/12386632.html",
+   "apply_method": "lagou",
+   "source": "lagou",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "拉勾网岗位，性质：实习。",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "字节跳动",
+    "site": "bytedance.com",
+    "one_liner": "抖音、TikTok 母公司",
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "B",
+    "big_tech": true,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "2000人以上",
+    "funding_text": "D轮及以上",
+    "trust": {
+     "level": "high",
+     "vetted": false,
+     "why": [
+      "大厂 / 上市公司：资金和商业化没有疑问",
+      "实习能参与多深取决于具体团队"
+     ]
+    }
+   },
+   "posted_at": "2026-12-13",
+   "deadline": null,
+   "first_seen": "2026-12-19",
+   "last_verified_at": "2026-12-19",
+   "pay": {
+    "text": "2k-3k",
+    "min": 2.0,
+    "max": 3.0,
+    "currency": "",
+    "unit": ""
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [
+     "大厂"
+    ],
+    "inferred": [],
+    "unverified": []
+   },
+   "status": "open",
+   "score": 33.3,
+   "older": false,
+   "list": "bigtech"
+  },
+  {
    "id": "8a900d90b714",
    "title": "Partnership品牌联名实习生",
    "apply_url": "https://www.shixiseng.com/intern/inn_myf8wldyqbcv",
@@ -53277,7 +54812,7 @@
    "score": 32.7,
    "older": false,
    "list": "sme",
-   "top_pick": 16,
+   "top_pick": 19,
    "pick_reasons": [
     "靠谱度 中",
     "中小厂",
@@ -72516,7 +74051,7 @@
    "score": 18.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 9,
+   "top_pick": 12,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",

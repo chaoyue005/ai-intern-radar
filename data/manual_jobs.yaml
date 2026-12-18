@@ -4252,8 +4252,6 @@
   description: HKPC 智慧城市部「政府效能与 AI 方案」组的生成式 AI 项目支持实习（编号 SCD/11102）。
   apply_method: jobsdb
   verified_at: '2026-12-14'
-
-# —— 巡检收录 2026-12-15 ——
 - company: Hotcoin
   title: SEO & Brand Content Operations Intern
   apply_url: https://www.linkedin.com/posts/hiring-seointernship-contentmarketing-share-7536723590709301250-BQbo/
@@ -4864,3 +4862,209 @@
     funding_text: A轮
   apply_method: boss
   verified_at: '2026-12-15'
+- company: A2B2.ai
+  title: Product & Growth Intern
+  apply_url: https://www.linkedin.com/jobs/view/4503999871/
+  source: linkedin
+  location: 香港（混合办公，兼职）
+  sector: ai
+  company_intro: 雇主 Equora AI Limited（香港），品牌名 A2B2.ai，做财富管理智能与服务平台。
+  description: 产品与增长团队实习，混合办公，可兼职。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: Tadreamk Limited
+  title: Technical Sales & Marketing Intern (AI)
+  apply_url: https://www.linkedin.com/jobs/view/4502115741/
+  source: linkedin
+  location: 香港（现场办公）
+  sector: ai
+  description: 为现有产品做营收和品牌增长：跑营销活动、直接对接客户，每天用 LLM agent 搭提示词链和自动化工作流，完成更大团队的工作量。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: 香港科技园公司 HKSTP
+  title: HKSTP Summer Internship Programme 2027
+  apply_url: https://www.linkedin.com/jobs/view/4495261522/
+  source: linkedin
+  location: 香港
+  sector: ai
+  company_intro: 香港科技园公司，香港最大的创新科技园区运营方（政府设立的法定机构）。
+  description: 2027 暑期实习计划：在香港最大的创科生态里参与实际项目。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: 越疆科技
+  title: 海外市场营销实习生
+  apply_url: https://www.linkedin.com/jobs/view/4501107473/
+  source: linkedin
+  location: 深圳
+  sector: ai
+  company_intro: 越疆科技（Dobot），协作机器人公司，港交所上市。
+  description: 全球各渠道销售线索的清洗、分类、录入与分配；用邮件或电话做线索孵化；维护市场数据看板；收集海外竞品情报；协助客户接待和展厅讲解。要求本科在读，市场营销、国际贸易、商务英语等专业优先，有
+    To B 实习经验优先。来源猎聘（领英转载）。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: Lemonbox AI Nutrition
+  title: CRM运营实习生
+  apply_url: https://www.linkedin.com/jobs/view/4502052587/
+  source: linkedin
+  location: 上海
+  sector: ai
+  description: CRM 运营实习，150 元/天。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: 哈啰出行
+  title: 抖音电商内容运营实习生（需附作品集）
+  apply_url: https://www.linkedin.com/jobs/view/4503051636/
+  source: linkedin
+  location: 上海闵行
+  sector: ai
+  description: 抖音电商内容运营实习，需附作品集。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: 哈啰出行
+  title: 策略运营实习生
+  apply_url: https://www.linkedin.com/jobs/view/4502085656/
+  source: linkedin
+  location: 上海闵行
+  sector: ai
+  description: 策略运营实习。领英过去一周内发布。
+  apply_method: linkedin
+  verified_at: '2026-12-19'
+- company: 字节跳动
+  title: 新媒体增长运营实习生-飞书商业化
+  apply_url: https://www.lagou.com/wn/jobs/12216966.html
+  source: lagou
+  location: 北京
+  posted_at: '2026-12-19'
+  pay_text: 2k-3k
+  sector: ai
+  description: 拉勾网岗位，性质：实习。
+  company_meta:
+    size: 2000人以上
+    funding_text: D轮及以上
+  apply_method: lagou
+  verified_at: '2026-12-19'
+- company: 字节跳动
+  title: 行业运营实习生-生活服务
+  apply_url: https://www.lagou.com/wn/jobs/12224634.html
+  source: lagou
+  location: 深圳
+  posted_at: '2026-12-19'
+  pay_text: 2k-3k
+  sector: ai
+  description: 拉勾网岗位，性质：实习。
+  company_meta:
+    size: 2000人以上
+    funding_text: D轮及以上
+  apply_method: lagou
+  verified_at: '2026-12-19'
+- company: 字节跳动
+  title: 大模型应用实习生-内容质量与数据服务平台
+  apply_url: https://www.lagou.com/wn/jobs/12386632.html
+  source: lagou
+  location: 北京
+  posted_at: '2026-12-13'
+  pay_text: 2k-3k
+  sector: ai
+  description: 拉勾网岗位，性质：实习。
+  company_meta:
+    size: 2000人以上
+    funding_text: D轮及以上
+  apply_method: lagou
+  verified_at: '2026-12-19'
+- company: Carousell
+  title: Marketing Intern
+  apply_url: https://hk.indeed.com/viewjob?jk=c99a4e8ab8afb6bd
+  source: indeed
+  location: 香港
+  sector: ai
+  description: Indeed 香港，7 天内发布的市场实习。
+  apply_method: indeed
+  verified_at: '2026-12-19'
+- company: Juno
+  title: Social Media & Content Intern
+  apply_url: https://www.ycombinator.com/companies/juno-chat/jobs/4VLpYxw-social-media-content-intern
+  source: yc
+  location: 伦敦 / 旧金山 / 美国远程
+  posted_at: '2026-12-15'
+  pay_text: $2K-$3K/月
+  sector: ai
+  company_intro: Juno（YC P26）：面向慢性病患者的 AI 个人健康助手。
+  description: 负责 Juno 在 TikTok、Instagram 等社交渠道的增长：策划选题、拍摄剪辑短视频、做真实有共鸣的健康与慢性病内容。岗位页标注签证要求：仅限美国公民或已有签证。
+  company_meta:
+    funding_text: Y Combinator P26
+  apply_method: yc
+  verified_at: '2026-12-19'
+  is_remote: true
+- company: TraceRoot
+  title: Developer Marketing Intern
+  apply_url: https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern
+  source: yc
+  location: 旧金山 / 美国、加拿大远程
+  posted_at: '2026-12-18'
+  sector: ai
+  company_intro: TraceRoot（YC）：面向开发者的开源工具。
+  description: 负责 TraceRoot 面向开发者的全部对外内容：文章、发布、文档、演示。是给喜欢软件的人的写作岗位，不要求是工程师，但需要懂一点技术。
+  company_meta:
+    funding_text: Y Combinator
+  apply_method: yc
+  verified_at: '2026-12-19'
+  is_remote: true
+- company: Klaimee
+  title: GTM Intern (Founding Team)
+  apply_url: https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team
+  source: yc
+  location: 旧金山 / 美国远程
+  posted_at: '2026-12-11'
+  sector: ai
+  company_intro: Klaimee（YC P26）：为 AI agent 的失误和故障提供保险，已融资 550 万美元。
+  description: 直接和创始人一起做市场进入（GTM）：第一款产品是 AI agent 故障保修，由 A 级百慕大保险伙伴承保。
+  company_meta:
+    funding_text: Y Combinator P26，已融资 550 万美元
+  apply_method: yc
+  verified_at: '2026-12-19'
+  is_remote: true
+- company: Fantasktic EdTech
+  title: Digital Marketing & Operation Intern
+  apply_url: https://hk.jobsdb.com/job/96560812
+  source: jobsdb
+  location: 香港
+  posted_at: '2026-12-18'
+  sector: ai
+  description: 为智能学习平台做曝光和增长：调研、策划、设计并执行各类数字营销内容，同时维持创业公司日常运营。
+  apply_method: jobsdb
+  verified_at: '2026-12-19'
+- company: Mailaverse
+  title: Intern – Marketing & Business Development
+  apply_url: https://hk.jobsdb.com/job/96560809
+  source: jobsdb
+  location: 香港
+  posted_at: '2026-12-18'
+  sector: ai
+  description: 支持香港 AI 驱动的定位广告与奖赏平台（Mailaverse.io / 郵宇賞 iOS 与 Android 应用）的增长和市场推广。
+  apply_method: jobsdb
+  verified_at: '2026-12-19'
+- company: Soren
+  title: Growth Intern (Spring 2027)
+  apply_url: https://www.ycombinator.com/companies/soren/jobs/OmBbQJY-growth-intern-spring-2027
+  source: yc
+  location: 旧金山（现场）
+  posted_at: '2026-12-14'
+  pay_text: $6K-$10K/月
+  sector: ai
+  company_intro: Soren（YC F25）：帮企业落地 AI 的 AI 转型公司。
+  description: 2027 春季增长实习，旧金山现场办公。公司使命是把前沿 AI 模型的能力真正用到企业业务里。
+  company_meta:
+    funding_text: Y Combinator F25
+  apply_method: yc
+  verified_at: '2026-12-19'
+- company: Pika
+  title: Growth Analytics Intern, Applied AI
+  apply_url: https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153
+  source: ashby
+  location: 美国帕洛阿尔托（总部）
+  posted_at: '2026-12-18'
+  sector: ai
+  company_intro: Pika：AI 视频生成公司，B 轮融资 8000 万美元。
+  description: 增长分析实习（应用 AI 方向），帕洛阿尔托总部。在 Lightspeed 招聘板和公司官网招聘页同时发布。
+  apply_method: ashby
+  verified_at: '2026-12-19'
