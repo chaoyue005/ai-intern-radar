@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-17T23:26:46+00:00",
+ "updated_at": "2026-12-18T21:22:05+00:00",
  "patrol_date": "2026-12-15",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 341,
+   "shown": 175,
    "status": "ok",
    "note": "",
    "at": "2026-12-17T23:26:46+00:00",
@@ -15,7 +15,7 @@
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 7,
+   "shown": 5,
    "status": "ok",
    "note": "",
    "at": "2026-12-17T23:26:46+00:00",
@@ -55,7 +55,7 @@
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
-   "shown": 12,
+   "shown": 1,
    "at": "2026-12-17T23:26:46+00:00",
    "status": "ok",
    "seen": 769,
@@ -122,7 +122,7 @@
   "dejob": {
    "name": "Dejob（华语 Web3）",
    "kind": "auto",
-   "shown": 1,
+   "shown": 0,
    "at": "2026-12-17T23:26:46+00:00",
    "status": "ok",
    "seen": 250,
@@ -142,7 +142,7 @@
   "x": {
    "name": "X（推特）",
    "kind": "patrol",
-   "shown": 5,
+   "shown": 0,
    "status": "ok",
    "note": "已登录。10 组搜索（x_overseas 4 组、x 4 组、web3_x 的 #web3jobs / #cryptojobs 2 组；web3_x 前两组与 x 第 3、4 组基本重合），均切「最新」。收 Flick（YC F25，AI 电影，远程社媒创意实习 $20–30/时）、Hotcoin SEO 与品牌内容运营实习（远程，Web3）、PicWiz AI 产品运营实习（远程）。未收：Elfina（班加罗尔线下）、GAO Group（gmail 投递、无薪资信息）、MEXC 理财运营实习（之前已收）、KCEX BD（注册邀请链接，KCEX 已收）、Applied Work / Firedrill（技术岗、只限美国）",
    "at": "2026-12-15",
@@ -152,7 +152,7 @@
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 28,
+   "shown": 16,
    "status": "ok",
    "note": "领英新版搜索页会忽略网址里的 location / f_E 参数，改用自然语言搜索（如 “AI marketing internship in Shanghai”），过去一周、按最新。覆盖上海、深圳、香港、新加坡、英国远程、Web3 香港 / 新加坡。新收：Ai.Frame 人形机器人社区运营实习（上海）、westOeast 远程新媒体运营实习（150/天）、深圳市人工智能与机器人研究院市场运营实习。香港结果多为已收（Climind、Wizpresso、币安 BAP、MEXC）；伦敦 Odin 增长实习不在目标城市",
    "at": "2026-12-15",
@@ -162,7 +162,7 @@
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
-   "shown": 37,
+   "shown": 15,
    "status": "ok",
    "note": "已登录。8 次搜索（AI运营实习 / 海外运营 / 海外增长 全国，新媒体运营 AI 上海，Web3 运营 / 区块链 / 交易所运营 / 远程实习 AI 全国）。收 云赛思创海外增长（A 轮 AI，接受远程）、提客出海海外增长（天使轮 AI，深圳）、比特幻境 GTM 助理（AI 眼镜，深圳）、二四AI 活页产品运营（A 轮，全程远程）、量云之境 Panda AI 海外增长与 BD（A 轮，上海）。未收：磁湖（需写代码）、群核 Aholo3D（需日语）、爱无止境 Hoenir（按转化计酬的创作者计划）。Web3 / 区块链 / 交易所关键词在 Boss 上几乎只返回无关岗位",
    "at": "2026-12-15",
@@ -182,7 +182,7 @@
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 5,
+   "shown": 1,
    "status": "ok",
    "note": "AI intern marketing / marketing intern / web3 intern，14 天内按最新。Wizpresso、Movaia、China Mobile HK 等之前已收；Kodifly BD 实习要求工程学位、未写薪资，不收；其余为技术岗或非 AI 公司",
    "at": "2026-12-15",
@@ -212,7 +212,7 @@
   "nowcoder": {
    "name": "牛客",
    "kind": "patrol",
-   "shown": 7,
+   "shown": 2,
    "status": "login_required",
    "note": "今天未登录：搜索页显示「未找到相关结果」，实习广场职位列表为空",
    "at": "2026-12-15",
@@ -262,7 +262,7 @@
   "vc_board": {
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "note": "Polychain 24 条实习（Lattica 佣金制、Crusoe 旧金山）；Dragonfly 18 条（Bybit 巴基斯坦远程社媒、维也纳法务等）；Multicoin 6 条（技术岗、伦敦）；Solana 只有 SkyTrade 营销实习但已发布 6 个月以上；Pantera 0；Sui 无实习；Paradigm 招聘板跳转到 paradigm.xyz/careers；TON 招聘板跳转到 ton.org 首页（已下线）",
    "at": "2026-12-15",

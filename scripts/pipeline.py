@@ -552,6 +552,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
     apply_fresh_window(out)
     for r in out:
         r["list"] = list_of(r)
+        # 靠谱度「低」和「未核实」的公司一律不显示（2026-12-18 起）；核查建档并评为高 / 中后才会出现
+        if r["status"] == "open" and r["company"]["trust"]["level"] in ("low", "unverified"):
+            r["status"] = "trust_hidden"
     visible = [r for r in out if r["status"] == "open"]
     # 变更记录：只按「网站上真正显示的岗位」算，保证「今日新增」≤「在招」
     open_any = {r["id"] for r in pre_merge if r["status"] == "open"}   # 含被合并的多城市重复条目
@@ -588,6 +591,7 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         "trust_levels": dict(Counter(r["company"]["trust"]["level"] for r in visible)),
         "older_shown": sum(bool(r.get("older")) for r in visible),
         "older_hidden": sum(r["status"] == "older_hidden" for r in out),
+        "trust_hidden": sum(r["status"] == "trust_hidden" for r in out),
         "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
         "by_source": dict(sorted(Counter(r["source"] for r in visible).items(), key=lambda kv: -kv[1])),
         "added_today": sum(r["first_seen"] == today() for r in visible),
