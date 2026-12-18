@@ -458,9 +458,9 @@ function Welcome({ stats, onEnter }) {
         </div>
         <h1 className="mt-8 font-display text-5xl font-light tracking-wide text-ink-50 sm:text-7xl">AI Startup</h1>
         <p className="mt-3 font-display text-sm font-light tracking-[0.3em] text-ink-400 sm:text-base">AI 初创实习</p>
-        <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-300">有融资的 AI 初创公司，以及大厂、Web3 正在招的非技术实习。远程和国内六城线下，每 2 天更新。</p>
+        <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-300">有融资的 AI 初创公司，以及中小厂、大厂正在招的非技术实习。远程和国内六城线下，每 2 天更新。</p>
         <button onClick={onEnter} className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-display text-[15px] font-normal tracking-wide text-white shadow-[0_8px_30px_-8px_#e8775a99] transition hover:brightness-105">查看岗位<span aria-hidden>→</span></button>
-        {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 中小厂 {stats.sme_list ?? 0} · 大厂 {stats.big_tech_list ?? '-'} · Web3 {stats.web3_list ?? 0} 个在招</p>}
+        {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 中小厂 {stats.sme_list ?? 0} · 大厂 {stats.big_tech_list ?? '-'} 个在招</p>}
       </div>
     </div>
   )
@@ -525,7 +525,7 @@ export default function App() {
   const allCompanies = useMemo(() => groupCompanies(live), [live])
   const panelCo = openCo && allCompanies.find(c => c.name === openCo)
   const s = data?.stats
-  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['overseas', '海外 AI 初创'], ['sme', '中小厂'], ['bigtech', '大厂'], ['other', '其他公司'], ['web3', 'Web3 / 加密'], ['companies', '公司库'], ['activity', '本周动态'], ['channels', '渠道报告'], ['tracker', '我的投递']]
+  const tabs = [['picks', '定向投递'], ['startup', 'AI 初创'], ['overseas', '海外 AI 初创'], ['sme', '中小厂'], ['bigtech', '大厂'], ['other', '其他公司'], ['companies', '公司库'], ['activity', '本周动态'], ['channels', '渠道报告'], ['tracker', '我的投递']]
   const isList = ['startup', 'overseas', 'sme', 'bigtech', 'other', 'web3', 'companies'].includes(tab)
   const shown = filtered.slice(page * PAGE, page * PAGE + PAGE)
 
@@ -560,10 +560,10 @@ export default function App() {
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
           <h1 className="mt-4 font-display text-3xl font-light tracking-wide text-ink-50 sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有大厂、其他公司和 Web3 / 加密项目正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，只显示 14 天内发布的岗位，超过 14 天自动下架。</p>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有中小厂、大厂和其他公司正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，只显示 7 天内发布的岗位，超过 7 天自动下架。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
-              {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['海外 AI 初创', s.overseas_list ?? 0], ['Web3 在招', s.web3_list ?? 0]].map(([k, v]) => (
+              {[['今日新增', s.added_today], ['AI 初创在招', s.startup_list ?? '-'], ['海外 AI 初创', s.overseas_list ?? 0], ['中小厂在招', s.sme_list ?? 0]].map(([k, v]) => (
                 <div key={k} className="bg-ink-900 px-4 py-3"><div className="text-2xl font-semibold text-ink-50">{v}</div><div className="text-xs text-ink-400">{k}</div></div>
               ))}
             </div>
@@ -576,7 +576,7 @@ export default function App() {
         {data && tab === 'picks' && (
           <>
             <div className="mb-4 rounded-xl border border-brand/30 bg-brand-soft px-4 py-3 text-sm text-ink-100">
-              今天定向投递的 {picks.length} 个岗位，覆盖 AI 初创、海外、中小厂、大厂和 Web3。公司都逐家核查过融资、团队、商业化、增长和实习能参与多深：只推靠谱度「高」的；某个类别没有「高」时，才用「中」补上，并写明缺哪一项。每家公司只推一个。点「公司背景核查」可以看到每一项的依据和来源链接。
+              今天定向投递的 {picks.length} 个岗位，覆盖 AI 初创、海外、中小厂和大厂。公司都逐家核查过融资、团队、商业化、增长和实习能参与多深：只推靠谱度「高」的；某个类别没有「高」时，才用「中」补上，并写明缺哪一项。每家公司只推一个。点「公司背景核查」可以看到每一项的依据和来源链接。
             </div>
             {picks.length
               ? <div className="space-y-2.5">{picks.map(j => <JobRow key={j.id} j={j} mine={mine} setMine={setMine} showCompany onCompany={setOpenCo} />)}</div>

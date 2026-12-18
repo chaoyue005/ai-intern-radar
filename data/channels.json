@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-18T21:40:41+00:00",
+ "updated_at": "2026-12-18T21:55:46+00:00",
  "patrol_date": "2026-12-15",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 185,
+   "shown": 124,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T21:40:41+00:00",
@@ -15,7 +15,7 @@
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 5,
+   "shown": 0,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T21:40:41+00:00",
@@ -152,7 +152,7 @@
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 16,
+   "shown": 0,
    "status": "ok",
    "note": "领英新版搜索页会忽略网址里的 location / f_E 参数，改用自然语言搜索（如 “AI marketing internship in Shanghai”），过去一周、按最新。覆盖上海、深圳、香港、新加坡、英国远程、Web3 香港 / 新加坡。新收：Ai.Frame 人形机器人社区运营实习（上海）、westOeast 远程新媒体运营实习（150/天）、深圳市人工智能与机器人研究院市场运营实习。香港结果多为已收（Climind、Wizpresso、币安 BAP、MEXC）；伦敦 Odin 增长实习不在目标城市",
    "at": "2026-12-15",
@@ -182,7 +182,7 @@
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "note": "AI intern marketing / marketing intern / web3 intern，14 天内按最新。Wizpresso、Movaia、China Mobile HK 等之前已收；Kodifly BD 实习要求工程学位、未写薪资，不收；其余为技术岗或非 AI 公司",
    "at": "2026-12-15",

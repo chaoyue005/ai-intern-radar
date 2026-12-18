@@ -555,6 +555,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         # 靠谱度「低」和「未核实」的公司一律不显示（2026-12-18 起）；核查建档并评为高 / 中后才会出现
         if r["status"] == "open" and r["company"]["trust"]["level"] in ("low", "unverified"):
             r["status"] = "trust_hidden"
+        # Web3 / 加密方向一律不显示（2026-12-18 用户明确不要）
+        if r["status"] == "open" and (r["list"] == "web3" or r.get("sector") == "web3"):
+            r["status"] = "web3_hidden"
     visible = [r for r in out if r["status"] == "open"]
     # 变更记录：只按「网站上真正显示的岗位」算，保证「今日新增」≤「在招」
     open_any = {r["id"] for r in pre_merge if r["status"] == "open"}   # 含被合并的多城市重复条目

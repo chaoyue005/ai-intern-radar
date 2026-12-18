@@ -1,12 +1,12 @@
 {
  "stats": {
-  "updated_at": "2026-12-18T21:40:41+00:00",
-  "total": 225,
+  "updated_at": "2026-12-18T21:55:46+00:00",
+  "total": 142,
   "crawled_at": "2026-12-18T21:40:41+00:00",
-  "remote": 7,
-  "china_onsite": 215,
-  "ai_list": 214,
-  "web3_list": 11,
+  "remote": 1,
+  "china_onsite": 141,
+  "ai_list": 142,
+  "web3_list": 0,
   "top_picks": [
    "584494ef59a8",
    "39e7dd646443",
@@ -15,68 +15,42 @@
    "f8a824b2738c",
    "b6398d359508",
    "e39e66d85365",
-   "c381ba27bb51",
    "ed0259a13024",
    "3d1e88169ffb",
    "1c82addef93d",
    "ed2249b04a79",
    "a763af2bd11b",
    "fe928c2aeca0",
-   "085bf5764be2",
-   "be76e8b680bf",
    "eced89ea8100",
    "1adb026e9a19",
-   "ea39b3f17b78",
-   "8a900d90b714"
+   "8a900d90b714",
+   "7ff154a112c1"
   ],
-  "startup_list": 8,
-  "overseas_list": 2,
-  "big_tech_list": 195,
+  "startup_list": 6,
+  "overseas_list": 1,
+  "big_tech_list": 130,
   "other_list": 0,
-  "sme_list": 9,
-  "overseas_onsite": 3,
-  "vetted_companies": 21,
+  "sme_list": 5,
+  "overseas_onsite": 0,
+  "vetted_companies": 11,
   "trust_levels": {
-   "mid": 17,
-   "high": 208
+   "mid": 5,
+   "high": 137
   },
   "older_shown": 0,
-  "older_hidden": 246,
-  "trust_hidden": 215,
-  "posted_7d": 146,
+  "older_hidden": 415,
+  "trust_hidden": 125,
+  "posted_7d": 142,
   "by_source": {
-   "shixiseng": 185,
-   "linkedin": 16,
+   "shixiseng": 124,
    "boss": 15,
-   "greenhouse": 4,
    "nowcoder": 2,
-   "himalayas": 1,
-   "ashby": 1,
-   "jobsdb": 1
+   "himalayas": 1
   },
   "added_today": 15,
   "removed_7d": 314,
-  "companies": 58,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "companies": 35,
+  "sources": []
  },
  "jobs": [
   {
@@ -1438,7 +1412,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 197.0,
    "older": false,
    "list": "startup"
@@ -2950,7 +2924,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 182.3,
    "older": false,
    "list": "startup"
@@ -3043,7 +3017,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 182.0,
    "older": false,
    "list": "startup"
@@ -3123,7 +3097,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 181.7,
    "older": false,
    "list": "startup"
@@ -3213,7 +3187,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 181.3,
    "older": false,
    "list": "sme"
@@ -3293,7 +3267,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 180.3,
    "older": false,
    "list": "startup"
@@ -3713,7 +3687,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 177.3,
    "also_cities": [
     "上海"
@@ -3792,7 +3766,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 177.3,
    "older": false,
    "list": "startup"
@@ -4889,7 +4863,7 @@
     ],
     "unverified": []
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 162.0,
    "older": false,
    "list": "web3"
@@ -5129,7 +5103,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 152.0,
    "older": false,
    "list": "other"
@@ -5303,7 +5277,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 151.0,
    "older": false,
    "list": "sme"
@@ -5383,7 +5357,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 150.3,
    "older": false,
    "list": "sme"
@@ -5781,7 +5755,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 147.0,
    "older": false,
    "list": "web3"
@@ -8378,7 +8352,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 142.0,
    "older": false,
    "list": "startup"
@@ -9237,7 +9211,7 @@
    "score": 137.7,
    "older": false,
    "list": "overseas",
-   "top_pick": 17,
+   "top_pick": 14,
    "pick_reasons": [
     "靠谱度 中",
     "海外 AI 初创",
@@ -9351,7 +9325,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 137.0,
    "older": false,
    "list": "bigtech"
@@ -9435,7 +9409,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 137.0,
    "older": false,
    "list": "startup"
@@ -10153,7 +10127,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 132.3,
    "older": false,
    "list": "other"
@@ -10233,7 +10207,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 132.0,
    "older": false,
    "list": "other"
@@ -10315,7 +10289,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 132.0,
    "older": false,
    "list": "sme"
@@ -10395,7 +10369,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 132.0,
    "also_cities": [
     "广州",
@@ -10481,7 +10455,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 131.7,
    "older": false,
    "list": "sme"
@@ -10863,7 +10837,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 130.3,
    "older": false,
    "list": "other"
@@ -11408,7 +11382,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 127.3,
    "older": false,
    "list": "other"
@@ -11484,7 +11458,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 127.3,
    "also_cities": [
     "杭州"
@@ -11563,7 +11537,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 127.3,
    "older": false,
    "list": "other"
@@ -11799,7 +11773,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 126.7,
    "older": false,
    "list": "other"
@@ -11876,7 +11850,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 126.0,
    "older": false,
    "list": "sme"
@@ -14174,7 +14148,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 111.0,
    "older": false,
    "list": "web3"
@@ -14354,7 +14328,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 107.3,
    "older": false,
    "list": "web3"
@@ -14444,38 +14418,10 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 107.0,
    "older": false,
-   "list": "web3",
-   "top_pick": 19,
-   "pick_reasons": [
-    "靠谱度 中",
-    "Web3",
-    "可远程",
-    "来源 领英",
-    "注意：注册地塞舌尔，没有英美一线牌照；2023 年被加拿大不列颠哥伦比亚省、奥地利、德国监管机构警告"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.linkedin.com/jobs/view/4500237563/",
-     "source": null,
-     "note": "来源 领英"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=MEXC%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=MEXC%20head%20of%20operations",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "web3"
   },
   {
    "id": "40ba3e247209",
@@ -14546,7 +14492,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 107.0,
    "older": false,
    "list": "web3"
@@ -14632,7 +14578,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 106.3,
    "older": false,
    "list": "web3"
@@ -14722,7 +14668,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 106.3,
    "older": false,
    "list": "web3"
@@ -15608,7 +15554,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 102.3,
    "older": false,
    "list": "startup"
@@ -15834,7 +15780,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 101.3,
    "older": false,
    "list": "startup"
@@ -16000,7 +15946,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 100.3,
    "older": false,
    "list": "startup"
@@ -17605,37 +17551,10 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 97.3,
    "older": false,
-   "list": "web3",
-   "top_pick": 15,
-   "pick_reasons": [
-    "靠谱度 高",
-    "Web3",
-    "可远程",
-    "来源 领英"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.linkedin.com/jobs/view/4484167256/",
-     "source": null,
-     "note": "来源 领英"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Binance%20%E5%B8%81%E5%AE%89%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Binance%20%E5%B8%81%E5%AE%89%20head%20of%20growth",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "web3"
   },
   {
    "id": "0af8948cea51",
@@ -17706,7 +17625,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 97.3,
    "older": false,
    "list": "startup"
@@ -17781,7 +17700,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 97.0,
    "older": false,
    "list": "web3"
@@ -17856,7 +17775,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 97.0,
    "older": false,
    "list": "web3"
@@ -17949,7 +17868,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 97.0,
    "older": false,
    "list": "overseas"
@@ -20631,7 +20550,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 87.3,
    "older": false,
    "list": "other"
@@ -20713,7 +20632,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 86.7,
    "older": false,
    "list": "bigtech"
@@ -20795,7 +20714,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 86.3,
    "older": false,
    "list": "bigtech"
@@ -20877,7 +20796,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 86.3,
    "older": false,
    "list": "bigtech"
@@ -20953,7 +20872,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 85.7,
    "older": false,
    "list": "other"
@@ -21029,7 +20948,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 85.7,
    "older": false,
    "list": "other"
@@ -21189,7 +21108,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 85.3,
    "older": false,
    "list": "bigtech"
@@ -22791,7 +22710,7 @@
    "score": 82.7,
    "older": false,
    "list": "startup",
-   "top_pick": 18,
+   "top_pick": 15,
    "pick_reasons": [
     "靠谱度 中",
     "AI 初创",
@@ -23129,7 +23048,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.3,
    "older": false,
    "list": "startup"
@@ -23207,7 +23126,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.3,
    "older": false,
    "list": "startup"
@@ -23285,7 +23204,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.3,
    "older": false,
    "list": "startup"
@@ -23363,7 +23282,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.3,
    "older": false,
    "list": "startup"
@@ -23441,7 +23360,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.0,
    "older": false,
    "list": "startup"
@@ -23519,7 +23438,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.0,
    "older": false,
    "list": "startup"
@@ -23597,7 +23516,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.0,
    "older": false,
    "list": "startup"
@@ -23675,7 +23594,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 82.0,
    "older": false,
    "list": "startup"
@@ -23753,7 +23672,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 81.7,
    "older": false,
    "list": "bigtech"
@@ -23831,7 +23750,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 81.3,
    "older": false,
    "list": "startup"
@@ -23911,7 +23830,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 81.3,
    "older": false,
    "list": "bigtech"
@@ -23989,7 +23908,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 80.7,
    "older": false,
    "list": "startup"
@@ -24373,7 +24292,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 80.3,
    "older": false,
    "list": "sme"
@@ -25148,7 +25067,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 77.0,
    "older": false,
    "list": "startup"
@@ -29318,7 +29237,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 62.3,
    "older": false,
    "list": "web3"
@@ -30643,7 +30562,7 @@
    "score": 53.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 14,
+   "top_pick": 13,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -30749,7 +30668,34 @@
    "status": "open",
    "score": 53.7,
    "older": false,
-   "list": "sme"
+   "list": "sme",
+   "top_pick": 17,
+   "pick_reasons": [
+    "靠谱度 中",
+    "中小厂",
+    "上海线下",
+    "来源 实习僧"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.shixiseng.com/intern/inn_bkcpizvwtkdq",
+     "source": null,
+     "note": "来源 实习僧"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%A7%91%E9%94%90%E5%9B%BD%E9%99%85%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E7%A7%91%E9%94%90%E5%9B%BD%E9%99%85%20head%20of%20marketing",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
   },
   {
    "id": "549f609f7b10",
@@ -30981,7 +30927,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 52.3,
    "older": false,
    "list": "bigtech"
@@ -31059,7 +31005,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 52.0,
    "older": false,
    "list": "other"
@@ -31138,7 +31084,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 52.0,
    "older": false,
    "list": "bigtech"
@@ -31216,7 +31162,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 52.0,
    "older": false,
    "list": "other"
@@ -31295,7 +31241,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 51.3,
    "older": false,
    "list": "bigtech"
@@ -31374,7 +31320,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 51.3,
    "older": false,
    "list": "bigtech"
@@ -31452,7 +31398,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 51.3,
    "older": false,
    "list": "other"
@@ -31530,7 +31476,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 51.3,
    "older": false,
    "list": "other"
@@ -31609,7 +31555,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 51.3,
    "also_cities": [],
    "older": false,
@@ -31690,7 +31636,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 50.3,
    "older": false,
    "list": "bigtech"
@@ -31768,7 +31714,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 50.3,
    "older": false,
    "list": "other"
@@ -33251,7 +33197,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 47.0,
    "older": false,
    "list": "bigtech"
@@ -33325,7 +33271,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 47.0,
    "older": false,
    "list": "other"
@@ -33478,7 +33424,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 46.3,
    "older": false,
    "list": "bigtech"
@@ -44323,7 +44269,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 42.0,
    "older": false,
    "list": "startup"
@@ -44417,7 +44363,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 41.7,
    "older": false,
    "list": "startup"
@@ -44495,7 +44441,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 41.7,
    "older": false,
    "list": "startup"
@@ -44588,7 +44534,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 41.3,
    "older": false,
    "list": "bigtech"
@@ -44682,7 +44628,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 41.0,
    "older": false,
    "list": "sme"
@@ -44760,7 +44706,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 40.7,
    "older": false,
    "list": "startup"
@@ -44838,7 +44784,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 40.7,
    "older": false,
    "list": "startup"
@@ -47889,7 +47835,7 @@
    "score": 38.7,
    "older": false,
    "list": "startup",
-   "top_pick": 9,
+   "top_pick": 8,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -48367,7 +48313,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 37.3,
    "older": false,
    "list": "startup"
@@ -48448,7 +48394,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 37.0,
    "older": false,
    "list": "bigtech"
@@ -48524,7 +48470,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 35.3,
    "older": false,
    "list": "bigtech"
@@ -48610,7 +48556,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 35.3,
    "older": false,
    "list": "startup"
@@ -48699,37 +48645,10 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 35.3,
    "older": false,
-   "list": "sme",
-   "top_pick": 8,
-   "pick_reasons": [
-    "靠谱度 高",
-    "中小厂",
-    "深圳线下",
-    "来源 领英"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.linkedin.com/jobs/view/4497134852/",
-     "source": null,
-     "note": "来源 领英"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%95%BF%E6%A1%A5%E8%AF%81%E5%88%B8%20Longbridge%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%95%BF%E6%A1%A5%E8%AF%81%E5%88%B8%20Longbridge%20head%20of%20operations",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "sme"
   },
   {
    "id": "454df967ecc8",
@@ -49311,7 +49230,7 @@
    "score": 35.0,
    "older": false,
    "list": "bigtech",
-   "top_pick": 11,
+   "top_pick": 10,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -50383,7 +50302,7 @@
    "score": 34.3,
    "older": false,
    "list": "bigtech",
-   "top_pick": 12,
+   "top_pick": 11,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -52373,7 +52292,7 @@
    "score": 33.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 13,
+   "top_pick": 12,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -53358,7 +53277,7 @@
    "score": 32.7,
    "older": false,
    "list": "sme",
-   "top_pick": 20,
+   "top_pick": 16,
    "pick_reasons": [
     "靠谱度 中",
     "中小厂",
@@ -54104,7 +54023,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.3,
    "older": false,
    "list": "other"
@@ -54182,7 +54101,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.3,
    "older": false,
    "list": "other"
@@ -54261,7 +54180,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 32.3,
    "older": false,
    "list": "bigtech"
@@ -54339,7 +54258,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.3,
    "older": false,
    "list": "other"
@@ -54417,7 +54336,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54495,7 +54414,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54573,7 +54492,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54651,7 +54570,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54729,7 +54648,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54807,7 +54726,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -54886,7 +54805,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "sme"
@@ -54980,7 +54899,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 32.0,
    "also_cities": [],
    "older": false,
@@ -55059,7 +54978,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "older": false,
    "list": "other"
@@ -55137,7 +55056,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 32.0,
    "also_cities": [],
    "older": false,
@@ -55216,7 +55135,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "other"
@@ -55294,7 +55213,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "other"
@@ -55373,7 +55292,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "bigtech"
@@ -55451,7 +55370,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "other"
@@ -55530,7 +55449,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 31.7,
    "also_cities": [],
    "older": false,
@@ -55611,7 +55530,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "sme"
@@ -55689,7 +55608,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.7,
    "older": false,
    "list": "other"
@@ -55767,7 +55686,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "other"
@@ -55845,7 +55764,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "other"
@@ -55923,7 +55842,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "other"
@@ -56002,7 +55921,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "bigtech"
@@ -56081,7 +56000,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "bigtech"
@@ -56159,7 +56078,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "other"
@@ -56237,7 +56156,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 31.3,
    "older": false,
    "list": "other"
@@ -56315,7 +56234,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 30.3,
    "older": false,
    "list": "other"
@@ -56394,7 +56313,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 30.3,
    "older": false,
    "list": "bigtech"
@@ -56487,7 +56406,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 30.3,
    "older": false,
    "list": "bigtech"
@@ -61437,7 +61356,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 27.3,
    "older": false,
    "list": "bigtech"
@@ -61670,7 +61589,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 27.0,
    "older": false,
    "list": "sme"
@@ -61746,7 +61665,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 27.0,
    "older": false,
    "list": "bigtech"
@@ -62134,7 +62053,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 26.7,
    "older": false,
    "list": "bigtech"
@@ -72597,7 +72516,7 @@
    "score": 18.7,
    "older": false,
    "list": "bigtech",
-   "top_pick": 10,
+   "top_pick": 9,
    "pick_reasons": [
     "靠谱度 高",
     "大厂",
@@ -72701,7 +72620,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 17.0,
    "older": false,
    "list": "bigtech"
@@ -72782,7 +72701,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 16.3,
    "older": false,
    "list": "bigtech"
@@ -72863,7 +72782,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 15.3,
    "older": false,
    "list": "bigtech"
@@ -73341,7 +73260,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 10.3,
    "older": false,
    "list": "bigtech"
@@ -74132,7 +74051,7 @@
      "融资未核实"
     ]
    },
-   "status": "trust_hidden",
+   "status": "older_hidden",
    "score": 6.3,
    "older": false,
    "list": "web3"
@@ -76234,7 +76153,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "web3_hidden",
    "score": 3.7,
    "older": false,
    "list": "web3"
@@ -76631,7 +76550,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 2.3,
    "older": false,
    "list": "bigtech"
@@ -76710,7 +76629,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 2.0,
    "older": false,
    "list": "bigtech"
@@ -76789,7 +76708,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 2.0,
    "older": false,
    "list": "bigtech"
@@ -76868,7 +76787,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 2.0,
    "older": false,
    "list": "bigtech"
@@ -76947,7 +76866,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.7,
    "older": false,
    "list": "bigtech"
@@ -77026,7 +76945,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.7,
    "older": false,
    "list": "bigtech"
@@ -77105,7 +77024,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.3,
    "older": false,
    "list": "bigtech"
@@ -77184,7 +77103,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.3,
    "older": false,
    "list": "bigtech"
@@ -77263,7 +77182,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.3,
    "older": false,
    "list": "bigtech"
@@ -77342,7 +77261,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 1.3,
    "older": false,
    "list": "bigtech"
@@ -77421,7 +77340,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": 0.3,
    "older": false,
    "list": "bigtech"
@@ -77655,7 +77574,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "web3_hidden",
    "score": -0.7,
    "older": false,
    "list": "web3"
@@ -78201,7 +78120,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "web3_hidden",
    "score": -1.3,
    "older": false,
    "list": "web3"
@@ -78277,7 +78196,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "web3_hidden",
    "score": -1.7,
    "older": false,
    "list": "web3"
@@ -78427,7 +78346,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -2.7,
    "also_cities": [
     "Hong Kong"
@@ -78585,7 +78504,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -3.0,
    "older": false,
    "list": "web3"
@@ -78660,7 +78579,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -3.7,
    "older": false,
    "list": "bigtech"
@@ -81816,7 +81735,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -9.3,
    "older": false,
    "list": "bigtech"
@@ -83610,37 +83529,10 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -13.0,
    "older": false,
-   "list": "sme",
-   "top_pick": 16,
-   "pick_reasons": [
-    "靠谱度 高",
-    "中小厂",
-    "深圳线下",
-    "来源 领英"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.linkedin.com/jobs/view/4499093797/",
-     "source": null,
-     "note": "来源 领英"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Razer%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Razer%20head%20of%20business%20development",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "sme"
   },
   {
    "id": "3f0ff12ce9a8",
@@ -86331,7 +86223,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -17.7,
    "older": false,
    "list": "bigtech"
@@ -86410,7 +86302,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.0,
    "older": false,
    "list": "bigtech"
@@ -86489,7 +86381,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.0,
    "older": false,
    "list": "bigtech"
@@ -86568,7 +86460,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.3,
    "older": false,
    "list": "bigtech"
@@ -86647,7 +86539,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.3,
    "older": false,
    "list": "bigtech"
@@ -86726,7 +86618,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.3,
    "older": false,
    "list": "bigtech"
@@ -86805,7 +86697,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.3,
    "older": false,
    "list": "bigtech"
@@ -86884,7 +86776,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.7,
    "older": false,
    "list": "bigtech"
@@ -86963,7 +86855,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.7,
    "older": false,
    "list": "bigtech"
@@ -87042,7 +86934,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.7,
    "older": false,
    "list": "bigtech"
@@ -87121,7 +87013,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.7,
    "older": false,
    "list": "bigtech"
@@ -87198,7 +87090,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -18.7,
    "older": false,
    "list": "bigtech"
@@ -87277,7 +87169,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -19.7,
    "older": false,
    "list": "bigtech"
@@ -87356,7 +87248,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -19.7,
    "older": false,
    "list": "bigtech"
@@ -87516,7 +87408,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -19.7,
    "older": false,
    "list": "bigtech"
@@ -90176,7 +90068,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -22.7,
    "older": false,
    "list": "bigtech"
@@ -90251,7 +90143,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -23.0,
    "older": false,
    "list": "bigtech"
@@ -90326,7 +90218,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -23.0,
    "older": false,
    "list": "bigtech"
@@ -90401,7 +90293,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -23.0,
    "older": false,
    "list": "bigtech"
@@ -90555,7 +90447,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -23.3,
    "older": false,
    "list": "bigtech"
@@ -90788,7 +90680,7 @@
     "inferred": [],
     "unverified": []
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -23.7,
    "older": false,
    "list": "bigtech"
@@ -93900,7 +93792,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -33.7,
    "also_cities": [],
    "older": false,
@@ -94059,7 +93951,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -37.7,
    "older": false,
    "list": "bigtech"
@@ -94136,7 +94028,7 @@
      "融资未核实"
     ]
    },
-   "status": "open",
+   "status": "older_hidden",
    "score": -37.7,
    "older": false,
    "list": "bigtech"
