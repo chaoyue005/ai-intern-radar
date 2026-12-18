@@ -17,7 +17,7 @@
 6. **收录条件**：
    - 非技术方向的**实习或兼职**（不收正式员工、专员、Manager 级别），并且有薪；
    - 地点是远程，或者在上海、深圳、广州、杭州、北京、香港；
-   - **发布或刷新在 14 天内**。15–30 天的，只收有融资背书的 AI 初创公司的岗位；
+   - **发布或刷新在 7 天内**。15–30 天的，只收有融资背书的 AI 初创公司的岗位；
    - AI 公司和 Web3 优先，大厂和其他科技公司也收。
 7. **JD 原文一字不删**：`description` 放详情页上的完整职位描述，`company_intro` 放公司介绍原文。
 8. **记录公司信息**：页面上能看到的话，填 `company_size`（如「11-50 人」「51-200 employees」）、`funding_text`（如「A 轮」「Seed」「Series B $20M」）和 `company_site`。
@@ -25,14 +25,13 @@
 ## 渠道（按顺序做，每个都要做）
 | 优先级 | 渠道 | 怎么搜 |
 |---|---|---|
-| 1 | **X**（海外 AI 初创的实时招聘，最重要） | 依次用 `x_overseas`、`x` 里的搜索式，切到「最新」，只看 14 天内的帖子。<br>收录创始人或公司账号发的招聘帖：`apply_url` 填帖子里的申请链接，没有就填帖子链接；`description` 放帖子原文加申请页原文；邮箱填 `contact_email`。`source` 填 `x`。 |
+| 1 | **X**（海外 AI 初创的实时招聘，最重要） | 依次用 `x_overseas`、`x` 里的搜索式，切到「最新」，只看 7 天内的帖子。<br>收录创始人或公司账号发的招聘帖：`apply_url` 填帖子里的申请链接，没有就填帖子链接；`description` 放帖子原文加申请页原文；邮箱填 `contact_email`。`source` 填 `x`。 |
 | 2 | **LinkedIn Jobs** | 用 `linkedin` × `linkedin_locations`，筛选条件：Experience level = Internship，Date posted = Past week，按最新排序，只看 1 页。<br>海外 AI 初创用 `linkedin_overseas`，地点选 Worldwide 或 United Kingdom，并勾选 Remote。<br>页面上写了申请人数（如「52 applicants」）就填 `applicants`，公司规模填 `company_size`。 |
 | 3 | **Boss 直聘** | `https://www.zhipin.com/web/geek/job?query=关键词&city=城市码`。<br>城市码：全国 100010000、上海 101020100、深圳 101280600、广州 101280100、杭州 101210100、北京 101010100。<br>只看第一页。先出现「请稍候」页面是正常的，等 5 秒会自动进入结果。列表页的薪资会被字体隐藏，要从详情页取。公司规模和融资阶段在详情页右侧，填进 `company_size` 和 `funding_text`。 |
 | 4 | **Wellfound** | `wellfound` 关键词，勾选 Remote 和 Internship |
 | 5 | JobsDB 香港 hk.jobsdb.com / CTgoodjobs | `jobsdb` 关键词。CTgoodjobs 前 4 次都弹人机验证：只打开一次，如果又是验证页就立即记录 `captcha` 并跳过，不再尝试其他关键词 |
-| 6 | 即刻 / 牛客 / 脉脉 | 对应关键词，只看最近 14 天 |
+| 6 | 即刻 / 牛客 / 脉脉 | 对应关键词，只看最近 7 天 |
 | 7 | 小红书网页版（不登录） | `xiaohongshu` 关键词，出现登录弹窗就记录并跳过 |
-| 8 | 交易所官网 | `exchanges` 里的链接，每个只打开招聘首页看一眼（前 4 次都没有实习，HTX 的页面打不开）。没有 intern 字样就记录 `empty`，不翻页 |
 
 ### 北美 / 海外 AI 初创专项（孵化器与 VC 招聘板）
 程序已经自动抓了约 80 家海外 AI 公司的官网招聘系统。**巡检补充孵化器和 VC 的投资组合招聘板**，这些板只收有机构投资的公司，靠谱度有保障：
@@ -44,18 +43,14 @@
 
 收录时 `source` 填 `vc_board` 或 `linkedin`，`company_intro` 写上投资方（招聘板页面上通常有）。
 
-### Web3 / 加密专项（Web3 列表目标 30–40 个，只收实习或兼职）
-程序已经自动抓了 Dejob、web3.career、HashKey，以及币安、OKX、Bybit、Kraken、Crypto.com 等官网。**巡检只补程序抓不到的**：
+### Web3 / 加密：不做
+2026-12-18 起用户明确不要 Web3 / 加密方向。不搜索 Web3 关键词，不看交易所官网、Web3 招聘站、加密 VC 招聘板；别的渠道里碰到 Web3 岗位也不收。
 
-| 渠道 | 怎么搜 |
-|---|---|
-| Boss 直聘 | `web3_boss` 关键词，城市选「全国」，只看第一页 |
-| X | `web3_x` 搜索式，切到「最新」，只看 14 天内。招聘推文里的申请链接、邮箱或 Telegram 联系方式，写进 `apply_url` 或 `contact_email` |
-| LinkedIn | `web3_linkedin` × `web3_linkedin_locations`，Experience level = Internship |
-| Web3 招聘站（程序访问被拒） | `web3_boards`：读列表，只看 14 天内、标题有 intern 或 part-time 的 |
-| 加密 VC 招聘板 | `web3_vc_boards`：在页面搜索框输入 intern，读结果列表 |
+### 全渠道清单（2026-12-18 用户要求：重要渠道一个都不能漏）
+完整清单在 `patrol/CHANNELS.md`。上面表格之外的渠道也要逐个打开检索，关键词用 `extra_keywords_zh`（国内站）或 `extra_keywords_en`（海外站），只看 7 天内、非技术的实习或兼职。每个渠道都要在 `.report.json` 里写一条状态，访问不了要写明卡点。
 
-Web3 岗位的 `sector` 填 `web3`。**只收实习或兼职**，专员、Associate、Specialist、Junior 正式岗、Manager 都不收。
+### 公司官网直查（中小型 AI 初创）
+`data/startup_watchlist.yaml` 里的公司逐家打开官网招聘页，找非技术实习。名单里没有的公司，在别的渠道看到合适的就补进名单。`source` 填 `company_site`。
 
 ## 输出（按顺序做完）
 1. 写 `patrol/inbox/YYYY-MM-DD.json`，日期用今天，格式是数组，每条：

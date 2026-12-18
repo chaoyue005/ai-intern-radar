@@ -109,8 +109,6 @@ patrol:
     - 市场 实习 AI
     - 商务 BD 实习
     - 远程实习
-    - Web3 运营 实习
-    - 区块链 实习
   boss_cities: [全国, 上海, 深圳, 广州, 杭州, 北京]
   linkedin:
     - AI marketing intern
@@ -118,8 +116,6 @@ patrol:
     - GTM intern
     - content intern AI
     - operations intern AI
-    - web3 marketing intern
-    - crypto intern
   linkedin_locations: [Remote, Hong Kong, Shanghai, Shenzhen]
   # 海外 AI 初创（只收可远程的）
   linkedin_overseas: [AI startup marketing intern, AI startup growth intern, startup operations intern, GTM intern, community intern AI, founder's associate intern]
@@ -180,3 +176,7 @@ patrol:
     - https://www.kucoin.com/careers
     - https://www.htx.com/careers
     - https://www.mexc.com/careers
+
+  # 2026-12-18：全渠道清单用的通用关键词（渠道列表见 patrol/CHANNELS.md）
+  extra_keywords_zh: [AI 运营实习, AI 产品运营 实习, 增长 实习 AI, 内容运营 实习 AI, 新媒体 实习 AI, 海外市场 实习, 商务拓展 实习 AI]
+  extra_keywords_en: [AI marketing intern, growth intern AI, GTM intern, content intern AI, social media intern AI, product operations intern, community intern AI, founder's associate intern]
