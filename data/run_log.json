@@ -1,19 +1,15 @@
 {
- "at": "2026-12-18T23:23:55+00:00",
+ "at": "2026-12-18T23:32:10+00:00",
  "items": [
-  {
-   "key": "enrich_skipped",
-   "value": "1386 条（未设置 ANTHROPIC_API_KEY）"
-  },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-18T23:23:55+00:00",
-    "total": 154,
+    "updated_at": "2026-12-18T23:32:10+00:00",
+    "total": 151,
     "crawled_at": "2026-12-18T21:40:41+00:00",
-    "remote": 4,
+    "remote": 1,
     "china_onsite": 150,
-    "ai_list": 154,
+    "ai_list": 151,
     "web3_list": 0,
     "top_picks": [
      "584494ef59a8",
@@ -31,46 +27,45 @@
      "1c82addef93d",
      "ed2249b04a79",
      "a763af2bd11b",
-     "7c19dffbc4b9",
      "eced89ea8100",
-     "17eca259d209",
+     "1adb026e9a19",
      "8a900d90b714",
+     "53dc76df2cd6",
      "7ff154a112c1"
     ],
-    "startup_list": 10,
+    "startup_list": 7,
     "overseas_list": 1,
     "big_tech_list": 135,
     "other_list": 0,
     "sme_list": 8,
     "overseas_onsite": 0,
-    "vetted_companies": 19,
+    "vetted_companies": 16,
     "trust_levels": {
-     "mid": 9,
+     "mid": 6,
      "high": 145
     },
     "older_shown": 0,
     "older_hidden": 409,
     "trust_hidden": 127,
-    "posted_7d": 154,
+    "posted_7d": 151,
     "by_source": {
      "shixiseng": 124,
      "boss": 15,
      "linkedin": 5,
-     "yc": 3,
      "lagou": 3,
      "nowcoder": 2,
      "himalayas": 1,
      "indeed": 1
     },
-    "added_today": 26,
+    "added_today": 23,
     "removed_7d": 314,
-    "companies": 43,
+    "companies": 40,
     "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 6
+   "value": 5
   }
  ]
 }

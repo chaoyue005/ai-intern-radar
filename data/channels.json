@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:23:55+00:00",
+ "updated_at": "2026-12-18T23:32:10+00:00",
  "patrol_date": "2026-12-18",
  "channels": {
   "shixiseng": {
@@ -25,7 +25,7 @@
   "yc": {
    "name": "YC Work at a Startup",
    "kind": "auto",
-   "shown": 3,
+   "shown": 0,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T21:40:41+00:00",

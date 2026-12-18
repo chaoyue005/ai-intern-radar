@@ -1,11 +1,11 @@
 {
  "stats": {
-  "updated_at": "2026-12-18T23:23:55+00:00",
-  "total": 154,
+  "updated_at": "2026-12-18T23:32:10+00:00",
+  "total": 151,
   "crawled_at": "2026-12-18T21:40:41+00:00",
-  "remote": 4,
+  "remote": 1,
   "china_onsite": 150,
-  "ai_list": 154,
+  "ai_list": 151,
   "web3_list": 0,
   "top_picks": [
    "584494ef59a8",
@@ -23,40 +23,39 @@
    "1c82addef93d",
    "ed2249b04a79",
    "a763af2bd11b",
-   "7c19dffbc4b9",
    "eced89ea8100",
-   "17eca259d209",
+   "1adb026e9a19",
    "8a900d90b714",
+   "53dc76df2cd6",
    "7ff154a112c1"
   ],
-  "startup_list": 10,
+  "startup_list": 7,
   "overseas_list": 1,
   "big_tech_list": 135,
   "other_list": 0,
   "sme_list": 8,
   "overseas_onsite": 0,
-  "vetted_companies": 19,
+  "vetted_companies": 16,
   "trust_levels": {
-   "mid": 9,
+   "mid": 6,
    "high": 145
   },
   "older_shown": 0,
   "older_hidden": 409,
   "trust_hidden": 127,
-  "posted_7d": 154,
+  "posted_7d": 151,
   "by_source": {
    "shixiseng": 124,
    "boss": 15,
    "linkedin": 5,
-   "yc": 3,
    "lagou": 3,
    "nowcoder": 2,
    "himalayas": 1,
    "indeed": 1
   },
-  "added_today": 26,
+  "added_today": 23,
   "removed_7d": 314,
-  "companies": 43,
+  "companies": 40,
   "sources": []
  },
  "jobs": [
@@ -7791,130 +7790,6 @@
    "list": "other"
   },
   {
-   "id": "7c19dffbc4b9",
-   "title": "Social Media & Content Intern",
-   "apply_url": "https://www.ycombinator.com/companies/juno-chat/jobs/4VLpYxw-social-media-content-intern",
-   "apply_method": "yc",
-   "source": "yc",
-   "location": "伦敦 / 旧金山 / 美国远程",
-   "lane": "remote",
-   "china_city": null,
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "content",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "负责 Juno 在 TikTok、Instagram 等社交渠道的增长：策划选题、拍摄剪辑短视频、做真实有共鸣的健康与慢性病内容。岗位页标注签证要求：仅限美国公民或已有签证。",
-   "company_intro": "Juno（YC P26）：面向慢性病患者的 AI 个人健康助手。",
-   "contact_email": null,
-   "company": {
-    "name": "Juno",
-    "site": null,
-    "one_liner": null,
-    "chinese_team": false,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": "Y Combinator P26",
-    "trust": {
-     "level": "mid",
-     "vetted": true,
-     "checked": "2026-12-18",
-     "region": "英国伦敦 / 美国旧金山",
-     "dims": {
-      "funding": "Y Combinator 2026 春季批次；融资金额没有公开（缺这一项）",
-      "team": "创始人 Isaac Tolley、Marshall Gould，本人都是慢性病患者；UCL 校友参与",
-      "business": "YC 发布页披露月经常性收入 7 万美元，服务 9 万多名患者",
-      "growth": "2025 年 10 月上线，增长快",
-      "ownership": "社媒与内容实习，直接负责 TikTok、Instagram 增长",
-      "risk": "岗位页写明只收美国公民或已有美国签证的人，投递前先确认伦敦是否可行"
-     },
-     "sources": [
-      "https://www.ycombinator.com/launches/QT7-juno-ai-health-assistant-for-chronic-illness",
-      "https://www.ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influential-business-accelerator"
-     ],
-     "contacts": [],
-     "why": [
-      "Y Combinator 2026 春季批次；融资金额没有公开（缺这一项）",
-      "YC 发布页披露月经常性收入 7 万美元，服务 9 万多名患者"
-     ]
-    }
-   },
-   "posted_at": "2026-12-15",
-   "deadline": null,
-   "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-19",
-   "pay": {
-    "text": "$2K-$3K/月",
-    "min": 2000.0,
-    "max": 3000.0,
-    "currency": "USD",
-    "unit": "month"
-   },
-   "days_text": null,
-   "months_text": null,
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "官方招聘页"
-    ],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 144.0,
-   "older": false,
-   "list": "startup",
-   "top_pick": 16,
-   "pick_reasons": [
-    "靠谱度 中",
-    "AI 初创",
-    "可远程",
-    "来源 YC",
-    "注意：岗位页写明只收美国公民或已有美国签证的人，投递前先确认伦敦是否可行"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.ycombinator.com/companies/juno-chat/jobs/4VLpYxw-social-media-content-intern",
-     "source": null,
-     "note": "来源 YC"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Juno%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Juno%20head%20of%20content",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
-  },
-  {
    "id": "d9edc4ea690d",
    "title": "新媒体运营实习生（内容与数据方向・远程办公）",
    "apply_url": "https://www.linkedin.com/jobs/view/4498378801/",
@@ -8643,97 +8518,6 @@
    "list": "other"
   },
   {
-   "id": "2daf67280f4d",
-   "title": "Developer Marketing Intern",
-   "apply_url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
-   "apply_method": "yc",
-   "source": "yc",
-   "location": "旧金山 / 美国、加拿大远程",
-   "lane": "remote",
-   "china_city": null,
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "marketing",
-   "semi_technical": true,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "负责 TraceRoot 面向开发者的全部对外内容：文章、发布、文档、演示。是给喜欢软件的人的写作岗位，不要求是工程师，但需要懂一点技术。 注意：岗位页写的远程范围只限美国和加拿大境内，人在英国或国内能否入职要先问清楚。",
-   "company_intro": "TraceRoot（YC）：面向开发者的开源工具。",
-   "contact_email": null,
-   "company": {
-    "name": "TraceRoot",
-    "site": null,
-    "one_liner": null,
-    "chinese_team": false,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": "Y Combinator",
-    "trust": {
-     "level": "mid",
-     "vetted": true,
-     "checked": "2026-12-18",
-     "region": "美国（旧金山）",
-     "dims": {
-      "funding": "Y Combinator 2025 夏季批次；单一来源称种子轮 50 万美元，未经官方确认（缺这一项）",
-      "team": "开源 AI 智能体调试与可观测工具，核心代码 Apache 2.0 开源",
-      "business": "开源核心加企业版；查不到营收",
-      "growth": "增长靠开发者口碑",
-      "ownership": "开发者营销实习，负责全部对外内容",
-      "risk": "只开放美国和加拿大远程；公司很早期"
-     },
-     "sources": [
-      "https://www.ycombinator.com/companies/traceroot-ai"
-     ],
-     "contacts": [],
-     "why": [
-      "Y Combinator 2025 夏季批次；单一来源称种子轮 50 万美元，未经官方确认（缺这一项）",
-      "开源核心加企业版；查不到营收"
-     ]
-    }
-   },
-   "posted_at": "2026-12-18",
-   "deadline": null,
-   "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-19",
-   "pay": {
-    "text": null
-   },
-   "days_text": null,
-   "months_text": null,
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "官方招聘页"
-    ],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 140.0,
-   "older": false,
-   "list": "startup"
-  },
-  {
    "id": "23322e746a01",
    "title": "B 端商务拓展（BD）与客户洞察实习生（远程）",
    "apply_url": "https://www.shixiseng.com/intern/inn_7j99cywwx7b2",
@@ -9343,126 +9127,6 @@
    "list": "bigtech"
   },
   {
-   "id": "17eca259d209",
-   "title": "GTM Intern (Founding Team)",
-   "apply_url": "https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team",
-   "apply_method": "yc",
-   "source": "yc",
-   "location": "旧金山 / 美国远程",
-   "lane": "remote",
-   "china_city": null,
-   "remote": "remote_ok",
-   "work_auth": "none_stated",
-   "role_family": "gtm",
-   "semi_technical": false,
-   "sector": "ai",
-   "entry_level": false,
-   "remote_scope": null,
-   "views": null,
-   "applicants": null,
-   "description": "直接和创始人一起做市场进入（GTM）：第一款产品是 AI agent 故障保修，由 A 级百慕大保险伙伴承保。 注意：岗位页写的远程范围只限美国境内，人在英国或国内能否入职要先问清楚。",
-   "company_intro": "Klaimee（YC P26）：为 AI agent 的失误和故障提供保险，已融资 550 万美元。",
-   "contact_email": null,
-   "company": {
-    "name": "Klaimee",
-    "site": null,
-    "one_liner": null,
-    "chinese_team": false,
-    "funding": {
-     "status": "unverified"
-    },
-    "tier": "C",
-    "big_tech": false,
-    "apply_email": null,
-    "blocked": null,
-    "batch": null,
-    "team_size": null,
-    "size": null,
-    "funding_text": "Y Combinator P26，已融资 550 万美元",
-    "trust": {
-     "level": "mid",
-     "vetted": true,
-     "checked": "2026-12-18",
-     "region": "美国（旧金山）",
-     "dims": {
-      "funding": "2026 年 7 月种子轮 550 万美元，FundersClub 领投，Y Combinator、Robinhood Ventures、Kima Ventures 等参与",
-      "team": "Y Combinator 2026 春季批次",
-      "business": "给 AI 智能体做责任保险和性能保修；查不到营收或客户数（缺这一项）",
-      "growth": "新品类，暂时没有直接对手",
-      "ownership": "创始团队 GTM 实习，直接和创始人工作",
-      "risk": "岗位在旧金山或美国远程，需要美国工作许可；公司很早期"
-     },
-     "sources": [
-      "https://fintech.global/2026/07/22/klaimee-lands-5-5m-to-insure-autonomous-ai-agents/",
-      "https://coverager.com/klaimee-raises-5-5-million/"
-     ],
-     "contacts": [],
-     "why": [
-      "2026 年 7 月种子轮 550 万美元，FundersClub 领投，Y Combinator、Robinhood Ventures、Kima Ventures 等参与",
-      "给 AI 智能体做责任保险和性能保修；查不到营收或客户数（缺这一项）"
-     ]
-    }
-   },
-   "posted_at": "2026-12-11",
-   "deadline": null,
-   "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-19",
-   "pay": {
-    "text": null
-   },
-   "days_text": null,
-   "months_text": null,
-   "days_per_week": null,
-   "duration_months": null,
-   "duties_zh": [],
-   "requirements_zh": [],
-   "skills": [],
-   "portfolio_required": false,
-   "grad_year_limit": "",
-   "needs_review": false,
-   "labels": {
-    "fact": [
-     "官方招聘页"
-    ],
-    "inferred": [],
-    "unverified": [
-     "融资未核实"
-    ]
-   },
-   "status": "open",
-   "score": 137.7,
-   "older": false,
-   "list": "startup",
-   "top_pick": 18,
-   "pick_reasons": [
-    "靠谱度 中",
-    "AI 初创",
-    "可远程",
-    "来源 YC",
-    "注意：岗位在旧金山或美国远程，需要美国工作许可；公司很早期"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team",
-     "source": null,
-     "note": "来源 YC"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Klaimee%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=Klaimee%20head%20of%20GTM",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
-  },
-  {
    "id": "eced89ea8100",
    "title": "Outbound Growth Intern (NAM)",
    "apply_url": "https://himalayas.app/companies/latticeflow/jobs/outbound-growth-intern-nam",
@@ -9553,7 +9217,7 @@
    "score": 137.7,
    "older": false,
    "list": "overseas",
-   "top_pick": 17,
+   "top_pick": 16,
    "pick_reasons": [
     "靠谱度 中",
     "海外 AI 初创",
@@ -22614,7 +22278,35 @@
    "status": "open",
    "score": 82.7,
    "older": false,
-   "list": "startup"
+   "list": "startup",
+   "top_pick": 17,
+   "pick_reasons": [
+    "靠谱度 中",
+    "AI 初创",
+    "上海线下",
+    "来源 实习僧",
+    "注意：缺口：查不到付费客户和营收规模，投资方未公开"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.shixiseng.com/intern/inn_kuotdfban8ge",
+     "source": null,
+     "note": "来源 实习僧"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%B7%B1%E5%BC%8F%E7%A7%91%E6%8A%80%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E5%B7%B1%E5%BC%8F%E7%A7%91%E6%8A%80%20head%20of%20product",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
   },
   {
    "id": "bcbbdccfd324",
@@ -46178,7 +45870,35 @@
    "status": "open",
    "score": 38.7,
    "older": false,
-   "list": "startup"
+   "list": "startup",
+   "top_pick": 19,
+   "pick_reasons": [
+    "靠谱度 中",
+    "AI 初创",
+    "香港线下",
+    "来源 领英",
+    "注意：融资金额没有公开确认"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.linkedin.com/jobs/view/4499952579/",
+     "source": null,
+     "note": "来源 领英"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Wizpresso%20%E6%BF%83%E8%AA%AA%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=Wizpresso%20%E6%BF%83%E8%AA%AA%20head%20of%20growth",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
   },
   {
    "id": "81ed9ce63fdf",
@@ -52612,7 +52332,7 @@
    "score": 32.7,
    "older": false,
    "list": "sme",
-   "top_pick": 19,
+   "top_pick": 18,
    "pick_reasons": [
     "靠谱度 中",
     "中小厂",

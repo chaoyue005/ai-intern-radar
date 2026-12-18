@@ -146,7 +146,8 @@ def classify(job: dict) -> dict:
     pos = bool(rx(c["remote"]["positive"]).search(head)) or job.get("is_remote") is True
     neg = rx(c["remote"]["negative"]).search(head)
     # 地点写的是某个国家/美国城市，且没说全球 → 视为地区限制
-    us_loc = rx(r"\b(united states|usa|u\.s\.|us|canada|[A-Z][a-z]+, (CA|NY|WA|TX|MA))\b").search(loc)
+    us_loc = rx(r"\b(united states|usa|u\.s\.|us|canada|[A-Z][a-z]+, (CA|NY|WA|TX|MA))\b").search(loc) \
+        or rx(r"美国|加拿大|旧金山|纽约|硅谷").search(loc)  # 巡检录入的中文地点：只限美国 / 加拿大境内的远程也算地区限制
     global_ok = rx(r"anywhere|global|worldwide|全球|不限地区").search(head)
     if pos and us_loc and not global_ok:
         neg = True
