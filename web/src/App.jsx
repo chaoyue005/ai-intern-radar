@@ -99,7 +99,7 @@ function JobRow({ j, mine, setMine, showCompany, onCompany }) {
   }
   const hasDetail = j.description || j.company_intro || j.duties_zh?.length || j.requirements_zh?.length
   return (
-    <div className={`group rounded-xl border bg-ink-900/60 transition hover:border-ink-600 ${m ? 'border-brand/50' : 'border-ink-800'}`}>
+    <div className={`group rounded-2xl border bg-ink-900 shadow-[0_1px_2px_#0f1a2e0a] transition hover:border-ink-600 hover:shadow-[0_6px_20px_-8px_#0f1a2e26] ${m ? 'border-brand/50' : 'border-ink-800'}`}>
       <div className="flex flex-wrap items-start gap-3 p-3.5 sm:flex-nowrap">
         {showCompany && <button onClick={() => onCompany?.(j.company.name)}><Logo c={j.company} size={40} /></button>}
         <div className="min-w-0 flex-1">
@@ -448,18 +448,34 @@ function Pager({ page, total, onPage }) {
   )
 }
 
+function Robot({ className = 'h-8 w-8' }) {
+  return (
+    <svg viewBox="0 0 96 96" className={className} role="img" aria-label="Halfstack Intern">
+      <rect width="96" height="96" rx="22" fill="#0C447C" />
+      <line x1="48" y1="14" x2="48" y2="24" stroke="#85B7EB" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="48" cy="12" r="4" fill="#F0997B" />
+      <rect x="22" y="24" width="52" height="44" rx="12" fill="#E6F1FB" />
+      <line x1="30" y1="36" x2="42" y2="40" stroke="#0C447C" strokeWidth="3" strokeLinecap="round" />
+      <line x1="66" y1="36" x2="54" y2="40" stroke="#0C447C" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="37" cy="47" r="4" fill="#0C447C" />
+      <circle cx="59" cy="47" r="4" fill="#0C447C" />
+      <path d="M38 60 Q43 56 48 60 Q53 64 58 60" fill="none" stroke="#0C447C" strokeWidth="3" strokeLinecap="round" />
+      <path d="M78 30 Q83 38 78 42 Q73 38 78 30Z" fill="#85B7EB" />
+      <rect x="34" y="72" width="28" height="12" rx="4" fill="#85B7EB" />
+    </svg>
+  )
+}
+
 function Welcome({ stats, onEnter }) {
   return (
     <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 text-center">
-      <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 45% at 50% 38%, #f6c9a866 0%, transparent 70%)' }} />
+      <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 45% at 50% 38%, #b5d4f466 0%, transparent 70%)' }} />
       <div className="relative flex flex-col items-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-brand shadow-[0_10px_40px_-10px_#e8775a99] sm:h-20 sm:w-20">
-          <svg viewBox="0 0 32 32" className="h-10 w-10 sm:h-12 sm:w-12"><path d="M9 22l7-13 7 13" stroke="white" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
-        </div>
-        <h1 className="mt-8 font-display text-5xl font-light tracking-wide text-ink-50 sm:text-7xl">AI Startup</h1>
-        <p className="mt-3 font-display text-sm font-light tracking-[0.3em] text-ink-400 sm:text-base">AI 初创实习</p>
+        <Robot className="h-20 w-20 sm:h-24 sm:w-24" />
+        <h1 className="mt-8 font-display text-4xl font-medium tracking-tight text-ink-50 sm:text-6xl">Halfstack Intern</h1>
+        <p className="mt-3 text-sm text-ink-400 sm:text-base">懂一点技术的非技术实习：增长、产品运营、内容、社媒</p>
         <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-300">有融资的 AI 初创公司，以及中小厂、大厂正在招的非技术实习。远程和国内六城线下，每 2 天更新。</p>
-        <button onClick={onEnter} className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-display text-[15px] font-normal tracking-wide text-white shadow-[0_8px_30px_-8px_#e8775a99] transition hover:brightness-105">查看岗位<span aria-hidden>→</span></button>
+        <button onClick={onEnter} className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-display text-[15px] font-normal tracking-wide text-white shadow-[0_8px_30px_-8px_#0c447c66] transition hover:brightness-105">查看岗位<span aria-hidden>→</span></button>
         {stats && <p className="mt-5 text-xs text-ink-400">AI 初创 {stats.startup_list ?? '-'} · 中小厂 {stats.sme_list ?? 0} · 大厂 {stats.big_tech_list ?? '-'} 个在招</p>}
       </div>
     </div>
@@ -534,14 +550,14 @@ export default function App() {
   return (
     <div className="min-h-screen">
       <div className="glow-top pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
-      <header className="sticky top-0 z-40 border-b border-ink-800/80 bg-ink-950/80 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-ink-800 bg-ink-900/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
           <a href="./" onClick={e => { e.preventDefault(); setWelcome(true) }} className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand"><svg viewBox="0 0 32 32" className="h-5 w-5"><path d="M9 22l7-13 7 13" stroke="white" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
-            <div className="whitespace-nowrap leading-tight"><div className="font-display text-[16px] font-normal tracking-wide text-ink-50">AI Startup</div><div className="text-[11px] text-ink-400">AI 初创实习</div></div>
+            <Robot className="h-9 w-9" />
+            <div className="whitespace-nowrap leading-tight"><div className="font-display text-[16px] font-medium tracking-tight text-ink-50">Halfstack Intern</div><div className="text-[11px] text-ink-400">AI 时代的非技术实习</div></div>
           </a>
           <nav className="ml-2 hidden min-w-0 gap-0.5 xl:flex">
-            {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300 hover:text-ink-50'}`}>{label}</button>)}
+            {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-brand-soft font-medium text-brand' : 'text-ink-300 hover:text-ink-50'}`}>{label}</button>)}
           </nav>
           <div className="ml-auto flex items-center gap-2">
             <a href={SUBMIT} target="_blank" rel="noreferrer" className="hidden items-center gap-1 rounded-lg border border-ink-700 px-3 py-1.5 text-sm text-ink-100 hover:border-ink-600 sm:inline-flex"><Icon d={I.plus} />提交岗位</a>
@@ -549,7 +565,7 @@ export default function App() {
           </div>
         </div>
         <nav className="scroll-thin flex gap-1 overflow-x-auto px-4 pb-2 xl:hidden">
-          {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`shrink-0 rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-ink-800 text-ink-50' : 'text-ink-300'}`}>{label}</button>)}
+          {tabs.map(([k, label]) => <button key={k} onClick={() => setTab(k)} className={`shrink-0 rounded-lg px-3 py-1.5 text-sm ${tab === k ? 'bg-brand-soft font-medium text-brand' : 'text-ink-300'}`}>{label}</button>)}
         </nav>
       </header>
 
@@ -559,7 +575,7 @@ export default function App() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />
             {s ? `${new Date(s.updated_at).toLocaleDateString('zh-CN')} 已核实在招` : '加载中'}
           </div>
-          <h1 className="mt-4 font-display text-3xl font-light tracking-wide text-ink-50 sm:text-5xl">非技术同学，<br className="sm:hidden" />也能进 AI 初创公司</h1>
+          <h1 className="mt-4 font-display text-3xl font-medium tracking-tight text-ink-50 sm:text-5xl">懂一点技术，<br className="sm:hidden" />就能进 AI 公司</h1>
           <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-300">AI 初创公司为主，另有中小厂、大厂和其他公司正在招的<span className="text-ink-50">增长、GTM、市场、内容、社媒、运营、产品、BD</span>实习。远程和上海、深圳、广州、杭州、北京、香港线下都有，另有海外 AI 初创的远程岗。每 2 天更新，只显示 7 天内发布的岗位，超过 7 天自动下架。</p>
           {s && (
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-800 bg-ink-800 sm:grid-cols-4">
