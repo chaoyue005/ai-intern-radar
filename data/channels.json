@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:14:55+00:00",
+ "updated_at": "2026-12-18T23:23:02+00:00",
  "patrol_date": "2026-12-18",
  "channels": {
   "shixiseng": {
@@ -15,7 +15,7 @@
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T21:40:41+00:00",
@@ -25,7 +25,7 @@
   "yc": {
    "name": "YC Work at a Startup",
    "kind": "auto",
-   "shown": 4,
+   "shown": 3,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T21:40:41+00:00",

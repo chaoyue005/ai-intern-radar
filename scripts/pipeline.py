@@ -483,7 +483,8 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         lane = _lane(cls)
         # 海外 AI 公司官网发布的非技术实习（线下 / 限地区 / 需当地工作许可）：保留在「海外 AI 初创」里供参考，
         # 标明需要当地工作许可，不进定向投递
-        if not cls["keep"] and j.get("source") in OFFICIAL and not cls["china_city"] \
+        # 2026-12-19 起停用：海外（伦敦、北美等）只要线上岗位，线下 / 混合一律不收
+        if False and not cls["keep"] and j.get("source") in OFFICIAL and not cls["china_city"] \
                 and set(cls["reasons"]) <= {"overseas_onsite", "region_limited", "us_only"}:
             cls["keep"], cls["reasons"], lane = True, [], "overseas_onsite"
         if cls["keep"] and lane is None:

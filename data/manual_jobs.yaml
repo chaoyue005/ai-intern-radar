@@ -5004,6 +5004,7 @@
   sector: ai
   company_intro: TraceRoot（YC）：面向开发者的开源工具。
   description: 负责 TraceRoot 面向开发者的全部对外内容：文章、发布、文档、演示。是给喜欢软件的人的写作岗位，不要求是工程师，但需要懂一点技术。
+    注意：岗位页写的远程范围只限美国和加拿大境内，人在英国或国内能否入职要先问清楚。
   company_meta:
     funding_text: Y Combinator
   apply_method: yc
@@ -5017,7 +5018,7 @@
   posted_at: '2026-12-11'
   sector: ai
   company_intro: Klaimee（YC P26）：为 AI agent 的失误和故障提供保险，已融资 550 万美元。
-  description: 直接和创始人一起做市场进入（GTM）：第一款产品是 AI agent 故障保修，由 A 级百慕大保险伙伴承保。
+  description: 直接和创始人一起做市场进入（GTM）：第一款产品是 AI agent 故障保修，由 A 级百慕大保险伙伴承保。 注意：岗位页写的远程范围只限美国境内，人在英国或国内能否入职要先问清楚。
   company_meta:
     funding_text: Y Combinator P26，已融资 550 万美元
   apply_method: yc
