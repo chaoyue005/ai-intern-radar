@@ -194,3 +194,29 @@
 - {name: Duolingo, one_liner_zh: 语言学习 App, ats: {type: greenhouse, slug: duolingo}, funding: {status: unverified}}
 - {name: Intercom, one_liner_zh: AI 客服平台, ats: {type: greenhouse, slug: intercom}, funding: {status: unverified}}
 - {name: Handshake, one_liner_zh: 校招平台与 AI 数据, ats: {type: ashby, slug: handshake}, funding: {status: unverified}}
+
+# —— 2026-12-19 新增官网监控：出海公司 + 招过非技术实习的 YC AI 公司 ——
+- {name: "Luma AI", one_liner_zh: "AI 视频与 3D 生成", ats: {type: ashby, slug: lumaai}, funding: {status: unverified}}
+- {name: "Zilliz", one_liner_zh: "向量数据库", ats: {type: ashby, slug: zilliz}, funding: {status: unverified}}
+- {name: "PingCAP", one_liner_zh: "分布式数据库 TiDB", ats: {type: greenhouse, slug: pingcap}, funding: {status: unverified}}
+- {name: "Rescale", one_liner_zh: "The Digital Engineering Platform for the AI Era", ats: {type: ashby, slug: rescale}, yc: true, funding: {status: unverified}}
+- {name: "Sendbird", one_liner_zh: "The AI agent that doesn’t just support, it delights.", ats: {type: greenhouse, slug: sendbird}, yc: true, funding: {status: unverified}}
+- {name: "GoLinks", one_liner_zh: "Intuitive, easy-to-remember short links - powered by AI.", ats: {type: ashby, slug: golinks}, yc: true, funding: {status: unverified}}
+- {name: "Adaptyv", one_liner_zh: "We're building fully automated labs for protein engineering", ats: {type: ashby, slug: adaptyv}, yc: true, funding: {status: unverified}}
+- {name: "Posh", one_liner_zh: "Turning power into AI compute at speed with modular data cen", ats: {type: ashby, slug: posh}, yc: true, funding: {status: unverified}}
+- {name: "voize", one_liner_zh: "We build the AI companion for nurses, to create time for car", ats: {type: ashby, slug: voize}, yc: true, funding: {status: unverified}}
+- {name: "Finn", one_liner_zh: "AI Wealth Manager", ats: {type: lever, slug: finn}, yc: true, funding: {status: unverified}}
+- {name: "Lio (formerly askLio)", one_liner_zh: "The World's First Multi-Agent System for Procurement", ats: {type: ashby, slug: lio}, yc: true, funding: {status: unverified}}
+- {name: "Fuse", one_liner_zh: "AI-powered workflow automation for US healthcare providers.", ats: {type: ashby, slug: fuse}, yc: true, funding: {status: unverified}}
+- {name: "Spherecast", one_liner_zh: "AI Supply Chain Manager for CPG", ats: {type: ashby, slug: spherecast}, yc: true, funding: {status: unverified}}
+- {name: "Phonely", one_liner_zh: "AI call centers ", ats: {type: ashby, slug: phonely}, yc: true, funding: {status: unverified}}
+- {name: "Dataleap", one_liner_zh: "Build agentic systems that run your business", ats: {type: ashby, slug: dataleap}, yc: true, funding: {status: unverified}}
+- {name: "Symphony", one_liner_zh: "Voice AI sims for next-gen employee training", ats: {type: greenhouse, slug: symphony}, yc: true, funding: {status: unverified}}
+- {name: "Innate", one_liner_zh: "Personal AI Robots", ats: {type: ashby, slug: innate}, yc: true, funding: {status: unverified}}
+- {name: "Claim Health", one_liner_zh: "AI Revenue Platform for Post-Acute Care", ats: {type: ashby, slug: claim-health}, yc: true, funding: {status: unverified}}
+- {name: "Comena", one_liner_zh: "AI agents for distributors and manufacturers to automate ord", ats: {type: ashby, slug: comena}, yc: true, funding: {status: unverified}}
+- {name: "Relling", one_liner_zh: "deploying the first billion robots for manufacturing", ats: {type: ashby, slug: relling}, yc: true, funding: {status: unverified}}
+- {name: "Finto", one_liner_zh: "AI accounting for enterprise finance teams", ats: {type: ashby, slug: finto}, yc: true, funding: {status: unverified}}
+- {name: "Uplane", one_liner_zh: "Replace marketing agencies with AI", ats: {type: ashby, slug: uplane}, yc: true, funding: {status: unverified}}
+- {name: "Human Archive", one_liner_zh: "Infrastructure for Training, Evaluating, and Deploying Physi", ats: {type: ashby, slug: humanarchive}, yc: true, funding: {status: unverified}}
+- {name: "Marble", one_liner_zh: "The autonomous back-of-house for restaurants.", ats: {type: ashby, slug: marble}, yc: true, funding: {status: unverified}}
