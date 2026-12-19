@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-18T23:46:50+00:00",
+ "updated_at": "2026-12-19T20:16:53+00:00",
  "patrol_date": "2026-12-18",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 124,
+   "shown": 12,
    "status": "ok",
    "note": "",
    "at": "2026-12-18T23:46:50+00:00",
@@ -15,10 +15,10 @@
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
    "kind": "auto",
-   "shown": 0,
+   "shown": 3,
    "status": "ok",
    "note": "",
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "seen": null,
    "collected": 156
   },
@@ -28,9 +28,9 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-18T23:46:50+00:00",
-   "seen": 870,
-   "collected": 2
+   "at": "2026-12-19T20:15:39+00:00",
+   "seen": 872,
+   "collected": 3
   },
   "hn": {
    "name": "Hacker News Who's Hiring",
@@ -38,7 +38,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "seen": null,
    "collected": 11
   },
@@ -46,27 +46,27 @@
    "name": "电鸭（远程）",
    "kind": "auto",
    "shown": 0,
-   "status": "ok",
-   "note": "",
-   "at": "2026-12-18T23:46:50+00:00",
-   "seen": 150,
-   "collected": 3
+   "status": "failed",
+   "note": "HTTPSConnectionPool(host='svc.eleduck.com', port=443): Max retries exceeded with url: /api/v1/posts?category=5&page=1 (Caused by NameResolutionError(\"HTTPSConnection(host='svc.eleduck.com', port=443):",
+   "at": "2026-12-19T20:15:39+00:00",
+   "seen": null,
+   "collected": null
   },
   "himalayas": {
    "name": "Himalayas（海外远程）",
    "kind": "auto",
    "shown": 1,
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "status": "ok",
-   "seen": 772,
-   "collected": 38,
+   "seen": 756,
+   "collected": 39,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 1,
@@ -76,9 +76,9 @@
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "status": "ok",
-   "seen": 100,
+   "seen": 99,
    "collected": 0,
    "note": ""
   },
@@ -86,9 +86,9 @@
    "name": "Jobicy（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "status": "ok",
-   "seen": 606,
+   "seen": 610,
    "collected": 0,
    "note": ""
   },
@@ -96,9 +96,9 @@
    "name": "Working Nomads（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-18T23:46:50+00:00",
+   "at": "2026-12-19T20:15:39+00:00",
    "status": "ok",
-   "seen": 42,
+   "seen": 38,
    "collected": 0,
    "note": ""
   },
@@ -108,6 +108,66 @@
    "shown": 0,
    "status": "skipped",
    "note": "网站 robots.txt 禁止程序访问它的接口，按规矩不抓"
+  },
+  "web3career": {
+   "name": "web3.career",
+   "kind": "auto",
+   "shown": 0,
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-19T20:15:39+00:00",
+   "seen": 87,
+   "collected": 43
+  },
+  "dejob": {
+   "name": "Dejob（华语 Web3）",
+   "kind": "auto",
+   "shown": 0,
+   "status": "ok",
+   "note": "",
+   "at": "2026-12-19T20:15:39+00:00",
+   "seen": 250,
+   "collected": 250
+  },
+  "hashkey": {
+   "name": "HashKey 官网",
+   "kind": "auto",
+   "shown": 0,
+   "status": "failed",
+   "note": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/",
+   "at": "2026-12-19T20:15:39+00:00",
+   "seen": null,
+   "collected": null
+  },
+  "exchange": {
+   "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
+   "kind": "patrol",
+   "shown": 0,
+   "at": "2026-12-18",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
+  },
+  "cryptojobslist": {
+   "name": "Web3 招聘站（cryptojobslist 等）",
+   "kind": "patrol",
+   "shown": 0,
+   "at": "2026-12-18",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
+  },
+  "web3_vc": {
+   "name": "加密 VC 投资组合招聘板",
+   "kind": "patrol",
+   "shown": 0,
+   "at": "2026-12-18",
+   "status": "missing",
+   "seen": null,
+   "collected": null,
+   "note": "巡检报告里没有这个渠道"
   },
   "x": {
    "name": "X（推特）",
@@ -122,7 +182,7 @@
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 5,
+   "shown": 12,
    "status": "ok",
    "note": "已登录。过去一周、入门级：香港 2 组关键词（45 条）、上海（99+）、深圳（22）、北京（4）、新加坡（99+）。收 A2B2.ai、Tadreamk、HKSTP、越疆科技、Lemonbox、哈啰出行 2 个。跳过 Amber、MEXC、Binance（Web3）和金融、技术岗",
    "at": "2026-12-18",
@@ -132,7 +192,7 @@
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
-   "shown": 15,
+   "shown": 17,
    "status": "blocked",
    "note": "搜索页三次都停在「加载中，请稍候」（反爬验证），按规矩不绕过",
    "at": "2026-12-18",
@@ -152,7 +212,7 @@
   "jobsdb": {
    "name": "JobsDB 香港",
    "kind": "patrol",
-   "shown": 0,
+   "shown": 2,
    "status": "ok",
    "note": "7 组关键词、7 天内按最新，去重后 39 个候选。收 Fantasktic EdTech、Mailaverse（两家公开信息不足，标未核实，暂不显示）；其余是金融、保险培训生和设计岗",
    "at": "2026-12-18",
@@ -212,7 +272,7 @@
   "lagou": {
    "name": "拉勾",
    "kind": "patrol",
-   "shown": 3,
+   "shown": 0,
    "at": "2026-12-18",
    "status": "ok",
    "seen": 216,
@@ -402,7 +462,7 @@
   "incubator_boards": {
    "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed）",
    "kind": "patrol",
-   "shown": 0,
+   "shown": 1,
    "at": "2026-12-18",
    "status": "ok",
    "seen": 1300,

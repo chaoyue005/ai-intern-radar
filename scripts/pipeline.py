@@ -235,7 +235,9 @@ def _score(j: dict) -> float:
         s += w["has_pay"]
     seen = _parse_date(j.get("posted_at") or j.get("first_seen"))
     if seen:
-        s += max(0, 30 - (date.today() - seen).days) / 3
+        d = (date.today() - seen).days
+        s += max(0, 30 - d) / 3
+        s += 60 if d <= 3 else (25 if d <= 7 else 0)  # 2026-12-19：3 天内的排最前，其次一周内
     return round(s, 1)
 
 
@@ -258,10 +260,10 @@ def list_of(r: dict) -> str:
     overseas = r["lane"] == "overseas_onsite" or (
         r["lane"] == "remote" and not r.get("china_city") and not c["chinese_team"]
         and r.get("source") not in DOMESTIC_SOURCES and cjk < 0.1)
-    if cat == "web3" or (not cat and r.get("sector") == "web3"):
-        return "web3"
     if cat == "bigtech":
         return "bigtech"
+    if cat == "web3" or (not cat and r.get("sector") == "web3"):
+        return "web3"
     if cat == "sme":
         return "sme"
     if cat == "ai_startup":
@@ -314,7 +316,7 @@ def top_picks(visible: list[dict]) -> list[dict]:
             continue
         age = _age(r)
         s = (100 if t["level"] == "high" else 0) + (15 if t.get("vetted") else 0)
-        s += 20 if age is not None and age <= 7 else (10 if age is not None and age <= 14 else 0)
+        s += 30 if age is not None and age <= 3 else (20 if age is not None and age <= 7 else (8 if age is not None and age <= 10 else 0))
         s += 15 if r["lane"] == "remote" else 0
         s += 3 if r["pay"].get("min") else 0
         s += 10 if re.search(r"\bAI\b|AIGC|智能体|agent|大模型", r["title"], re.I) else 0
@@ -558,9 +560,9 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         # 靠谱度「低」和「未核实」的公司一律不显示（2026-12-18 起）；核查建档并评为高 / 中后才会出现
         if r["status"] == "open" and r["company"]["trust"]["level"] in ("low", "unverified"):
             r["status"] = "trust_hidden"
-        # Web3 / 加密方向一律不显示（2026-12-18 用户明确不要）
-        if r["status"] == "open" and (r["list"] == "web3" or r.get("sector") == "web3"):
-            r["status"] = "web3_hidden"
+        # 2026-12-19：Web3 列表恢复显示；大厂一律不显示（重点是靠谱的中小厂和 AI 初创）
+        if r["status"] == "open" and r["list"] == "bigtech":
+            r["status"] = "bigtech_hidden"
     visible = [r for r in out if r["status"] == "open"]
     # 变更记录：只按「网站上真正显示的岗位」算，保证「今日新增」≤「在招」
     open_any = {r["id"] for r in pre_merge if r["status"] == "open"}   # 含被合并的多城市重复条目
@@ -598,6 +600,7 @@ def build(raw: list[dict], fetched_sources: set[str], log: Log, do_enrich: bool)
         "older_shown": sum(bool(r.get("older")) for r in visible),
         "older_hidden": sum(r["status"] == "older_hidden" for r in out),
         "trust_hidden": sum(r["status"] == "trust_hidden" for r in out),
+        "bigtech_hidden": sum(r["status"] == "bigtech_hidden" for r in out),
         "posted_7d": sum(_age(r) is not None and _age(r) <= 7 for r in visible),
         "by_source": dict(sorted(Counter(r["source"] for r in visible).items(), key=lambda kv: -kv[1])),
         "added_today": sum(r["first_seen"] == today() for r in visible),
@@ -625,6 +628,12 @@ CHANNELS = [
     ("jobicy", "Jobicy（海外远程）", "auto", "remote_boards", ["jobicy"]),
     ("workingnomads", "Working Nomads（海外远程）", "auto", "remote_boards", ["workingnomads"]),
     ("remotive", "Remotive（海外远程）", "skip", None, []),
+    ("web3career", "web3.career", "auto", "web3", ["web3career"]),
+    ("dejob", "Dejob（华语 Web3）", "auto", "web3", ["dejob"]),
+    ("hashkey", "HashKey 官网", "auto", "web3", ["hashkey"]),
+    ("exchange", "交易所官网（Bitget / Gate / KuCoin / HTX）", "patrol", None, ["exchange"]),
+    ("cryptojobslist", "Web3 招聘站（cryptojobslist 等）", "patrol", None, ["cryptojobslist", "web3_board"]),
+    ("web3_vc", "加密 VC 投资组合招聘板", "patrol", None, ["web3_vc"]),
     ("x", "X（推特）", "patrol", None, ["x"]),
     ("linkedin", "领英 LinkedIn", "patrol", None, ["linkedin"]),
     ("boss", "Boss 直聘", "patrol", None, ["boss"]),

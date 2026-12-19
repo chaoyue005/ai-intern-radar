@@ -77,8 +77,8 @@ freshness:
   # 只展示 30 天内发布（或刷新）的岗位。超过 30 天一律不展示，原渠道还挂着也不行
   stale_days: 30
   zombie_days: 30
-  # 2026-12-18：只显示 7 天内发布的，超过 7 天一律下架
-  fresh_days: 7
+  # 2026-12-19：超过 10 天一律下架；3 天内的排最前
+  fresh_days: 10
 
 # 排序权重（越大越靠前）
 ranking:
@@ -96,8 +96,8 @@ top_pick:
   families: [growth, gtm, pmm, marketing, content, social, community, ops, bd, founders_office, pm, strategy]
   count: 20                  # 定向投递 20 个
   min_count: 20              # 「高」不够时用「中」补满
-  max_per_list: 7            # 每个类别最多 7 个
-  bigtech_max: 6             # 大厂最多 6 个
+  max_per_list: 9            # 每个类别最多 9 个（大厂不显示后放宽）
+  bigtech_max: 0             # 2026-12-19：大厂不显示，也不进定向投递
   # 方向不对的岗位（股权 / 投资 / 证券研究、行政、财务、猎头顾问等）不进定向投递
   exclude_title: 'ambassador|大使|股权|投资|投研|行业研究|证券|基金|二级市场|研究员|资产|财务|会计|审计|行政|前台|助理|猎头|顾问|equity|investment|analyst|accounts? payable|finance intern'
 

@@ -837,3 +837,682 @@
   ownership: 市场与商务拓展实习（香港）
   risk: 搜索不到任何第三方信息
   sources: []
+
+# —— 2026-12-19 积压公司核查 ——
+- name: 安克创新
+  aliases:
+  - Anker
+  - Anker 安克创新
+  - 安克创新科技
+  category: sme
+  region: 中国（深圳）
+  rating: high
+  checked: '2026-12-19'
+  funding: 深交所创业板上市公司（300866），2025 年年报拟每 10 股派现 17 元，无需依赖外部融资
+  team: 创始人阳萌（前谷歌工程师）；本次检索未查到 2025 年末员工人数的公开数字，需查年报原文
+  business: 2025 年营收 305.14 亿元（同比 +23.49%），归母净利润 25.45 亿元（+20.37%）；境外收入占比 96.62%；充电储能
+    154.02 亿元、智能创新 82.71 亿元
+  growth: 营收首破 300 亿，智能创新类业务增速 30%+，出海消费电子龙头，AI 运营岗位有真实业务场景
+  ownership: 零售AI运营实习生（深圳）
+  risk: 2025 年 6 月充电宝召回致资产减值 3.65 亿元，经营现金流同比降 82.49%，存货压力大
+  sources:
+  - https://finance.sina.com.cn/cj/2026-04-13/doc-inhukefa4727116.shtml
+  - https://finance.eastmoney.com/a/202604103700787454.html
+  - https://www.tmtpost.com/7951217.html
+- name: 影石创新
+  aliases:
+  - 影石Insta360
+  - Insta360
+  - 影石
+  - 影石创新科技
+  category: sme
+  region: 中国（深圳）
+  rating: high
+  checked: '2026-12-19'
+  funding: 2025 年 6 月 11 日科创板上市（688775），募资 19.38 亿元，上市首日市值突破 700 亿元
+  team: 创始人刘靖康（90 后）；2025 年研发投入 16.49 亿元；员工人数本次未检索到
+  business: 2025 年年报营收 97.41 亿元（同比 +74.76%），归母净利润 9.29 亿元（-6.62%），扣非 8.50 亿元；约七成收入来自海外
+  growth: 全景相机全球第一，营收高速增长，正向无人机等新品类扩张
+  ownership: AI产品实习生（ChatBI 方向，深圳）
+  risk: 增收不增利，净利率下滑；有报道称 2026 年上半年归母净利润同比大幅下降（约 -94%），需以半年报原文核实
+  sources:
+  - https://www.36kr.com/p/3787449651502086
+  - https://www.36kr.com/p/3336346785900801
+  - https://cj.sina.com.cn/articles/view/1663612603/6328b6bb020023id8
+  - https://www.tmtpost.com/7567295.html
+- name: 合合信息
+  aliases:
+  - 合合信息
+  - 上海合合信息科技
+  - INTSIG
+  - 扫描全能王
+  category: sme
+  region: 中国（上海）
+  rating: high
+  checked: '2026-12-19'
+  funding: 2024 年 9 月科创板上市（688615）；已向港交所递交 IPO 申请，港股是否已挂牌本次未能核实
+  team: 创始人镇立新（公开资料，本次检索结果未展开）；员工人数本次未检索到
+  business: 2025 年营收约 18.1 亿元（+25.83%），归母净利润约 4.54 亿元（+13.39%）；C 端产品收入约 15.44 亿元；海外营收
+    6.24 亿元（+34.11%）
+  growth: 海外收入增速高于境内，扫描全能王等 C 端产品持续加码海外推广，达人 BD 岗位对应真实预算
+  ownership: 海外达人BD实习生（上海）
+  risk: 销售费用 5.92 亿元同比 +37.88%，2025 年净利润低于分析师预期
+  sources:
+  - https://finance.ifeng.com/c/8raADZQFysp
+  - https://paper.cnstock.com/html/2026-03/17/content_2188903.htm
+  - https://stock.stockstar.com/RB2026031800005225.shtml
+- name: Opera
+  aliases:
+  - Opera（Opera 欧朋，北京团队）
+  - Opera 欧朋
+  - 欧朋
+  - Opera Limited
+  - OPRA
+  category: sme
+  region: 挪威 / 中国（北京团队）
+  rating: high
+  checked: '2026-12-19'
+  funding: 纳斯达克上市（OPRA）；2020 年昆仑万维增持后合计持股 53.88% 成为控股股东；2026 年 2 月宣布 3 亿美元回购计划
+  team: 控股方昆仑万维（实控人周亚辉）；Opera 自身及北京团队的员工人数本次未检索到
+  business: 2025 年全年营收 6.148 亿美元（+28%），经调整 EBITDA 1.425 亿美元（利润率 23%），净利润约 1.08 亿美元；Q4
+    月活 2.84 亿，广告收入 Q4 1.144 亿美元
+  growth: 广告与 MiniPay 钱包（1300 万激活）驱动增长，2026 年营收指引 7.2 至 7.35 亿美元
+  ownership: 增长运营实习生（海外投放方向，北京）
+  risk: 北京团队的规模与实习岗位归属主体（Opera 还是昆仑万维体系）未能从公开信息确认
+  sources:
+  - https://finviz.com/news/323008/opera-reports-fourth-quarter-and-full-year-2025-results-ahead-of-expectations-announces-300-million-share-repurchase-program
+  - https://opera.gcs-web.com/news-releases/news-release-details/opera-reports-fourth-quarter-and-full-year-2025-results-ahead
+  - https://www.donews.com/article/detail/4912/25563.html
+  - https://www.jiemian.com/article/7433168.html
+- name: 即时设计
+  aliases:
+  - 即时设计
+  - JS Design
+  - js.design
+  category: ai_startup
+  region: 中国（北京）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2021 年 A 轮约 1000 万美元及 A+ 轮；2022 年 6 月数千万美元 B+ 轮（独秀资本领投，Coatue、SIG 海纳亚洲、源码资本跟投）；2022
+    年之后未检索到新融资
+  team: 2022 年报道团队近百人、产研占比 75% 以上；创始人姓名与背景本次未检索到可引用来源
+  business: 2021 年上线半年有数万 UI 设计师使用、近 10 万设计文件；未检索到营收、付费用户或海外 AI 产品的公开数据
+  growth: 国产云端 UI 设计工具，海外 AI 产品方向有想象空间但缺乏公开验证
+  ownership: 海外 AI 产品实习生（北京）
+  risk: 已 4 年以上无公开新融资，营收无公开数据，面对 Figma 等竞品压力大
+  sources:
+  - https://news.pedaily.cn/202206/493316.shtml
+  - https://www.36kr.com/p/1347180351969282
+  - https://pitchhub.36kr.com/project/1678333342184451
+  - https://news.pedaily.cn/202108/475810.shtml
+- name: 快看漫画
+  aliases:
+  - 快看漫画
+  - 快看
+  - 快看世界
+  - Kuaikan
+  category: sme
+  region: 中国（北京）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2021 年 8 月完成 2.4 亿美元融资（建银国际、One Store、腾讯、Coatue、天图资本）；此前 2017 年 C 轮 2.5
+    亿元；2021 年之后未检索到新融资
+  team: 创始人兼 CEO 陈安妮；员工人数本次未检索到
+  business: 2021 年披露总用户超 3.4 亿、各端月活近 5000 万；未检索到近年营收或盈利数据；2025 年 12 月有推出 AI 陪伴互动漫画片单的信息（仅社交平台内容，证据较弱）
+  growth: 头部国漫平台，IP 加 AI 角色与漫剧是新方向
+  ownership: AI 产品实习生（AI 角色，北京）
+  risk: 5 年无公开新融资，营收和盈利无公开数据，AI 漫剧行业整体盈利不稳
+  sources:
+  - https://www.36kr.com/p/1356914107351942
+  - https://www.digitaling.com/articles/520106.html
+  - https://www.36kr.com/p/1433686921412233
+- name: 莉莉丝游戏
+  aliases:
+  - 莉莉丝游戏
+  - 莉莉丝
+  - Lilith Games
+  - 上海莉莉丝
+  category: sme
+  region: 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 未上市，未检索到外部融资记录；靠自有游戏收入运营，三位创始人上胡润榜（合计财富约 275 亿元）
+  team: 创始人王信文、张昊、袁帅（均出自腾讯）；据报道全球员工 2300 余人，在新加坡、日本、韩国、美国设分支
+  business: 营收无官方披露；媒体称超 80% 收入来自《万国觉醒》和《剑与远征》系列；Sensor Tower 2025 年中国手游发行商全球收入榜由第
+    5 降至第 11
+  growth: 出海买量经验深厚，海外投放岗位含金量高，但新品接续乏力
+  ownership: 海外广告投放实习生（上海）
+  risk: 排名下滑，新品《远光84》表现不及预期，《生活派对》上线四个月团队裁员过半
+  sources:
+  - https://www.tmtpost.com/7916320.html
+  - https://www.tmtpost.com/8001822.html
+  - https://m.jiemian.com/article/14269071.html
+  - https://news.17173.com/content/12252025/232402950.shtml
+- name: 叠纸游戏
+  aliases:
+  - 叠纸游戏
+  - 叠纸
+  - 叠纸网络
+  - Papergames
+  - Infold Games
+  category: sme
+  region: 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 未上市，未检索到外部融资记录；靠自有游戏收入运营
+  team: 创始人姚润昊；有媒体称 300 多名员工创造 84 亿元营收（该人数口径存疑，可能仅指单一项目团队）
+  business: 媒体报道 2025 年营收约 84 亿元（非审计数据）；《恋与深空》截至 2025 年底全球累计收入约 9.3 亿美元，2025 年以 3.6
+    亿美元位列全球二次元手游收入第二（仅 App Store 与 Google Play）
+  growth: 女性向赛道全球龙头，海外收入占比高，投放岗位有充足预算
+  ownership: 海外广告投放实习生（上海）
+  risk: 2025 年姚润昊密集卸任多家关联公司法定代表人且公司未回应，收入高度依赖《恋与深空》单一产品；营收为媒体估算或未披露，没有审计数据，从严评为中
+  sources:
+  - https://www.36kr.com/p/3767971368256002
+  - https://www.36kr.com/p/3898978624423809
+  - https://www.huxiu.com/article/4659653.html
+  - https://www.huxiu.com/article/4850850.html
+- name: 三七互娱
+  aliases:
+  - 三七互娱
+  - 37互娱
+  - 37 Interactive
+  - 三七互娱网络科技
+  category: sme
+  region: 中国（广州）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 深交所上市公司（002555），盈利充裕，无融资依赖
+  team: 实控人兼董事长李卫伟、副董事长曾开天；员工人数本次未检索到
+  business: 2025 年营收 159.66 亿元（同比 -8.46%），归母净利润 29.00 亿元（+8.50%）；自研「小七」大模型覆盖投放、美术、客服，AI
+    参与的广告素材视频占比超 70%
+  growth: AI 工业化体系已落地到买量与研运，AI 产品经理岗位有真实内部场景
+  ownership: AI产品经理实习生（广州）
+  risk: 2025 年 12 月因 2014 至 2021 年信披违法被证监会处罚，公司及 6 名责任人合计罚款 3255 万元；营收下滑，利润增长主要靠削减销售费用
+  sources:
+  - https://www.donews.com/news/detail/1/6515000.html
+  - https://www.csrc.gov.cn/csrc/c101928/c7599864/content.shtml
+  - https://www.stcn.com/article/detail/3527595.html
+  - https://www.huxiu.com/article/4868123.html?f=rss
+- name: 百川智能
+  aliases:
+  - 百川智能
+  - Baichuan AI
+  - Baichuan
+  - 百小应
+  category: ai_startup
+  region: 中国（北京）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2024 年 7 月完成 A 轮 50 亿元，估值约 200 亿元；2026 年 1 月王小川称账上仍有近 30 亿元，目标 2027 年上市
+  team: 创始人王小川（前搜狗 CEO）；据钛媒体报道联合创始人茹立云已离职，最早一批联创高管已全部离开
+  business: 知情人士称 2024 年 To B 收入近 1 亿元；2025 年 3 月撤销金融 To B 业务组，All in 医疗；2025 年及之后营收无公开数据
+  growth: 资金储备仍充足，聚焦 AI 医疗单一方向，成败取决于医疗产品商业化
+  ownership: AI 产品经理实习生（北京）
+  risk: 裁撤金融 B 端团队、多位高管与全部联创离职、停训新通用大模型，在大模型公司中声量下降
+  sources:
+  - https://www.36kr.com/p/3190708117381512
+  - https://m.thepaper.cn/newsDetail_forward_30347361
+  - https://www.tmtpost.com/8071598.html
+  - https://www.yicai.com/news/103002369.html
+  - https://m.jiemian.com/article/12589632.html
+- name: 盛大网络
+  aliases:
+  - 盛大网络
+  - 盛大集团
+  - 盛大
+  - Shanda
+  - Shanda Group
+  category: sme
+  region: 中国（上海）/ 新加坡
+  rating: mid
+  checked: '2026-12-19'
+  funding: 已退市的私人投资集团，无外部融资需求；陈天桥自有资金投入，公开宣布过追加 10 亿元投入 AI 加脑科学及 10 亿美元算力支持「发现式智能」（金额细节未能独立核实）
+  team: 创始人陈天桥、雒芊芊；内部孵化 MiroMind（与清华代季峰联合筹备）、EverMind、Tanka 等 AI 团队；员工人数未检索到
+  business: 集团财务不公开，AI 产品营收无任何公开数据；已知产出为 EverMemOS 开源记忆系统（2025 年 11 月）、MiroFlow 在
+    FutureX 预测基准登顶（2025 年 9 月）、Tanka AI 通讯应用
+  growth: 2023 年起 All in AI，资金雄厚且承诺孵化企业一半利润分给团队
+  ownership: AI产品经理实习（上海）
+  risk: AI 产品均处早期且无收入证据，实习岗位具体归属哪个孵化项目不明，属老板个人意志驱动的投入
+  sources:
+  - https://www.yicai.com/news/102917100.html
+  - https://tech.ifeng.com/c/8mr5XtFiEEo
+  - https://www.tmtpost.com/7744933.html
+  - https://www.tmtpost.com/6852291.html
+  - https://www.yicaiglobal.com/news/shanda-founder-to-set-up-new-ai-firm-launch-open-source-messaging-app/
+- name: 即刻
+  aliases:
+  - 即刻（兴趣社区 App，上海）
+  - 即刻
+  - 即刻App
+  - Jike
+  - 若饭科技
+  category: sme
+  region: 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2015 年成立于上海，腾讯参与 B 轮；2018 年 2 月宣布完成 C 轮（金额未披露）；2018 年之后未检索到新融资
+  team: 创始人兼 CEO 叶锡东（即刻账号「瓦恁」）；内部有做 AI 应用的 2.5 lab；员工人数未检索到
+  business: 未检索到用户规模、营收或盈利的近年公开数据；2.5 lab 技术负责人公开表示做 AI 应用优先考虑利润、Token 成本约占收入 70%
+  growth: 社区用户质量高，内部 AI 实验室在尝试付费型 AI 应用
+  ownership: AI 自律类产品用户增长实习生
+  risk: 8 年无公开新融资，营收无公开数据，「AI 自律类产品」本身未检索到任何公开信息
+  sources:
+  - https://www.jiemian.com/article/1935952.html
+  - https://wallstreetcn.com/articles/3776696
+  - https://apps.apple.com/cn/app//id966129812
+- name: thatgamecompany
+  aliases:
+  - thatgamecompany
+  - TGC
+  - 光遇
+  - Sky 光·遇
+  category: sme
+  region: 美国（洛杉矶）/ 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2022 年 3 月获 TPG 与红杉 1.6 亿美元投资（TPG 通过 Tech Adjacencies 基金）；此后未检索到新融资
+  team: 联合创始人陈星汉（上海人，上海交大、南加大）；皮克斯联合创始人 Ed Catmull 任顾问；2025 年报道员工一百多人
+  business: 《Sky 光·遇》2022 年披露下载量超 1.6 亿、日活近 700 万；中国区由网易运营；具体营收未披露
+  growth: 单一长线产品持续运营并向动画等跨媒体扩展，Corporate Development 岗位贴近战略与投资
+  ownership: Corporate Development Intern（上海）
+  risk: 上海办公室的存在与规模未能从公开来源确认，收入依赖《Sky》单一产品，2022 年后无新融资；营收为媒体估算或未披露，没有审计数据，从严评为中
+  sources:
+  - https://thatgamecompany.com/studio-raises-160m-and-welcomes-pixar-co-founder-ed-catmull/
+  - https://www.tpg.com/news-and-insights/thatgamecompany-advances-its-mission-foster-human-connection
+  - https://m.thepaper.cn/detail/31569755
+  - https://www.pocketgamer.biz/how-thatgamecompany-and-netease-grew-skys-community-in-china/
+- name: 香港生产力促进局
+  aliases:
+  - 香港生产力促进局 HKPC
+  - HKPC
+  - 香港生產力促進局
+  - Hong Kong Productivity Council
+  - 生产力局
+  category: sme
+  region: 中国香港
+  rating: high
+  checked: '2026-12-19'
+  funding: 香港法定机构，年报与经审计财务报表每年提交立法会（2024-25 年报于 2025 年 10 月 15 日提交），不涉及融资
+  team: 公营机构，设理事会与管理层；员工人数与薪酬在财务报表附注披露，本次未读取到具体数字
+  business: 2024-25 年度其政府资助计划管理中心批出资助约 31 亿港元、已发放超 23 亿港元；提供企业 AI 培训与生成式 AI 课程，发布过香港
+    AI 产业发展研究
+  growth: 机构稳定、履历背书强，生成式 AI 项目面向香港企业落地
+  ownership: Intern (Generative AI Project)（香港）
+  risk: 公营机构节奏偏慢，实习多为项目制，转正机会有限；岗位需在香港线下的可能性高
+  sources:
+  - https://www.hkpc.org/sites/default/files/2025-11/ar2025.pdf
+  - https://www.hkpc.org/en/about-us/media-centre/press-releases/2025/hkpc-annual-report-24-25
+  - https://www.legco.gov.hk/yr2025/chinese/counmtg/papers/cm20251015-sp089-ec.pdf
+  - https://www.hkpc.org/sites/default/files/2025-11/fs2025.pdf
+- name: 深圳市人工智能与机器人研究院
+  aliases:
+  - 深圳市人工智能与机器人研究院（AIRS）
+  - AIRS
+  - 深圳市人工智能与机器人研究院
+  category: sme
+  region: 中国（深圳）
+  rating: high
+  checked: '2026-12-19'
+  funding: 2019 年成立，深圳市政府依托香港中文大学（深圳）建设的市级十大基础研究机构之一，财政支持，不涉及融资
+  team: 依托港中大（深圳）（校长徐扬生院士）；研究方向含机器学习、计算机视觉、智能机器人、微纳机器人；人员规模本次未检索到
+  business: 非营利科研机构，无营收口径；2026 年 4 月获批组建具身智能机器人广东省工程研究中心，为其第四个省级平台；具体孵化企业案例未检索到
+  growth: 具身智能方向政策支持强，适合想接触机器人产业与科研生态的人
+  ownership: 市场运营实习生（深圳）
+  risk: 科研事业单位性质，市场运营岗偏活动与宣传，商业化训练有限，实习补贴通常不高
+  sources:
+  - https://stock.10jqka.com.cn/20260402/c675706610.shtml
+  - https://www.zhaopin.com/companydetail/CZ877278630.htm?p=1
+  - https://www.sz.gov.cn/szzt2010/szcycx/cxdt/content/post_12244435.html
+- name: Cherry Studio
+  aliases:
+  - Cherry Studio
+  - CherryHQ
+  - 上海千彗科技有限公司
+  category: ai_startup
+  region: 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 查不到任何公开融资报道、投资方或估值信息。
+  team: 官方许可协议显示运营主体为上海千彗科技有限公司；GitHub 主仓库所有者账号为 kangfenmao。创始人履历和团队规模未查到公开来源。
+  business: 开源多模型 AI 桌面客户端（Windows / Mac / Linux），社区版 AGPL-3.0；GitHub 主仓库约 5 万星。有商业化路径：企业版（统一模型接入、员工管理、共享知识库、私有化部署）和商业授权（bd@cherry-ai.com）。具体营收和付费客户未查到。
+  growth: 开源社区热度高、产品真实且被广泛使用，但商业化规模没有公开数据。
+  ownership: AI 内容运营实习生（上海）
+  risk: 缺融资和团队背景的公开证据；营收规模未知。产品真实性无疑，主要是公司层面信息不透明。
+  sources:
+  - https://github.com/cherryhq/cherry-studio
+  - https://docs.cherry-ai.com/en-us/contact-us/business-cooperation/cherry-studio-license-agreement
+  - https://gitcode.com/CherryHQ
+- name: Xmax AI
+  aliases:
+  - Xmax AI
+  - Xmax
+  category: ai_startup
+  region: 中国（北京，所在地未获公开来源确认）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 查不到公开融资报道；岗位信息所称“天使轮”没有找到投资方或金额的佐证。
+  team: 媒体报道称由前华为“天才少年”创立；创始人姓名、团队规模未在检索结果中得到确认。
+  business: 实时交互视频模型：2026 年 2 月发布虚实融合实时视频模型 X1（通过 X-cam beta 应用体验），2026 年 7 月发布 X2.0（960p
+    / 24fps，开放 API，含实时换人、换装等功能），面向直播、电商、虚拟陪伴场景。营收和客户未查到。
+  growth: 半年内连发两代模型并开放 API，产品迭代快，多家科技媒体有报道。
+  ownership: AI 内容运营远程实习（北京）
+  risk: 缺融资证据（轮次、投资方、金额均未查到）；商业化收入无公开数据；报道多为发布通稿。
+  sources:
+  - https://news.qq.com/rain/a/20260209A02LE700
+  - https://m.tech.china.com/hea/articles/20260715/202607151917785.html
+  - https://www.ithome.com/0/977/024.htm
+  - https://www.woshipm.com/ai/6430819.html
+- name: 云赛思创
+  aliases:
+  - 云赛思创
+  category: ai_startup
+  region: 中国（北京）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。岗位信息所称“A轮”没有任何公开报道佐证。
+  team: 查不到创始人或团队信息。
+  business: 岗位信息称做 AI 互动叙事 / 虚拟角色出海产品，但检索不到公司名对应的产品名、官网或媒体报道。
+  growth: 无公开信息可判断。
+  ownership: 海外增长实习生（北京，可远程）
+  risk: 公司名检索无任何结果，融资、团队、产品三项均无公开证据；需要先确认公司全称和产品名。
+  sources: []
+- name: 量云之境（Panda AI / TQX）
+  aliases:
+  - 量云之境（Panda AI / TQX）
+  - 量云之境
+  - PandaAI
+  - Panda AI
+  - TQX
+  - 重庆量云之境信息科技有限公司
+  category: ai_startup
+  region: 中国（运营主体注册于重庆，岗位在上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2025 年下半年起连续完成种子轮、天使轮、天使+轮，累计数千万元人民币，天使轮及天使+轮由 L2F 光源创业者基金领投。岗位信息所称“A轮”未查到佐证，公开口径仍是天使+轮。
+  team: 创始人李昱琦，媒体称“99 后创始人带队”；团队规模（岗位称 100-499 人）未查到公开佐证。
+  business: AI 量化交易基础设施，把因子研究、策略生成、回测、风险评估、交易执行整合在一个系统；公司自称海内外用户超 10 万，与多家券商、期货公司、基金推进合作，2026
+    年 1 月与宏源期货等启动实盘合作并发布海外版 TQX（tqx.trade）。营收未披露。
+  growth: 两个月内连融三轮并推出海外版，处于出海扩张期。
+  ownership: 海外增长与商务拓展实习生（上海）
+  risk: 融资轮次与岗位描述不符（公开为天使+，非 A 轮）；用户数等数据主要来自创始人口述和通稿；面向个人的量化交易产品出海有金融合规风险；营收无公开数据。
+  sources:
+  - https://m.gelonghui.com/p/6100700
+  - https://www.36kr.com/p/3923186227320455
+  - https://caifuhao.eastmoney.com/news/20260201224636284115190
+  - https://news.pedaily.cn/202608/567741.shtml
+- name: 橡识科技
+  aliases:
+  - 橡识科技
+  - 橡识
+  category: ai_startup
+  region: 中国（上海）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到公司产品、官网或媒体报道；仅知岗位为海外 SEO / GEO 增长。
+  growth: 无公开信息可判断。
+  ownership: 海外 SEO / GEO 增长实习生（上海）
+  risk: 公司名检索无任何直接结果，三项证据全缺；无法判断是产品公司还是 SEO / GEO 代运营服务商。
+  sources: []
+- name: Video Rebirth
+  aliases:
+  - Video Rebirth
+  category: ai_startup
+  region: 新加坡总部，香港设研发办公室
+  rating: high
+  checked: '2026-12-19'
+  funding: 2025 年 11 月披露首轮 5000 万美元，投资方包括启明创投、韩国游戏公司 Actoz Soft 等；2026 年 3 月宣布该轮最终交割共
+    8000 万美元，另有基汇资本（Gaw Capital）等参与。轮次名称各家口径不一（Dealroom 记为 A 轮，彭博等称种子轮）。
+  team: 创始人刘威（Wei Liu），前腾讯科学家；联合创始人 Dan Kong 曾任阿布扎比 G42 的 AI 投资人，联合创始人兼 CSO Difu Li
+    曾负责腾讯 AI 战略。公司 2024 年 9 月在新加坡注册。
+  business: AI 视频生成，主打可控性和物理一致性，旗舰产品为 Bach 系列；融资用途明确为 Bach 系列商业化和全球市场扩张。具体营收和客户未披露。
+  growth: 成立一年多融资 8000 万美元，彭博等主流媒体报道，处于商业化起步阶段。
+  ownership: AIGC Marketing Intern（香港）
+  risk: 营收和付费客户数据未公开，商业化仍在早期；AI 视频赛道竞争激烈。公司主体在新加坡，香港为研发办公室。
+  sources:
+  - https://www.bloomberg.com/news/articles/2025-11-05/tencent-ai-veteran-snags-funds-for-year-old-rival-to-openai-sora
+  - https://e27.co/video-rebirth-bags-us80m-to-fix-ai-videos-biggest-problem-20260319
+  - https://technode.global/prnasia/ai-video-startup-video-rebirth-raises-50-million-in-funding/
+  - https://dealroom.co/companies/video-rebirth/
+- name: Vlight Technology
+  aliases:
+  - Vlight Technology
+  - Vlight Technology Limited
+  - Vlight AI
+  category: ai_startup
+  region: 中国香港
+  rating: low
+  checked: '2026-12-19'
+  funding: 未查到风险投资。仅见高校创业资助：香港理工大学 PolyVentures Micro Fund 2025 届、香港城市大学 HK Tech 300
+    种子基金团队。
+  team: 高校孵化的学生 / 校友创业团队，创始人姓名和履历未查到；领英公司页仅 11 位关注者。
+  business: Vlight AI：面向创作者的一站式 AI 选品 / 供应链寻源平台，帮助把创意做成定制产品。用户数、营收、客户均未查到。
+  growth: 处于高校种子资助阶段，极早期。
+  ownership: Marketing & Branding Intern（香港科学园）
+  risk: 没有机构融资和营收证据；科学园入驻身份未在科技园公司名录中得到确认，仅见领英帖文的话题标签。公司真实存在但规模很小。
+  sources:
+  - https://www.polyu.edu.hk/kteo/entrepreneurship/start-ups/polyu-start-ups-list/mf/2025/vlight-technology-limited/
+  - https://www.cityu.edu.hk/hktech300/start-ups/seed-fund-teams/vlight-technology
+  - https://hk.linkedin.com/in/vlight-tech
+- name: Movaia Tech
+  aliases:
+  - Movaia Tech
+  - Movaia Tech Ltd
+  - Movaia
+  category: ai_startup
+  region: 中国香港
+  rating: low
+  checked: '2026-12-19'
+  funding: 查不到融资信息。
+  team: 创始人 Thomas Butter，奥地利业余组铁人三项运动员，备战 Ironman 70.3 世锦赛受伤后创办；团队规模未查到。
+  business: 在线跑姿分析：跑者或教练上传跑步视频，获得跑步技术分析报告，面向全球跑者。招聘信息称公司在香港科学园生态内。营收和用户数未查到。
+  growth: 有香港投资推广署客户档案背书，仍是小型早期团队。
+  ownership: Digital Marketing Intern（香港）
+  risk: 没有融资和营收的公开证据，规模很小；公司真实性有政府机构页面佐证，但经营可持续性无法判断。
+  sources:
+  - https://www.investhk.gov.hk/en/our-clients/movaia-tech-ltd/
+  - https://career.io/job/full-stack-engineer-movaia-6187dfd2babdab9d629f4e4c776de2b6
+- name: Ai.Frame人形机器人
+  aliases:
+  - Ai.Frame人形机器人
+  - Ai.Frame
+  - AI.Frame
+  category: ai_startup
+  region: 中国（上海）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到以 Ai.Frame 为名的人形机器人公司、产品或媒体报道。
+  growth: 无公开信息可判断。
+  ownership: 社区运营实习生（上海）
+  risk: 名称检索无任何直接结果，无法确认对应的工商主体；可能是品牌名或社区名，需要公司全称才能核实。
+  sources: []
+- name: 北京盒智科技
+  aliases:
+  - 北京盒智科技
+  - 盒智科技
+  - 北京盒智科技有限责任公司
+  - Lookee
+  category: ai_startup
+  region: 中国（北京）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 已完成数百万元级天使轮，领投方奇绩创坛（36氪 2026 年 1 月报道）。岗位信息所称“A轮”未查到佐证。
+  team: 36氪标题称“前字节团队创业”，公司成立于 2023 年 11 月；创始人姓名和具体履历未在检索内容中得到确认。
+  business: 面向 6-12 岁儿童的无屏 AI 口语陪练硬件，CES 2026 展出新品 Lookee 口语侠；融资用于研发和首批硬件量产交付。销量、营收未查到。
+  growth: 已有产品亮相 CES，正从研发走向首批量产交付。
+  ownership: AIGC 视觉设计实习生（北京）
+  risk: 公开融资仅数百万元天使轮，与岗位所称 A 轮不符；硬件量产和销售数据缺失；公司主业是儿童 AI 硬件而非 AIGC 内容，岗位应是为产品做视觉物料。
+  sources:
+  - https://www.36kr.com/p/3581375032605829
+  - https://eu.36kr.com/zh/p/3581375032605829
+- name: 深涌智能
+  aliases:
+  - 深涌智能
+  category: ai_startup
+  region: 中国（深圳）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。岗位信息所称“A轮”没有公开报道佐证。
+  team: 查不到。
+  business: 查不到产品、官网或媒体报道。
+  growth: 无公开信息可判断。
+  ownership: 品牌设计实习生（深圳）
+  risk: 公司名检索无任何直接结果，三项证据全缺；需要公司全称或产品名再核实。
+  sources: []
+- name: 橘子水
+  aliases:
+  - 橘子水
+  category: ai_startup
+  region: 中国（北京）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到以“橘子水”为名的 AI 公司或产品。
+  growth: 无公开信息可判断。
+  ownership: AI产品运营实习生（北京）
+  risk: 名称过于通用且检索无对应公司，无法确认主体；三项证据全缺。
+  sources: []
+- name: 未盒科技
+  aliases:
+  - 未盒科技
+  - 深圳未盒科技有限公司
+  category: ai_startup
+  region: 中国（深圳）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 仅一则招聘页自述为初创团队，立足美国硅谷和中国深圳两地；创始人和规模未查到。
+  business: 招聘页自述主打汽车后装市场的 AI 硬件，首款产品是多模态车载 AI 设备。无官网、媒体报道、销量或营收信息。
+  growth: 看起来是产品尚未上市的早期硬件团队。
+  ownership: 市场运营实习生（深圳）
+  risk: 唯一信息来源是招聘页的公司自述，没有第三方佐证；融资和商业化证据全缺。
+  sources:
+  - https://campus.niuqizp.com/job-vUmNNnCtN.html
+- name: 法优优创意
+  aliases:
+  - 法优优创意
+  category: sme
+  region: 中国（重庆）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到公司官网、工商信息或媒体报道；从岗位看是做 GEO 内容的小型创意 / 代运营团队，但无法确认。
+  growth: 无公开信息可判断。
+  ownership: 远程实习 AI GEO 内容运营（重庆）
+  risk: 公司名检索无任何结果，三项证据全缺；GEO 内容代运营类岗位常见“批量写稿”性质，投递前需确认主体和报酬。
+  sources: []
+- name: 觉知动力
+  aliases:
+  - 觉知动力
+  category: sme
+  region: 中国（北京）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到公司业务、官网或媒体报道，连行业都无法确认。
+  growth: 无公开信息可判断。
+  ownership: 新媒体运营实习生（北京，远程）
+  risk: 公司名检索无任何结果，三项证据全缺；类别暂按非 AI 中小公司归类，属推测。
+  sources: []
+- name: westOeast
+  aliases:
+  - westOeast
+  - westOeast 东西互动
+  - 东西互动
+  category: sme
+  region: 中国（上海）
+  rating: low
+  checked: '2026-12-19'
+  funding: 未查到融资，应为自营的营销代理公司。
+  team: 数英企业页自述为国际化团队，成员分布在加拿大、中国（北京 / 上海）和欧洲，成立于 2017 年，规模 11-50 人；创始人未查到。
+  business: 营销咨询代理：新市场咨询、品牌营销、公关、内容营销、社交媒体、媒介投放、数据报告，帮海外品牌进入中国及中国企业出海。客户案例和营收未查到。
+  growth: 成立约九年仍在运营，但没有增长数据。
+  ownership: 新媒体运营实习生（远程，公司在上海徐汇）
+  risk: 代理公司性质，无融资、无营收和客户证据；公开资料与岗位信息有出入（数英页显示静安区、11-50 人，岗位称徐汇、51-200 人）；信息全部来自公司自述。
+  sources:
+  - https://www.digitaling.com/company/36294
+- name: FaceMind
+  aliases:
+  - FaceMind
+  - 脸谱心智
+  - 叠叠社
+  category: ai_startup
+  region: 中国（上海）
+  rating: mid
+  checked: '2026-12-19'
+  funding: 2026 年 6 月完成数千万元 Pre-A 轮，星连资本领投，老股东 360 超额跟投；新一轮融资在推进中。具体金额未披露。
+  team: 成立于 2023 年，创始人陆弘远为 95 后，本硕就读帝国理工学院，博士毕业于香港中文大学自然语言处理实验室。
+  business: 自研世界模型，服务 GUI 智能体和具身智能；C 端产品叠叠社是 AI 弹幕应用，根据用户正在看的网页、文档、视频、游戏实时生成互动弹幕，含角色扮演和
+    AI 对话。用户数和营收未查到。
+  growth: 刚完成 Pre-A 并启动下一轮，C 端产品被定位为世界模型能力的早期验证场。
+  ownership: AI运营远程实习（AI弹幕产品，上海）
+  risk: 缺商业化证据：没有营收、付费或用户规模的公开数据；弹幕产品是验证性质，公司重心在模型，产品方向可能调整。
+  sources:
+  - https://www.36kr.com/p/3877942747560832
+  - https://news.pedaily.cn/202606/565566.shtml
+  - https://www.cbinsights.com/company/facemind
+  - https://tech.ifeng.com/c/8uGemgkGnH2
+- name: 华清普智 AI 孵化器
+  aliases:
+  - 华清普智 AI 孵化器
+  - 华清普智
+  category: sme
+  region: 中国（北京）
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 查不到。
+  team: 查不到。
+  business: 查不到该机构的官网、报道或在孵企业；检索到的北京市级科技企业孵化器名单结果中未见此名。
+  growth: 无公开信息可判断。
+  ownership: 新媒体社群运营（北京）
+  risk: 名称检索无任何直接结果，三项证据全缺；名称带“华清”易让人联想清华系，但没有任何来源能证明关联，不应据此推断。
+  sources: []
+- name: Forethought
+  aliases:
+  - Forethought
+  - Forethought (forethought.ai, AI customer support, US) — Founders Fellowship（Remote）
+  - Forethought Technologies
+  - forethought.ai
+  category: ai_startup
+  region: 美国
+  rating: high
+  checked: '2026-12-19'
+  funding: 2025 年 5 月完成 2500 万美元 D 轮，Blue Cloud Ventures 领投，Writer、Cognition、Cartesia
+    等公司创始人参投；2021 年 12 月 C 轮 6500 万美元；累计约 1.15-1.17 亿美元。
+  team: 成立多年的成熟创业公司，D 轮通稿由 CEO 发声；本次检索未展开创始人履历。
+  business: 面向客户支持 / 客户体验的 AI 智能体平台，2025 年发布多智能体全渠道产品，计划从客服扩展到更广的客户体验场景。具体营收未披露。
+  growth: 已到 D 轮，产品向多智能体方向升级。
+  ownership: Founders Fellowship（Remote）
+  risk: 公司本身可靠；但本次检索没有找到 Founders Fellowship 项目的官方页面，岗位真实性和是否接受美国境外远程需在官网核实。2026 年无新融资消息。
+  sources:
+  - https://www.businesswire.com/news/home/20250513210776/en/Forethought-Pioneers-First-Multi-Agent-Omnichannel-AI-for-Customer-Experience-Raises-Strategic-Round-to-Scale-Breakthrough-Innovation
+  - https://pulse2.com/forethought-25-million-series-d-raised-to-develop-agentic-ai-for-customer-experience/?noamp=mobile
+  - https://www.cbinsights.com/company/forethought-technologies/financials
+  - https://forethought.ai/blog/forethought-the-first-multi-agent-omnichannel-ai-for-customer-experience
+- name: POSEIDON
+  aliases:
+  - POSEIDON
+  - Poseidon
+  category: ai_startup
+  region: 未能确认
+  rating: unverified
+  checked: '2026-12-19'
+  funding: 无法确认是哪家公司，故无法给出。候选之一的 AI 数据公司 Poseidon 据招聘目录称 2025 年成立、种子轮、披露融资 1500 万美元、a16z
+    支持，但不能确定岗位属于它。
+  team: 无法确认。
+  business: 同名公司至少两家：一是美国帕洛阿尔托的 AI 训练数据层公司 Poseidon（为物理 AI 模型采集语音、视频、空间、传感器数据）；二是一家做国际传播和网红管理的
+    POSEIDON，曾发布远程 Founder's Associate 实习。检索没有找到 Himalayas 上的 CTO Office Intern 页面，无法对应。
+  growth: 无法判断。
+  ownership: CTO Office Intern (AI)（Remote）
+  risk: 无法确认招聘主体。从“全大写 POSEIDON + 远程办公室实习”的写法看更接近那家传播 / 网红管理公司，但这只是推测；AI 数据公司的招聘页只见商务拓展和
+    MBA Fellow 岗位。投递前须在 Himalayas 原帖确认公司官网。
+  sources:
+  - https://remotejobs.org/remote-jobs/founders-associate-intern-strategy-operations-poseidon
+  - https://careers.kula.ai/poseidon
+  - https://www.fastaijobs.com/companies/poseidon
