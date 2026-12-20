@@ -1,0 +1,247 @@
+{
+ "x": {
+  "status": "ok",
+  "seen": 128,
+  "opened": 10,
+  "collected": 1,
+  "note": "已登录。8 组搜索式（海外 AI 4 组、中文 AI 1 组、Web3 3 组）都切到「最新」并限定 12-10 之后。结果以印度技术实习、招聘号转发和求职心得为主，没有创始人直接发的非技术 AI 实习帖。收 BNB Chain 中文社区实习（官方招聘板，12-20 发布，全远程）。没收：Loopring 社媒实习（官网页面没有日期，是长期挂着的旧岗）、Bybit 社媒实习（面向巴基斯坦，11 天前）、KCEX 研究实习和 MEXC 理财运营实习（只有转发帖，没有官方申请页）、Unanet / Flick 等只限美国的岗位"
+ },
+ "linkedin": {
+  "status": "ok",
+  "seen": 176,
+  "opened": 17,
+  "collected": 4,
+  "note": "已登录。领英换成了新版 AI 搜索页，地点和「实习」筛选只能写进搜索词，时间筛选「过去一周」仍然有效。看了香港 3 组、上海、深圳、北京、杭州、广州、新加坡 / 全球远程、Web3 3 组。新收 MEXC 3 个运营实习（香港远程）、INMO 生态运营实习（上海）；币安加速计划 Binance Pay 业务运营之前已在库里，这次刷新核实日期；币安加速计划「安全内容与产品运营」被收录规则判为技术岗，没收。BNB Chain 那条和 X 渠道重复，只记一次。转自实习僧的岗位（哈啰、喜马拉雅等）程序已自动抓，不重复收；Starhouse.ai 实际是第一太平戴维斯（地产），不收"
+ },
+ "linkedin_na": {
+  "status": "empty",
+  "seen": 48,
+  "opened": 1,
+  "collected": 0,
+  "note": "英国远程 25 条、美国远程 23 条。英国结果多是全职 Associate / Manager；美国的实习要么线下要么只限美国。美图 Neopix 社媒实习（美国远程）没有写对海外开放，按规则不收"
+ },
+ "boss": {
+  "status": "blocked",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "两次打开搜索页都一直停在「加载中，请稍候」（等了 17 秒以上仍不进入结果），和 12-18 一样是反爬验证，按规矩不绕过"
+ },
+ "wellfound": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "没有登录，实习搜索页会跳回通用远程列表，不能按实习筛选；需要你自己登录一次"
+ },
+ "jobsdb": {
+  "status": "ok",
+  "seen": 100,
+  "opened": 1,
+  "collected": 1,
+  "note": "5 组关键词、7 天内按最新。收 Bonbon-X 商务拓展与 AI 运营实习（科技园孵化的机器人公司，12-19 发布）。Fantasktic、Mailaverse 12-18 已收；其余是保险、金融、技术岗"
+ },
+ "ctgoodjobs": {
+  "status": "captcha",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "打开就是「我们需要确认您是人类」的人机验证，按规矩只试一次、不绕过"
+ },
+ "jike": {
+  "status": "empty",
+  "seen": 8,
+  "opened": 0,
+  "collected": 0,
+  "note": "已登录。搜「AI 实习 招聘」，前面的招聘帖日期是 2025-07、10 月、11 月，没有 10 天内的"
+ },
+ "nowcoder": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索页空白；实习广场页显示未登录，职位列表加载不出来。需要你自己登录一次"
+ },
+ "maimai": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "跳转到登录页，需要你自己登录一次"
+ },
+ "xiaohongshu": {
+  "status": "login_required",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "弹出「登录后查看搜索结果」，按规矩记录并跳过"
+ },
+ "incubator_boards": {
+  "status": "empty",
+  "seen": 100,
+  "opened": 0,
+  "collected": 0,
+  "note": "YC Work at a Startup（已登录，市场 / 运营实习两页）：实习都在旧金山线下或只限美国，TraceRoot 12-18 已收。a16z 搜 intern 408 条，非技术的只有线下岗。General Catalyst、Antler、Lightspeed 搜 intern：Antler 的 GTM / 内容实习在雅加达、斯德哥尔摩线下且超过 10 天；Lightspeed 的 Pika 实习已在库里。红杉的板搜索后列表没有渲染出来"
+ },
+ "web3_boards": {
+  "status": "empty",
+  "seen": 67,
+  "opened": 0,
+  "collected": 0,
+  "note": "Maneki 搜 intern 40 条（BNB Chain 那条来自这里）；CryptoJobsList 实习页 12 条，都是 Coinbase 纽约线下和财务岗；web3.career 实习页 15 条，非技术的只有会计 / 财务；remote3 实习页只有分类导航、没有岗位；cryptojobs.com 搜索没有返回岗位；crypto.jobs 已并入 CryptoJobsList；BeInCrypto 跳到它自己的招聘页，没有实习"
+ },
+ "web3_vc": {
+  "status": "empty",
+  "seen": 107,
+  "opened": 0,
+  "collected": 0,
+  "note": "Polychain：Lattica 增长实习（远程）12 天前，超过 10 天不收。Multicoin：只有 6 个月前的伦敦线下岗。Dragonfly：Bybit 社媒实习面向巴基斯坦、治理实习 24 天前。Pantera：OpenFX 市场情报实习在迈阿密线下。Solana：SkyTrade 市场实习 6 个月前。Sui：7 个岗位没有实习。Paradigm 的板迁到官网 careers 页，没有非技术实习。TON 的板跳回官网首页，打不开"
+ },
+ "exchanges": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "用的是英国网络：Bitget、KuCoin、Gate 的 careers 页只显示介绍和英国监管提示，没有岗位列表；MEXC、HTX 的 careers 地址是 404。MEXC 的实习改从领英收录"
+ },
+ "lagou": {
+  "status": "empty",
+  "seen": 90,
+  "opened": 1,
+  "collected": 0,
+  "note": "不用登录。6 组关键词，按创建时间筛 12-10 之后：只有字节跳动（大厂不收）和技术岗；KLOOK 用户增长运营实习打开详情显示「该信息已经被删除」"
+ },
+ "liepin": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "页面打不开（域名解析失败）"
+ },
+ "indeed": {
+  "status": "empty",
+  "seen": 9,
+  "opened": 0,
+  "collected": 0,
+  "note": "香港 1 组关键词、7 天内：Carousell、Wizpresso 已在库里，其余是设计、全职岗"
+ },
+ "glassdoor": {
+  "status": "empty",
+  "seen": 7,
+  "opened": 0,
+  "collected": 0,
+  "note": "香港过去一周：只有 Wizpresso（已在库里），其余是全职助理岗"
+ },
+ "simplify": {
+  "status": "empty",
+  "seen": 3,
+  "opened": 0,
+  "collected": 0,
+  "note": "搜索参数没有生效，返回的是德国线下岗，和关键词无关"
+ },
+ "hiringcafe": {
+  "status": "empty",
+  "seen": 16,
+  "opened": 0,
+  "collected": 0,
+  "note": "AI marketing intern：Meshy 欧洲远程实习是 3 周前；Odin、Ben 的实习在伦敦混合办公（你只要线上），不收"
+ },
+ "v2ex": {
+  "status": "empty",
+  "seen": 20,
+  "opened": 0,
+  "collected": 0,
+  "note": "酷工作版块最新 20 帖没有非技术实习或兼职"
+ },
+ "builtin": {
+  "status": "blocked",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "页面被 Cookie 同意弹窗挡住、岗位列表没有加载；按只读规则没有点同意"
+ },
+ "aijobs": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "网址跳转到另一个站 foorilla.com，不是清单里的渠道，没有继续"
+ },
+ "zhaopin": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "job51": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "yingjiesheng": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "haitou": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "ciwei": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "eleduck": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "hkstp": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "cyberport": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "wttj": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "workinstartups": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ },
+ "company_site_cn": {
+  "status": "error",
+  "seen": 0,
+  "opened": 0,
+  "collected": 0,
+  "note": "本次巡检时间用在 X、领英和 Web3 渠道上，这个站没有打开；下次巡检补"
+ }
+}
