@@ -1339,7 +1339,7 @@
   company_meta:
     funding_text: 未融资
   apply_method: nowcoder
-  verified_at: '2026-12-03'
+  verified_at: '2026-12-21'
 - company: 脉脉（北京淘友天下技术有限公司）
   title: AI 内容策划与内容运营实习生(A177275)
   apply_url: https://www.nowcoder.com/jobs/detail/465648
@@ -1542,7 +1542,7 @@
   company_meta:
     funding_text: 未融资
   apply_method: nowcoder
-  verified_at: '2026-12-03'
+  verified_at: '2026-12-21'
 - company: The Spartan Group
   title: Analyst Intern (Market Neutral Fund)
   apply_url: https://jobs.spartangroup.io/companies/the-spartan-group/jobs/100576887-analyst-intern-market-neutral-fund
@@ -3801,7 +3801,7 @@
   company_intro: Boss直聘公司信息：C轮/100-499人。
   description: 负责 AI 自律类产品的 UGC / KOL 运营：寻找并维护创作者，建联、谈合作、审内容、跟发布、看结果。0 经验可，看重自驱、流量感、结果导向。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-21'
 - company: 即刻
   title: 海外用户增长实习生
   apply_url: https://www.zhipin.com/job_detail/89e58ef77b1cf5ed0n172tS1GFtQ.html
@@ -3821,7 +3821,7 @@
   company_intro: Boss直聘公司信息：已上市/1000-9999人。
   description: AI × 社交新产品从 0 到 1：扫描国内外社交 / AI 社交产品，做用户调研（访谈 / 问卷），整理分析数据，参与早期发行思路和用户反馈复盘。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-21'
 - company: Anker 安克创新
   title: 零售AI运营实习生
   apply_url: https://www.zhipin.com/job_detail/9f13aa5e043a051f0n1-39u9FltS.html
@@ -3853,7 +3853,7 @@
   company_intro: Boss直聘公司信息：已上市/10000人以上。
   description: 海外用户增长：策划执行 push、桌面小组件等增长工具；参与海外新开国方向的增长方案，结合当地热点和电商节点策划；监控用户数据、输出运营动作。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-21'
 - company: 三七互娱
   title: AI产品经理实习生
   apply_url: https://www.zhipin.com/job_detail/acd7a3a17b0d15810nJ93NS1FltT.html
@@ -4194,7 +4194,7 @@
     个月实习项目。
   description: 币安 BAP 实习，Binance Pay 业务运营方向，领英显示远程。
   apply_method: linkedin
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-21'
   is_remote: true
 - company: Binance
   title: Binance Accelerator Program - Ads Implementation
@@ -4712,7 +4712,7 @@
     size: 20-99人
     funding_text: A轮（数亿元融资，博华资本、戈壁创投、元禾璞华投资）
   apply_method: boss
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-21'
 - company: 二四AI（活页 LivePage）
   title: AI产品运营实习生（教育方向）
   apply_url: https://www.zhipin.com/job_detail/823c48b9f716732b0n150ti1EFBV.html
@@ -5033,7 +5033,7 @@
   sector: ai
   description: 为智能学习平台做曝光和增长：调研、策划、设计并执行各类数字营销内容，同时维持创业公司日常运营。
   apply_method: jobsdb
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-21'
 - company: Mailaverse
   title: Intern – Marketing & Business Development
   apply_url: https://hk.jobsdb.com/job/96560809
@@ -5043,7 +5043,7 @@
   sector: ai
   description: 支持香港 AI 驱动的定位广告与奖赏平台（Mailaverse.io / 郵宇賞 iOS 与 Android 应用）的增长和市场推广。
   apply_method: jobsdb
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-21'
 - company: Soren
   title: Growth Intern (Spring 2027)
   apply_url: https://www.ycombinator.com/companies/soren/jobs/OmBbQJY-growth-intern-spring-2027
@@ -5069,8 +5069,6 @@
   description: 增长分析实习（应用 AI 方向），帕洛阿尔托总部。在 Lightspeed 招聘板和公司官网招聘页同时发布。
   apply_method: ashby
   verified_at: '2026-12-19'
-
-# —— 巡检收录 2026-12-20 ——
 - company: BNB Chain
   title: Community Manager Intern (Mandarin-speaking) - Web3 / DeFi / Crypto
   apply_url: https://jobs.bnbchain.org/companies/bnb-chain/jobs/103542636-community-manager-intern-mandarin-speaking-web3-defi-crypto
@@ -5189,7 +5187,7 @@
   company_meta:
     site: https://www.bnbchain.org
   apply_method: x
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-21'
   is_remote: true
 - company: MEXC
   title: Listing Operations Intern
@@ -5296,7 +5294,7 @@
   company_meta:
     site: https://www.mexc.com
   apply_method: linkedin
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-21'
   is_remote: true
 - company: MEXC
   title: Spot Campaign Operations Intern
@@ -5533,7 +5531,7 @@
   company_meta:
     site: https://www.mexc.com
   apply_method: linkedin
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-21'
   is_remote: true
 - company: INMO
   title: 生态运营实习生
@@ -5690,4 +5688,1298 @@
   company_meta:
     funding_text: HKSTP Incu-Tech 毕业企业（高校衍生公司）
   apply_method: jobsdb
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-21'
+
+# —— 巡检收录 2026-12-21 ——
+- company: KCEX
+  title: 行研实习生（中文）
+  apply_url: https://moledao.io/jobs/kcex/research-intern-chinese/7qaobb/
+  source: x
+  location: 远程
+  pay_text: $1,000 – $1,500/月
+  posted_at: '2026-12-13'
+  sector: web3
+  company_intro: KCEX 是一家加密货币交易所（Moledao 页面未公开公司规模、融资阶段和总部）。岗位由雇主在 Moledao 发布，Moledao
+    官方 X 账号 2026-12-21 转发：KCEX is hiring for 6 remote roles, open worldwide — Customer
+    Support, Business Development, Community, Research and Administration, from graduate
+    internships to full-time specialist roles. $1K to $4K/month.
+  description: '全球远程 · 实习 · 应届生 / 学生 · 中文
+
+
+    中文母语候选人
+
+
+    25-28届毕业生
+
+
+    岗位职责：
+
+    -跟踪Web3、区块链、CEX等领域的发展动态
+
+    -收集、整理和分析行业资讯、项目数据及市场趋势
+
+    -撰写行业简报、深度报告和竞品分析
+
+
+    岗位要求：
+
+    -本科以上学历，热爱Web3，对区块链行业有一定了解
+
+    -具备良好的信息检索、数据分析与逻辑思维能力
+
+    -中英文阅读能力强，能独立阅读英文资料
+
+    -有财经、金融、计算机等背景优先
+
+    -有web3行业实习经验优先
+
+
+    可申请地区：全球
+
+
+    技能标签：Dune Analytics、On-chain Analytics、Competitive Analysis'
+  apply_method: x
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: KCEX
+  title: 中文BD实习生（25-28届）
+  apply_url: https://moledao.io/jobs/kcex/chinese-bd-intern-class-of-2025-2028/a1vi6m/
+  source: x
+  location: 远程
+  pay_text: $1,000 – $1,500/月
+  posted_at: '2026-12-16'
+  sector: web3
+  company_intro: KCEX 是一家加密货币交易所（Moledao 页面未公开公司规模、融资阶段和总部）。岗位由雇主在 Moledao 发布，Moledao
+    官方 X 账号 2026-12-21 转发：KCEX is hiring for 6 remote roles, open worldwide — Customer
+    Support, Business Development, Community, Research and Administration, from graduate
+    internships to full-time specialist roles. $1K to $4K/month.
+  description: '全球远程 · 实习 · 应届生 / 学生 · 中文
+
+
+    面向25届 - 28届毕业生，纯远程办公，中文母语，可转正实习岗位
+
+
+    岗位职责：
+
+
+    负责所在地区（北美/ CIS/欧洲/越南）的业务拓展，挖掘潜在合作伙伴和社区资源；
+
+    与当地Web3社区建立联系，协助推动品牌知名度及用户增长；
+
+    协助对接项目方、合作伙伴及媒体资源，确保合作项目顺利推进；
+
+    跟踪所在地区Web3行业发展动态，整理分析市场信息，提出策略建议；
+
+    与团队其他成员保持紧密沟通，完成上级交付的其他任务。
+
+
+    岗位要求：
+
+
+    对Web3、区块链等领域有浓厚兴趣，有相关知识储备或实践经验者优先；
+
+    善于与人交流，具有较强的跨文化沟通能力；
+
+    自驱力强，能够快速适应新领域并提出可行的解决方案；
+
+    具备较强的时间管理能力，能在远程办公模式下高效完成任务。
+
+    25-28届毕业生
+
+
+    可申请地区：全球
+
+
+    技能标签：ChatGPT、Business Development'
+  apply_method: x
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: Melotech
+  title: Growth Associate (Intern)
+  apply_url: https://www.linkedin.com/jobs/view/4480709261/
+  source: linkedin
+  location: 远程（英国伦敦）
+  pay_text: Competitive salary + equity（页面未写具体数字）
+  sector: ai
+  company_intro: 'We create art and applications for humans to enjoy. Our work has
+    been heard, watched and loved for over 4 billion minutes worldwide.
+
+
+    More than $16m raised from Drive Capital and Europe’s leading VCs Cherry Ventures,
+    Speedinvest and Global Founders Capital.
+
+
+    Join our team of technologists, builders and creatives as we scale post-Series
+    A.'
+  description: 'Who We Are
+
+
+    Melotech is revolutionizing media and entertainment. We create art through technology
+    for humans to enjoy. In just 24 months, our work has been heard, watched and loved
+    for over 4 billion minutes worldwide.
+
+
+    Founded by entrepreneur and investor Soheil Mirpour, we are backed by top VCs
+    Cherry Ventures, Speedinvest and GFC, alongside world-class angels from firms
+    such as Spotify, Blackstone and KKR.
+
+
+    What You Will Do
+
+
+    Melotech is scaling fast, and organic reach is one of the engines behind it. As
+    Growth Associate (Intern), you help run that engine end to end: the creators,
+    the formats, the trends and the numbers behind them. This is an organic growth
+    role first, measured on how much reach every hour and every euro brings back.
+    You work directly with our founders, our Growth Manager, product and data team.
+
+
+    Today that means a steady stream of new products that each deserve a shot at going
+    viral across TikTok, Instagram Reels and YouTube Shorts. Your first job is to
+    build the machine behind that: find the creators and communities that move culture,
+    turn what works into repeatable playbooks, and run more experiments in a week
+    than most teams run in a quarter.
+
+
+    On a Typical Day, Your Tasks May Include
+
+
+    Creator network: finding, briefing and paying creators and pages at scale, from
+    small accounts with loyal audiences to the ones that set trends, and keeping the
+    ones that deliver
+
+    Seeding: getting our products into the formats and communities where they can
+    travel, at the right moment and in the right volume
+
+    Trend spotting: catching formats and memes early and moving on them within days,
+    not weeks
+
+    Experiments: running many cheap tests every week, with clear rules for what wins
+    and what gets killed, and turning the winners into playbooks the team can repeat
+
+    New channels: finding places where attention is still cheap, from fan pages and
+    communities to platforms nobody on the team is using yet
+
+    Organic and paid together: working with our Growth Manager so organic winners
+    get scaled with paid, and what paid learns feeds back into organic
+
+    Measurement: knowing which number answers which question, for example what saves
+    and shares tell you that views do not, and what each view really costs
+
+    Tooling: building the trackers, scripts and automations you need, with platform
+    data and AI tools as your daily coworkers
+
+
+    Who You Are
+
+
+    We''re looking for a student or recent graduate who lives on the platforms and
+    wants to learn how to make content travel.
+
+
+    Typically, Your Profile Will Look Like This
+
+
+    Platform fluency: you know TikTok, Instagram Reels and YouTube Shorts well and
+    can explain why a post performs
+
+    Hands-on experience: you have grown an account, a page or a side project, or supported
+    a startup or brand on social
+
+    Creator marketing: you enjoy working with creators and have a feel for content
+    that looks native
+
+    Creativity: you bring fresh ideas and test them in a structured way
+
+    Analytical: you are comfortable with numbers and spreadsheets; SQL, Python or
+    AI tools are a plus
+
+    Pace: you thrive in a fast-paced and performance-oriented environment
+
+    A big plus: you are a creator yourself, or have run pages with a real following
+
+    Academics: pursuing or recently graduated with a degree at a top-tier university,
+    with an outstanding academic record: grades, scholarships or awards to show for
+    it
+
+
+    What Makes This Exciting
+
+
+    You own a lever the whole company feels. Every breakout you engineer shows up
+    directly in how fast we can grow, at a fraction of what paid reach would cost.
+    You''re not a cog in the machine but the captain of your own ship, rewarded for
+    performance and respected for leadership. Flat hierarchies mean that your voice
+    matters, your ideas get implemented, and your impact is immediate.
+
+
+    We pay competitive salaries and make you an owner of the business with equity.
+    We work remotely to give you complete freedom over your life, while meeting regularly
+    around the world for global offsites where we strategize, bond, and push boundaries
+    together.
+
+
+    What The Process Will Look Like
+
+
+    We hire on a rolling basis. Earliest starting date is always ASAP.
+
+
+    Once You Begin Our Process, You Can Progress From Start To Offer Within a Week,
+    Depending On How Quickly You Can Move Through Each Stage
+
+
+    Initial interview: 30-minute introductory call, getting to know you
+
+    Case interview: 90-minute case discussion, present and debate your skills
+
+    Founder interview: 90-minute interview with our CEO, going deep on all topics
+
+    Offer, contract signing and onboarding
+
+
+    Note: As we are still in stealth, you will learn more about Melotech as you progress
+    through the stages. By the end of the Founder interview, you will have a full
+    grasp of our business and the details of your role.'
+  applicants: '100'
+  company_meta:
+    size: 11-50 位员工
+    funding_text: Series A，累计融资超过 $16M（Drive Capital、Cherry Ventures、Speedinvest、Global
+      Founders Capital）
+  apply_method: linkedin
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: Melotech
+  title: Founders Associate (Intern)
+  apply_url: https://www.linkedin.com/jobs/view/4480708229/
+  source: linkedin
+  location: 远程（英国伦敦）
+  pay_text: Competitive salary + equity（页面未写具体数字）
+  sector: ai
+  company_intro: 'We create art and applications for humans to enjoy. Our work has
+    been heard, watched and loved for over 4 billion minutes worldwide.
+
+
+    More than $16m raised from Drive Capital and Europe’s leading VCs Cherry Ventures,
+    Speedinvest and Global Founders Capital.
+
+
+    Join our team of technologists, builders and creatives as we scale post-Series
+    A.'
+  description: 'Who We Are
+
+
+    Melotech is revolutionizing media and entertainment. We create art through technology
+    for humans to enjoy. In just 24 months, our work has been heard, watched and loved
+    for over 4 billion minutes worldwide.
+
+
+    Founded by entrepreneur and investor Soheil Mirpour, we are backed by top VCs
+    Cherry Ventures, Speedinvest and GFC, alongside world-class angels from firms
+    such as Spotify, Blackstone and KKR.
+
+
+    What You Will Do
+
+
+    As our Founders Associate Intern, you''ll be a right hand to our CEO and execute
+    our strategy across all topics and areas. You tackle the critical questions: Where
+    is the market going and how do we position ourselves to benefit? Which data can
+    point us into the right direction strategically? And how do we scale our internal
+    processes and systems for maximum success? Working fully autonomously alongside
+    our founder, your decisions will directly influence our company''s trajectory
+    and success. On a typical day, your tasks may include:
+
+
+    Managing high-impact projects from conception to completion across all business
+    verticals
+
+    Preparing presentations, reports, and briefing documents while tracking KPIs and
+    compiling performance updates
+
+    Conducting market, competitor, and investor research to identify growth opportunities
+    and support strategic decisions
+
+    Supporting fundraising by creating pitch materials, organizing investor outreach,
+    and maintaining partner relations
+
+    Streamlining workflows, improving operational processes, and handling recruiting
+    at scale with the help of AI
+
+    Acting as a sparring partner for the founder in prioritizing and executing strategic
+    projects across different areas of the business.
+
+
+    Who You Are
+
+
+    You''re a strategic operator with deep analytical expertise. Your strength lies
+    in translating a vision into an actionable plan while maintaining meticulous attention
+    to detail. You''ve worked directly with leadership teams to drive critical initiatives
+    and excel at communicating across engineering, product, and business functions.
+    Typically, your profile will look like this:
+
+
+    Hold a degree in Business, Economics, Mathematics, or a highly analytical field
+    from a globally top-tier university
+
+    Bring at least 1 year of proven, high-impact professional experience from elite
+    management consultancies, bulge bracket investment banks, Big Tech, leading PE/VC
+    funds, or as an early team member at venture-backed, hyper-growth startups
+
+    Demonstrate exceptional analytical and communication skills, with a track record
+    of turning complex data into clear, actionable insights that drive executive-level
+    decision-making
+
+    Are highly autonomous: you thrive when given minimal guidance and are trusted
+    to independently lead and deliver multiple strategic projects under tight deadlines
+
+    Have a clear track record of working directly with C-level executives to drive
+    measurable impact in scaling and strategy
+
+    Excel in high-pressure, performance-driven environments, consistently delivering
+    beyond expectations. High stakes, fast pace, and constant change energize you,
+    not drain you
+
+    Your colleagues consistently describe you as uncompromisingly hard-working, relentlessly
+    ambitious, and fiercely persistent – you do not stop until the result is achieved
+
+    You are obsessed with music, video, or social media. It''s part of your identity,
+    not just a hobby, and you are eager to shape the future of this industry
+
+
+    What Makes This Exciting
+
+
+    You are one of the first employees of an ambitious team, changing the world of
+    media and entertainment. Being early means every decision you make shapes our
+    trajectory. You''re not a cog in the machine but the captain of your own ship,
+    rewarded for performance and respected for leadership. Flat hierarchies mean that
+    your voice matters, your ideas get implemented, and your impact is immediate.
+
+
+    We pay competitive salaries and make you an owner of the business with equity.
+    We work remotely to give you complete freedom over your life, while meeting regularly
+    around the world for global offsites where we strategize, bond, and push boundaries
+    together.
+
+
+    What The Process Will Look Like
+
+
+    We hire on a rolling basis. Earliest starting date is always ASAP.
+
+
+    Once You Begin Our Process, You Can Progress From Start To Offer Within a Week,
+    Depending On How Quickly You Can Move Through Each Stage
+
+
+    Online assessment: Motivational questionnaire and aptitude test - are you made
+    for the job?
+
+    Initial interview: 30-minute introductory call - getting to know you
+
+    Take-home case study: Real-world project - showcase your skills and working style
+
+    Case interview: 90-minute case discussion - present and debate your results with
+    a team member
+
+    Founder interview: 90-minute interview with our CEO - going deep on all topics
+
+    Team interview: Individual or group interview with other team members - depending
+    on position
+
+    Offer, Contract signing and Onboarding
+
+
+    Note: As we are still in stealth, you will learn more about Melotech as you progress
+    through the stages. By the end of the Founder interview, you will have a full
+    grasp of our business and the details of your role.'
+  company_meta:
+    size: 11-50 位员工
+    funding_text: Series A，累计融资超过 $16M（Drive Capital、Cherry Ventures、Speedinvest、Global
+      Founders Capital）
+  apply_method: linkedin
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: MEXC
+  title: Brand Marketing Intern (品牌实习生)
+  apply_url: https://www.linkedin.com/jobs/view/4504573562/
+  source: linkedin
+  location: 远程（香港）
+  sector: web3
+  company_intro: 'Founded in 2018, MEXC is a leading global cryptocurrency exchange
+    dedicated to MEXCmize Your Opportunities. We provide a secure and user-friendly
+    platform that empowers both beginners and experienced traders to access the world
+    of digital assets with ease.
+
+    At MEXC, we make crypto simple, accessible, and rewarding. From trending token
+    listings and daily airdrops to ultra-low fees and institutional-grade security,
+    everything is designed with the user in mind.
+
+    We offer unmatched trading speed, extensive liquidity, and a wide range of assets
+    — all in one platform. Whether you''re just starting or scaling your portfolio,
+    MEXC is your trusted partner in the world of crypto.'
+  description: 'About MEXC
+
+    Founded in 2018, MEXC is a global cryptocurrency exchange serving millions of
+    users worldwide. We are committed to building a secure, efficient, and accessible
+    platform for digital asset trading.
+
+    MEXC is known for offering some of the lowest trading fees in the market, deep
+    liquidity across a wide range of assets, and fast access to trending tokens. Our
+    platform provides a comprehensive suite of services including spot trading, derivatives,
+    staking, and other digital asset products designed for both retail and institutional
+    users.
+
+    Built on high-performance infrastructure and a user-first philosophy, MEXC delivers
+    fast execution, strong market depth, and a seamless trading experience for global
+    users.
+
+    At MEXC, we believe the best platforms are built through constant improvement
+    and open collaboration. We value direct communication, practical thinking, and
+    individuals who take ownership of their ideas. Teams are encouraged to share insights,
+    challenge assumptions, and contribute to how the platform evolves.
+
+    As the digital asset industry continues to evolve, we remain focused on innovation,
+    transparency, and global expansion while building a trusted platform for the next
+    generation of financial technology.
+
+
+    Responsibilities
+
+    Assist in the planning and execution of brand marketing projects, ensuring the
+    smooth implementation of brand activities.
+
+    Conduct market research, competitor analysis, and industry trend monitoring; generate
+    actionable insights and recommendations.
+
+    Collaborate with design, social media, PR, and other teams to drive brand communication
+    initiatives.
+
+    Track project progress and coordinate resources to ensure high-quality, efficient
+    delivery.
+
+    Handle other brand-related tasks as assigned by the team.
+
+
+    Requirements
+
+    Currently pursuing a Bachelor’s degree or higher; majors in Marketing, Communications,
+    Advertising, Business, or related fields preferred.
+
+    Strong learning agility and clear logical thinking; able to quickly grasp business
+    concepts.
+
+    Strong execution skills and a high sense of responsibility; capable of driving
+    tasks independently and meeting deadlines.
+
+    Prior internship experience in marketing, branding, event planning, or new media
+    operations is a plus.
+
+
+    Why Join Us
+
+    At MEXC, we believe people do their best work when they are trusted with real
+    responsibility and given the freedom to grow.
+
+    • Ownership & Initiative – We encourage individuals to take initiative, lead projects,
+    and contribute ideas that help shape how we build and improve the platform.
+
+    • Learning Culture – We regularly organize internal training programs, knowledge-sharing
+    sessions, and learning initiatives where team members can both develop new skills
+    and share their expertise with others.
+
+    • Ideas That Matter – New ideas are welcomed and discussed openly. Team members
+    have a real voice in shaping which proposals move forward, and meaningful contributions
+    are recognized and rewarded.
+
+    • Room to Grow – As a rapidly expanding global exchange, roles evolve quickly
+    and individuals often have opportunities to expand their scope and take on greater
+    responsibilities.
+
+    • Global Collaboration – Work with colleagues across different regions and cultures
+    while contributing to a platform used by millions of users worldwide.'
+  company_meta:
+    size: 1001-5000 位员工
+  apply_method: linkedin
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: BetterPaymentNetwork
+  title: Client Onboarding Intern - (KYB / KYC / Operations)
+  apply_url: https://www.linkedin.com/jobs/view/4502317756/
+  source: linkedin
+  location: 远程（香港）
+  pay_text: Monthly internship allowance（页面未写具体数字）
+  sector: web3
+  company_intro: Better Payment Network (BPN) enables instant global payments with
+    multi-stablecoin liquidity on BNB Chain. Incubated through Binance Yzilabs.
+  description: 'This is a fully remote role
+
+
+    About the Company
+
+    Better Payment Network (BPN), Incubated through Binance Yzilabs, is a next-generation
+    stablecoin settlement network designed to power cross-border payments in emerging
+    markets.
+
+    Rather than serving consumers directly, BPN connects licensed financial institutions
+    on both sides of cross-border payments:
+
+    PSPs in markets such as Hong Kong and Singapore serving large numbers of cross-border
+    merchants;
+
+    Banks, PSPs, VASPs and stablecoin institutions in emerging markets providing local
+    collection, FX and settlement capabilities.
+
+    BPN enables businesses across cross-border e-commerce, trade, logistics and digital
+    entertainment to collect local fiat, move value globally through stablecoins,
+    and settle into their preferred currencies.
+
+    Today, BPN connects 50+ financial institutions across 20+ markets and serves thousands
+    of cross-border SMEs. https://www.bpn.finance/
+
+
+    The Role
+
+    You''ll join the team that brings new partners and clients onto the BPN network.
+    You''ll guide them from signed agreement to their first live transaction by coordinating
+    documents, compliance reviews, technical setup and internal handoffs. You''ll
+    learn how licensed payment businesses are vetted and integrated, and you''ll help
+    make that process faster and smoother.
+
+
+    Responsibilities
+
+    Coordinate end-to-end onboarding for new partners and clients, acting as a day-to-day
+    point of contact during setup
+
+    Collect, check and organise KYB documents, such as corporate docs, licences, UBO
+    information and source-of-funds evidence
+
+    Prepare onboarding packs for Compliance review and follow up on any gaps or requests
+    for more information
+
+    Work with BD, Compliance, Tech and Ops to move each case through its stages: account
+    setup, integration, testing and go-live
+
+    Keep onboarding trackers and the CRM accurate, and report weekly on pipeline status,
+    turnaround times and blockers
+
+    Draft and improve partner-facing materials such as onboarding guides, checklists,
+    FAQs and welcome kits
+
+    Spot friction in the process and suggest fixes, such as templates, automation
+    or clearer requirements
+
+
+    Skills and Experience required
+
+    Penultimate-year or final-year undergraduate, or a recent graduate, in Business,
+    Finance, Law, Economics or a related field
+
+    Highly organised, able to manage many open cases without anything slipping
+
+    Strong attention to detail, especially when reviewing documents
+
+    Clear, professional written and spoken English, comfortable dealing with external
+    partners
+
+    Confident with Excel or Google Sheets and with tracking tools
+
+    Curious about payments, fintech or crypto, and keen to learn quickly
+
+
+    Nice to Have
+
+    Exposure to KYC/KYB, client onboarding, compliance or account management
+
+    Basic understanding of stablecoins or digital payments
+
+    Experience with CRM or workflow tools (HubSpot, Salesforce, Notion, Jira)
+
+    Mandarin or another Asian language, for working with regional partners
+
+
+    What You will Get
+
+    Hands-on exposure to how cross-border payment partners are vetted and integrated
+
+    Mentorship from experienced payments, compliance and BD professionals
+
+    Real ownership of partner relationships and onboarding outcomes
+
+    Monthly internship allowance
+
+    A chance to be considered for a full-time role, based on performance'
+  applicants: '65'
+  company_meta:
+    size: 11-50 位员工
+    funding_text: Binance YZi Labs 孵化
+    site: https://www.bpn.finance/
+  apply_method: linkedin
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: 上海创拾觅深智能科技
+  title: AI运营实习生（外贸智能体/海外社媒/GEO）
+  apply_url: https://www.zhipin.com/job_detail/cacc02a73e05430d0n1_0tu1FlpX.html
+  source: boss
+  location: 上海
+  pay_text: 150-200元/天
+  sector: ai
+  company_intro: '创拾觅深（Transmission）是一家面向全球采销的AI智能体供应商，8月受青浦科创集团邀请入驻甲骨文AI创智中心
+
+
+    面向中国企业，针对制造型企业“找客难、找客贵”痛点提供销售智能体服务，智能驱动赋能销售增长。
+
+
+    团队长期深耕跨境采购对接，具备丰富的国际贸易实战经验。公司曾协助葡萄牙最大电力公司 EDP 对接中国供应商；获葡萄牙商会 CCILC 委任为采购顾问；担任西班牙
+    Extremadura 州采购顾问；9月受邀参加 ASEAN Innovation Summit，分享 AI 技术在跨境贸易中的应用。'
+  description: '150-200元/天 上海 3天/周 3个月 本科
+
+
+    紧贴「AI + 外贸出海 + GEO」前沿赛道，直接参与真实商业项目交付，与中外团队并肩工作，表现优秀提供长期发展/转正机会。
+
+    岗位职责：
+
+    参与公司 AI 外贸智能体的日常使用、场景落地及客户交付全流程；
+
+    参与海外社交媒体账号（LinkedIn/TikTok/IG/YouTube 等）的内容策划、日常运营及数据复盘；
+
+    学习并深度参与 GEO（生成式引擎优化）项目的实操落地与效果追踪；
+
+    协助搭建并持续维护公司海外品牌形象及对外内容资产；
+
+    协助完成海外客户的基础商务沟通、需求收集与信息整理；
+
+    配合团队完成其他业务推进及合理的工作安排。
+
+    任职要求：
+
+    本科及以上学历在读，专业不限；
+
+    职业形象得体，沟通表达自然清晰，具备良好的团队协作意识；
+
+    英语能作为日常工作语言者优先（公司设有外籍团队，日常有跨文化协作环境）；
+
+    对 AI 应用、海外市场、外贸出海或品牌运营有浓厚兴趣，学习能力与执行力强；
+
+    做事积极主动，对个人职业发展有清晰规划，愿意真正投入一线业务实操；
+
+    能够稳定在上海线下完成实习工作，并有长期在上海 AI 行业发展的意愿。
+
+    你将获得：
+
+    AI 外贸智能体、海外社媒、GEO 及海外品牌建设的一线核心实操经验，拒绝纯打杂；
+
+    与中外多元化团队深度共事的机会，快速提升跨文化协作与国际化视野；
+
+    完善的实战带教机制，表现优秀者可获得长期发展及转正机会；
+
+
+    工作地址：上海青浦区首位-T11号楼3楼甲骨文AI创智中心'
+  company_meta:
+    size: 0-20人
+    funding_text: 未融资
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 群核科技
+  title: AI增长运营实习生（AI产品 AI视频 3D）
+  apply_url: https://www.zhipin.com/job_detail/1021d199cb77c13e0n143Nu4E1pU.html
+  source: boss
+  location: 杭州
+  pay_text: 200-250元/天
+  sector: ai
+  company_intro: 群核科技是全球领先的空间智能服务提供商，致力于推动人工智能加速进入物理世界。公司围绕空间智能相关技术构建了“空间编辑工具-空间数据-空间大模型”的业务飞轮，技术和产品被广泛应用于空间设计、3D内容创作、电商广告营销生成、文化遗产保护、工业数字孪生及智能体训练等千行百业。公司旗下产品酷家乐及其海外版Coohom服务全球200多个国家和地区，已是全球最大空间设计平台。
+  description: '200-250元/天 杭州 4天/周 3个月 本科
+
+
+    岗位职责：
+
+    根据项目进展，参与LuxReal 、3D 生成相关模型与产品的用户研究、运营和增长探索。
+
+    1. 用户运营与社群：找到用户，理解需求
+
+    - 跟进共创团队与核心用户合作，收集、整理一手反馈，推动产品体验改进。
+
+    - 维护用户社群，解答日常问题，识别高价值用户与典型使用场景。
+
+    - 了解 AI 视频与 3D 创作者的工作流程，发现影响用户使用和留存的关键问题。
+
+    2. 活动与内容运营：让产品被看见、被用起来
+
+    - 参与创作者激励、作品征集等活动，从策划、规则制定到执行与复盘。
+
+    - 配合新功能发布、用户等项目，完成内容物料、用户沟通与活动落地。
+
+    - 挖掘用户案例与优秀作品，把产品能力转化为用户看得懂、愿意尝试的内容。
+
+    3. 产品增长：用反馈和数据验证想法
+
+    - 参与新用户引导与激活策略优化，帮助用户更快完成首次创作。
+
+    - 跟进新功能上线的运营准备，包括文案、使用教程与用户引导。
+
+    - 结合用户反馈与行为数据，提出增长假设，参与实验执行和效果复盘。
+
+    实习要求：
+
+    本科及以上学历，2028、2029、2030在校生，稳定实习3个月及以上。
+
+    我们希望你：
+
+    - 对 AI 产品与内容创作有兴趣，愿意主动体验 AI 视频、3D 生成等新工具。
+
+    - 熟悉小红书、抖音、B站等内容平台，能判断什么内容对目标用户有吸引力。
+
+    - 逻辑清晰，能把零散的用户反馈与数据整理成结论和行动建议。
+
+    - 主动、靠谱，遇到不熟悉的问题愿意研究，也能把事情跟进到结果。
+
+    加分项：
+
+    - 有创作者社群、校园社群或线上活动运营经验。
+
+    - 使用过 AI 视频或 3D 生成工具，有自己的作品或体验总结。
+
+    - 做过内容账号、用户研究或增长实验，能讲清楚自己的做法与结果。
+
+    你能获得什么：
+
+    - 接触 AI 视频与 3D 生成产品的真实用户，理解专业创作者的需求与工作方式。
+
+    - 参与从 0 到 1 的增长实验，从提出想法到落地验证，看到自己的工作如何影响产品。
+
+    - 在用户运营、内容活动与产品增长中积累可展示的项目经验。
+
+    - 群核科技实习证明及转正机会。
+
+
+    工作地址：杭州拱墅区莱茵矩阵国际-1号楼11楼'
+  company_meta:
+    size: 1000-9999人
+    funding_text: 已上市
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 真景科技
+  title: 海外用户增长（实习生）
+  apply_url: https://www.zhipin.com/job_detail/cbbb2a76acf130ef0n153Ni1GFVU.html
+  source: boss
+  location: 深圳
+  pay_text: 180-220元/天
+  sector: ai
+  company_intro: '【关于我们】
+
+    厦门真景科技有限公司成立于2020年，我们致力于为合作伙伴提供顶尖可靠的计算摄影、模式识别等解决方案，及计算机视觉技术在消费场景的应用，是一家在计算机视觉领域快速成长的人工智能企业。目前公司已经完成两轮融资，两轮投资者来自于著名天使投资人Ruby以及由阿里巴巴联合创始人吴泳铭先生创立的
+    Vision+。
+
+    【我们的团队】
+
+    我们的团队是由一群年轻、有趣、有抱负的伙伴组成。2020年4月成立至今，团队规模600余人，其中技术研发人员占比70%以上，他们中有很多曾经任职于互联网头部大厂并且还是开源代码贡献者，人才密集度高。
+
+    【我们的福利】
+
+    薪酬待遇：市场竞争力的薪资+丰厚年终奖+六险一金
+
+    舒适环境：升降办公桌+人体工学椅+无敌海景+全体配置MacBook
+
+    员工福利：地铁接驳车+运动社团+不限量零食+年度体检+不定期下午茶
+
+    如果你也聪明有趣并致力于在计算机视觉领域做出炫酷的事情，非常欢迎你的加入！'
+  description: "180-220元/天 深圳 4天/周 3个月 本科\n\n【岗位职责】\n1、达人挖掘 & 初筛：根据推广主题在海外社媒找适配创作者，分析账号风格、受众、数据、评论，整理达人清单并写推荐理由\n\
+    2、活动执行：协助达人邀约、输出合作需求、跟进内容草稿与发布排期，跟踪上线内容数据，支持功能推广、照片挑战赛等 UGC 活动\n3、趋势调研：持续追踪北美流行修图风格、滤镜、拍摄玩法，收集热门素材，输出趋势给到团队用于达人合作策划\n\
+    4、协助优化AI达人筛选流程：测试检索关键词、标签，校验 AI 推荐账号，标注筛选原因，提升达人挖掘效率\n【任职要求】\n1、本科及以上学历，英语能作为工作语言【MUST】，可以接受英文面试\n\
+    2、喜欢拍照、手机修图，愿意尝试不同滤镜和画面风格，能从色调、光影分析内容优劣\n3、熟悉北美 TikTok/IG 等社媒，经常刷海外创作者，具备独立内容判断能力\n\
+    4、英文读写顺畅，看得懂海外短视频文案、评论，可撰写简洁自然的英文达人邀约消息\n5、做事细心、主动跟进，擅长整理台账、同步进度，沟通意识强\n 【加分项】：\n\
+    1、有海外网红营销/社媒/UGC 项目经验；\n2、欧美留学/生活经历；\n3、独立运营过海外社媒账号，能提供自己分析海外内容的案例\n\n工作地址：深圳南山区中国储能大厦9楼"
+  company_meta:
+    size: 500-999人
+    funding_text: 不需要融资（公司介绍：已完成两轮融资，投资方 Ruby、Vision+）
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 杭州巴克熊信息科技
+  title: 【招实习生】AI方向｜海外内容运营
+  apply_url: https://www.zhipin.com/job_detail/157a52e7eb482fc60nNz3du4GFVS.html
+  source: boss
+  location: 杭州
+  pay_text: 100-150元/天
+  sector: ai
+  company_intro: 我们是一支面向全球市场的年轻AI团队，专注于海外原创内容生产和全球化流量增长。团队扁平、沟通直接，成员以年轻人为主。（Boss 页面没有单独的公司介绍，取自职位描述；公司成立于
+    2022-09-14）
+  description: '100-150元/天 杭州 5天/周 6个月 本科
+
+
+    不接受居家办公
+
+    接受无内容运营经验
+
+    如果你希望在毕业前就把 AI、英文内容和 SEO 真正做进项目里，这份实习会让你比只停留在课堂和工具体验阶段的同龄人，更早积累海外内容运营的实战经验。
+
+    你会参与英文内容从资料理解、AI辅助写作、人工修改、SEO发布到基础数据观察的完整流程。我们不要求你入职前什么都会，但希望你愿意动手、接受反馈，并把学到的方法真正用到工作中。
+
+    我们是一支面向全球市场的年轻AI团队，专注于海外原创内容生产和全球化流量增长。团队扁平、沟通直接，成员以年轻人为主。
+
+    你会边做边学什么？
+
+    - AI内容生产： 学习围绕选题和资料使用AI工具生成、改写和优化英文内容，而不是直接复制AI输出。
+
+    - 英文内容判断： 学习检查文章结构、英文表达和信息完整性，判断一篇内容是否自然、准确、好读。
+
+    - SEO内容发布： 按照SOP完成标题、Slug、内链、图片和排版，了解英文内容从制作到发布的完整流程。
+
+    - 内容质量管理： 整理素材、维护模板和发布记录，养成对文字、格式、链接和任务进度负责的工作习惯。
+
+    - 基础数据观察： 熟悉日常工作后，逐步接触文章收录和流量数据，理解内容与搜索表现之间的关系。
+
+    我们希望你是
+
+    - 英语基础过关： 能阅读英文资料，具备基础英文写作和修改能力。有二外小语种、英语专八、有海外学习或生活经历是加分项，但不是硬性条件。
+
+    - 真正使用过AI： 不要求掌握复杂技术，但希望你使用过ChatGPT等工具，并愿意研究如何提高内容质量和工作效率。
+
+    - 靠谱细心： 能够按照流程完成工作，遇到问题及时反馈，不敷衍交付。
+
+    - 愿意接受反馈： 没有相关实习经历也可以，但需要持续学习、主动修改，并对最终交付质量负责。
+
+    - 专业不限： 在校生均可投递，计算机相关专业优先；掌握第二外语是加分项。
+
+    实习安排（请确认后再投递）
+
+    - 工作地点： 杭州余杭区IT公园，线下坐班。
+
+    - 每周到岗： 每周至少到岗4天，能够稳定到岗5天者优先。
+
+    - 实习周期： 连续实习至少3个月，能够稳定实习6个月及以上者优先。
+
+    - 工作时间： 常规工作时间为9:30-18:30，中午休息1小时，支持弹性上班。
+
+    - 休息安排： 双休，国家法定节假日正常休息。
+
+    - 出勤要求： 请在投递前确认课程、考试和其他时间安排。无法达到最低到岗天数，或预计会频繁临时请假、难以保持稳定出勤者，暂不建议投递。
+
+    实习证明
+
+    连续实习满3个月，按照双方确认的排班完成出勤，无无故缺勤，并且工作交付质量达到岗位要求后，可根据实际实习情况开具实习证明。
+
+    实习证明不是“待满3个月自动获得”。实习时长、出勤情况和工作质量会共同作为开具依据；未达到约定出勤或质量要求的，不承诺开具。
+
+    我们提供什么？
+
+    - SOP带教： 从AI内容生产、英文修改到SEO发布，提供清晰流程和实际反馈。
+
+    - AI工具支持： 公司提供ChatGPT、Codex等原生AI工具的使用支持。
+
+    - 真实业务项目： 参与实际的海外英文内容生产和SEO发布，不是简单复制粘贴。
+
+    - 年轻团队： 团队成员以年轻人为主，沟通直接、协作简单。
+
+    - 工作方式： 结果导向，不搞形式主义，也不需要表演式加班。
+
+
+    工作地址：杭州余杭区It公园-19栋1809'
+  company_meta:
+    size: 20-99人
+    funding_text: 不需要融资
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 天予时至（Ambi）
+  title: 海外增长运营实习生
+  apply_url: https://www.zhipin.com/job_detail/43a92c26f73dee8e0n183Nm0EVpZ.html
+  source: boss
+  location: 北京
+  pay_text: 200-300元/天
+  sector: ai
+  company_intro: 'Ambi 的诞生，始于一个我们无法忽视的矛盾。
+
+    人工智能正变得愈发强大，而人与智能之间的协作却没有因此变得更简单。从一个想法出现，到方向逐渐清晰，再到采取下一步行动，本应是一个连贯的过程，可一旦开始使用
+    AI，人的思路就被打断了——打开 AI 工具、写提示词、补充上下文、解释当前情况，再反复确认 AI 是否已经理解。
+
+    如今的智能已经足够强大，真正的问题在于交互方式。
+
+    我们相信，智能在人们产生意图的那一刻就该在场。当人不得不重新解释当下的背景和上下文时，这一刻本身已经过去。生活和工作从来不是按部就班地展开。很多决策，在一次交谈中就产生；很多灵感，在还未成形的时候，就值得被捕捉；事情的轻重缓急，也会随着上下文变化而不断变化。真正重要的信息，往往在成为明确指令之前，就已经出现。
+
+    正因如此，我们围绕「始终在场」打造了 Ambi。
+
+    Ambi 是一种在场式智能，将可穿戴硬件、移动软件与云端智能整合为一个统一系统。它能始终在场，理解上下文，让智能融入生活。在真正重要的时刻，记住、理解并提供帮助。
+
+    Ambi 为那些依然坚持判断、持续创造，并主动塑造未来的人而生。'
+  description: '200-300元/天 北京 4天/周 3个月 本科
+
+
+    职位标签：用户运营、拍摄剪辑、有新媒体运营经验、3C数码、活动策划、Instagram、达人合作、TikTok、电商平台、Facebook、YouTube、创意策划
+
+
+    关于我们
+
+    Ambi 是一款面向海外市场的 AI 实时沟通助手，帮助用户在会议、职场及日常交流中读懂言外之意、理清分歧、应对突发提问，做出更好的回应。
+
+    我们正在搭建 TikTok 和 Instagram 海外内容矩阵，探索 AI 短剧、影视二创、名人采访、海外热点等内容形式，希望找到对海外互联网感兴趣、有创意、喜欢折腾
+    AI 的同学。
+
+    岗位职责
+
+    负责 TikTok、Instagram 海外矩阵账号的日常运营，包括选题策划、内容制作、视频发布及数据复盘。
+
+    AI 原创短剧制作，围绕职场、生活、恋爱等场景，使用 AI 工具完成剧本创作、人物设计、分镜生成、视频制作及后期剪辑。
+
+    海外热门视频二创，挖掘欧美影视剧、明星采访、新闻热点、恋综真人秀等优质素材，筛选具有传播潜力的片段，完成创意剪辑及产品植入。
+
+    持续关注海外社交媒体热点、热门梗及爆款视频，研究对标账号，拆解爆款内容的选题、节奏和表现形式。
+
+    根据播放量、完播率、互动率及产品转化数据，持续优化内容方向，参与账号从 0 到 1 的增长。
+
+    探索 AI Agent、视频生成及自动化工具在内容生产中的应用，提高视频制作效率。
+
+    任职要求
+
+    本科及以上在校生，专业不限，能够在北京线下办公。
+
+    英语读写能力良好，能够独立理解英文视频内容、英文字幕及海外用户评论。
+
+    熟悉 TikTok、Instagram、YouTube 等海外社交平台，对欧美文化、海外热点及流行趋势有一定了解。
+
+    熟练使用剪映、CapCut、Premiere 等至少一种视频剪辑工具，具备基本的审美和剪辑节奏感。
+
+    对 AI 工具有浓厚兴趣，愿意主动学习和尝试新的 AI 产品及创作方式。
+
+    有网感、有脑洞，能够判断什么样的内容有趣、什么样的开头能留住用户。
+
+    执行力强，有较好的自驱力和时间管理能力，能够适应多账号、高频次的内容生产节奏。
+
+    加分项
+
+    有 TikTok、Instagram、YouTube 或国内短视频账号运营经验。
+
+    有个人自媒体账号、爆款视频或独立起号经历。
+
+    熟悉 ChatGPT、Claude、Codex、Seedance、可灵、Veo 等 AI 工具。
+
+    你将获得
+
+    深度参与一款海外 AI 产品的市场推广及用户增长。
+
+    独立负责海外社媒账号，积累从 0 到 1 的实操经验。
+
+    系统学习 AI 视频生产、海外内容营销、爆款分析及数据驱动的运营方法。
+
+    有机会尝试前沿 AI 工具和自动化工作流，拥有较大的创意发挥空间。
+
+    投递方式
+
+    请附上个人简历、可到岗时间、每周可出勤天数及预计实习时长。如有个人运营账号、视频剪辑作品或 AI 创作作品，欢迎一并提交。
+
+
+    工作地址：北京海淀区盈立方赋能中心盈立方'
+  company_meta:
+    size: 20-99人
+    funding_text: 天使轮
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 拓扑灵犀
+  title: 海外增长运营实习生（KOL/SEO/社媒方向）
+  apply_url: https://www.zhipin.com/job_detail/cd03fb2e270ce0aa0nB42ty-EVFS.html
+  source: boss
+  location: 杭州
+  pay_text: 300-350元/天
+  sector: ai
+  company_intro: '我们是一家专注 AI Agent 技术创新的明星创业公司，使命是用 AI 以简单方法解决复杂问题。目前产品致力于构建面向海外市场的
+    AI 驱动高价值人群智能匹配平台。
+
+    我们的核心创始团队来自 Deepseek、微软研究院、上海 AI Lab、字节跳动等顶尖机构，拥有千亿级大模型研发成功经验；团队 base 杭州西溪（毗邻浙大紫金港校区，近西溪银泰南侧），规模精悍（10
+    + 人），成员均来自国内外头部科技公司与顶尖实验室，技术人才密度行业领先。
+
+    公司刚完成顶级美元机构领投的天使轮融资（国内 Top 级机构跟投），是近半年 AI Agent 赛道天使轮融资额最高的初创企业之一。我们崇尚极客文化，管理扁平高效，鼓励创新突破，为成员提供行业顶配现金薪资与高价值期权激励。'
+  description: '300-350元/天 杭州 4天/周 4个月 本科
+
+
+    职位标签：Facebook/Instagram或其他社交媒体、海外社交媒体营销推广经验、Youtube或其他视频网站、文案撰写能力、Google或其他搜索引擎、海外网站账号运营/投放、企业网站运营/SEO、英语可作为工作语言、互联网/科技、SEO、Tik
+    Tok或其他短视频应用、Blog
+
+
+    这是一个偏出海增长的岗位，你会接触到海外 KOL 运营、SEO 内容、社媒内容运营等真实增长工作，不是简单打杂，而是会参与从内容策划、渠道执行到效果复盘的完整流程。
+
+    你会做什么
+
+    主要包括：
+
+    1. 海外 KOL 运营
+
+    寻找和筛选适合合作的海外创作者，跟进沟通、内容排期和数据整理。
+
+    2. SEO 内容运营
+
+    参与英文内容选题、关键词整理、内容发布和基础数据追踪。
+
+    3. 海外社媒内容运营
+
+    协助 Twitter / LinkedIn 等平台的内容策划、发布和互动维护。
+
+    4. 增长数据整理
+
+    跟踪内容曝光、点击、注册等基础数据，帮助团队判断哪些方向值得继续投入。
+
+
+    工作地址：杭州西湖区云起·西溪谷国际商务中心F座'
+  company_meta:
+    size: 0-20人
+    funding_text: 天使轮
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 未然共识
+  title: AI内容创作实习生（线下+线上）
+  apply_url: https://www.zhipin.com/job_detail/b548244ce78d64670nN70t-1FVpV.html
+  source: boss
+  location: 深圳（3天线下+2天线上）
+  pay_text: 150-200元/天
+  sector: ai
+  company_intro: '我们是一家 AI 创业公司，专注于 AI 在真实业务场景中的落地应用。
+
+    核心团队来自字节，具备成功创业经验，曾打造千万级 DAU 产品，是国内少数在欧美核心市场成功搭建过千万级产品内容生态的团队。团队目前有30多名成员。
+
+    目前已获头部美元基金多轮融资。
+
+    团队正处于高速成长阶段——这是一个产品、团队与组织从 0 到 1 的关键时间窗口。很多事情还没有标准答案，但每一个决策，都在真实影响公司的未来走向。
+
+    在这样的阶段，我们正在持续寻找优秀的早期成员。我们期待你不仅能把事情做好，也愿意参与一起把一套真正可规模化的体系搭建起来。'
+  description: '150-200元/天 深圳 5天/周 6个月 本科
+
+
+    线下+远程办公
+
+    接受无内容运营经验
+
+    我们是一家Al创业公司，专注于AI在真实业务场景中的落地应用。核心团队均来自字节，具备成功创业经验，曾打造千万级DAU产品，是国内少数且唯一在欧美核心国家成功搭建过千万级产品内容生态的团队。公司已获得头部美元基金投资，目前仍在持续融资中，团队正处于快速成长阶段。
+
+    岗位职责：
+
+    1. 使用 ComfyUI 等 AI 工作流工具，进行图像/视频等 AIGC 内容生成与基础调优。
+
+    2. 根据内容需求批量生产 AI 模板，协助完成内容测试、筛选与优化。
+
+    3. 协助 AI 内容在产品内/平台侧的上线、整理与基础配置工作。
+
+    4. 配合团队进行内容复盘，总结有效 Prompt、风格与生产方法，并持续优化内容生产流程。
+
+    5. 探索 AI Coding / Vibe Coding 等方式，使用编程工具或 AI Coding 工具解决实际问题，提升内容生产、工作流搭建及批量处理效率。
+
+    6. 结合 AI 工作流与代码能力，尝试将重复性的内容生产、素材处理、Prompt 测试等工作进行自动化。
+
+    任职要求
+
+    1. 专业背景不限但相关专业优先：艺术设计、动画视觉、数字媒体、网络与新媒体、计算机科学与技术、软件工程、人工智能等专业优先；具备设计或编程基础者均欢迎。
+
+    2. 对内容高度敏感，了解欧美主流流行文化，是 Instagram / TikTok 的深度用户
+
+    3. 对 AI 生成内容有强烈兴趣，愿意学习并熟练使用 ComfyUI 等节点式 AI 工具；有 AIGC、ComfyUI、Stable Diffusion
+    等相关经验者优先。
+
+    4. 英语读写能力过关，能够理解英文需求、Prompt、技术资料及海外内容趋势。
+
+    5. 学习能力强，对新模型、新工具、新玩法保持敏感，能够快速上手新的 AI 工具与工作流。
+
+    6. 执行力强、效率高，能够适应初创团队的快节奏与多任务并行。
+
+    加分项
+
+    - 有 AIGC 项目、AI 绘画 / AI 视频相关经验并有良好的AI审美基础，有设计基础 或
+
+    - 具备 AI Coding / Vibe Coding 基础，熟悉 Cursor、Claude Code、ChatGPT 等 AI 编程工具，能够通过简单编程解决实际问题、提升内容生产效率
+
+    你将获得
+
+    - 直接参与海外 AIGC 产品内容生产链路的机会
+
+    - 快速提升 AI 内容审美、prompt 与工业化生产能力
+
+    - 扁平化沟通、真实参与决策的初创环境
+
+    - 表现优秀者可转正 / 长期合作
+
+    工作模式：3天线下+2天线上，双休
+
+    ps：原则上优先推进能够线下到岗5天的同学，考虑很多同学还没结课，工作模式会协商调整为：线下+线上的模式
+
+
+    工作地址：深圳南山区海信南方大厦2701A'
+  company_meta:
+    size: 0-20人
+    funding_text: 天使轮（公司介绍：已获头部美元基金多轮融资）
+  apply_method: boss
+  verified_at: '2026-12-21'
+  is_remote: true
+- company: 凌星无界
+  title: AI 产品与运营实习生
+  apply_url: https://www.zhipin.com/job_detail/298e9cc22fbf53fa0n1_09m4F1dQ.html
+  source: boss
+  location: 杭州
+  pay_text: 120-150元/天
+  sector: ai
+  company_intro: 我们是一家 AI Native（AI 原生）创业公司，正在探索 AI 时代全新的产品形态、工作方式与组织模式。（Boss 页面没有单独的公司介绍，取自职位描述；公司成立于
+    2026-09-23）
+  description: '120-150元/天 杭州 6天/周 6个月 本科
+
+
+    关于我们：
+
+    我们是一家 AI Native（AI 原生）创业公司，正在探索 AI 时代全新的产品形态、工作方式与组织模式。
+
+    我们相信，借助 AI，一个具备独立思考能力、学习能力和创造力的人，能够完成过去需要一个团队才能完成的事情。
+
+    在这里，你将获得：
+
+    1、充足的 AI 算力与资源支持：提供丰富的模型调用资源和前沿 AI 工具，让你充分探索、实验和创造。
+
+    2、前沿的 AI 工作环境：深度使用 ChatGPT、Claude、Codex 、Antigravity等工具，探索 AI 编程、智能体及自动化工作流。
+
+    3、完整的创业实践机会：参与 AI 产品从需求分析、产品设计到市场推广、商业变现的全过程。
+
+    4、跨领域的成长机会：接触产品、技术、运营、商业等多个领域，探索自己的能力边界。
+
+    5、充分的自主创造空间：你的想法有机会真正落地，成为用户使用的产品。
+
+    6、开放扁平的团队氛围，充分的指导与反馈，表现优秀者可转正。
+
+    岗位职责：
+
+    1、参与 AI 产品的需求调研、产品设计、测试及迭代。
+
+    2、学习和探索前沿 AI 工具，尝试解决实际业务问题。
+
+    3、参与行业研究、产品运营、内容策划及用户增长。
+
+    4、根据个人兴趣与特长，逐步独立负责具体项目。
+
+    我们希望你：
+
+    1、本科大三或大四在读，专业不限，能够长期稳定实习。
+
+    2、真诚、正直、善良，有责任心，值得信赖。
+
+    3、有较强的自主性和内在驱动力，愿意主动探索、解决问题。
+
+    4、有悟性，对世界保持好奇，享受学习和成长的过程。
+
+    5、有独立思考能力，同时保持开放与谦逊，愿意接受反馈。
+
+    6、做事踏实，有韧性，愿意为自己认定的事情持续投入。
+
+    写在最后：
+
+    我们对你的专业技能、技术基础和过往实习经验没有硬性要求。
+
+    不会编程、没做过产品、不了解运营，甚至还没有深入接触过 AI，都没有关系。
+
+    我们更看重你的品性、悟性、自驱力，以及你对待学习、做事和成长的态度。
+
+    只要你愿意学、愿意思考、愿意动手实践，我们愿意投入时间和资源，一起成长。
+
+
+    工作地址：杭州余杭区阿里中心·未科'
+  company_meta:
+    size: 0-20人
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 面壁智能
+  title: AI 产品实习生
+  apply_url: https://www.zhipin.com/job_detail/530429586adfd9bd0n1-3dq5EFVZ.html
+  source: boss
+  location: 北京
+  pay_text: 200-230元/天
+  sector: ai
+  company_intro: 面壁智能（Boss 页面没有公司介绍文字；公司成立于 2022-08-12，行业：人工智能，500-999人）
+  description: '200-230元/天 北京 4天/周 6个月 本科
+
+
+    职位描述
+
+    你将加入 Infra 团队，参与公司 AI 平台建设，经历用户调研、需求定义、方案设计、上线验证与复盘。我们的目标是把大模型能力变成可靠、可度量、易使用的平台服务。
+
+    你将参与
+
+    - 负责 MaaS 平台的产品设计与智能体搭建，围绕模型接入、模型服务、模型网关、权限与配额等场景定义产品方案；根据项目需要，有机会参与标注、推理、评测平台等相关产品设计和智能体搭建。
+
+    - 与研发、算法、运营同学协作，跟进需求落地，参与功能验收、上线复盘和问题闭环。
+
+    - 分析使用数据、用户反馈和典型案例，提出体验优化建议，并形成可执行的产品迭代方案。
+
+    - 关注 AI 产品的能力边界、权限安全、成本与效果，帮助用户更清楚地理解和使用平台能力。
+
+    职位要求
+
+    - 本科及以上学历在读，计算机、数据等相关专业优先，每周可实习 4 天及以上，连续 3 个月及以上；
+
+    - 能独立搭建至少一个智能体场景，并清楚说明目标、工作流、工具或模型选择、效果与限制；
+
+    - 愿意理解 API、权限、日志、指标等平台产品基础概念，并能把技术能力翻译为用户价值；
+
+    - 沟通主动，能够与研发、算法、运营协作并推进事项闭环。
+
+    加分项
+
+    - 有 AI 产品、中后台产品、开发者工具或平台工具的实习 / 项目经验。
+
+
+    工作地址：北京海淀区科建大厦4f'
+  company_meta:
+    size: 500-999人
+  apply_method: boss
+  verified_at: '2026-12-21'
+- company: 北京小小寰宇科技
+  title: AI产品运营实习生
+  apply_url: https://www.zhipin.com/job_detail/a70ed2cb8956f5bf0nN-2t27GVFW.html
+  source: boss
+  location: 北京
+  pay_text: 200-300元/天
+  sector: ai
+  company_intro: '小小寰宇专注于 AI 原生产品的研发与商业化探索，核心方向是让个人创业者和小团队拥有更完整的产品创造能力。
+
+    公司旗下产品 Soloop 面向 solo founder、独立开发者和小型创业团队，围绕产品构建、用户反馈、增长验证和商业化转化，帮助用户从一个初始想法出发，逐步完成
+    MVP、产品迭代、用户触达与收入验证。
+
+    小小寰宇相信，AI 不只是提高开发效率的工具，更会改变产品从诞生到增长的方式。我们希望把原本需要产品、工程、增长、用研共同完成的复杂流程，压缩进更轻、更快、更连续的智能工作流里，让更多有洞察、有经验、有行动力的人，可以独立启动并经营自己的软件业务。'
+  description: '200-300元/天 北京 5天/周 3个月 本科
+
+
+    AI产品运营实习生
+
+    一、关于小小科技：
+
+    小小科技是一家AI应用创业公司，核心团队来自清华、NUS等高校和多家AI大厂，致力于通过AI应用让人的生活更便利、更幸福。公司已获得多家知名机构数百万美元投资，base北京AI原点社区。
+
+    二、在这个岗位你会负责什么：
+
+    1. 负责抖音、小红书等账号的日常运营，包括选题排期、内容发布、评论互动和素材管理，保持稳定更新。
+
+    2. 在 Token Maxxing 支持下，亲手把创意做成可发布的全模态内容，积累可复用的素材与剪辑模板，把有效的内容做成系列，并持续尝试新的选题。
+
+    3. 跟踪播放、互动和有效咨询等数据，测试标题、封面与发布节奏，通过复盘持续优化推广效果。跟进内容带来的产品访问与试用。
+
+    4. 参与调研和试用多种类的AI产品。
+
+    三、我们希望你是：
+
+    1. 在校生，专业不限；熟悉抖音或小红书，文字表达清楚，能解释一项AI产品为什么吸引人、如何改进。
+
+    2. 对 AI 产品和独立创业有兴趣，有持续的创作兴趣和基本审美，能把产品信息写成结构清楚、具体有趣的脚本。
+
+    3. 主动、细心、靠谱，使用过AI工具辅助创作或开发，并能够根据数据和反馈持续调整工作。
+
+    4. 加分项：在账号增长、用户洞察或AI工作流中有任一突出能力，能展示案例和本人贡献。
+
+    投递时请附 2–3 条你最有代表性的作品，说明本人负责的环节、发布平台及传播数据，并注明是否有投放。选一条简述选题思路、做过的调整和结果。
+
+    四、工作安排和收获
+
+    - 北京海淀AI原点社区线下办公，不支持长期远程。每周 5 天，至少连续实习 3 个月。不打卡。
+
+    - Token Maxxing 福利：提供足量的 GPT、Codex、Claude 等工作所需的 AI 工具和 Token 支持。
+
+    - 你将收获：合伙人直接带教，高创作自主权，前沿AI工作流与陡峭的成长路径，有机会转为AI产品经理岗。
+
+
+    工作地址：北京海淀区AI原点社区C座214'
+  company_meta:
+    size: 0-20人
+    funding_text: 天使轮（职位描述：已获多家知名机构数百万美元投资）
+  apply_method: boss
+  verified_at: '2026-12-21'
