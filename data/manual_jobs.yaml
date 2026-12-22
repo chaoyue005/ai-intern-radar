@@ -1339,7 +1339,7 @@
   company_meta:
     funding_text: 未融资
   apply_method: nowcoder
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: 脉脉（北京淘友天下技术有限公司）
   title: AI 内容策划与内容运营实习生(A177275)
   apply_url: https://www.nowcoder.com/jobs/detail/465648
@@ -1403,7 +1403,7 @@
     funding_text: D轮及以上
     site: https://maimai.cn
   apply_method: nowcoder
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-22'
 - company: 同花顺
   title: AI产品增长团队产品运营实习生
   apply_url: https://www.nowcoder.com/jobs/detail/463985
@@ -1461,7 +1461,7 @@
     funding_text: 已上市
     site: https://www.10jqka.com.cn
   apply_method: nowcoder
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-22'
 - company: 构知智能（AlphaTest）
   title: AI海外增长和社媒运营实习生
   apply_url: https://www.nowcoder.com/jobs/detail/458699
@@ -1542,7 +1542,7 @@
   company_meta:
     funding_text: 未融资
   apply_method: nowcoder
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: The Spartan Group
   title: Analyst Intern (Market Neutral Fund)
   apply_url: https://jobs.spartangroup.io/companies/the-spartan-group/jobs/100576887-analyst-intern-market-neutral-fund
@@ -3801,7 +3801,7 @@
   company_intro: Boss直聘公司信息：C轮/100-499人。
   description: 负责 AI 自律类产品的 UGC / KOL 运营：寻找并维护创作者，建联、谈合作、审内容、跟发布、看结果。0 经验可，看重自驱、流量感、结果导向。
   apply_method: boss
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: 即刻
   title: 海外用户增长实习生
   apply_url: https://www.zhipin.com/job_detail/89e58ef77b1cf5ed0n172tS1GFtQ.html
@@ -3873,7 +3873,7 @@
   company_intro: Boss直聘公司信息：A轮/100-499人。
   description: 用 WebDev / AI 辅助开发工具制作高质量网页与应用模板（官网、Landing Page、作品集等），参与制定模板规范，建设模板生态；另含商业化相关研究。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-22'
 - company: BOSS直聘
   title: AI产品经理实习生（看准 App）
   apply_url: https://www.zhipin.com/job_detail/395999efba84636d03d62N66GFtT.html
@@ -4058,7 +4058,7 @@
   company_intro: Boss直聘公司信息：B轮/100-499人。
   description: 梳理用户旅程，识别体验问题和增长机会；参与商业化策略；追踪海内外 AI 产品动态，输出竞品分析和专题研究；写 PRD 并推进落地。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-22'
 - company: 爱诗科技 PixVerse
   title: 海外增长运营实习生
   apply_url: https://www.zhipin.com/job_detail/e61ae1084998dc100nxy3ty0FFdW.html
@@ -4128,7 +4128,7 @@
   company_intro: Boss直聘公司信息：100-499人。
   description: 深入硅谷 AI 社区，与当地创业公司、大型科技公司建立商务联系；挖掘客户需求、推动合作；收集分析硅谷 AI 市场动态；代表公司参加活动。
   apply_method: boss
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-22'
 - company: MiniMax
   title: 海外市场实习生
   apply_url: https://www.nowcoder.com/jobs/detail/429279
@@ -5033,7 +5033,7 @@
   sector: ai
   description: 为智能学习平台做曝光和增长：调研、策划、设计并执行各类数字营销内容，同时维持创业公司日常运营。
   apply_method: jobsdb
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: Mailaverse
   title: Intern – Marketing & Business Development
   apply_url: https://hk.jobsdb.com/job/96560809
@@ -5187,7 +5187,7 @@
   company_meta:
     site: https://www.bnbchain.org
   apply_method: x
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: MEXC
   title: Listing Operations Intern
@@ -5294,7 +5294,7 @@
   company_meta:
     site: https://www.mexc.com
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: MEXC
   title: Spot Campaign Operations Intern
@@ -5531,7 +5531,7 @@
   company_meta:
     site: https://www.mexc.com
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: INMO
   title: 生态运营实习生
@@ -5688,9 +5688,7 @@
   company_meta:
     funding_text: HKSTP Incu-Tech 毕业企业（高校衍生公司）
   apply_method: jobsdb
-  verified_at: '2026-12-21'
-
-# —— 巡检收录 2026-12-21 ——
+  verified_at: '2026-12-22'
 - company: KCEX
   title: 行研实习生（中文）
   apply_url: https://moledao.io/jobs/kcex/research-intern-chinese/7qaobb/
@@ -5739,7 +5737,7 @@
 
     技能标签：Dune Analytics、On-chain Analytics、Competitive Analysis'
   apply_method: x
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: KCEX
   title: 中文BD实习生（25-28届）
@@ -5792,7 +5790,7 @@
 
     技能标签：ChatGPT、Business Development'
   apply_method: x
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: Melotech
   title: Growth Associate (Intern)
@@ -5947,7 +5945,7 @@
     funding_text: Series A，累计融资超过 $16M（Drive Capital、Cherry Ventures、Speedinvest、Global
       Founders Capital）
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: Melotech
   title: Founders Associate (Intern)
@@ -6100,7 +6098,7 @@
     funding_text: Series A，累计融资超过 $16M（Drive Capital、Cherry Ventures、Speedinvest、Global
       Founders Capital）
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: MEXC
   title: Brand Marketing Intern (品牌实习生)
@@ -6203,7 +6201,7 @@
   company_meta:
     size: 1001-5000 位员工
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: BetterPaymentNetwork
   title: Client Onboarding Intern - (KYB / KYC / Operations)
@@ -6318,7 +6316,7 @@
     funding_text: Binance YZi Labs 孵化
     site: https://www.bpn.finance/
   apply_method: linkedin
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
   is_remote: true
 - company: 上海创拾觅深智能科技
   title: AI运营实习生（外贸智能体/海外社媒/GEO）
@@ -6460,7 +6458,7 @@
     size: 1000-9999人
     funding_text: 已上市
   apply_method: boss
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: 真景科技
   title: 海外用户增长（实习生）
   apply_url: https://www.zhipin.com/job_detail/cbbb2a76acf130ef0n153Ni1GFVU.html
@@ -6496,7 +6494,7 @@
     size: 500-999人
     funding_text: 不需要融资（公司介绍：已完成两轮融资，投资方 Ruby、Vision+）
   apply_method: boss
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: 杭州巴克熊信息科技
   title: 【招实习生】AI方向｜海外内容运营
   apply_url: https://www.zhipin.com/job_detail/157a52e7eb482fc60nNz3du4GFVS.html
@@ -6581,7 +6579,7 @@
     size: 20-99人
     funding_text: 不需要融资
   apply_method: boss
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-22'
 - company: 天予时至（Ambi）
   title: 海外增长运营实习生
   apply_url: https://www.zhipin.com/job_detail/43a92c26f73dee8e0n183Nm0EVpZ.html
@@ -6983,3 +6981,387 @@
     funding_text: 天使轮（职位描述：已获多家知名机构数百万美元投资）
   apply_method: boss
   verified_at: '2026-12-21'
+
+# —— 巡检收录 2026-12-22 ——
+- company: 阶跃星辰
+  title: AI 模型服务业务运营实习生
+  apply_url: https://www.zhipin.com/job_detail/0ab692afc4872b1f0n183tq-FlZT.html
+  source: boss
+  location: 北京
+  pay_text: 200-250元/天
+  sector: ai
+  company_intro: 上海阶跃星辰智能科技（Boss 直聘公司信息：500-999人，人工智能）
+  description: '北京 · 5天/周 · 3个月 · 学历不限
+
+    工作地点：北京海淀区大恒科技大厦南座
+
+
+    岗位职责
+
+    配合正式运营人员对接各业务团队日常需求：整理信息、确认口径、登记入表，跟踪到交付完成；卡点按规则提醒责任方并同步进度。
+
+    配合对接外部供应商与渠道：跟进账号、额度、价格等合作信息，维护供应商台账，跟踪资源引入、上线与下线的流转进度。
+
+    维护交付、用量与供应商台账，汇总消耗数据，输出周报与月度小结；协助准备对账资料、比对差异。
+
+    梳理对接与答疑流程，把重复动作写成 SOP；用 AI 工具搭小工具（登记表、看板、答疑 bot、数据汇总脚本）提升效率。
+
+    任职要求
+
+    专业不限，对 AI 与大模型方向有真实兴趣；
+
+    了解大模型基础，用过对话类工具；知道 Token、上下文、API 调用是怎么回事，不要求精通；
+
+    有动手经验：用 AI 编程工具（Claude Code、Cursor、Codex 等）或自己写脚本做过小工具、自动化流程；
+
+    细致有条理，数字敏感，能同时跟进多件事并按时反馈；沟通清晰，遇到不懂主动问。
+
+    加分项
+
+    有个人项目、开源提交或技术博客；
+
+    会 Python 或 SQL，能自己取数整理数据；
+
+    用过模型 API 做过调用或集成；
+
+    有运营、项目助理、客户支持或商务对接类实习经历。
+
+    工作方式
+
+    按业务对接与资源运营两条线分工，跟随对应正式同学；前两周熟悉口径，之后独立承担一条线的日常对接与数据整理。'
+  company_meta:
+    size: 500-999人
+  apply_method: boss
+  verified_at: '2026-12-22'
+- company: 影眸科技
+  title: AI产品增长实习生（内容方向）
+  apply_url: https://www.zhipin.com/job_detail/2356783a14be59c70n1_0t28FVVT.html
+  source: boss
+  location: 上海
+  pay_text: 200-300元/天
+  sector: ai
+  company_intro: 影眸科技（Boss 直聘公司信息：B轮，100-499人，人工智能）
+  description: '上海 · 3天/周 · 3个月 · 本科
+
+    工作地点：上海浦东新区影眸科技(上海)有限公司
+
+
+    岗位职责
+
+    1. 竞品调研与分析： 收集和核对 AI 3D 竞品数据，跟踪官网界面ui、产品功能和定价更新，整理关键差异。
+
+    2. 官网体验调研： 收集和分析同类产品的官网设计案例，围绕 Rodin 官网的内容呈现和用户体验提出优化建议。
+
+    3. 海外媒体合作： 制作和维护媒体素材包，统一文件命名、检查分享权限；撰写英文合作邮件，跟进素材交付并归档报道。
+
+    4. Blog 发布质量把控： 负责科技类Blog 上线前的内容与页面质量审核，确保文案、内链、版式及页面呈现符合发布标准。
+
+    5. SEO 落地页： 撰写和润色中文文案，对照英文版本校对，确保信息一致、中文表达自然。
+
+    6. EDM 邮件营销： 协助搭建和维护邮件营销流程，校对邮件html并测试邮件内容发送、保持排版一致性。
+
+    任职要求
+
+    1. 能以英语作为工作语言，具备扎实的中文写作与校对能力。
+
+    2. 擅长将 AI 工具融入工作流程，有相关项目经验。
+
+    3. 本科及以上学历在读，传媒、市场营销、英语或相关专业。
+
+    加分项
+
+    1. 有基础 HTML 经验，或对 UI/UX 有基本了解。
+
+    2. 熟悉 3D 建模英文术语，或使用过 AI 3D 生成产品。
+
+    3. 海外学习经历： 有留学或海外交换经历者优先。
+
+    4. 对游戏、二次元或 3D 创作感兴趣。'
+  company_meta:
+    size: 100-499人
+    funding_text: B轮
+  apply_method: boss
+  verified_at: '2026-12-22'
+- company: 特赞 Tezign
+  title: AI内容运营实习生
+  apply_url: https://www.zhipin.com/job_detail/6a3f635212356aa503Jy2tS-E1NW.html
+  source: boss
+  location: 上海
+  pay_text: 140-150元/天
+  sector: ai
+  company_intro: 特赞|Tezign（Boss 直聘公司信息：D轮及以上，100-499人，互联网）
+  description: '上海 · 5天/周 · 6个月 · 本科
+
+    工作地点：上海徐汇区LUMINA星扬西岸中心21层
+
+
+    岗位定位
+
+    我们希望找到一位同时对内容创作和生成式 AI 有兴趣的实习生。
+
+    你不需要已经是一名成熟编导，也不要求掌握所有 AI 工具，但需要具备基本的内容判断力，愿意真正动手完成选题、脚本、分镜、素材生成和视频制作，并主动探索 AI
+    如何提升内容质量与生产效率。
+
+    这不是单纯的文案整理或素材搬运岗位。你将参与真实品牌项目，学习如何把品牌目标、产品卖点和平台趋势转化为用户愿意观看、互动和行动的内容。
+
+    工作职责
+
+    1. 短视频内容策划与生产
+
+    协助完成抖音、小红书、视频号等平台的内容研究、选题策划和创意发散。
+
+    根据品牌目标、产品卖点和用户需求，参与脚本撰写、分镜设计及素材准备。
+
+    在指导下参与“选题 → 创意 → 脚本 → 分镜 → 素材 → 制作 → 审核 → 复盘”的内容生产流程。
+
+    使用剪映、Premiere 或其他工具完成基础剪辑、字幕、包装及素材整理。
+
+    参与成片审核，检查信息准确性、叙事逻辑、节奏和视觉表达。
+
+    2. AI Native 内容创作
+
+    使用大语言模型协助完成资料搜索、用户洞察、趋势研究、选题和脚本创作。
+
+    使用 AI 图片、AI 视频工具进行视觉探索、创意验证和素材生成。
+
+    学习通过 Prompt、上下文补充和多工具组合，提高 AI 输出的稳定性和可用性。
+
+    对 AI 生成内容进行事实、品牌合规和视觉质量检查，避免直接使用低质量结果。
+
+    主动测试新的 AI 模型、产品和内容玩法，并形成简单的测试记录。
+
+    3. 平台内容运营
+
+    跟踪抖音、小红书等平台的热点、流行内容和用户偏好。
+
+    协助拆解优秀内容的开头、脚本结构、节奏、画面和互动设计。
+
+    将平台趋势与品牌调性、产品卖点结合，形成适合品牌使用的内容方案。
+
+    协助完成账号内容发布、素材归档及基础运营工作。
+
+    4. 数据复盘与内容迭代
+
+    整理播放、完播、互动、点击及转化等基础数据。
+
+    协助判断选题、开头、脚本、卖点表达、节奏和视觉呈现中的问题。
+
+    将复盘结论应用到下一轮选题、脚本及内容制作中。
+
+    对测试内容做好版本记录，逐步形成基于数据的内容判断能力。
+
+    5. AI 工作流与 SOP 沉淀
+
+    整理有效的 Prompt、模板、案例、素材和工具使用方法。
+
+    协助搭建或优化简单的 AI 内容生产 Workflow、知识库或 SOP。
+
+    发现重复、低效的工作环节，并尝试使用 AI 或自动化工具进行优化。
+
+    记录不同工具的适用范围、输出质量和常见问题。
+
+    6. 项目协同
+
+    准确理解任务要求，按节点完成内容交付。
+
+    与策划、设计、制作及运营同事配合，及时同步进度和问题。
+
+    根据反馈修改脚本、素材和视频内容。
+
+    做好项目文件、素材版本和复盘资料的整理。
+
+    任职要求
+
+    1. 基础要求
+
+    本科或研究生在读，专业不限；广告、传播、影视、数字媒体、市场营销等相关专业优先。
+
+    对短视频、品牌内容、社交媒体和生成式 AI 有持续兴趣。
+
+    具备基本的内容表达能力，能够完成选题说明、短视频脚本或内容分析。
+
+    使用过至少一种大语言模型，例如 ChatGPT、Claude、豆包、DeepSeek 等。
+
+    使用过至少一种图片或视频制作工具，例如剪映、Premiere、Photoshop、即梦、可灵、Seedance 等。
+
+    对抖音、小红书等内容平台有基本了解，具备一定的网感和热点敏感度。
+
+    具备良好的学习能力、执行力和反馈意识，能够适应多任务协作。
+
+    可以提供课程作品、个人账号、短视频、AI 作品、策划案或其他相关案例。
+
+    加分项
+
+    • 独立完成过短视频的选题、脚本、拍摄或剪辑。
+
+    • 有小红书、抖音、视频号等个人账号或校园账号运营经历。
+
+    • 有美妆、个护、快消、家居、汽车、3C 等消费品牌相关项目经验。
+
+    • 使用 AIGC 完成过图片、视频、广告创意或内容账号项目。
+
+    • 有自己的 Prompt 库、AI 工作流、知识库或自动化项目。
+
+    • 能够展示 AI 如何提升效率、降低成本或改善内容质量。
+
+    • 有数据复盘、内容测试或账号增长案例。
+
+    • 熟悉基础摄影、镜头语言、视觉设计或后期制作。
+
+    我们更看重什么
+
+    相较于实习经历数量，我们更关注：
+
+    • 是否真的做过内容，而不只是写在简历里。
+
+    • 是否能够解释一条内容为什么有效或无效。
+
+    • 是否会主动使用 AI 解决问题，而不只是罗列工具名称。
+
+    • 是否能够对 AI 输出进行判断、修改和完善。
+
+    • 是否有持续学习、快速试错和接受反馈的能力。
+
+    • 是否愿意从基础执行开始，逐步建立完整的内容生产能力。'
+  company_meta:
+    size: 100-499人
+    funding_text: D轮及以上
+  apply_method: boss
+  verified_at: '2026-12-22'
+- company: 雨舟科技（深圳）有限公司
+  title: 实习-海外达人营销（AI视频Agent）
+  apply_url: https://www.zhipin.com/job_detail/da51d4487d577e7c0n152Nu9GVBX.html
+  source: boss
+  location: 深圳
+  pay_text: 190-200元/天
+  sector: ai
+  company_intro: 雨舟科技（Boss 直聘公司信息：A轮，20-99人，互联网）。招聘官网：https://jobs.flova.tv/index.html#top
+  description: '深圳 · 5天/周 · 4个月 · 本科
+
+    工作地点：深圳南山区南山科兴科学园C栋B053
+
+
+    *温馨提示：您也可以通过我们的招聘官网进行简历投递呀！https://jobs.flova.tv/index.html#top
+
+    职位编号：A103986
+
+    职位描述
+
+    1. 达人拓展与合作支持
+
+    - 搜集并筛选优质 YouTube 创作者（动画、AI 视频、科技、剪辑类等方向）；
+
+    - 协助达人合作沟通、邀约、跟进及内容审核；
+
+    - 跟踪上线的达人内容表现（播放量、互动率、注册转化等），输出基础数据表。
+
+    2. 海外社区与社媒支持
+
+    - 协助运营Discord / X等平台的创作者社群；
+
+    - 研究海外创作者趋势与热点内容，为团队提供选题灵感。
+
+    职位要求
+
+    - 本科及以上学历，专业不限，27年以及后毕业，可实习4个月以上，每周5个工作日；
+
+    - 对YouTube/X/Tiktok等内容生态有基本了解，对 AI视频创作或视频行业有浓厚兴趣；
+
+    - 英语具备基本沟通能力，能阅读、撰写简单英文邮件/文案；
+
+    - 有强烈的目标感，沟通能力强，责任心强，擅长沟通协调与执行落地。'
+  company_meta:
+    size: 20-99人
+    funding_text: A轮
+    site: https://jobs.flova.tv/index.html
+  apply_method: boss
+  verified_at: '2026-12-22'
+- company: 睿琪软件
+  title: 【AI出海创业营】-产品实习生
+  apply_url: https://www.zhipin.com/job_detail/0106bcd2f8d9d5f00nZ72NS5GFNY.html
+  source: boss
+  location: 杭州
+  pay_text: 800-1000元/天
+  sector: ai
+  company_intro: 睿琪软件（Boss 直聘公司信息：不需要融资，100-499人，计算机软件）。海外应用商店内营收应用榜国内第二，仅次于字节，产品用户量上亿，AppStore封面和专题推荐200余次；自我造血能力强，强营收盈利能力，现金流充足
+  description: '杭州 · 5天/周 · 3个月 · 本科
+
+    工作地点：杭州滨江区海创基地北楼4楼
+
+
+    2027届正式员工 SSP offer，产品孵化成功奖金10w
+
+    【公司实力】
+
+    海外应用商店内营收应用榜国内第二，仅次于字节，产品用户量上亿，AppStore封面和专题推荐200余次；自我造血能力强，强营收盈利能力，现金流充足
+
+    薪资福利到位，16薪+全额五险一金+带薪年假病假+节假日福利等
+
+    【面向人群】
+
+    面向 2027届及以后同学，聚焦 AI 产品出海场景。
+
+    4周沉浸式创业实战，完整参与产品从 0-1立项、获客到商业化 的全流程。
+
+    【你将获得】
+
+    免费杭州酒店住宿｜大牛导师带教｜产品孵化成功奖金 10w｜有机会直通 2027届正式员工 SSP offer'
+  company_meta:
+    size: 100-499人
+    funding_text: 不需要融资（自负盈亏）
+  apply_method: boss
+  verified_at: '2026-12-22'
+- company: 深圳录刻科技有限公司
+  title: kol实习生（AI硬件）
+  apply_url: https://www.zhipin.com/job_detail/9e95c2afa3c1b1890n162tS5FlFY.html
+  source: boss
+  location: 深圳
+  pay_text: 200-250元/天
+  sector: ai
+  company_intro: 我们是一支正在打造下一代 Always-on AI 硬件的团队，产品面向美国市场。核心团队来自消费电子、人工智能与全球化品牌一线，正在探索一个全新的产品品类——它不是又一个录音笔或普通效率工具，而是一个能够持续理解用户、接住每一件重要事情的随身
+    AI 设备。（Boss 直聘公司信息：20-99人，人工智能）
+  description: '深圳 · 4天/周 · 3个月 · 本科
+
+    工作地点：深圳南山区云城万科里-A栋14层1412
+
+
+    【本岗位倾向会用codex的候选人~】
+
+    关于我们
+
+    我们是一支正在打造下一代 Always-on AI 硬件的团队，产品面向美国市场。核心团队来自消费电子、人工智能与全球化品牌一线，正在探索一个全新的产品品类——它不是又一个录音笔或普通效率工具，而是一个能够持续理解用户、接住每一件重要事情的随身
+    AI 设备。
+
+    岗位职责
+
+    在 Instagram、YouTube 等海外平台挖掘并筛选合适的 KOL/KOC，分析其内容方向、数据表现、受众画像及品牌匹配度。
+
+    整理达人账号、联系方式、合作历史及推荐理由，建立并持续维护海外达人资源库。
+
+    协助完成达人建联、合作沟通、报价整理、样品寄送及内容排期跟进，推动合作按计划落地。
+
+    关注海外社媒热点、优质内容形式及竞品合作案例，提炼适合产品的内容创意，并协助跟踪发布数据和合作效果。
+
+    任职要求
+
+    本科及以上在校学生，每周可实习4天及以上，连续实习不少于3个月。
+
+    具备良好的英语阅读与书面沟通能力，能够理解英文视频、用户评论、达人内容及竞品素材。
+
+    对海外 KOL 营销、内容创作或社交媒体感兴趣，熟悉 Instagram、YouTube、TikTok 等平台海外社交媒体者优先。
+
+    具备基本的内容判断和数据整理能力，做事细致、主动，能够耐心推进沟通与跟进工作。
+
+    对 AI 硬件感兴趣，愿意主动了解新产品和海外内容趋势。
+
+    加分项
+
+    有海外社媒、KOL/KOC、内容运营或品牌营销相关实习经历；
+
+    经常使用 Instagram、YouTube 等海外平台，对北美内容风格和用户偏好有一定了解；
+
+    比起“经验丰富”，我们更看重你对海外内容的兴趣、判断力，以及认真把事情推进到底的执行力。'
+  company_meta:
+    size: 20-99人
+  apply_method: boss
+  verified_at: '2026-12-22'
