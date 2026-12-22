@@ -1,13 +1,14 @@
 {
  "stats": {
-  "updated_at": "2026-12-22T02:31:06+00:00",
-  "total": 42,
+  "updated_at": "2026-12-22T11:36:11+00:00",
+  "total": 44,
   "crawled_at": "2026-12-22T02:31:06+00:00",
   "remote": 11,
-  "china_onsite": 31,
-  "ai_list": 35,
+  "china_onsite": 33,
+  "ai_list": 37,
   "web3_list": 7,
   "top_picks": [
+   "b181477668a0",
    "5bfc58e86302",
    "584494ef59a8",
    "4eecb94bae1b",
@@ -15,38 +16,37 @@
    "b5e610fd7824",
    "ba82357efdb3",
    "39e7dd646443",
-   "f8a824b2738c",
    "3f476460c115",
+   "f8a824b2738c",
    "446d4a02def5",
    "57ab5685be83",
    "64e0e14e0692",
    "b6398d359508",
    "e39e66d85365",
-   "ed0259a13024",
    "2de9c5324255",
    "0c8f9bd7b5c2",
    "fc336ed26ca6",
    "108601882a03",
    "408a51a43524"
   ],
-  "startup_list": 15,
+  "startup_list": 16,
   "overseas_list": 1,
   "big_tech_list": 0,
   "other_list": 0,
-  "sme_list": 19,
+  "sme_list": 20,
   "overseas_onsite": 0,
   "vetted_companies": 33,
   "trust_levels": {
-   "mid": 23,
-   "high": 19
+   "mid": 24,
+   "high": 20
   },
   "older_shown": 0,
   "older_hidden": 374,
-  "trust_hidden": 132,
+  "trust_hidden": 136,
   "bigtech_hidden": 146,
-  "posted_7d": 18,
+  "posted_7d": 20,
   "by_source": {
-   "boss": 17,
+   "boss": 19,
    "shixiseng": 10,
    "linkedin": 9,
    "nowcoder": 2,
@@ -55,29 +55,10 @@
    "indeed": 1,
    "greenhouse": 1
   },
-  "added_today": 1,
+  "added_today": 3,
   "removed_7d": 124,
-  "companies": 36,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "companies": 37,
+  "sources": []
  },
  "jobs": [
   {
@@ -1036,7 +1017,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "Competitive salary + equity（页面未写具体数字）"
    },
@@ -1110,7 +1091,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "Competitive salary + equity（页面未写具体数字）"
    },
@@ -4832,7 +4813,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "Monthly internship allowance（页面未写具体数字）"
    },
@@ -4922,7 +4903,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -5724,7 +5705,7 @@
    "score": 163.3,
    "older": false,
    "list": "overseas",
-   "top_pick": 1,
+   "top_pick": 2,
    "pick_reasons": [
     "靠谱度 高",
     "海外 AI 初创",
@@ -11384,7 +11365,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -11564,7 +11545,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -17208,7 +17189,7 @@
    "score": 108.3,
    "older": false,
    "list": "sme",
-   "top_pick": 2,
+   "top_pick": 3,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -18085,6 +18066,534 @@
    "list": "web3"
   },
   {
+   "id": "d0323f1bb45b",
+   "title": "AI产品增长实习生（内容方向）",
+   "apply_url": "https://www.zhipin.com/job_detail/2356783a14be59c70n1_0t28FVVT.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "上海 · 3天/周 · 3个月 · 本科\n工作地点：上海浦东新区影眸科技(上海)有限公司\n\n岗位职责\n1. 竞品调研与分析： 收集和核对 AI 3D 竞品数据，跟踪官网界面ui、产品功能和定价更新，整理关键差异。\n2. 官网体验调研： 收集和分析同类产品的官网设计案例，围绕 Rodin 官网的内容呈现和用户体验提出优化建议。\n3. 海外媒体合作： 制作和维护媒体素材包，统一文件命名、检查分享权限；撰写英文合作邮件，跟进素材交付并归档报道。\n4. Blog 发布质量把控： 负责科技类Blog 上线前的内容与页面质量审核，确保文案、内链、版式及页面呈现符合发布标准。\n5. SEO 落地页： 撰写和润色中文文案，对照英文版本校对，确保信息一致、中文表达自然。\n6. EDM 邮件营销： 协助搭建和维护邮件营销流程，校对邮件html并测试邮件内容发送、保持排版一致性。\n任职要求\n1. 能以英语作为工作语言，具备扎实的中文写作与校对能力。\n2. 擅长将 AI 工具融入工作流程，有相关项目经验。\n3. 本科及以上学历在读，传媒、市场营销、英语或相关专业。\n加分项\n1. 有基础 HTML 经验，或对 UI/UX 有基本了解。\n2. 熟悉 3D 建模英文术语，或使用过 AI 3D 生成产品。\n3. 海外学习经历： 有留学或海外交换经历者优先。\n4. 对游戏、二次元或 3D 创作感兴趣。",
+   "company_intro": "影眸科技（Boss 直聘公司信息：B轮，100-499人，人工智能）",
+   "contact_email": null,
+   "company": {
+    "name": "影眸科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": "B轮",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "B轮",
+      "100-499人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "200-300元/天",
+    "min": 200.0,
+    "max": 300.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "899b76aa0b1e",
+   "title": "kol实习生（AI硬件）",
+   "apply_url": "https://www.zhipin.com/job_detail/9e95c2afa3c1b1890n162tS5FlFY.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "深圳 · 4天/周 · 3个月 · 本科\n工作地点：深圳南山区云城万科里-A栋14层1412\n\n【本岗位倾向会用codex的候选人~】\n关于我们\n我们是一支正在打造下一代 Always-on AI 硬件的团队，产品面向美国市场。核心团队来自消费电子、人工智能与全球化品牌一线，正在探索一个全新的产品品类——它不是又一个录音笔或普通效率工具，而是一个能够持续理解用户、接住每一件重要事情的随身 AI 设备。\n岗位职责\n在 Instagram、YouTube 等海外平台挖掘并筛选合适的 KOL/KOC，分析其内容方向、数据表现、受众画像及品牌匹配度。\n整理达人账号、联系方式、合作历史及推荐理由，建立并持续维护海外达人资源库。\n协助完成达人建联、合作沟通、报价整理、样品寄送及内容排期跟进，推动合作按计划落地。\n关注海外社媒热点、优质内容形式及竞品合作案例，提炼适合产品的内容创意，并协助跟踪发布数据和合作效果。\n任职要求\n本科及以上在校学生，每周可实习4天及以上，连续实习不少于3个月。\n具备良好的英语阅读与书面沟通能力，能够理解英文视频、用户评论、达人内容及竞品素材。\n对海外 KOL 营销、内容创作或社交媒体感兴趣，熟悉 Instagram、YouTube、TikTok 等平台海外社交媒体者优先。\n具备基本的内容判断和数据整理能力，做事细致、主动，能够耐心推进沟通与跟进工作。\n对 AI 硬件感兴趣，愿意主动了解新产品和海外内容趋势。\n加分项\n有海外社媒、KOL/KOC、内容运营或品牌营销相关实习经历；\n经常使用 Instagram、YouTube 等海外平台，对北美内容风格和用户偏好有一定了解；\n比起“经验丰富”，我们更看重你对海外内容的兴趣、判断力，以及认真把事情推进到底的执行力。",
+   "company_intro": "我们是一支正在打造下一代 Always-on AI 硬件的团队，产品面向美国市场。核心团队来自消费电子、人工智能与全球化品牌一线，正在探索一个全新的产品品类——它不是又一个录音笔或普通效率工具，而是一个能够持续理解用户、接住每一件重要事情的随身 AI 设备。（Boss 直聘公司信息：20-99人，人工智能）",
+   "contact_email": null,
+   "company": {
+    "name": "深圳录刻科技有限公司",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "20-99人",
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "20-99人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "200-250元/天",
+    "min": 200.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "feeb2dcec260",
+   "title": "AI内容运营实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/6a3f635212356aa503Jy2tS-E1NW.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "上海 · 5天/周 · 6个月 · 本科\n工作地点：上海徐汇区LUMINA星扬西岸中心21层\n\n岗位定位\n我们希望找到一位同时对内容创作和生成式 AI 有兴趣的实习生。\n你不需要已经是一名成熟编导，也不要求掌握所有 AI 工具，但需要具备基本的内容判断力，愿意真正动手完成选题、脚本、分镜、素材生成和视频制作，并主动探索 AI 如何提升内容质量与生产效率。\n这不是单纯的文案整理或素材搬运岗位。你将参与真实品牌项目，学习如何把品牌目标、产品卖点和平台趋势转化为用户愿意观看、互动和行动的内容。\n工作职责\n1. 短视频内容策划与生产\n协助完成抖音、小红书、视频号等平台的内容研究、选题策划和创意发散。\n根据品牌目标、产品卖点和用户需求，参与脚本撰写、分镜设计及素材准备。\n在指导下参与“选题 → 创意 → 脚本 → 分镜 → 素材 → 制作 → 审核 → 复盘”的内容生产流程。\n使用剪映、Premiere 或其他工具完成基础剪辑、字幕、包装及素材整理。\n参与成片审核，检查信息准确性、叙事逻辑、节奏和视觉表达。\n2. AI Native 内容创作\n使用大语言模型协助完成资料搜索、用户洞察、趋势研究、选题和脚本创作。\n使用 AI 图片、AI 视频工具进行视觉探索、创意验证和素材生成。\n学习通过 Prompt、上下文补充和多工具组合，提高 AI 输出的稳定性和可用性。\n对 AI 生成内容进行事实、品牌合规和视觉质量检查，避免直接使用低质量结果。\n主动测试新的 AI 模型、产品和内容玩法，并形成简单的测试记录。\n3. 平台内容运营\n跟踪抖音、小红书等平台的热点、流行内容和用户偏好。\n协助拆解优秀内容的开头、脚本结构、节奏、画面和互动设计。\n将平台趋势与品牌调性、产品卖点结合，形成适合品牌使用的内容方案。\n协助完成账号内容发布、素材归档及基础运营工作。\n4. 数据复盘与内容迭代\n整理播放、完播、互动、点击及转化等基础数据。\n协助判断选题、开头、脚本、卖点表达、节奏和视觉呈现中的问题。\n将复盘结论应用到下一轮选题、脚本及内容制作中。\n对测试内容做好版本记录，逐步形成基于数据的内容判断能力。\n5. AI 工作流与 SOP 沉淀\n整理有效的 Prompt、模板、案例、素材和工具使用方法。\n协助搭建或优化简单的 AI 内容生产 Workflow、知识库或 SOP。\n发现重复、低效的工作环节，并尝试使用 AI 或自动化工具进行优化。\n记录不同工具的适用范围、输出质量和常见问题。\n6. 项目协同\n准确理解任务要求，按节点完成内容交付。\n与策划、设计、制作及运营同事配合，及时同步进度和问题。\n根据反馈修改脚本、素材和视频内容。\n做好项目文件、素材版本和复盘资料的整理。\n任职要求\n1. 基础要求\n本科或研究生在读，专业不限；广告、传播、影视、数字媒体、市场营销等相关专业优先。\n对短视频、品牌内容、社交媒体和生成式 AI 有持续兴趣。\n具备基本的内容表达能力，能够完成选题说明、短视频脚本或内容分析。\n使用过至少一种大语言模型，例如 ChatGPT、Claude、豆包、DeepSeek 等。\n使用过至少一种图片或视频制作工具，例如剪映、Premiere、Photoshop、即梦、可灵、Seedance 等。\n对抖音、小红书等内容平台有基本了解，具备一定的网感和热点敏感度。\n具备良好的学习能力、执行力和反馈意识，能够适应多任务协作。\n可以提供课程作品、个人账号、短视频、AI 作品、策划案或其他相关案例。\n加分项\n• 独立完成过短视频的选题、脚本、拍摄或剪辑。\n• 有小红书、抖音、视频号等个人账号或校园账号运营经历。\n• 有美妆、个护、快消、家居、汽车、3C 等消费品牌相关项目经验。\n• 使用 AIGC 完成过图片、视频、广告创意或内容账号项目。\n• 有自己的 Prompt 库、AI 工作流、知识库或自动化项目。\n• 能够展示 AI 如何提升效率、降低成本或改善内容质量。\n• 有数据复盘、内容测试或账号增长案例。\n• 熟悉基础摄影、镜头语言、视觉设计或后期制作。\n我们更看重什么\n相较于实习经历数量，我们更关注：\n• 是否真的做过内容，而不只是写在简历里。\n• 是否能够解释一条内容为什么有效或无效。\n• 是否会主动使用 AI 解决问题，而不只是罗列工具名称。\n• 是否能够对 AI 输出进行判断、修改和完善。\n• 是否有持续学习、快速试错和接受反馈的能力。\n• 是否愿意从基础执行开始，逐步建立完整的内容生产能力。",
+   "company_intro": "特赞|Tezign（Boss 直聘公司信息：D轮及以上，100-499人，互联网）",
+   "contact_email": null,
+   "company": {
+    "name": "特赞 Tezign",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": "D轮及以上",
+    "trust": {
+     "level": "mid",
+     "vetted": false,
+     "why": [
+      "D轮及以上",
+      "100-499人",
+      "只按招聘平台信息初筛，团队和商业化还没有逐项核实"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "140-150元/天",
+    "min": 140.0,
+    "max": 150.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "d61583177a9a",
+   "title": "【AI出海创业营】-产品实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/0106bcd2f8d9d5f00nZ72NS5GFNY.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "杭州",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "pm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "杭州 · 5天/周 · 3个月 · 本科\n工作地点：杭州滨江区海创基地北楼4楼\n\n2027届正式员工 SSP offer，产品孵化成功奖金10w\n【公司实力】\n海外应用商店内营收应用榜国内第二，仅次于字节，产品用户量上亿，AppStore封面和专题推荐200余次；自我造血能力强，强营收盈利能力，现金流充足\n薪资福利到位，16薪+全额五险一金+带薪年假病假+节假日福利等\n【面向人群】\n面向 2027届及以后同学，聚焦 AI 产品出海场景。\n4周沉浸式创业实战，完整参与产品从 0-1立项、获客到商业化 的全流程。\n【你将获得】\n免费杭州酒店住宿｜大牛导师带教｜产品孵化成功奖金 10w｜有机会直通 2027届正式员工 SSP offer",
+   "company_intro": "睿琪软件（Boss 直聘公司信息：不需要融资，100-499人，计算机软件）。海外应用商店内营收应用榜国内第二，仅次于字节，产品用户量上亿，AppStore封面和专题推荐200余次；自我造血能力强，强营收盈利能力，现金流充足",
+   "contact_email": null,
+   "company": {
+    "name": "睿琪软件",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": "不需要融资（自负盈亏）",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "不需要融资（自负盈亏）",
+      "100-499人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "800-1000元/天",
+    "min": 800.0,
+    "max": 1000.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "b181477668a0",
+   "title": "AI 模型服务业务运营实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/0ab692afc4872b1f0n183tq-FlZT.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "北京 · 5天/周 · 3个月 · 学历不限\n工作地点：北京海淀区大恒科技大厦南座\n\n岗位职责\n配合正式运营人员对接各业务团队日常需求：整理信息、确认口径、登记入表，跟踪到交付完成；卡点按规则提醒责任方并同步进度。\n配合对接外部供应商与渠道：跟进账号、额度、价格等合作信息，维护供应商台账，跟踪资源引入、上线与下线的流转进度。\n维护交付、用量与供应商台账，汇总消耗数据，输出周报与月度小结；协助准备对账资料、比对差异。\n梳理对接与答疑流程，把重复动作写成 SOP；用 AI 工具搭小工具（登记表、看板、答疑 bot、数据汇总脚本）提升效率。\n任职要求\n专业不限，对 AI 与大模型方向有真实兴趣；\n了解大模型基础，用过对话类工具；知道 Token、上下文、API 调用是怎么回事，不要求精通；\n有动手经验：用 AI 编程工具（Claude Code、Cursor、Codex 等）或自己写脚本做过小工具、自动化流程；\n细致有条理，数字敏感，能同时跟进多件事并按时反馈；沟通清晰，遇到不懂主动问。\n加分项\n有个人项目、开源提交或技术博客；\n会 Python 或 SQL，能自己取数整理数据；\n用过模型 API 做过调用或集成；\n有运营、项目助理、客户支持或商务对接类实习经历。\n工作方式\n按业务对接与资源运营两条线分工，跟随对应正式同学；前两周熟悉口径，之后独立承担一条线的日常对接与数据整理。",
+   "company_intro": "上海阶跃星辰智能科技（Boss 直聘公司信息：500-999人，人工智能）",
+   "contact_email": null,
+   "company": {
+    "name": "阶跃星辰",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "500-999人",
+    "funding_text": null,
+    "trust": {
+     "level": "high",
+     "vetted": true,
+     "checked": "2026-12-14",
+     "region": "中国（上海）",
+     "dims": {
+      "funding": "2026 年 1 月 B+ 轮超过 50 亿元人民币（约 7.2 亿美元），腾讯、启明等老股东跟投；5 月报道再融约 25 亿美元，准备香港上市",
+      "team": "国内「AI 六小虎」之一；旷视联合创始人印奇出任董事长",
+      "business": "基础大模型和终端 Agent（与车企、手机厂商合作）",
+      "growth": "融资额在国内大模型公司中领先",
+      "ownership": "海外达人营销实习（Boss直聘）",
+      "risk": "5 月那轮融资尚未由公司确认"
+     },
+     "sources": [
+      "https://technode.com/2026/01/26/shanghai-ai-unicorn-stepfun-raises-over-718-million-in-b-round/",
+      "https://www.yicaiglobal.com/news/stepfun-to-raise-nearly-usd25-billion-as-chinese-ai-startup-advances-hong-kong-ipo"
+     ],
+     "contacts": [],
+     "why": [
+      "2026 年 1 月 B+ 轮超过 50 亿元人民币（约 7.2 亿美元），腾讯、启明等老股东跟投；5 月报道再融约 25 亿美元，准备香港上市",
+      "基础大模型和终端 Agent（与车企、手机厂商合作）"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "200-250元/天",
+    "min": 200.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 105.0,
+   "older": false,
+   "list": "startup",
+   "top_pick": 1,
+   "pick_reasons": [
+    "靠谱度 高",
+    "AI 初创",
+    "北京线下",
+    "来源 Boss 直聘"
+   ],
+   "outreach": [
+    {
+     "type": "官方投递入口",
+     "value": "https://www.zhipin.com/job_detail/0ab692afc4872b1f0n183tq-FlZT.html",
+     "source": null,
+     "note": "来源 Boss 直聘"
+    },
+    {
+     "type": "领英：找招聘负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0%20recruiter%20OR%20talent%20OR%20HR",
+     "source": null,
+     "note": "只读查看，不要自动加好友"
+    },
+    {
+     "type": "领英：找业务负责人",
+     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0%20head%20of%20operations",
+     "source": null,
+     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
+    }
+   ]
+  },
+  {
+   "id": "056501e16fe2",
+   "title": "实习-海外达人营销（AI视频Agent）",
+   "apply_url": "https://www.zhipin.com/job_detail/da51d4487d577e7c0n152Nu9GVBX.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "social",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "深圳 · 5天/周 · 4个月 · 本科\n工作地点：深圳南山区南山科兴科学园C栋B053\n\n*温馨提示：您也可以通过我们的招聘官网进行简历投递呀！https://jobs.flova.tv/index.html#top\n职位编号：A103986\n职位描述\n1. 达人拓展与合作支持\n- 搜集并筛选优质 YouTube 创作者（动画、AI 视频、科技、剪辑类等方向）；\n- 协助达人合作沟通、邀约、跟进及内容审核；\n- 跟踪上线的达人内容表现（播放量、互动率、注册转化等），输出基础数据表。\n2. 海外社区与社媒支持\n- 协助运营Discord / X等平台的创作者社群；\n- 研究海外创作者趋势与热点内容，为团队提供选题灵感。\n职位要求\n- 本科及以上学历，专业不限，27年以及后毕业，可实习4个月以上，每周5个工作日；\n- 对YouTube/X/Tiktok等内容生态有基本了解，对 AI视频创作或视频行业有浓厚兴趣；\n- 英语具备基本沟通能力，能阅读、撰写简单英文邮件/文案；\n- 有强烈的目标感，沟通能力强，责任心强，擅长沟通协调与执行落地。",
+   "company_intro": "雨舟科技（Boss 直聘公司信息：A轮，20-99人，互联网）。招聘官网：https://jobs.flova.tv/index.html#top",
+   "contact_email": null,
+   "company": {
+    "name": "雨舟科技（深圳）有限公司",
+    "site": "https://jobs.flova.tv/index.html",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "20-99人",
+    "funding_text": "A轮",
+    "trust": {
+     "level": "low",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": null,
+     "dims": {
+      "funding": "牛客企业信息写「未融资」",
+      "risk": "没有融资，也查不到营收证据"
+     },
+     "sources": [
+      "https://www.nowcoder.com/jobs/detail/462072"
+     ],
+     "contacts": [],
+     "why": [
+      "牛客企业信息写「未融资」"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-22",
+   "last_verified_at": "2026-12-22",
+   "pay": {
+    "text": "190-200元/天",
+    "min": 190.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "37c5bac39c00",
    "title": "AI运营实习生（外贸智能体/海外社媒/GEO）",
    "apply_url": "https://www.zhipin.com/job_detail/cacc02a73e05430d0n1_0tu1FlpX.html",
@@ -18449,7 +18958,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "100-150元/天",
     "min": 100.0,
@@ -18529,7 +19038,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "180-220元/天",
     "min": 180.0,
@@ -18609,7 +19118,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -20559,7 +21068,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -20673,7 +21182,7 @@
    "score": 99.0,
    "older": false,
    "list": "sme",
-   "top_pick": 3,
+   "top_pick": 4,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -21135,7 +21644,7 @@
    "score": 99.0,
    "older": false,
    "list": "sme",
-   "top_pick": 4,
+   "top_pick": 5,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -24588,7 +25097,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -24788,7 +25297,7 @@
    "score": 92.3,
    "older": false,
    "list": "startup",
-   "top_pick": 14,
+   "top_pick": 15,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -32890,7 +33399,7 @@
    "score": 67.7,
    "older": false,
    "list": "sme",
-   "top_pick": 6,
+   "top_pick": 7,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -33685,7 +34194,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -36400,7 +36909,7 @@
    "score": 57.7,
    "older": false,
    "list": "sme",
-   "top_pick": 5,
+   "top_pick": 6,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -53423,7 +53932,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-14",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -53448,7 +53957,7 @@
    "score": 37.3,
    "older": false,
    "list": "startup",
-   "top_pick": 7,
+   "top_pick": 8,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -53565,7 +54074,7 @@
    "score": 37.3,
    "older": false,
    "list": "startup",
-   "top_pick": 8,
+   "top_pick": 10,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -53684,7 +54193,7 @@
    "score": 37.3,
    "older": false,
    "list": "sme",
-   "top_pick": 10,
+   "top_pick": 11,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -54108,7 +54617,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-14",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -54316,7 +54825,7 @@
    "score": 37.3,
    "older": false,
    "list": "sme",
-   "top_pick": 11,
+   "top_pick": 12,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -54435,7 +54944,7 @@
    "score": 37.3,
    "older": false,
    "list": "sme",
-   "top_pick": 12,
+   "top_pick": 13,
    "pick_reasons": [
     "靠谱度 高",
     "中小厂",
@@ -54618,7 +55127,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-14",
+   "last_verified_at": "2026-12-22",
    "pay": {
     "text": null
    },
@@ -54643,7 +55152,7 @@
    "score": 37.3,
    "older": false,
    "list": "startup",
-   "top_pick": 13,
+   "top_pick": 14,
    "pick_reasons": [
     "靠谱度 高",
     "AI 初创",
@@ -55192,34 +55701,7 @@
    "status": "open",
    "score": 37.3,
    "older": false,
-   "list": "startup",
-   "top_pick": 15,
-   "pick_reasons": [
-    "靠谱度 高",
-    "AI 初创",
-    "上海线下",
-    "来源 Boss 直聘"
-   ],
-   "outreach": [
-    {
-     "type": "官方投递入口",
-     "value": "https://www.zhipin.com/job_detail/08c4cbe4929173890n173ti7F1VR.html",
-     "source": null,
-     "note": "来源 Boss 直聘"
-    },
-    {
-     "type": "领英：找招聘负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0%20recruiter%20OR%20talent%20OR%20HR",
-     "source": null,
-     "note": "只读查看，不要自动加好友"
-    },
-    {
-     "type": "领英：找业务负责人",
-     "value": "https://www.linkedin.com/search/results/people/?keywords=%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0%20head%20of%20social%20media",
-     "source": null,
-     "note": "冷邮件写给业务负责人通常比写给 HR 回复率高"
-    }
-   ]
+   "list": "startup"
   },
   {
    "id": "17a3595f0635",

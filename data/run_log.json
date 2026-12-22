@@ -1,137 +1,22 @@
 {
- "at": "2026-12-22T02:31:06+00:00",
+ "at": "2026-12-22T11:36:12+00:00",
  "items": [
   {
-   "key": "ats_error",
-   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-  },
-  {
-   "key": "ats_raw",
-   "value": 198
-  },
-  {
-   "key": "yc_companies",
-   "value": 871
-  },
-  {
-   "key": "yc_raw",
-   "value": 2
-  },
-  {
-   "key": "hn_story",
-   "value": "Ask HN: Who is hiring? (December 2026)"
-  },
-  {
-   "key": "hn_raw",
-   "value": 11
-  },
-  {
-   "key": "shixiseng_candidates",
-   "value": 1243
-  },
-  {
-   "key": "shixiseng_details_opened",
-   "value": 482
-  },
-  {
-   "key": "shixiseng_raw",
-   "value": 1212
-  },
-  {
-   "key": "eleduck_seen",
-   "value": 150
-  },
-  {
-   "key": "eleduck_raw",
-   "value": 4
-  },
-  {
-   "key": "web3career_seen",
-   "value": 87
-  },
-  {
-   "key": "web3career_got",
-   "value": 44
-  },
-  {
-   "key": "dejob_seen",
-   "value": 250
-  },
-  {
-   "key": "dejob_got",
-   "value": 250
-  },
-  {
-   "key": "hashkey_failed",
-   "value": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/"
-  },
-  {
-   "key": "web3_raw",
-   "value": 294
-  },
-  {
-   "key": "himalayas_seen",
-   "value": 774
-  },
-  {
-   "key": "himalayas_got",
-   "value": 42
-  },
-  {
-   "key": "weworkremotely_seen",
-   "value": 100
-  },
-  {
-   "key": "weworkremotely_got",
-   "value": 1
-  },
-  {
-   "key": "remoteok_seen",
-   "value": 99
-  },
-  {
-   "key": "remoteok_got",
-   "value": 0
-  },
-  {
-   "key": "jobicy_seen",
-   "value": 610
-  },
-  {
-   "key": "jobicy_got",
-   "value": 0
-  },
-  {
-   "key": "workingnomads_seen",
-   "value": 39
-  },
-  {
-   "key": "workingnomads_got",
-   "value": 0
-  },
-  {
-   "key": "remote_boards_raw",
-   "value": 43
-  },
-  {
-   "key": "funding_leads",
-   "value": 3
-  },
-  {
    "key": "enrich_skipped",
-   "value": "1445 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1451 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-22T02:31:06+00:00",
-    "total": 42,
+    "updated_at": "2026-12-22T11:36:11+00:00",
+    "total": 44,
     "crawled_at": "2026-12-22T02:31:06+00:00",
     "remote": 11,
-    "china_onsite": 31,
-    "ai_list": 35,
+    "china_onsite": 33,
+    "ai_list": 37,
     "web3_list": 7,
     "top_picks": [
+     "b181477668a0",
      "5bfc58e86302",
      "584494ef59a8",
      "4eecb94bae1b",
@@ -139,38 +24,37 @@
      "b5e610fd7824",
      "ba82357efdb3",
      "39e7dd646443",
-     "f8a824b2738c",
      "3f476460c115",
+     "f8a824b2738c",
      "446d4a02def5",
      "57ab5685be83",
      "64e0e14e0692",
      "b6398d359508",
      "e39e66d85365",
-     "ed0259a13024",
      "2de9c5324255",
      "0c8f9bd7b5c2",
      "fc336ed26ca6",
      "108601882a03",
      "408a51a43524"
     ],
-    "startup_list": 15,
+    "startup_list": 16,
     "overseas_list": 1,
     "big_tech_list": 0,
     "other_list": 0,
-    "sme_list": 19,
+    "sme_list": 20,
     "overseas_onsite": 0,
     "vetted_companies": 33,
     "trust_levels": {
-     "mid": 23,
-     "high": 19
+     "mid": 24,
+     "high": 20
     },
     "older_shown": 0,
     "older_hidden": 374,
-    "trust_hidden": 132,
+    "trust_hidden": 136,
     "bigtech_hidden": 146,
-    "posted_7d": 18,
+    "posted_7d": 20,
     "by_source": {
-     "boss": 17,
+     "boss": 19,
      "shixiseng": 10,
      "linkedin": 9,
      "nowcoder": 2,
@@ -179,34 +63,15 @@
      "indeed": 1,
      "greenhouse": 1
     },
-    "added_today": 1,
+    "added_today": 3,
     "removed_7d": 124,
-    "companies": 36,
-    "sources": [
-     "ashby",
-     "dejob",
-     "eleduck",
-     "greenhouse",
-     "hashkey",
-     "himalayas",
-     "hn",
-     "jobicy",
-     "lever",
-     "recruitee",
-     "remoteok",
-     "shixiseng",
-     "smartrecruiters",
-     "web3career",
-     "weworkremotely",
-     "workable",
-     "workingnomads",
-     "yc"
-    ]
+    "companies": 37,
+    "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 2254
+   "value": 9
   }
  ]
 }
