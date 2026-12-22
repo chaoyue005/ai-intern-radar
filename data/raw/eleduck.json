@@ -1,5 +1,18 @@
 [
  {
+  "company": "倪明",
+  "title": "南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职",
+  "apply_url": "https://eleduck.com/posts/VvfkAV",
+  "apply_method": "eleduck",
+  "source": "eleduck",
+  "location": "远程",
+  "is_remote": true,
+  "description": "岗位类型：长期项目制、可线下/可远程、优先南京本地（在校生/在职工程师均可） 工作性质：个人技术深度学习项目、非商业产品、无资金/私钥风险 一、工作内容（核心重点） 1. 带教 Dify 完整私有化部署 从零带我完成服务器环境搭建、Docker部署、基础配置、版本管理、服务启停、异常排错。 2. 全程实战 RAG 知识库搭建+精细化调优 文档解析、智能切片策略、向量库配置、混合检索、重排优化、召回",
+  "posted_at": "2026-12-21",
+  "employment_type": "intern",
+  "needs_review": true
+ },
+ {
   "company": "第六天魔王",
   "title": "跨境电商运营助理｜远程兼职｜在校大学生优先",
   "apply_url": "https://eleduck.com/posts/Ygf53K",
