@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated_at": "2026-12-23T00:15:44+00:00",
+  "updated_at": "2026-12-23T09:43:11+00:00",
   "total": 45,
   "crawled_at": "2026-12-23T00:15:44+00:00",
   "remote": 12,
@@ -42,7 +42,7 @@
   },
   "older_shown": 0,
   "older_hidden": 359,
-  "trust_hidden": 147,
+  "trust_hidden": 151,
   "bigtech_hidden": 151,
   "posted_7d": 18,
   "by_source": {
@@ -58,26 +58,7 @@
   "added_today": 1,
   "removed_7d": 124,
   "companies": 37,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "sources": []
  },
  "jobs": [
   {
@@ -1243,6 +1224,80 @@
    "list": "sme"
   },
   {
+   "id": "f8daf12f199b",
+   "title": "Intern / Entry Role (Content & GTM)",
+   "apply_url": "https://x.com/Nicmauro/status/2135502888185086024",
+   "apply_method": "x",
+   "source": "x",
+   "location": "远程（帖子未写地点）",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "gtm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "Nic Mauro @Nicmauro · 10:28 PM · Dec 22, 2026\n\nYo!\n\nWe’re hiring an intern/entry role at Virlo :)\n\nIf you’re familiar with X, copywriting, and are AI pilled plz ping me\n\nThis will be essentially an intern level role but we need a human in the loop for some key admin processes\n\nSomeone that’s looking to learn and get better at content & GTM for a brand",
+   "company_intro": "Virlo（帖子由 Nic Mauro @Nicmauro 发布，自称在 Virlo 招人；帖子没有写公司介绍、薪资和申请页，申请方式是在 X 上联系发帖人）。",
+   "contact_email": null,
+   "company": {
+    "name": "Virlo",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-22",
+   "deadline": null,
+   "first_seen": "2026-12-23",
+   "last_verified_at": "2026-12-23",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 199.7,
+   "older": false,
+   "list": "overseas"
+  },
+  {
    "id": "ba1b074481d8",
    "title": "Growth Associate (Intern)",
    "apply_url": "https://www.linkedin.com/jobs/view/4480709261/",
@@ -1290,7 +1345,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "Competitive salary + equity（页面未写具体数字）"
    },
@@ -1364,7 +1419,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "Competitive salary + equity（页面未写具体数字）"
    },
@@ -4429,6 +4484,186 @@
    "list": "startup"
   },
   {
+   "id": "6eb415dfa86d",
+   "title": "BD实习生（中文）",
+   "apply_url": "https://moledao.io/jobs/kcex/bd-intern-chinese/7cdcde6224/",
+   "apply_method": "x",
+   "source": "x",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": "global",
+   "views": null,
+   "applicants": null,
+   "description": "全球远程 · 实习 · 应届生 / 学生 · 中文\n\n面向25届 - 28届毕业生，纯远程办公，中文母语，可转正实习岗位\n\n岗位职责：\n\n负责所在地区（北美/ CIS/欧洲/越南）的业务拓展，挖掘潜在合作伙伴和社区资源；\n与当地Web3社区建立联系，协助推动品牌知名度及用户增长；\n协助对接项目方、合作伙伴及媒体资源，确保合作项目顺利推进；\n跟踪所在地区Web3行业发展动态，整理分析市场信息，提出策略建议；\n与团队其他成员保持紧密沟通，完成上级交付的其他任务。\n\n岗位要求：\n\n对Web3、区块链等领域有浓厚兴趣，有相关知识储备或实践经验者优先；\n善于与人交流，具有较强的跨文化沟通能力；\n自驱力强，能够快速适应新领域并提出可行的解决方案；\n具备较强的时间管理能力，能在远程办公模式下高效完成任务。\n25-28届毕业生\n\n（页面提示「展开全部 还有约 50 字」，未登录看不到最后一小段）\n\n可申请地区：全球\n技能标签：Exchange Listing BD、Business Development、合约 BD",
+   "company_intro": "KCEX 是一家加密货币交易所（Moledao 页面未公开公司规模、融资阶段和总部）。岗位由雇主在 Moledao 发布（来源：由雇主发布）。",
+   "contact_email": null,
+   "company": {
+    "name": "KCEX",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "low",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": null,
+     "dims": {
+      "funding": "查不到",
+      "team": "2021 年成立，注册地塞舌尔",
+      "risk": "牌照声明无法核实；Trustpilot 上有大量提现困难、账户被冻结的投诉"
+     },
+     "sources": [
+      "https://coingecko.com/en/exchanges/kcex",
+      "https://ie.trustpilot.com/review/kcex.com"
+     ],
+     "contacts": [],
+     "why": [
+      "查不到"
+     ]
+    }
+   },
+   "posted_at": "2026-12-22",
+   "deadline": null,
+   "first_seen": "2026-12-23",
+   "last_verified_at": "2026-12-23",
+   "pay": {
+    "text": "$1,000 – $1,500/月",
+    "min": 1000.0,
+    "max": 1500.0,
+    "currency": "USD",
+    "unit": "month"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 174.7,
+   "older": false,
+   "list": "web3"
+  },
+  {
+   "id": "06f7a0271063",
+   "title": "用户增长实习生（中文）",
+   "apply_url": "https://moledao.io/jobs/kcex/user-growth-intern-chinese/b877888125/",
+   "apply_method": "x",
+   "source": "x",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": "global",
+   "views": null,
+   "applicants": null,
+   "description": "全球远程 · 实习 · 应届生 / 学生 · 中文\n\n中文母语候选人\n\n25-28届毕业生\n\n岗位职责：\n-跟踪Web3、区块链、CEX等领域的发展动态\n-收集、整理和分析行业资讯、项目数据及市场趋势\n-撰写行业简报、深度报告和竞品分析\n\n岗位要求：\n-本科以上学历，热爱Web3，对区块链行业有一定了解\n-具备良好的信息检索、数据分析与逻辑思维能力\n-中英文阅读能力强，能独立阅读英文资料\n-有财经、金融、计算机等背景优先\n-有web3行业实习经验优先\n\n可申请地区：全球\n技能标签：Data Analysis、Competitive Analysis、Financial Modeling (Excel)",
+   "company_intro": "KCEX 是一家加密货币交易所（Moledao 页面未公开公司规模、融资阶段和总部）。岗位由雇主在 Moledao 发布（来源：由雇主发布）。",
+   "contact_email": null,
+   "company": {
+    "name": "KCEX",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "low",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": null,
+     "dims": {
+      "funding": "查不到",
+      "team": "2021 年成立，注册地塞舌尔",
+      "risk": "牌照声明无法核实；Trustpilot 上有大量提现困难、账户被冻结的投诉"
+     },
+     "sources": [
+      "https://coingecko.com/en/exchanges/kcex",
+      "https://ie.trustpilot.com/review/kcex.com"
+     ],
+     "contacts": [],
+     "why": [
+      "查不到"
+     ]
+    }
+   },
+   "posted_at": "2026-12-22",
+   "deadline": null,
+   "first_seen": "2026-12-23",
+   "last_verified_at": "2026-12-23",
+   "pay": {
+    "text": "$1,000 – $1,500/月",
+    "min": 1000.0,
+    "max": 1500.0,
+    "currency": "USD",
+    "unit": "month"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 174.7,
+   "older": false,
+   "list": "web3"
+  },
+  {
    "id": "693820e383f7",
    "title": "AI产品-内容增长实习生（线上）",
    "apply_url": "https://www.shixiseng.com/intern/inn_8ad03jaooylt",
@@ -5093,7 +5328,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "Monthly internship allowance（页面未写具体数字）"
    },
@@ -5183,7 +5418,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -5206,6 +5441,7 @@
    },
    "status": "open",
    "score": 169.3,
+   "also_cities": [],
    "older": false,
    "list": "web3",
    "top_pick": 19,
@@ -12389,7 +12625,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -12569,7 +12805,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -19020,7 +19256,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-22",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -19099,7 +19335,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-22",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -19259,7 +19495,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-22",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "800-1000元/天",
     "min": 800.0,
@@ -19353,7 +19589,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-22",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -19468,7 +19704,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-22",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "190-200元/天",
     "min": 190.0,
@@ -19863,7 +20099,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "100-150元/天",
     "min": 100.0,
@@ -19943,7 +20179,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "180-220元/天",
     "min": 180.0,
@@ -20023,7 +20259,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -25106,7 +25342,7 @@
    "posted_at": "2026-12-02",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-06",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": "Competitive salary"
    },
@@ -25346,7 +25582,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -33778,7 +34014,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -34456,7 +34692,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -34566,6 +34802,80 @@
    },
    "status": "trust_hidden",
    "score": 63.3,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "34959b2018a6",
+   "title": "AI Product & Business Development Intern",
+   "apply_url": "https://jobs.ctgoodjobs.hk/job/10369907/ai-product-business-development-intern",
+   "apply_method": "ctgoodjobs",
+   "source": "ctgoodjobs",
+   "location": "香港（Hong Kong Science Park，On-site）",
+   "lane": "china_onsite",
+   "china_city": "香港",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "About Rapport AI Medical\n\nRapport AI Medical is a Hong Kong-based healthcare technology company specialising in the development and deployment of AI-powered solutions for healthcare institutions and medical professionals. Our multidisciplinary team combines expertise in medicine, artificial intelligence, software engineering, business and regulatory compliance.\n\nAbout the Role\n\nWe are looking for an AI Product & Business Development Intern to support the development, commercialisation and market expansion of our healthcare AI solutions. You will work across product, commercial and technical teams, gaining exposure to both technology development and the business of healthcare innovation.\n\nJob Responsibilities\n\nConduct market research and competitive analysis across Hong Kong and international healthcare markets.\nIdentify business opportunities, prospective customers and potential strategic partners.\nSupport business development initiatives, client engagement and sales activities.\nAssist in preparing commercial proposals, product presentations and marketing materials.\nSupport product requirements gathering, healthcare workflow analysis and product testing.\nResearch emerging AI technologies, healthcare industry trends and relevant regulatory developments.\nAssist in developing commercialisation and go-to-market strategies for healthcare AI products.\n\nJob Requirements\n\nCurrently pursuing a degree in Business, Economics, Law, Biomedical Sciences, Healthcare Management, Information Systems, Engineering or a related discipline.\nStrong research, analytical and communication skills.\nProficiency in written and spoken English and Chinese.\nStrong presentation and business writing skills.\nFamiliarity with AI tools and digital technologies is advantageous.\nInterest in healthcare, artificial intelligence, technology commercialisation and entrepreneurship.\nSelf-motivated, detail-oriented and comfortable working in a dynamic start-up environment.\n\nWhat You Will Gain\n\nFirst-hand experience in commercialising AI technologies in the healthcare industry.\nExposure to business development, product management and strategic planning.\nOpportunities to participate in real-world healthcare technology projects and international market expansion initiatives.\nExperience working directly with an interdisciplinary team of medical, technical and business professionals.\n\nWork Location: Hong Kong Science Park\n\nEmployment Type: Internship\n\nProgramme: HYAB Youth Start-up Internship Programme (YSIP) 2027\n\nSalary N/A\nJob Function: Sales / CS / Business Devpt - Business Development\nWork Model: On-site / At the workplace",
+   "company_intro": "Rapport AI Medical is a Hong Kong-based healthcare technology company specialising in the development and deployment of AI-powered solutions for healthcare institutions and medical professionals. Our multidisciplinary team combines expertise in medicine, artificial intelligence, software engineering, business and regulatory compliance.",
+   "contact_email": null,
+   "company": {
+    "name": "Rapport Technologies",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-17",
+   "deadline": null,
+   "first_seen": "2026-12-23",
+   "last_verified_at": "2026-12-23",
+   "pay": {
+    "text": null
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 63.0,
    "older": false,
    "list": "startup"
   },
@@ -54131,7 +54441,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -54816,7 +55126,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
@@ -55326,7 +55636,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-22",
+   "last_verified_at": "2026-12-23",
    "pay": {
     "text": null
    },
