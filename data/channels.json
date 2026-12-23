@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-22T11:36:12+00:00",
+ "updated_at": "2026-12-23T00:15:44+00:00",
  "patrol_date": "2026-12-22",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 10,
+   "shown": 11,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
-   "seen": 1243,
-   "collected": 1212
+   "at": "2026-12-23T00:15:44+00:00",
+   "seen": 1240,
+   "collected": 1209
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
@@ -18,9 +18,9 @@
    "shown": 2,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "seen": null,
-   "collected": 198
+   "collected": 197
   },
   "yc": {
    "name": "YC Work at a Startup",
@@ -28,8 +28,8 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
-   "seen": 871,
+   "at": "2026-12-23T00:15:44+00:00",
+   "seen": 873,
    "collected": 2
   },
   "hn": {
@@ -38,7 +38,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "seen": null,
    "collected": 11
   },
@@ -48,7 +48,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "seen": 150,
    "collected": 4
   },
@@ -56,29 +56,29 @@
    "name": "Himalayas（海外远程）",
    "kind": "auto",
    "shown": 1,
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "status": "ok",
-   "seen": 774,
-   "collected": 42,
+   "seen": 772,
+   "collected": 45,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "status": "ok",
    "seen": 100,
-   "collected": 1,
+   "collected": 2,
    "note": ""
   },
   "remoteok": {
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "status": "ok",
-   "seen": 99,
+   "seen": 100,
    "collected": 0,
    "note": ""
   },
@@ -86,9 +86,9 @@
    "name": "Jobicy（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "status": "ok",
-   "seen": 610,
+   "seen": 605,
    "collected": 0,
    "note": ""
   },
@@ -96,7 +96,7 @@
    "name": "Working Nomads（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "status": "ok",
    "seen": 39,
    "collected": 0,
@@ -115,8 +115,8 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
-   "seen": 87,
+   "at": "2026-12-23T00:15:44+00:00",
+   "seen": 88,
    "collected": 44
   },
   "dejob": {
@@ -125,7 +125,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "seen": 250,
    "collected": 250
   },
@@ -135,7 +135,7 @@
    "shown": 0,
    "status": "failed",
    "note": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/",
-   "at": "2026-12-22T02:31:06+00:00",
+   "at": "2026-12-23T00:15:44+00:00",
    "seen": null,
    "collected": null
   },
