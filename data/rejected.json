@@ -459,6 +459,16 @@
   ]
  },
  {
+  "company": "Abridge",
+  "title": "Research Scientist Intern",
+  "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+  "source": "ashby",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "Physical Intelligence",
   "title": "Mechatronics Intern",
   "url": "https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a",
@@ -547,15 +557,6 @@
  },
  {
   "company": "Bybit",
-  "title": "Governance Intern / Business Manager",
-  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048918101",
-  "source": "greenhouse",
-  "reasons": [
-   "rank_in_title"
-  ]
- },
- {
-  "company": "Bybit",
   "title": "Infrastructure Operations Intern",
   "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101",
   "source": "greenhouse",
@@ -627,16 +628,6 @@
   "title": "Intern, Engineering",
   "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
   "source": "greenhouse",
-  "reasons": [
-   "technical",
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "SwissBorg",
-  "title": "Cybersecurity Intern",
-  "url": "https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb",
-  "source": "lever",
   "reasons": [
    "technical",
    "overseas_onsite"
@@ -850,16 +841,6 @@
   ]
  },
  {
-  "company": "Phonely",
-  "title": "Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/phonely/c83696cb-ca3a-4a9d-9e87-bfcf4f79fef5",
-  "source": "ashby",
-  "reasons": [
-   "technical",
-   "overseas_onsite"
-  ]
- },
- {
   "company": "Comena",
   "title": "Software Engineering Intern",
   "url": "https://jobs.ashbyhq.com/comena/7e547b6e-ddb5-4294-8530-84d3001a3cef",
@@ -893,6 +874,16 @@
   "company": "Relling",
   "title": "Mechatronics Engineering Intern",
   "url": "https://jobs.ashbyhq.com/Relling/91369822-84d7-4d24-b2e8-287201f00acd",
+  "source": "ashby",
+  "reasons": [
+   "technical",
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Relling",
+  "title": "Electrical Engineering Intern, Control Panels",
+  "url": "https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596",
   "source": "ashby",
   "reasons": [
    "technical",
@@ -1128,15 +1119,6 @@
   ]
  },
  {
-  "company": "好未来",
-  "title": "私域社群运营实习生",
-  "url": "https://www.shixiseng.com/intern/inn_pmadx1o0r2pt",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "网易",
   "title": "小蜜蜂校园大使（线上社群运营）",
   "url": "https://www.shixiseng.com/intern/inn_zb4pyffbg7lx",
@@ -1149,15 +1131,6 @@
   "company": "FOSHO",
   "title": "产品实习生",
   "url": "https://www.shixiseng.com/intern/inn_wztk7qseutot",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "晞炽科技",
-  "title": "产品运营",
-  "url": "https://www.shixiseng.com/intern/inn_1ghoy3cb5f66",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1194,15 +1167,6 @@
   "company": "Noumena - 物自体",
   "title": "AI产品经理",
   "url": "https://www.shixiseng.com/intern/inn_hofyrokagkkx",
-  "source": "shixiseng",
-  "reasons": [
-   "senior_or_fulltime"
-  ]
- },
- {
-  "company": "妙客莱音",
-  "title": "产品经理",
-  "url": "https://www.shixiseng.com/intern/inn_bhaz5fqoiufg",
   "source": "shixiseng",
   "reasons": [
    "senior_or_fulltime"
@@ -1345,6 +1309,24 @@
   ]
  },
  {
+  "company": "炬象未来",
+  "title": "社媒用户研究实习生（远程）",
+  "url": "https://www.shixiseng.com/intern/inn_o1lyb4vl7g1x",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "中国工业互联网研究院",
+  "title": "研究助理（人工智能产业研究岗）",
+  "url": "https://www.shixiseng.com/intern/inn_dyv8dml9tgyi",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
   "company": "敏思跃动",
   "title": "AI产业运营与实践实习生",
   "url": "https://www.shixiseng.com/intern/inn_pgsqorxfhprm",
@@ -1441,7 +1423,7 @@
  {
   "company": "申米",
   "title": "新媒体运营专员（远程实习）",
-  "url": "https://www.shixiseng.com/intern/inn_cmr79ktqufgp",
+  "url": "https://www.shixiseng.com/intern/inn_4xiu0temqrnu",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1450,7 +1432,52 @@
  {
   "company": "申米",
   "title": "新媒体内容专员（远程实习）",
-  "url": "https://www.shixiseng.com/intern/inn_goitmz5ay229",
+  "url": "https://www.shixiseng.com/intern/inn_2w8y4z1zfuxd",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "新媒体运营专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_qk9wwdbelocq",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容策划专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_dtpq3yn5ylas",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "内容策划专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_8ezcljepvitn",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "新媒体内容专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_wmvrdiucdga4",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "申米",
+  "title": "新媒体内容专员（远程实习）",
+  "url": "https://www.shixiseng.com/intern/inn_6tpuqqckam1g",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1503,18 +1530,18 @@
   ]
  },
  {
-  "company": "Anny保险理财工作室",
-  "title": "实习总经理助理（线上）",
-  "url": "https://www.shixiseng.com/intern/inn_qwae4zpfmjow",
+  "company": "晚舟",
+  "title": "新媒体内容编辑",
+  "url": "https://www.shixiseng.com/intern/inn_ruisqurjh4wg",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
   ]
  },
  {
-  "company": "海道教育",
-  "title": "留学生辅导老师（线上）",
-  "url": "https://www.shixiseng.com/intern/inn_kc4u8jir5zfw",
+  "company": "晚舟",
+  "title": "新媒体内容编辑",
+  "url": "https://www.shixiseng.com/intern/inn_wlvwdwc9fb3a",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1531,17 +1558,8 @@
  },
  {
   "company": "晚舟",
-  "title": "新媒体内容编辑",
-  "url": "https://www.shixiseng.com/intern/inn_dzloozbwuxma",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "晚舟",
   "title": "新媒体内容策划",
-  "url": "https://www.shixiseng.com/intern/inn_z9vz5rmh8oyo",
+  "url": "https://www.shixiseng.com/intern/inn_rc2eyxwngwqq",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1568,7 +1586,7 @@
  {
   "company": "西安初域矩创信息科技有限公司",
   "title": "小红书内容助理（线上远程）",
-  "url": "https://www.shixiseng.com/intern/inn_zmakxvyewmt3",
+  "url": "https://www.shixiseng.com/intern/inn_zssw9d9tcxof",
   "source": "shixiseng",
   "reasons": [
    "unpaid",
@@ -1578,7 +1596,7 @@
  {
   "company": "西安初域矩创信息科技有限公司",
   "title": "小红书内容助理（线上远程）",
-  "url": "https://www.shixiseng.com/intern/inn_zssw9d9tcxof",
+  "url": "https://www.shixiseng.com/intern/inn_zmakxvyewmt3",
   "source": "shixiseng",
   "reasons": [
    "unpaid",
@@ -1617,7 +1635,7 @@
  {
   "company": "晚舟",
   "title": "新媒体运营",
-  "url": "https://www.shixiseng.com/intern/inn_yddslqmgjkbb",
+  "url": "https://www.shixiseng.com/intern/inn_fnqxzewk68t1",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1626,7 +1644,16 @@
  {
   "company": "晚舟",
   "title": "新媒体编辑",
-  "url": "https://www.shixiseng.com/intern/inn_1mvvwdo65kz5",
+  "url": "https://www.shixiseng.com/intern/inn_ztzo8mxadkfu",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "青年创业就业发展平台",
+  "title": "新媒体运营",
+  "url": "https://www.shixiseng.com/intern/inn_bkxgtdxdftaz",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1652,18 +1679,9 @@
   ]
  },
  {
-  "company": "安拓",
-  "title": "新媒体实习生（条漫/视频）",
-  "url": "https://www.shixiseng.com/intern/inn_xy3j4fknt15y",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "望日莲",
-  "title": "招生顾问（新媒体）",
-  "url": "https://www.shixiseng.com/intern/inn_hecsshq633l1",
+  "company": "晚舟",
+  "title": "新媒体文案编辑",
+  "url": "https://www.shixiseng.com/intern/inn_ai82yyvn6oef",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1754,15 +1772,6 @@
   "company": "大家资产",
   "title": "资产支持计划实习生",
   "url": "https://www.shixiseng.com/intern/inn_aaryrxm6ebct",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "社科文献",
-  "title": "数字编辑助理（编辑标引）",
-  "url": "https://www.shixiseng.com/intern/inn_fvr2lt8gwpw9",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -1981,6 +1990,92 @@
   "source": "dejob",
   "reasons": [
    "not_intern"
+  ]
+ },
+ {
+  "company": "Xpertek",
+  "title": "Business Lead",
+  "url": "https://dejob.ai/jobDetail?id=7781",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Miya - Headhunter",
+  "title": "Marketing Director",
+  "url": "https://dejob.ai/jobDetail?id=7780",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "Wormhole",
+  "title": "Security Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7779",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "Gate",
+  "title": "Growth Operations Manager",
+  "url": "https://dejob.ai/jobDetail?id=7778",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "XOX",
+  "title": "Business Partner",
+  "url": "https://dejob.ai/jobDetail?id=7777",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "DeGate",
+  "title": "VIP Relationship Manager",
+  "url": "https://dejob.ai/jobDetail?id=7776",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "us_only"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Android Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7775",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Java Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7774",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
+  ]
+ },
+ {
+  "company": "AstroX",
+  "title": "Test Development Engineer",
+  "url": "https://dejob.ai/jobDetail?id=7773",
+  "source": "dejob",
+  "reasons": [
+   "not_intern",
+   "technical"
   ]
  },
  {
@@ -2341,24 +2436,6 @@
   ]
  },
  {
-  "company": "Omniporta",
-  "title": "UI/UX Interface Designer",
-  "url": "https://dejob.ai/jobDetail?id=7731",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "BIT",
-  "title": "Sales Executive",
-  "url": "https://dejob.ai/jobDetail?id=7730",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
   "company": "QuickNode",
   "title": "Account Executive",
   "url": "https://dejob.ai/jobDetail?id=7729",
@@ -2417,6 +2494,15 @@
   "company": "LimeUp",
   "title": "Fund Operations",
   "url": "https://dejob.ai/jobDetail?id=7722",
+  "source": "dejob",
+  "reasons": [
+   "not_intern"
+  ]
+ },
+ {
+  "company": "LimeUp",
+  "title": "SEO Specialist",
+  "url": "https://dejob.ai/jobDetail?id=7721",
   "source": "dejob",
   "reasons": [
    "not_intern"
@@ -4150,91 +4236,6 @@
   ]
  },
  {
-  "company": "Treno Scope",
-  "title": "Market Maker Trader",
-  "url": "https://dejob.ai/jobDetail?id=7493",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "BitFrog",
-  "title": "Business Manager",
-  "url": "https://dejob.ai/jobDetail?id=7492",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "OneKey",
-  "title": "SEO Specialist",
-  "url": "https://dejob.ai/jobDetail?id=7491",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "fomo",
-  "title": "Product Designer",
-  "url": "https://dejob.ai/jobDetail?id=7490",
-  "source": "dejob",
-  "reasons": [
-   "not_intern",
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "Eather - Headhunter",
-  "title": "Android Engineer",
-  "url": "https://dejob.ai/jobDetail?id=7489",
-  "source": "dejob",
-  "reasons": [
-   "not_intern",
-   "technical"
-  ]
- },
- {
-  "company": "Eather - Headhunter",
-  "title": "Business Manager",
-  "url": "https://dejob.ai/jobDetail?id=7488",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "Stockcoin.ai",
-  "title": "Business Development",
-  "url": "https://dejob.ai/jobDetail?id=7486",
-  "source": "dejob",
-  "reasons": [
-   "not_intern"
-  ]
- },
- {
-  "company": "AstroX",
-  "title": "Android Engineer",
-  "url": "https://dejob.ai/jobDetail?id=7485",
-  "source": "dejob",
-  "reasons": [
-   "not_intern",
-   "technical"
-  ]
- },
- {
-  "company": "AstroX",
-  "title": "IOS Engineer",
-  "url": "https://dejob.ai/jobDetail?id=7484",
-  "source": "dejob",
-  "reasons": [
-   "not_intern",
-   "technical"
-  ]
- },
- {
   "company": "Wing Assistant",
   "title": "AI & Tech Internship Program (Software, Product, Ops, GTM)",
   "url": "https://himalayas.app/companies/wing-assistant/jobs/ai-tech-internship-program-software-product-ops-gtm-6296174458",
@@ -4267,7 +4268,7 @@
  {
   "company": "Culture Vitale",
   "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
-  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-9792003122",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-7828507360",
   "source": "himalayas",
   "reasons": [
    "unpaid"
@@ -4276,7 +4277,7 @@
  {
   "company": "Culture Vitale",
   "title": "International Internship - Marketing, Sales & Management/Operations [Remote - Un",
-  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-7828507360",
+  "url": "https://himalayas.app/companies/culture-vitale/jobs/international-internship-marketing-sales-management-operations-remote-un-9792003122",
   "source": "himalayas",
   "reasons": [
    "unpaid"
@@ -4289,15 +4290,6 @@
   "source": "himalayas",
   "reasons": [
    "unpaid"
-  ]
- },
- {
-  "company": "Bybit",
-  "title": "Governance Intern / Business Manager",
-  "url": "https://himalayas.app/companies/bybit/jobs/governance-intern-business-manager",
-  "source": "himalayas",
-  "reasons": [
-   "rank_in_title"
   ]
  },
  {
@@ -4343,15 +4335,6 @@
   "company": "CENSUS SA",
   "title": "🚀 CENSUS AI / ML / Data Science Internship",
   "url": "https://himalayas.app/companies/census-sa/jobs/census-ai-ml-data-science-internship",
-  "source": "himalayas",
-  "reasons": [
-   "technical"
-  ]
- },
- {
-  "company": "CertiK",
-  "title": "Compliance Engineer Intern",
-  "url": "https://himalayas.app/companies/certik/jobs/compliance-engineer-intern",
   "source": "himalayas",
   "reasons": [
    "technical"
@@ -4765,15 +4748,6 @@
  },
  {
   "company": "Coinbase",
-  "title": "Associate Product Manager Intern",
-  "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
-  "source": "greenhouse",
-  "reasons": [
-   "region_limited"
-  ]
- },
- {
-  "company": "Coinbase",
   "title": "Institutional Operations Intern",
   "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
   "source": "greenhouse",
@@ -4794,15 +4768,6 @@
   "company": "Coinbase",
   "title": "Payment Risk Intern",
   "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
-  "source": "greenhouse",
-  "reasons": [
-   "region_limited"
-  ]
- },
- {
-  "company": "Coinbase",
-  "title": "People Analytics Intern",
-  "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
   "source": "greenhouse",
   "reasons": [
    "region_limited"
@@ -4839,15 +4804,6 @@
   "company": "Coinbase",
   "title": "Tax Information Reporting Intern",
   "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
-  "source": "greenhouse",
-  "reasons": [
-   "region_limited"
-  ]
- },
- {
-  "company": "Coinbase",
-  "title": "Tax Operations Intern",
-  "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
   "source": "greenhouse",
   "reasons": [
    "region_limited"
@@ -5074,15 +5030,6 @@
   "company": "Spherecast",
   "title": "Business Development Intern",
   "url": "https://jobs.ashbyhq.com/spherecast/b4839445-e11c-440a-b017-25a546fd1ae9",
-  "source": "ashby",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "Phonely",
-  "title": "Content Marketing Intern",
-  "url": "https://jobs.ashbyhq.com/phonely/060fbc8c-8392-41c2-8350-9b4e5b46ca61",
   "source": "ashby",
   "reasons": [
    "overseas_onsite"
@@ -5407,15 +5354,6 @@
   ]
  },
  {
-  "company": "石家庄新东方",
-  "title": "市场/营销",
-  "url": "https://www.shixiseng.com/intern/inn_nb7qd2liwoww",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
   "company": "武汉爱与家人工智能科技有限公司",
   "title": "AI 应用内容实习生（剪辑1名＋新媒体运营1名）",
   "url": "https://www.shixiseng.com/intern/inn_shlgnsxmiaup",
@@ -5542,6 +5480,15 @@
   ]
  },
  {
+  "company": "重庆且听风鸣科技有限公司",
+  "title": "运营实习生",
+  "url": "https://www.shixiseng.com/intern/inn_rn58ngzwqqtk",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "YOUWORLD",
   "title": "AI 产品经理实习生（AI 智能体方向）",
   "url": "https://www.shixiseng.com/intern/inn_ihkyozqllvjd",
@@ -5614,42 +5561,6 @@
   ]
  },
  {
-  "company": "博学教育",
-  "title": "平面设计实习生-线上",
-  "url": "https://www.shixiseng.com/intern/inn_bzqxt4q3zaqq",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "莱点传媒",
-  "title": "新媒体运营-线上工作",
-  "url": "https://www.shixiseng.com/intern/inn_3x2wpj1kei8v",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "弈点科技",
-  "title": "线上推广运营专员",
-  "url": "https://www.shixiseng.com/intern/inn_3n4rqcwhfpc3",
-  "source": "shixiseng",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
-  "company": "辅留生",
-  "title": "留学文书老师（线上）",
-  "url": "https://www.shixiseng.com/intern/inn_aipak7c2jdhj",
-  "source": "shixiseng",
-  "reasons": [
-   "region_limited"
-  ]
- },
- {
   "company": "唱吧",
   "title": "线上内容运营实习生",
   "url": "https://www.shixiseng.com/intern/inn_cvgc3xczs0kl",
@@ -5707,6 +5618,15 @@
   "company": "成都新经济发展研究院有限公司",
   "title": "数字科创实习生",
   "url": "https://www.shixiseng.com/intern/inn_anq9wrnafqe9",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "中国信通院西部分院(重庆信息通信研究院)",
+  "title": "数字金融研究助理",
+  "url": "https://www.shixiseng.com/intern/inn_mnbu2avapcwi",
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
