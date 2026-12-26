@@ -1,207 +1,71 @@
 {
- "at": "2026-12-25T23:50:48+00:00",
+ "at": "2026-12-26T11:04:17+00:00",
  "items": [
   {
-   "key": "ats_error",
-   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-  },
-  {
-   "key": "ats_raw",
-   "value": 191
-  },
-  {
-   "key": "yc_companies",
-   "value": 871
-  },
-  {
-   "key": "yc_raw",
-   "value": 2
-  },
-  {
-   "key": "hn_story",
-   "value": "Ask HN: Who is hiring? (December 2026)"
-  },
-  {
-   "key": "hn_raw",
-   "value": 11
-  },
-  {
-   "key": "shixiseng_candidates",
-   "value": 1243
-  },
-  {
-   "key": "shixiseng_details_opened",
-   "value": 58
-  },
-  {
-   "key": "shixiseng_raw",
-   "value": 1212
-  },
-  {
-   "key": "eleduck_seen",
-   "value": 150
-  },
-  {
-   "key": "eleduck_raw",
-   "value": 4
-  },
-  {
-   "key": "web3career_seen",
-   "value": 88
-  },
-  {
-   "key": "web3career_got",
-   "value": 44
-  },
-  {
-   "key": "dejob_seen",
-   "value": 250
-  },
-  {
-   "key": "dejob_got",
-   "value": 250
-  },
-  {
-   "key": "hashkey_failed",
-   "value": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/"
-  },
-  {
-   "key": "web3_raw",
-   "value": 294
-  },
-  {
-   "key": "himalayas_seen",
-   "value": 773
-  },
-  {
-   "key": "himalayas_got",
-   "value": 48
-  },
-  {
-   "key": "weworkremotely_seen",
-   "value": 100
-  },
-  {
-   "key": "weworkremotely_got",
-   "value": 2
-  },
-  {
-   "key": "remoteok_seen",
-   "value": 100
-  },
-  {
-   "key": "remoteok_got",
-   "value": 0
-  },
-  {
-   "key": "jobicy_seen",
-   "value": 574
-  },
-  {
-   "key": "jobicy_got",
-   "value": 0
-  },
-  {
-   "key": "workingnomads_seen",
-   "value": 36
-  },
-  {
-   "key": "workingnomads_got",
-   "value": 0
-  },
-  {
-   "key": "remote_boards_raw",
-   "value": 50
-  },
-  {
-   "key": "funding_leads",
-   "value": 2
-  },
-  {
    "key": "enrich_skipped",
-   "value": "1486 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1490 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2026-12-25T23:50:48+00:00",
-    "total": 23,
+    "updated_at": "2026-12-26T11:04:17+00:00",
+    "total": 22,
     "crawled_at": "2026-12-25T23:50:48+00:00",
     "remote": 10,
-    "china_onsite": 13,
-    "ai_list": 18,
-    "web3_list": 5,
+    "china_onsite": 12,
+    "ai_list": 16,
+    "web3_list": 6,
     "top_picks": [
-     "b181477668a0",
      "bc88617cc715",
+     "b181477668a0",
+     "f063776da661",
      "5bfc58e86302",
      "584494ef59a8",
      "4eecb94bae1b",
      "c148480f03ea",
-     "b5e610fd7824",
-     "ba82357efdb3",
      "0c8f9bd7b5c2",
      "fc336ed26ca6",
      "108601882a03",
-     "fe541b3d5fa9",
      "9f416eed5b63",
-     "408a51a43524",
+     "fe541b3d5fa9",
      "f3f532abf994",
+     "8efa07eae2db",
      "feeb2dcec260",
      "7ff154a112c1"
     ],
-    "startup_list": 8,
+    "startup_list": 7,
     "overseas_list": 1,
     "big_tech_list": 0,
     "other_list": 0,
-    "sme_list": 9,
+    "sme_list": 8,
     "overseas_onsite": 0,
-    "vetted_companies": 16,
+    "vetted_companies": 13,
     "trust_levels": {
      "mid": 14,
-     "high": 9
+     "high": 8
     },
     "older_shown": 0,
-    "older_hidden": 369,
-    "trust_hidden": 175,
-    "bigtech_hidden": 159,
-    "posted_7d": 17,
+    "older_hidden": 383,
+    "trust_hidden": 164,
+    "bigtech_hidden": 147,
+    "posted_7d": 15,
     "by_source": {
-     "shixiseng": 9,
-     "linkedin": 8,
-     "boss": 3,
+     "linkedin": 9,
+     "shixiseng": 8,
+     "boss": 2,
      "ashby": 1,
      "himalayas": 1,
      "indeed": 1
     },
-    "added_today": 0,
-    "removed_7d": 96,
-    "companies": 18,
-    "sources": [
-     "ashby",
-     "dejob",
-     "eleduck",
-     "greenhouse",
-     "hashkey",
-     "himalayas",
-     "hn",
-     "jobicy",
-     "lever",
-     "recruitee",
-     "remoteok",
-     "shixiseng",
-     "smartrecruiters",
-     "web3career",
-     "weworkremotely",
-     "workable",
-     "workingnomads",
-     "yc"
-    ]
+    "added_today": 2,
+    "removed_7d": 12,
+    "companies": 17,
+    "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 955
+   "value": 7
   }
  ]
 }
