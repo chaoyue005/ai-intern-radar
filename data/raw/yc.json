@@ -44,5 +44,28 @@
     "round": "YC Winter 2018"
    }
   }
+ },
+ {
+  "company": "Hey Telo",
+  "title": "Founders Associate Intern (Sales)",
+  "apply_url": "https://www.ycombinator.com/companies/hey-telo/jobs/xMop9Qn-founders-associate-intern-sales",
+  "apply_method": "yc",
+  "source": "yc",
+  "location": "Munich, BY, DE / Munich, Bavaria, DE",
+  "description": "",
+  "visa": "US citizenship/visa not required",
+  "pay_text": "€2K - €3.5K EUR / monthly",
+  "posted_ago": "7 months",
+  "employment_type": "intern",
+  "company_meta": {
+   "site": "https://www.heytelo.com",
+   "one_liner": "Voice AI for Home Services",
+   "batch": "Winter 2025",
+   "team_size": 2,
+   "funding": {
+    "status": "yc_only",
+    "round": "YC Winter 2025"
+   }
+  }
  }
 ]
