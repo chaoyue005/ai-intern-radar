@@ -1029,7 +1029,7 @@
     size: 5001-10000 位员工
     site: https://www.binance.com
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: ACG Ltd
   title: AI短视频实习生
@@ -1339,7 +1339,7 @@
   company_meta:
     funding_text: 未融资
   apply_method: nowcoder
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
 - company: 脉脉（北京淘友天下技术有限公司）
   title: AI 内容策划与内容运营实习生(A177275)
   apply_url: https://www.nowcoder.com/jobs/detail/465648
@@ -1403,7 +1403,7 @@
     funding_text: D轮及以上
     site: https://maimai.cn
   apply_method: nowcoder
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
 - company: 同花顺
   title: AI产品增长团队产品运营实习生
   apply_url: https://www.nowcoder.com/jobs/detail/463985
@@ -1461,7 +1461,7 @@
     funding_text: 已上市
     site: https://www.10jqka.com.cn
   apply_method: nowcoder
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
 - company: 构知智能（AlphaTest）
   title: AI海外增长和社媒运营实习生
   apply_url: https://www.nowcoder.com/jobs/detail/458699
@@ -2072,7 +2072,7 @@
     size: 5001-10000 位员工
     site: https://www.binance.com
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: 携程集团（Trip.com Group）
   title: Marketing & Design Intern
@@ -5187,7 +5187,7 @@
   company_meta:
     site: https://www.bnbchain.org
   apply_method: x
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: MEXC
   title: Listing Operations Intern
@@ -5737,7 +5737,7 @@
 
     技能标签：Dune Analytics、On-chain Analytics、Competitive Analysis'
   apply_method: x
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: KCEX
   title: 中文BD实习生（25-28届）
@@ -6316,7 +6316,7 @@
     funding_text: Binance YZi Labs 孵化
     site: https://www.bpn.finance/
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: 上海创拾觅深智能科技
   title: AI运营实习生（外贸智能体/海外社媒/GEO）
@@ -7518,7 +7518,7 @@
   company_meta:
     size: 1001-5000 位员工
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: Rapport Technologies
   title: AI Product & Business Development Intern
@@ -7624,7 +7624,7 @@
 
     Work Model: On-site / At the workplace'
   apply_method: ctgoodjobs
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
 - company: KCEX
   title: BD实习生（中文）
   apply_url: https://moledao.io/jobs/kcex/bd-intern-chinese/7cdcde6224/
@@ -7721,7 +7721,7 @@
 
     技能标签：Data Analysis、Competitive Analysis、Financial Modeling (Excel)'
   apply_method: x
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: KCEX
   title: BD实习生（25-26-27-28年毕业生）
@@ -7755,7 +7755,7 @@
 
     技能标签：ChatGPT'
   apply_method: x
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: Melotech
   title: Entrepreneur in Residence (Intern)
@@ -8760,7 +8760,7 @@
   company_meta:
     site: https://www.lingodeer.cn
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
 - company: Binance
   title: Binance Accelerator Program - Events
   apply_url: https://www.linkedin.com/jobs/view/4489554216/
@@ -8927,7 +8927,7 @@
     size: 5001-10000 位员工
     site: https://www.binance.com
   apply_method: linkedin
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: Palette Space Limited（Routiq AI）
   title: Digital Marketing Intern
@@ -8977,9 +8977,7 @@
     The initial placement runs from 1 March to 31 May 2027, with a possible extension
     to 31 August 2027 subject to approval.'
   apply_method: ctgoodjobs
-  verified_at: '2026-12-27'
-
-# —— 巡检收录 2026-12-27 ——
+  verified_at: '2026-12-28'
 - company: Flick
   source: vc_board
   location: 远程
@@ -9106,7 +9104,7 @@
   company_meta:
     funding_text: YC F25；投资方 True Ventures、GV、Lightspeed
   apply_method: vc_board
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   is_remote: true
 - company: Flick
   source: vc_board
@@ -9212,4 +9210,282 @@
     funding_text: YC F25；投资方 True Ventures、GV、Lightspeed
   apply_method: vc_board
   verified_at: '2026-12-27'
+  is_remote: true
+
+# —— 巡检收录 2026-12-28 ——
+- company: MEXC
+  title: 社媒创意实习生（Social Media & AI Content Intern）
+  apply_url: https://moledao.io/jobs/mexc/social-media-creative-intern/uwoakc/
+  source: x
+  location: 远程（仅限 APAC）
+  pay_text: 薪资面议
+  posted_at: '2026-12-28'
+  sector: web3
+  company_intro: MEXC 是加密货币交易所。岗位由 MEXC Global Growth Marketing Lead（X 账号 @Cedric_appren）2026-12-28
+    在 X 发帖招聘，并由雇主在 Moledao 发布（联系人 sara.guo）。Moledao 页面上公司规模、融资阶段、总部、成立时间均为「未公开」。
+  description: '【Moledao 岗位页原文】
+
+    Social Media & AI Content Intern | 社媒创意实习生
+
+    薪资面议 · 远程 · 仅限 APAC · 实习 · 应届生 / 学生 · 中文、英语 · 来源：由雇主发布 · 发布于 2026-12-28
+
+
+    关于岗位
+
+    我们正在寻找一位真正热爱互联网、对社交媒体有独立理解，同时对 AI 和内容创作充满好奇心的伙伴。
+
+    你可能是一个高强度网上冲浪选手，对热点、Meme、流行文化和互联网情绪有天然的敏锐度；也可能是一个喜欢研究爆款内容、尝试新工具、经常冒出奇思妙想的创作者。
+
+    我们希望你拥有自己的审美、判断力和表达欲，愿意借助 AI 将有趣的想法变成真正具有传播力的内容。
+
+
+    岗位职责
+
+    持续关注全球社交媒体趋势，捕捉热点话题、流行文化、Meme 及新兴内容形式。
+
+    参与社媒内容策划与创作，包括图文、短视频、创意视觉及互动内容。
+
+    善用 AI 工具进行创意发散、视觉生成、视频制作及内容生产，探索新的创作方式。
+
+    研究优秀社媒账号及爆款案例，理解内容背后的传播逻辑与用户心理。
+
+    参与全球化社媒运营，探索不同地区、文化及用户群体的内容偏好。
+
+    通过数据反馈持续优化内容，主动提出并验证自己的创意假设。
+
+
+    我们希望你
+
+    重度互联网用户： 高频使用 X（Twitter）、TikTok、Instagram、小红书、B站等社交平台中的一个或多个，对互联网文化有自己的理解。
+
+    拥有网感： 能敏锐捕捉热点、情绪和趋势，知道什么内容有趣、什么内容值得传播，并能解释背后的原因。
+
+    热爱创造： 有表达欲、好奇心和行动力，愿意主动将想法转化为作品。
+
+    善用 AI： 对生成式 AI 有浓厚兴趣，愿意主动探索和学习新的 AI 工具及工作流。
+
+    具备审美与独立思考能力： 对内容质量有自己的判断，不盲目跟风。
+
+    具备良好的英语阅读能力： 能够持续获取海外互联网的一手信息。
+
+
+    加分项
+
+    有个人社媒账号、内容创作经历或独立运营经验。
+
+    曾经制作过有趣的 Meme、短视频、AI 作品或具有传播力的内容。
+
+    熟悉 AI 图像、视频、音乐生成或自动化工作流。
+
+    对 Web3、科技、游戏、流行文化等领域有持续关注。
+
+    有自己长期关注的创作者，并能清晰分析他们为什么值得关注。
+
+
+    可申请地区：仅限以下地区的求职者申请 —— APAC
+
+
+    【X 帖子原文（@Cedric_appren，2026-12-28，https://x.com/Cedric_appren/status/2137489095475499197）】
+
+    找一位社媒矩阵运营专家 + 若干社媒创意实习生
+
+    Fully Remote ， AI 工具量大管饱（pro 200x/CC ultra 起步 + 其它各类 AI 工具）
+
+    （帖子里的 JD 是「社媒矩阵运营专家」的要求：3 年以上社交媒体运营经验等，不是实习生的要求）
+
+    欢迎推荐
+
+    直接 DM 我 or TG'
+  company_meta:
+    site: https://www.mexc.com
+  apply_method: x
+  verified_at: '2026-12-28'
+  is_remote: true
+- company: BIT（原 Matrixport）
+  title: User Operations Intern
+  apply_url: https://www.linkedin.com/jobs/view/4505543301/
+  source: linkedin
+  location: 香港
+  posted_at: '2026-12-28'
+  sector: web3
+  company_intro: 'BIT (formerly Matrixport) is a global digital asset financial services
+    and infrastructure group. Headquartered in Singapore and founded in 2019, BIT
+    bridges traditional finance and digital assets through governance-driven financial
+    services and technology.
+
+    The firm manages over US$7 billion in assets and facilitates more than US$7 billion
+    in monthly trading volume. BIT offers services including custody, trading, asset
+    and wealth management, liquidity and financing solutions, and tokenised real-world
+    assets (RWA), serving institutional and professional investors globally.
+
+    BIT Group entities maintain a licensed and regulated footprint across Singapore,
+    Hong Kong, Switzerland, the United Kingdom, the United States and Bhutan.
+
+    For more information, visit www.bit.com
+
+    （领英：金融服务 · 201-500 位员工 · 127,648 位关注者）'
+  description: 'About BIT:
+
+    BIT (formerly Matrixport) is a global digital asset financial services and infrastructure
+    group. Headquartered in Singapore and founded in 2019, BIT bridges traditional
+    finance and digital assets through governance-driven financial services and technology.
+
+    The firm manages over US$7 billion in assets and facilitates more than US$7 billion
+    in monthly trading volume. BIT offers services including custody, trading, asset
+    and wealth management, liquidity and financing solutions, and tokenised real-world
+    assets (RWA), serving institutional and professional investors globally.
+
+    BIT Group entities maintain a licensed and regulated footprint across Singapore,
+    Hong Kong, Switzerland, the United Kingdom, the United States and Bhutan.
+
+    For more information, visit www.bit.com
+
+
+    Job Responsibilities:
+
+    Content Assistance: Assist the team in drafting, translating, and proofreading
+    basic educational content and onboarding guides on US and HK equities for new
+    users.
+
+    Market Trend Tracking: Help gather market data, earnings season updates, and financial
+    news to support topic ideation for content campaigns.
+
+    Distribution & Operations: Format, schedule, and publish content across in-app
+    channels, social media, and community platforms; track basic engagement metrics
+    (views, clicks, likes) to compile weekly performance reports.
+
+    AI-Driven Execution: Utilize AI tools (e.g., ChatGPT, Claude) to streamline research,
+    summarize reports, and generate preliminary content drafts under guidance.
+
+    Cross-Functional Coordination: Work closely with senior team members to ensure
+    content meets internal guidelines and compliance standards.
+
+
+    Job Requirements:
+
+    Educational Background:Currently enrolled Senior Undergraduate (Senior Year /
+    Year 4) or Postgraduate / Master’s student. Majoring in Finance, Economics, Financial
+    Engineering, Journalism, Communications, or related disciplines.
+
+    Language Skills: Excellent command of written and spoken English and Chinese (Mandarin/Cantonese);
+    capable of basic bilingual translation and content drafting.
+
+    Market Interest: Strong interest in global financial markets (US/HK equities);
+    prior personal paper trading or actual stock trading experience is a plus.
+
+    Tool Proficiency: Tech-savvy and comfortable using AI tools for research and productivity,
+    with a sharp eye for verifying data accuracy.
+
+    Soft Skills: Strong ownership, high attention to detail, excellent communication
+    skills, and a fast learner comfortable working in a fast-paced fintech environment.
+
+    Availability: Able to commit to at least 3–4 days per week for a minimum of 3–6
+    months.
+
+
+    By submitting a job application, you confirm that you have read and agree to our
+    Candidate Privacy Policy. <https://www.bit.com/privacy-candidate>
+
+
+    （领英页面：香港 · 现场办公 · 实习生 · 职位发布者 Rain Zhang，BIT- HRBP）'
+  applicants: 32
+  company_meta:
+    size: 201-500 位员工
+    site: https://www.bit.com
+  apply_method: linkedin
+  verified_at: '2026-12-28'
+- company: Bitget
+  title: Product Intern
+  apply_url: https://www.linkedin.com/jobs/view/4506679043/
+  source: linkedin
+  location: 远程（香港）
+  posted_at: '2026-12-28'
+  sector: web3
+  company_intro: 'Bitget is the world''s largest Universal Exchange (UEX), serving
+    over 125 million users and offering access to over 2M crypto tokens, 100+ tokenized
+    stocks, ETFs, commodities, FX, and precious metals such as gold. The ecosystem
+    is committed to helping users trade smarter with its AI agent, which co-pilots
+    trade execution.
+
+    Bitget is driving crypto adoption through strategic partnerships with MotoGP™.
+    Aligned with its global impact strategy, Bitget has joined hands with UNICEF to
+    support blockchain education for 1.1 million people by 2027. Bitget currently
+    leads in the tokenized TradFi market, providing the industry''s lowest fees and
+    highest liquidity across 150 regions worldwide.
+
+    （领英：金融服务 · 1001-5000 位员工 · 334,016 位关注者）'
+  description: 'About us
+
+    Bitget is the world''s largest Universal Exchange (UEX), serving over 125 million
+    users and offering access to over 2M crypto tokens, 100+ tokenized stocks, ETFs,
+    commodities, FX, and precious metals such as gold. The ecosystem is committed
+    to helping users trade smarter with its AI agent, which co-pilots trade execution.
+
+    Bitget is driving crypto adoption through strategic partnerships with LALIGA and
+    MotoGP™. Aligned with its global impact strategy, Bitget has joined hands with
+    UNICEF to support blockchain education for 1.1 million people by 2027. Bitget
+    currently leads in the tokenized TradFi market, providing the industry''s lowest
+    fees and highest liquidity across 150 regions worldwide.
+
+
+    What You''ll Do：
+
+    Assist in the daily operations and content management of US stock market data
+    products, including real-time quotes, news feeds, and market updates, ensuring
+    data accuracy and timely delivery.
+
+    Conduct competitive analysis and user research on US stock market products, gathering
+    user feedback to help identify product improvement opportunities and new feature
+    ideas.
+
+    Collaborate with cross-functional teams (engineering, data, and content) to support
+    product launches, feature testing, and day-to-day product operations.
+
+
+    What You''ll Need：
+
+    Currently enrolled undergraduate or graduate student with a background in finance,
+    economics, statistics, or a related field; solid understanding of how the US stock
+    market operates.
+
+    Strong learning agility and ability to work well under pressure; detail-oriented
+    and conscientious with a strong sense of responsibility.
+
+    Available to work 2–3 days per week; genuine interest in or familiarity with AI
+    technologies is a plus.
+
+
+    Why Bitget?
+
+    Bitget is the world''s leading web 3 platform for copy trading and one of the
+    world''s largest and most respected exchanges
+
+    We are a global company with staff members from over 50 different countries and
+    regions
+
+    We are growing and looking for world-class ambitious talents to help us continue
+    this journey
+
+    We have a streamlined structure that empowers employees to work efficiently, delivering
+    the best results in a short timeframe
+
+    We offer competitive salaries and benefits
+
+    Blockchain technology and digital assets have the potential to change finance
+    in a way no other technology can - be part of it!
+
+    If you are ambitious and believe that digital assets could be the next financial
+    and technological revolution, please apply!
+
+    For more information regarding candidates'' personal data processing, please refer
+    to Bitget Candidate Privacy Notice.
+
+
+    （领英页面：香港 · 远程办公 · 实习生 · 申请在领英站外进行）'
+  applicants: 56
+  company_meta:
+    size: 1001-5000 位员工
+    site: https://www.bitget.com/en/
+  apply_method: linkedin
+  verified_at: '2026-12-28'
   is_remote: true
