@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated_at": "2026-12-30T01:37:15+00:00",
+  "updated_at": "2026-12-30T09:40:31+00:00",
   "total": 20,
   "crawled_at": "2026-12-30T01:37:15+00:00",
   "remote": 8,
@@ -35,8 +35,8 @@
    "high": 4
   },
   "older_shown": 0,
-  "older_hidden": 404,
-  "trust_hidden": 171,
+  "older_hidden": 405,
+  "trust_hidden": 176,
   "bigtech_hidden": 141,
   "posted_7d": 14,
   "by_source": {
@@ -50,26 +50,7 @@
   "added_today": 2,
   "removed_7d": 7,
   "companies": 14,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "sources": []
  },
  "jobs": [
   {
@@ -1657,7 +1638,7 @@
    "posted_at": "2026-12-29",
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "面议"
    },
@@ -4544,7 +4525,7 @@
    "posted_at": "2026-12-28",
    "deadline": null,
    "first_seen": "2026-12-28",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -5948,7 +5929,7 @@
    "posted_at": "2026-12-29",
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "面议"
    },
@@ -17308,7 +17289,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "Monthly internship allowance（页面未写具体数字）"
    },
@@ -17950,7 +17931,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-27",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -18149,6 +18130,399 @@
    "list": "web3"
   },
   {
+   "id": "fb98604cf6a2",
+   "title": "AI 内容运营实习生（宣发方向，全职与实习均可）",
+   "apply_url": "https://x.com/piailab/status/2138178358928384359",
+   "apply_method": "x",
+   "source": "x",
+   "location": "广州",
+   "lane": "china_onsite",
+   "china_city": "广州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "【关于我们】\n广东智慧医学国际研究院 πAI Lab，聚焦 AI for Science（科学发现与人工智能交叉）方向，持续推进前沿技术探索与产品落地。更多信息请访问官网：https://piailab.cn\n现面向社会及在读学生，招聘 AI 内容运营（宣发方向）岗位，全职与实习均可。\n\n【岗位职责】\n一、对外宣传与矩阵运营\n负责部门技术成果与产品亮点的对外传播，统筹公众号、小红书、视频号、X 等海内外平台的账号运营、内容排期与用户增长，针对不同平台输出差异化内容，包括深度长文、高颜值图文、科普短视频与英文 Thread。\n二、内容策划与视觉产出\n主导选题策划与文案撰写，把控长图、海报、数据可视化与短视频的视觉调性，确保对外物料呈现专业、克制、现代的科技质感。\n三、产品体验与审美反馈\n深度使用部门 AI 产品与工具链，从审美与交互体验角度进行评估，形成结构化的改进建议并反馈至研发团队，推动产品持续迭代优化。\n\n【任职要求】\n1. AI 应用能力（核心项）：熟悉并高频使用 AI Agent 与大模型工具，能够借助 AI 完成调研、写作、配图、视频制作与自动化工作流，显著提升内容产能；\n2. 内容与运营功底：具备扎实的文案能力与自媒体运营经验，理解小红书、公众号、视频号、X 等平台的传播逻辑与内容调性；\n3. 审美与产品感：对版式、配色与视频节奏有较高标准，能亲自上手体验产品并提炼核心卖点；\n4. 双语能力：具备良好的中英文读写能力，能够阅读英文资料并产出英文内容；\n5. 专业不限，本科及以上学历（实习生需为在读本/硕/博）。\n\n【加分项】\n• 拥有个人作品集、技术或科普类自媒体账号、运营案例（投递时请附链接）\n• 有科技、学术或 AI 领域的内容创作经验\n• 熟悉 Figma、剪映/Premiere、Notion 等内容工具\n• 具备理工科背景（非必需，有则加分）\n\n【岗位说明】\n全职与实习岗位同时开放。实习生表现优秀者，提供转正机会。\n\n【工作地点】\n广东省广州市黄埔区科学城\n\n【薪资待遇】\n全职：年薪 15–20 万元\n实习：面议\n\n【简历投递方式】\n投递邮箱：piai-lab@iapm.com\n部门官网：https://piailab.cn\n#招聘 #AI招聘 #AIagent #AIGC #内容运营 #品牌运营 #新媒体运营 #AIforScience #智慧医学 #求职 #应届生求职 #实习",
+   "company_intro": "广东智慧医学国际研究院 πAI Lab，聚焦 AI for Science（科学发现与人工智能交叉）方向，持续推进前沿技术探索与产品落地。更多信息请访问官网：https://piailab.cn",
+   "contact_email": "piai-lab@iapm.com",
+   "company": {
+    "name": "πAI Lab（广东智慧医学国际研究院）",
+    "site": "https://piailab.cn",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-30",
+   "deadline": null,
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "实习：面议（全职年薪 15–20 万元）",
+    "min": 15.0,
+    "max": 20.0,
+    "currency": "CNY",
+    "unit": ""
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "0320bc5fbb3e",
+   "title": "【实习】海外增长运营",
+   "apply_url": "https://www.zhipin.com/job_detail/61f2197c1a1f51020nx_3t27EVFW.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "我们寻找：\n1. 英文能力强： 英语专业、英美文学背景或有海外留学经历优先\n2. 有网感好、懂内容： 熟悉海外社媒生态，知道什么样的内容能抓人眼球、引发互动和传播。\n4. 增长与数据思维： 目标导向，不自嗨，喜欢看数据反馈，能通过复盘不断优化内容和转化效果。\n5. 自驱且脑洞大： 不满足于机械执行，愿意主动拆解爆款、探索新的增长玩法。\n岗位职责：\n1. 海外达人营销（KOL）： 挖掘并建联海外优质博主，共创有传播力的爆款合作内容。\n2. GEO和SEO内容增长： 洞察海外用户搜索习惯，撰写并优化高质量英文内容，获取精准自然流量。\n3. 社媒与创意策划： 负责海外社媒日常内容及广告脚本策划，把产品卖点翻译成用户痛点。\n4. 市场洞察与复盘： 追踪数据表现与行业趋势，跑通从创意产出到用户增长的闭环。\n在这里你能收获： 拒绝拧螺丝！你将直接参与核心海外增长项目，你的每一个脑洞和每一篇内容，都能直接在全球市场上看到真实的数据反馈。\n\n工作地址：上海闵行区上海科技绿洲3期42号楼",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "上海代码一行科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "0-20人",
+    "funding_text": "天使轮",
+    "trust": {
+     "level": "low",
+     "vetted": false,
+     "why": [
+      "团队 0-20人"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "150-250元/天（4天/周，3个月）",
+    "min": 150.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "752a2d7897cb",
+   "title": "AI运营实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/aa0c7b5e0b63e3060n1y09m-FlRT.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "北京",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "职位详情\n- 智能体实践：自己先成为 AI 先锋——把 AI 用深用透，动手把高频办公场景做成可复用的智能体、Prompt 工作流或 Skill，并沉淀教程带动他人使用、实践与分享，提升公司整体智能体使用深度。\n- AI先锋运营：运营 AI 先锋网络，主动挖掘各部门 AI 提效场景与先锋人物，采写、包装成可复制的实践案例，运营 AI 案例知识库，产出使用教程与内部宣传内容，建立AI先锋可持续成长的体系，支持AI先锋更好的发展。\n- 使用深度运营：识别 AI 使用较少人员的卡点，并找到针对性的解决方案（如场景化教程、一对一辅导、上手演示），推动深度使用从头部少数人向更多员工扩散。\n- 培训与先锋运营：承担 AI coding 工作坊、办公实操培训的组织执行、现场助教与课后答疑，参与 AI 先锋社群与人才库运营，协助内部分享、企业游学等活动落地。\n- 平台日常运营：负责 Skills Hub / Agent 平台的上架信息维护、使用文档与教程编写，运营用户答疑群，收集一线问题反馈给产品团队，并跟进功能迭代后的使用效果。\n- 试点运营：参与人机协同试点的用户运营，跟踪采用率与运行数据，协助开展用户访谈、前后对比数据整理，推动试点经验在更多部门复制。\n职位要求\n- 本科及以上在读，2027 届及以后毕业，每周可实习 4-5 天、持续 3 个月以上。\n- AI 动手能力强：熟练使用主流 AI 工具（豆包、Claude、ChatGPT、Cursor 等），自己动手搭过智能体、Prompt 工作流或自动化小工具，并愿意持续钻研新工具、新玩法。\n- 熟练使用飞书文档 / 多维表格及 Office（Excel、PPT），数据整理与分析能力扎实。\n- 逻辑性强，执行力强、细心靠谱，文字表达清晰有条理；有活动组织、内容或社群运营经验，能独立把一件小事从策划推进到复盘。\n- 对 AI 与企业数字化转型有真实热情。\n\n工作地址：北京海淀区丽金智地中心-西塔903/1003",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "上海曦望芯科智能科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": "B轮",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "B轮",
+      "100-499人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "150-200元/天（5天/周，3个月）",
+    "min": 150.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "76f6141045ce",
+   "title": "商务拓展实习生（BD Intern）",
+   "apply_url": "https://www.zhipin.com/job_detail/3a30099c5689dc6f0n1y2929GVJV.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "bd",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "岗位职责\n潜在客户沟通： 负责潜在客户的初步接洽与日常沟通，了解客户业务背景、应用场景及实际需求。\n商业机会判断： 结合公司大模型及具身智能相关技术能力，初步评估客户需求的匹配度、合作意向及商业价值，筛选高潜力客户。\n市场与行业分析： 跟踪大模型、具身智能及相关产业动态，开展市场调研、竞品分析及目标客户研究，挖掘潜在商业机会。\n客户信息管理： 整理客户信息及沟通记录，维护潜在客户资源库，协助商务团队推进重点客户的后续跟进。\n业务支持： 协助整理客户需求及市场反馈，为公司产品规划及商业化策略提供参考。\n任职要求\n本科及以上在校生，专业不限，理工科、经济管理等相关专业优先。\n具备良好的沟通表达能力，善于提问和倾听，能够主动与客户建立联系。\n具备一定的商业敏感度和逻辑分析能力，能够从客户沟通中识别真实需求及潜在合作机会。\n具备较强的信息搜集、行业研究及归纳总结能力，能够独立完成基础市场分析。\n对大模型、具身智能及机器人行业有浓厚兴趣，学习能力强，主动性及责任心强。\n加分项\n有 AI、机器人、科技互联网等行业的商务拓展、市场分析或产品相关实习经历。\n有咨询、投资、行业研究等相关实习经历，具备一定的商业分析能力。\n有 To B 客户沟通经验，或具备良好的英文沟通及海外市场调研能力。\n\n工作地址：深圳南山区阿里中心T2",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "亮源新创",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "100-499人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "300-400元/天（5天/周，6个月）",
+    "min": 300.0,
+    "max": 400.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
+   "id": "872a74fbcbb9",
+   "title": "欧美市场用户研究实习生-AI穿戴产品",
+   "apply_url": "https://www.zhipin.com/job_detail/6ded9814ccba340b0nx529u0GVZT.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "杭州",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "1、岗位职责\n负责欧美市场消费者研究，重点围绕美国用户进行目标人群、核心需求和使用场景探索；深入 Reddit、Discord、YouTube、Facebook Groups 等海外社区，寻找真实用户讨论、需求信号和潜在用户；\n招募欧美真实消费者，独立或协助完成英文用户访谈、深度访谈（IDI）、Concept Test 等定性研究；\n设计并执行用户问卷、Survey 等定量研究，对用户需求、场景、购买意愿等进行验证；访谈、问卷和社区数据进行整理分析，提炼用户画像、Behavior Segment、核心 Pain Point 和产品机会；\n研究 WHOOP、Apple Watch、Oura、Plaud 等消费电子/AI硬件产品的真实用户反馈；\n参与 AI 智能穿戴 Demo / Prototype 用户测试，将研究结论转化为产品定位、功能和目标用户建议。\n2、岗位要求\n在校本科生或研究生，专业不限，心理学、社会学、市场营销、传播学、HCI、商科等相关专业优先；\n英语流利，能够阅读大量英文社区内容，并能够直接与欧美用户进行英文沟通和访谈；\n掌握基本的定性研究方法，如用户访谈、深度访谈、Concept Test、用户画像等；\n掌握基本的定量研究方法，能够独立设计问卷，并完成基础数据分析；\n对 AI、智能硬件、Wearable、消费电子产品有较强兴趣和敏感度；\n可以连续实习 2个月及以上。\n3、加分项\n有海外留学、交换或生活经历；\nReddit / Discord / YouTube 等海外平台深度用户；有欧美消费者研究、用户研究、市场研究或咨询相关项目经历；\n使用过 WHOOP、Oura、Apple Watch、Garmin 等智能穿戴产品；对 AI Hardware、Quantified Self、Biohacking 等领域有自己的观察。\n4、你会获得什么\n真正参与一款 0-1 AI 硬件产品定义：你的研究不是练习题，而会直接影响目标用户、产品定位和功能决策；\n完整经历一次欧美消费者研究项目：从 Research Question、用户招募、定性访谈、定量验证，到最终形成 Consumer Insight；\n建立 AI + Consumer Hardware 的产品认知：深入理解 AI Wearable、智能穿戴、Personal AI 等前沿产品方向；\n获得完整的项目成果：2个月结束时，希望你能够独立完成一份有真实用户数据支撑的欧美目标用户研究报告；\n与产品负责人直接合作：减少层层汇报，你的研究结论会直接进入产品讨论和决策。\n\n工作地址：杭州西湖区阿里中心·首座-B2座608",
+   "company_intro": "",
+   "contact_email": null,
+   "company": {
+    "name": "杭州云玦科技",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "0-20人",
+    "funding_text": "天使轮",
+    "trust": {
+     "level": "low",
+     "vetted": false,
+     "why": [
+      "团队 0-20人"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "180-200元/天（5天/周，2个月）",
+    "min": 180.0,
+    "max": 200.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "813e1cb02ec6",
    "title": "市场实习生（AIGC / 全息内容方向）",
    "apply_url": "https://www.zhipin.com/job_detail/c5394804a1f16cb50n183tS1EFBY.html",
@@ -18198,7 +18572,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -18278,7 +18652,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "150-300元/天",
     "min": 150.0,
@@ -18356,7 +18730,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "220-240元/天",
     "min": 220.0,
@@ -18436,7 +18810,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "120-180元/天",
     "min": 120.0,
@@ -18542,7 +18916,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "100-200元/天（底薪100元/天 + 拉新奖金 + 最高20%首单提成）",
     "min": 100.0,
@@ -24269,7 +24643,7 @@
    "posted_at": "2026-12-01",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-28",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "Competitive salary"
    },
@@ -33042,7 +33416,7 @@
    "posted_at": "2026-12-28",
    "deadline": null,
    "first_seen": "2026-12-28",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -33225,7 +33599,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -33385,7 +33759,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "300-310元/天",
     "min": 300.0,
@@ -33465,7 +33839,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "400-600元/天",
     "min": 400.0,
@@ -33545,7 +33919,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "100-110元/天",
     "min": 100.0,
@@ -33625,7 +33999,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -33785,7 +34159,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "150-180元/天",
     "min": 150.0,
@@ -34263,7 +34637,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -37725,7 +38099,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -37885,7 +38259,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -48828,7 +49202,7 @@
    "posted_at": "2026-12-21",
    "deadline": null,
    "first_seen": "2026-12-26",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "HK$11,790/月",
     "min": 11790.0,
@@ -49065,7 +49439,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -49223,7 +49597,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": "100-150元/天",
     "min": 100.0,
@@ -51004,7 +51378,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-27",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -51706,7 +52080,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-27",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -52219,7 +52593,7 @@
    "posted_at": "2026-12-17",
    "deadline": null,
    "first_seen": "2026-12-23",
-   "last_verified_at": "2026-12-28",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -52926,7 +53300,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -81603,7 +81977,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2026-12-30",
    "pay": {
     "text": null
    },
@@ -87961,6 +88335,86 @@
    "status": "zombie",
    "score": -10.0,
    "list": "web3"
+  },
+  {
+   "id": "6cb5a0641b48",
+   "title": "市场营销实习生",
+   "apply_url": "https://www.nowcoder.com/jobs/detail/477683",
+   "apply_method": "nowcoder",
+   "source": "nowcoder",
+   "location": "深圳",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "other",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "投递时间：2026年12月15日-2027年1月30日\n岗位职责\n工作内容：\n1.协助品牌内容营销策划，深度参与多个内容IP的选题与视频创作；\n2.协助开拓品牌与全国高校的沟通版图，深度参与高校活动创意策划与落地执行；\n3.协助品牌与产品业务的三方生态传播，深度参与内容与媒介策略；\n4.参与品牌各类展会、用户交流会等线下活动的策划与执行。\n岗位要求\n任职要求：\n1.具备创意活动策划与执行经验，脑洞大、“玩”得开；\n2.熟悉AI视频与图片制作，具备一定审美；\n3.工作细致认真，能抗压，能适应多线程工作模式；\n4.有网感，最好是B站或小红书重度用户，热点爆梗信手拈来。\n你将收获：\n1.完整参与一场大型创意活动从策划到落地的全过程；\n2.完整参与一个产品从卖点梳理到场景化营销的全链路过程；\n3.深度接触不同类型内容IP的运营模式；\n4.头部互联网品牌认证的实习证明，以及有竞争力的实习津贴。",
+   "company_intro": "迅雷　数据服务　已上市　深圳，北京",
+   "contact_email": null,
+   "company": {
+    "name": "迅雷（深圳市迅雷网络技术有限公司）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "1000-9999人",
+    "funding_text": "已上市",
+    "trust": {
+     "level": "mid",
+     "vetted": false,
+     "why": [
+      "已上市",
+      "1000-9999人",
+      "只按招聘平台信息初筛，团队和商业化还没有逐项核实"
+     ]
+    }
+   },
+   "posted_at": "2026-12-15",
+   "deadline": "2027-01-30",
+   "first_seen": "2026-12-30",
+   "last_verified_at": "2026-12-30",
+   "pay": {
+    "text": "200-250元/天（4天/周，最少3个月）",
+    "min": 200.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "older_hidden",
+   "score": -10.0,
+   "older": false,
+   "list": "bigtech"
   },
   {
    "id": "65638d7381b7",
