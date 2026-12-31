@@ -1,12 +1,12 @@
 {
  "stats": {
-  "updated_at": "2026-12-31T00:58:37+00:00",
-  "total": 19,
+  "updated_at": "2026-12-31T09:39:12+00:00",
+  "total": 20,
   "crawled_at": "2026-12-31T00:58:37+00:00",
-  "remote": 7,
+  "remote": 8,
   "china_onsite": 12,
   "ai_list": 14,
-  "web3_list": 5,
+  "web3_list": 6,
   "top_picks": [
    "b181477668a0",
    "bc88617cc715",
@@ -30,44 +30,25 @@
   "overseas_onsite": 0,
   "vetted_companies": 6,
   "trust_levels": {
-   "mid": 15,
+   "mid": 16,
    "high": 4
   },
   "older_shown": 0,
   "older_hidden": 380,
-  "trust_hidden": 185,
+  "trust_hidden": 187,
   "bigtech_hidden": 143,
-  "posted_7d": 12,
+  "posted_7d": 13,
   "by_source": {
    "shixiseng": 8,
    "linkedin": 5,
    "boss": 4,
-   "x": 1,
+   "x": 2,
    "greenhouse": 1
   },
-  "added_today": 0,
+  "added_today": 1,
   "removed_7d": 8,
   "companies": 13,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "sources": []
  },
  "jobs": [
   {
@@ -1399,12 +1380,12 @@
    "list": "startup"
   },
   {
-   "id": "b37e004e9b5c",
+   "id": "21b8deceed38",
    "title": "海外增长实习生（接受远程）",
-   "apply_url": "https://www.zhipin.com/job_detail/505291565448bd900n1539q1ElFZ.html",
+   "apply_url": "https://www.zhipin.com/job_detail/27adc5690a6f467c0n182t--FVZX.html",
    "apply_method": "boss",
    "source": "boss",
-   "location": "北京 / 远程",
+   "location": "北京（接受远程）",
    "lane": "remote",
    "china_city": "北京",
    "remote": "remote_ok",
@@ -1416,8 +1397,8 @@
    "remote_scope": null,
    "views": null,
    "applicants": null,
-   "description": "【希望你是】\n1、用过twitter、telegram、discord等海外社交平台\n2、利用YouTube、Instagram、Facebook、Twitter等社交渠道，进行网站的推广、引流\n3、通过多种网络方式和渠道宣传推广网站，增加网站的流量，提升公司网站知名度\n【职位要求】\n1、本科以上学历，专业不限，英语四级或以上\n2、熟悉谷歌GA、SEMrush、ahrefs等分析工具\n3、熟悉海外社媒，了解社区运营、增长裂变\n可远程～\n\n（Boss 页面信息：5天/周；办公地址 北京海淀区智优沃科技大厦四层；招聘方 刘女士 HRBP）",
-   "company_intro": "【我们是谁】\n我们是一家专注于 AI 原生内容创新与全球化产品研发的科技企业，围绕互动叙事、虚拟角色与沉浸式体验，探索 AI 时代新的内容形态与交互方式。我们将生成式 AI 与故事、角色及互动机制相结合，打造面向全球用户的 AI 内容平台，让用户能够参与故事、影响剧情、创造属于自己的内容世界。\n团队成员来自清华、北大、伯克利等国内外顶尖院校，核心成员曾任职于字节跳动、腾讯、NVIDIA 等海内外知名科技企业，具备强大的 AI 技术研发、产品创新及商业化落地能力。\n目前，公司已完成天使轮、战略融资及 A 轮融资，获得头部美元基金、上市公司及产业投资的支持。旗下海外产品月活跃用户近千万，业务正处于高速发展阶段。\n公司在北京、深圳、新加坡及硅谷等地设有办公点，持续汇聚全球优秀人才，致力于打造具有国际竞争力的新一代 AI 内容平台。",
+   "description": "海外增长实习生（接受远程） 200-300元/天\n北京 5天/周 5个月 本科\n职位描述\ntwitter\ndiscord\n海外网站账号运营/投放\ntelegram\n互联网/科技\n【希望你是】\n1、用过twitter、telegram、discord等海外社交平台\n2、利用YouTube、Instagram、Facebook、Twitter等社交渠道，进行网站的推⼴、引流\n3、通过多种⽹络⽅式和渠道宣传推广网站，增加⽹站的流量，提升公司网站知名度\n【职位要求】\n1、本科以上学历，专业不限，英语四级或以上\n2、熟悉谷歌GA、SEMrush、ahrefs等分析工具\n3、熟悉海外社媒，了解社区运营\n（招聘者：孙先生 · 创始人）",
+   "company_intro": "【我们是谁】\n我们是一家专注于 AI 原生内容创新与全球化产品研发的科技企业，围绕互动叙事、虚拟角色与沉浸式体验，探索 AI 时代新的内容形态与交互方式。我们将生成式 AI 与故事、角色及互动机制相结合，打造面向全球用户的 AI 内容平台，让用户能够参与故事、影响剧情、创造属于自己的内容世界。\n团队成员来自清华、北大、伯克利等国内外顶尖院校，核心成员曾任职于字节跳动、腾讯、NVIDIA 等海内外知名科技企业，具备强大的 AI 技术研发、产品创新及商业化落地能力。\n目前，公司已完成天使轮、战略融资及 A 轮融资，获得头部美元基金、上市公司及产业投资的支持。旗下海外产品月活跃用户近千万，业务正处于高速发展阶段。\n\n公司在北京、深圳、新加坡及硅谷等地设有办公点，持续汇聚全球优秀人才，致力于打造具有国际竞争力的新一代 AI 内容平台。\n\n【加入我们，您将获得】\n顶尖团队，高效成长：汇聚国内外名校及大厂核心人才，团队年轻化（平均95后），充满创造力与拼搏精神。\n从0到1的实战机会：深度参与产品迭代、用户增长及商业化探索，积累全周期项目经验。\n扁平快轨，成就可见：打破层级限制，能力决定责任，优秀者可直接主导业务方向。\n健康向上的工作文化：结果导向、尊重个体，与靠谱的伙伴共同迎接挑战与成就感。\n\n【我们期待这样的你】\n渴望在AI赛道实现职业突破，拥抱高速成长\n希望亲身参与一款全球化产品的从零打造与规模化\n追求创业级的历练，在实战中积累稀缺经验\n\n加入我们，一起定义下一代AI社交！",
    "contact_email": null,
    "company": {
     "name": "云赛思创",
@@ -1459,11 +1440,11 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-31",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-15",
    "pay": {
-    "text": "200-280元/天",
+    "text": "200-300元/天",
     "min": 200.0,
-    "max": 280.0,
+    "max": 300.0,
     "currency": "CNY",
     "unit": "day"
    },
@@ -1487,6 +1468,85 @@
    "status": "trust_hidden",
    "score": 205.0,
    "also_cities": [],
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "ae714159b084",
+   "title": "产品实习生（AIGC增长方向）",
+   "apply_url": "https://www.nowcoder.com/jobs/detail/456133",
+   "apply_method": "nowcoder",
+   "source": "nowcoder",
+   "location": "北京",
+   "lane": "remote",
+   "china_city": "北京",
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "growth",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "岗位关键词：C端产品、设计\n岗位职责\n### 关于我们\n我们在做面向多模态内容创作的 AI 生产力平台，采用跨平台架构设计，同时提供 ComfyUI 桌面端插件和云端 Web 版本，实现数据互通与工作流无缝衔接。\n我们正在寻找几位\"专业用户\"——不是来写代码，而是来\"用产品\"、提建议、帮我们变得更好用。\n实习地点：北京（特别优秀者可线上远程）\n---\n### 我们要找的人\n| 必须会 | 不需要会 |\n|:---|:---|\n| 熟练使用 ComfyUI（有实际项目或创作经验，使用云平台也可以） | 编程/开发 |\n| 作为\"用户\"清晰表达体验感受 | 产品经理经验 |\n| 对比分析不同产品的使用体验 | 设计软件 |\n---\n### 你的工作\n**日常体验**\n- 以真实用户身份高频使用我们的产品，记录每一个\"卡住的瞬间\"\n- 完成指定任务（如\"搭建一个换脸工作流\"），记录路径和痛点\n- 创作 AI 数字作品\n**竞品研究**\n- 深度使用同类 AIGC SaaS 产品\n- 输出对比分析：哪里我们更好，哪里该学\n**反馈输出**\n- 整理体验报告（文字+截图/录屏），描述问题而非解决方案\n- 参与产品讨论，代表\"用户声音\"发言\n岗位要求\n我们希望你\n- ComfyUI 重度用户：你有自己的工作流，知道什么是 Clip Text Encode、KSampler 报错长什么样\n- 表达清晰：能把\"我觉得不好用\"翻译成\"第三步不知道点哪里\"\n- 细节敏感：注意到加载圈多转了 2 秒、某个按钮文案歧义\n- 最少能够连续实习3个月\n---\n### 加分项\n- 有AIGC 社区创作经验（Liblib、Civitai 、Runninghub、BizyAir 等平台作者）\n- 使用过其他 AI 图像产品（Midjourney、WebUI、Fooocus 等）\n- 有设计、摄影、视频等相关创作背景\n\n工作地点：启迪科技大厦D座23层",
+   "company_intro": "北京硅基流动科技有限公司　企业服务　北京市（牛客页面标注「未融资」，办公地址：启迪科技大厦D座23层）",
+   "contact_email": null,
+   "company": {
+    "name": "硅基流动（北京硅基流动科技有限公司）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "20-99人",
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "20-99人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-31",
+   "last_verified_at": "2026-12-31",
+   "pay": {
+    "text": "280-300元/天（4天/周，最少3个月）",
+    "min": 280.0,
+    "max": 300.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 205.0,
    "older": false,
    "list": "startup"
   },
@@ -4337,6 +4397,100 @@
    "list": "startup"
   },
   {
+   "id": "9d1f5cf02eed",
+   "title": "活动中台产品运营实习生",
+   "apply_url": "https://moledao.io/jobs/mexc/campaign-middle-platform-product-operations-intern/9ai30y/",
+   "apply_method": "x",
+   "source": "x",
+   "location": "远程",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "活动中台产品运营实习生\n$700 – $1,000 /月\nMEXC\n发布于 2026-12-30\n远程 · 仅限 APAC\n实习\n应届生 / 学生\n中文\n来源：由雇主发布\n\n岗位介绍\n\n岗位核心职责\n\n梳理产品使用逻辑，挖掘优化点并提出改进方案，完成需求调研与产品 MRD撰写。\n\n推动业务线迁移使用新后台产品，通过多样化方式（不限于宣讲、撰写 SOP、人工审核），降低沟业务通成本，提升中台效率\n\n负责业务运营过程中的问题响应，处理产品使用相关 bad case，为业务方提供答疑解惑和技术支持。\n\n岗位要求\n\n本科及以上学历，在读状态，每周可稳定出勤至少 4 天。\n\n具备产品思维和结构化思维，善于拆解问题、梳理逻辑。\n\n学习能力强、自我驱动力足，有强烈责任心，喜欢探索未知领域。\n\n沟通表达能力优异，能快速对接业务需求，适应快节奏工作环境。\n\n加分项\n\n有 web3、互联网行业相关实习或项目经历。\n\n对 crypto 行业有热情，本身是交易所的深度用户。\n\n（页面提示「展开全部，还有约 80 字」，剩余部分需要登录 Moledao 才能看到，这里没有收录）\n\n可申请地区：仅限 APAC 地区的求职者申请\n技能标签：User Operations",
+   "company_intro": "MEXC（加密货币交易所）。来源：Moledao 招聘站，由雇主发布；页面上公司规模、融资阶段、总部均为「未公开」。",
+   "contact_email": null,
+   "company": {
+    "name": "MEXC",
+    "site": "https://www.mexc.com",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "mid",
+     "vetted": true,
+     "checked": "2026-12-13",
+     "region": "全球（远程）",
+     "dims": {
+      "funding": "自有资金运营的头部交易所，没有外部融资记录",
+      "team": "2018 年成立；核心团队公开信息很少",
+      "business": "TokenInsight 2026 年第一季度报告显示现货市场份额 7.88%，全球第二；公司称用户 4000 万以上",
+      "growth": "两年内市场份额翻倍（CoinGecko）",
+      "ownership": "数字营销和理财运营实习，远程",
+      "risk": "注册地塞舌尔，没有英美一线牌照；2023 年被加拿大不列颠哥伦比亚省、奥地利、德国监管机构警告"
+     },
+     "sources": [
+      "https://www.aap.com.au/aapreleases/cision20260430ae46542/",
+      "https://coinbureau.com/review/mexc-review"
+     ],
+     "contacts": [],
+     "why": [
+      "自有资金运营的头部交易所，没有外部融资记录",
+      "TokenInsight 2026 年第一季度报告显示现货市场份额 7.88%，全球第二；公司称用户 4000 万以上"
+     ]
+    }
+   },
+   "posted_at": "2026-12-30",
+   "deadline": null,
+   "first_seen": "2026-12-31",
+   "last_verified_at": "2026-12-31",
+   "pay": {
+    "text": "$700 – $1,000 / 月",
+    "min": 700.0,
+    "max": 1000.0,
+    "currency": "USD",
+    "unit": "month"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "open",
+   "score": 174.7,
+   "older": false,
+   "list": "web3"
+  },
+  {
    "id": "69dba06071cf",
    "title": "远程实习｜AI GEO 内容运营",
    "apply_url": "https://www.shixiseng.com/intern/inn_qmfptwwn3fue",
@@ -4938,7 +5092,7 @@
    "posted_at": "2026-12-28",
    "deadline": null,
    "first_seen": "2026-12-28",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -17575,7 +17729,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "Monthly internship allowance（页面未写具体数字）"
    },
@@ -18189,7 +18343,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -18388,6 +18542,86 @@
    "list": "web3"
   },
   {
+   "id": "e24330155920",
+   "title": "海外创作者运营【实习】",
+   "apply_url": "https://www.zhipin.com/job_detail/eebed81c4c46c4af0n152N--EVBT.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "上海",
+   "lane": "china_onsite",
+   "china_city": "上海",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "ops",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "【岗位职责】\n1、创作者拉新与招募：负责日韩等海外区域优质创作者的主动挖掘与引入，重点招募 ACGN 及女性向内容创作者，独立拓展创作者资源渠道，完成从触达、沟通到入驻的全流程；\n2、创作者培养与成长指导：结合平台定位与用户偏好，协助创作者持续产出符合平台调性的高质量内容，提供从选题、角色设定到叙事节奏的具体创作建议；\n3、创作者关系维护：与创作者保持高频、有效的日常沟通，建立长期信任关系，解答创作与平台相关问题，输出清晰的内容方向与运营策略；\n4、社群活动策划与执行：策划并落地创作者社群活动与激励计划，提升创作者活跃度、内容产出量及作品质量；\n5、内容洞察与策略优化：围绕女性向与 ACGN 内容方向，持续关注创作者表现与内容数据，在实际沟通中沉淀内容与创作者洞察，迭代运营策略。\n【岗位要求】\n1、语言与文化背景：留学背景/日语韩语专业/具备海外生活经历者优先，日语或韩语及英语流利可作为工作语言，熟悉日韩流行文化及女性向 / ACGN 生态。\n2、文学专业背景：外国语言文学/比较文学等文学相关专业优先；文字敏感度高，能精准把握叙事节奏与情感张力；\n3、创作经历与热情：有内容创作经验或对创作有浓厚兴趣者优先；在小说、剧本、诗歌、角色设定、社媒内容等任一方向有作品者加分；\n4、沟通与共情能力：沟通能力强，共情力佳；理解女性向叙事与情感表达，能与创作者建立信任关系；\n5、出勤要求：需要尽快到岗，每周出勤 5 天者优先，实习期至少 3 个月。\n\n福利：租房补贴、免费两餐、免费健身房、带薪病假、生日福利、节日福利、团建聚餐、零食下午茶、员工旅游、带薪年假、节假日加班费、股票期权、年终奖、定期体检、五险一金",
+   "company_intro": "我们是Awaken AI，我们希望能改变世界，我们的目标是打造全球最大的AI互动内容平台，做全球最好的AI应用公司之一。觉醒智能创立于2024年，总部位于北京，上海设有分公司。公司深度整合大模型前沿能力，以“AIGC+ To C + 出海”为战略核心，构建AI时代全球最大的互动内容平台。已完成A+轮等四轮数千万美元融资，投资方包括阿里战投、百度战投、经纬创投、金沙江创投、五源资本、达晨创投等头部投资机构，以及字节跳动早期核心成员（个人投资）。产品已进入全球超100个国家和地区，完成了从0到1的PMF验证以及商业闭环验证，年度经常性收入（ARR）达亿级美元规模，业务持续高速扩张。我们相信，当底层模型日趋开放，真正的壁垒在于对用户需求的深刻理解与产品化能力。我们是一支在创业经验丰富、高人才密度的团队。半数成员有创业公司经历，80%以上的成员毕业于耶鲁、剑桥、北大、复旦、浙大、上交等国内外知名高校。核心成员曾就职于字节、阿里、美团、快手、百度等一线互联网企业，拥有丰富的实战经验与国际视野。大模型正在重塑内容生产和人机交互的底层逻辑，当大模型让AI第一次具备理解和表达情感的能力，人与虚拟人之间的关系将被重新定义，这不仅是一次人机交互方式的升级，更是一场关于人如何与AI建立情感连接的范式转移。加入我们，在未来10年，打造AI时代全球最大的互动内容平台，做一家下一个时代性的公司！\n（工商信息：北京星河觉醒智能科技有限公司，成立日期 2024-06-26；办公地址：上海徐汇区徐汇万科中心B座）",
+   "contact_email": null,
+   "company": {
+    "name": "星河觉醒（Awaken AI）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "100-499人",
+    "funding_text": "B轮",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "B轮",
+      "100-499人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2026-12-31",
+   "last_verified_at": "2026-12-31",
+   "pay": {
+    "text": "180-250元/天（5天/周，3个月）",
+    "min": 180.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "sme"
+  },
+  {
    "id": "fb98604cf6a2",
    "title": "AI 内容运营实习生（宣发方向，全职与实习均可）",
    "apply_url": "https://x.com/piailab/status/2138178358928384359",
@@ -18435,7 +18669,7 @@
    "posted_at": "2026-12-30",
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "实习：面议（全职年薪 15–20 万元）",
     "min": 15.0,
@@ -18513,7 +18747,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "150-250元/天（4天/周，3个月）",
     "min": 150.0,
@@ -18593,7 +18827,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "150-200元/天（5天/周，3个月）",
     "min": 150.0,
@@ -18672,7 +18906,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "300-400元/天（5天/周，6个月）",
     "min": 300.0,
@@ -18750,7 +18984,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "180-200元/天（5天/周，2个月）",
     "min": 180.0,
@@ -18830,7 +19064,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -18910,7 +19144,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "150-300元/天",
     "min": 150.0,
@@ -18988,7 +19222,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "220-240元/天",
     "min": 220.0,
@@ -19068,7 +19302,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "120-180元/天",
     "min": 120.0,
@@ -19174,7 +19408,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "100-200元/天（底薪100元/天 + 拉新奖金 + 最高20%首单提成）",
     "min": 100.0,
@@ -34319,7 +34553,7 @@
    "posted_at": "2026-12-28",
    "deadline": null,
    "first_seen": "2026-12-28",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -34662,7 +34896,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "300-310元/天",
     "min": 300.0,
@@ -34902,7 +35136,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -35062,7 +35296,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "150-180元/天",
     "min": 150.0,
@@ -35540,7 +35774,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -39173,7 +39407,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -49335,7 +49569,7 @@
    "posted_at": "2026-12-21",
    "deadline": null,
    "first_seen": "2026-12-26",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "HK$11,790/月",
     "min": 11790.0,
@@ -49572,7 +49806,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -51661,7 +51895,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -52363,7 +52597,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -52876,7 +53110,7 @@
    "posted_at": "2026-12-17",
    "deadline": null,
    "first_seen": "2026-12-23",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
@@ -53581,7 +53815,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2026-12-31",
    "pay": {
     "text": null
    },
