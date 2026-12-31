@@ -1118,24 +1118,6 @@
   ]
  },
  {
-  "company": "御宇",
-  "title": "内容运营",
-  "url": "https://www.shixiseng.com/intern/inn_3d2uchz2yiwo",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
-  "company": "巨星光电",
-  "title": "海外社媒运营",
-  "url": "https://www.shixiseng.com/intern/inn_81pcicgxsni8",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
-  ]
- },
- {
   "company": "网易",
   "title": "小蜜蜂校园大使（线上社群运营）",
   "url": "https://www.shixiseng.com/intern/inn_zb4pyffbg7lx",
@@ -1232,15 +1214,6 @@
   "source": "shixiseng",
   "reasons": [
    "unpaid"
-  ]
- },
- {
-  "company": "博世中国",
-  "title": "创新与商业战略实习生",
-  "url": "https://www.shixiseng.com/intern/inn_bnzoib0izt1l",
-  "source": "shixiseng",
-  "reasons": [
-   "phd_required"
   ]
  },
  {
@@ -1409,6 +1382,16 @@
   ]
  },
  {
+  "company": "合斯满",
+  "title": "市场实习生",
+  "url": "https://www.shixiseng.com/intern/inn_3cyiswz4urw8",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid",
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "观察合创",
   "title": "产品实习生",
   "url": "https://www.shixiseng.com/intern/inn_beul0slbu7ke",
@@ -1473,15 +1456,6 @@
   "reasons": [
    "unpaid",
    "overseas_onsite"
-  ]
- },
- {
-  "company": "上海飞丰",
-  "title": "视频剪辑助理（线上）",
-  "url": "https://www.shixiseng.com/intern/inn_aurh8k4skqxc",
-  "source": "shixiseng",
-  "reasons": [
-   "unpaid"
   ]
  },
  {
@@ -1642,9 +1616,36 @@
   ]
  },
  {
+  "company": "巨星光电",
+  "title": "海外社媒运营",
+  "url": "https://www.shixiseng.com/intern/inn_81pcicgxsni8",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
   "company": "大家资产",
   "title": "资产支持计划实习生",
   "url": "https://www.shixiseng.com/intern/inn_aaryrxm6ebct",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "Savills第一太平戴维斯",
+  "title": "房产评估/资产评估实习生",
+  "url": "https://www.shixiseng.com/intern/inn_ng1dfvtkadra",
+  "source": "shixiseng",
+  "reasons": [
+   "unpaid"
+  ]
+ },
+ {
+  "company": "社科文献",
+  "title": "数字编辑助理（编辑标引）",
+  "url": "https://www.shixiseng.com/intern/inn_fvr2lt8gwpw9",
   "source": "shixiseng",
   "reasons": [
    "unpaid"
@@ -4393,15 +4394,6 @@
   ]
  },
  {
-  "company": "HeyGen",
-  "title": "Creator In Residence (Instagram)",
-  "url": "https://job-boards.greenhouse.io/heygen/jobs/5285224007",
-  "source": "greenhouse",
-  "reasons": [
-   "overseas_onsite"
-  ]
- },
- {
   "company": "Agentio",
   "title": "Creator Partnerships Intern",
   "url": "https://jobs.ashbyhq.com/agentio/1ae32fca-4105-4eb2-ba19-483d59ade14e",
@@ -4612,6 +4604,15 @@
   "company": "Binance 币安",
   "title": "Binance Accelerator Program- VIP & Institutional Sales",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5020282101",
+  "source": "greenhouse",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "Binance 币安",
+  "title": "Binance Accelerator Program - VIP & Institutional Sales Intern",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5085260101",
   "source": "greenhouse",
   "reasons": [
    "overseas_onsite"
@@ -5207,9 +5208,27 @@
   ]
  },
  {
+  "company": "侃侃",
+  "title": "AIGC实习生（零基础包教）",
+  "url": "https://www.shixiseng.com/intern/inn_vgzb8waxmqpw",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "希毅医学",
   "title": "市场",
   "url": "https://www.shixiseng.com/intern/inn_jly88qihgn69",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "蒲公英信息技术有限公司",
+  "title": "市场顾问",
+  "url": "https://www.shixiseng.com/intern/inn_rksfvnifokqy",
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
@@ -5237,6 +5256,15 @@
   "company": "武汉爱与家人工智能科技有限公司",
   "title": "AI 应用内容实习生（剪辑1名＋新媒体运营1名）",
   "url": "https://www.shixiseng.com/intern/inn_shlgnsxmiaup",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "NIO蔚来",
+  "title": "用户运营实习生",
+  "url": "https://www.shixiseng.com/intern/inn_nu7bbou7rbig",
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"
@@ -5378,6 +5406,51 @@
   ]
  },
  {
+  "company": "滴滴",
+  "title": "日常实习—运力运营实习生—网约车平台公司【MJ021138】",
+  "url": "https://www.shixiseng.com/intern/inn_yno2iawdqifp",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "滴滴",
+  "title": "日常实习-运力运营实习生-网约车平台公司【MJ021149】",
+  "url": "https://www.shixiseng.com/intern/inn_bp78brvo9cxb",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "滴滴",
+  "title": "日常实习-运力运营实习生-网约车平台公司【MJ021011】",
+  "url": "https://www.shixiseng.com/intern/inn_krlqq5b0tu2m",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "滴滴",
+  "title": "日常实习—运营实习生—网约车平台公司【MJ021140】",
+  "url": "https://www.shixiseng.com/intern/inn_hgxjjsdwvw8y",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "滴滴",
+  "title": "日常实习- 策略运营实习生-网约车平台公司【MJ021115】",
+  "url": "https://www.shixiseng.com/intern/inn_pvbrvizqxyff",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
   "company": "郎思教育",
   "title": "线上新媒体运营",
   "url": "https://www.shixiseng.com/intern/inn_qtph342jzorf",
@@ -5462,6 +5535,15 @@
   "company": "成都新经济发展研究院有限公司",
   "title": "数字科创实习生",
   "url": "https://www.shixiseng.com/intern/inn_anq9wrnafqe9",
+  "source": "shixiseng",
+  "reasons": [
+   "overseas_onsite"
+  ]
+ },
+ {
+  "company": "中国信通院西部分院(重庆信息通信研究院)",
+  "title": "数字金融研究助理",
+  "url": "https://www.shixiseng.com/intern/inn_mnbu2avapcwi",
   "source": "shixiseng",
   "reasons": [
    "overseas_onsite"

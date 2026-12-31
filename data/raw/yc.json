@@ -44,28 +44,5 @@
     "round": "YC Winter 2018"
    }
   }
- },
- {
-  "company": "Conviction",
-  "title": "Campus Ambassador",
-  "apply_url": "https://www.ycombinator.com/companies/conviction/jobs/7MM7S7V-campus-ambassador",
-  "apply_method": "yc",
-  "source": "yc",
-  "location": "Remote",
-  "description": "",
-  "visa": "Will sponsor",
-  "pay_text": "$20 - $30 / hourly",
-  "posted_ago": "about 1 month",
-  "employment_type": "intern",
-  "company_meta": {
-   "site": "https://convictiontrade.ai",
-   "one_liner": "Agentic Trading Desk in Your Pocket",
-   "batch": "Summer 2025",
-   "team_size": 3,
-   "funding": {
-    "status": "yc_only",
-    "round": "YC Summer 2025"
-   }
-  }
  }
 ]
