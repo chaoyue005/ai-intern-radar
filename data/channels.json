@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-31T09:39:12+00:00",
+ "updated_at": "2027-01-01T01:37:25+00:00",
  "patrol_date": "2026-12-31",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
    "kind": "auto",
-   "shown": 8,
+   "shown": 7,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
-   "seen": 1246,
-   "collected": 1216
+   "at": "2027-01-01T01:37:25+00:00",
+   "seen": 1248,
+   "collected": 1217
   },
   "ats": {
    "name": "海外 AI 初创官网（Ashby / Greenhouse / Lever 等）",
@@ -18,7 +18,7 @@
    "shown": 1,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "seen": null,
    "collected": 188
   },
@@ -28,8 +28,8 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
-   "seen": 875,
+   "at": "2027-01-01T01:37:25+00:00",
+   "seen": 874,
    "collected": 2
   },
   "hn": {
@@ -38,7 +38,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "seen": null,
    "collected": 11
   },
@@ -48,7 +48,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "seen": 150,
    "collected": 4
   },
@@ -56,17 +56,17 @@
    "name": "Himalayas（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "status": "ok",
-   "seen": 764,
-   "collected": 50,
+   "seen": 761,
+   "collected": 49,
    "note": ""
   },
   "weworkremotely": {
    "name": "We Work Remotely（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 2,
@@ -76,7 +76,7 @@
    "name": "RemoteOK（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "status": "ok",
    "seen": 100,
    "collected": 0,
@@ -86,9 +86,9 @@
    "name": "Jobicy（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "status": "ok",
-   "seen": 580,
+   "seen": 587,
    "collected": 0,
    "note": ""
   },
@@ -96,9 +96,9 @@
    "name": "Working Nomads（海外远程）",
    "kind": "auto",
    "shown": 0,
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "status": "ok",
-   "seen": 35,
+   "seen": 36,
    "collected": 0,
    "note": ""
   },
@@ -115,9 +115,9 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
-   "seen": 88,
-   "collected": 44
+   "at": "2027-01-01T01:37:25+00:00",
+   "seen": null,
+   "collected": 0
   },
   "dejob": {
    "name": "Dejob（华语 Web3）",
@@ -125,7 +125,7 @@
    "shown": 0,
    "status": "ok",
    "note": "",
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "seen": 250,
    "collected": 250
   },
@@ -135,7 +135,7 @@
    "shown": 0,
    "status": "failed",
    "note": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/",
-   "at": "2026-12-31T00:58:37+00:00",
+   "at": "2027-01-01T01:37:25+00:00",
    "seen": null,
    "collected": null
   },
@@ -182,7 +182,7 @@
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 5,
+   "shown": 4,
    "status": "ok",
    "note": "登录状态，新版 AI 搜索页，地点要写进关键词。看了 6 组（限过去 3 天 / 2 天，Web3 两组限过去 1 周）：香港 3 条、国内 26 条、全球远程 1 条、英国远程 0 条、香港 Web3 6 条、新加坡 Web3 3 条。没有新收：国内那组是西门子、DXC、哈啰、霸王茶姬、拼多多等大公司或非 AI 岗位，迅雷小语种运营实习生只要 24、25 届；币安 Accelerator 的 Growth Operations (BigPay) 之前看过，这次想再点开时搜索页给出的是另一条全职岗，没有再追。BNB Chain 社区实习生、BetterPaymentNetwork、BIT、Bitget Product Intern 今天都还在，已刷新；暨创信息 2 条和币安 Affiliate BD 今天的搜索里没出现，这次没有刷新",
    "at": "2026-12-31",
