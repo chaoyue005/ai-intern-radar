@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated_at": "2027-01-01T01:37:25+00:00",
+  "updated_at": "2027-01-01T13:24:09+00:00",
   "total": 18,
   "crawled_at": "2027-01-01T01:37:25+00:00",
   "remote": 7,
@@ -35,7 +35,7 @@
   },
   "older_shown": 0,
   "older_hidden": 380,
-  "trust_hidden": 181,
+  "trust_hidden": 186,
   "bigtech_hidden": 150,
   "posted_7d": 13,
   "by_source": {
@@ -48,26 +48,7 @@
   "added_today": 0,
   "removed_7d": 7,
   "companies": 13,
-  "sources": [
-   "ashby",
-   "dejob",
-   "eleduck",
-   "greenhouse",
-   "hashkey",
-   "himalayas",
-   "hn",
-   "jobicy",
-   "lever",
-   "recruitee",
-   "remoteok",
-   "shixiseng",
-   "smartrecruiters",
-   "web3career",
-   "weworkremotely",
-   "workable",
-   "workingnomads",
-   "yc"
-  ]
+  "sources": []
  },
  "jobs": [
   {
@@ -1131,12 +1112,12 @@
    "list": "startup"
   },
   {
-   "id": "b37e004e9b5c",
+   "id": "21b8deceed38",
    "title": "海外增长实习生（接受远程）",
-   "apply_url": "https://www.zhipin.com/job_detail/505291565448bd900n1539q1ElFZ.html",
+   "apply_url": "https://www.zhipin.com/job_detail/27adc5690a6f467c0n182t--FVZX.html",
    "apply_method": "boss",
    "source": "boss",
-   "location": "北京 / 远程",
+   "location": "北京（接受远程）",
    "lane": "remote",
    "china_city": "北京",
    "remote": "remote_ok",
@@ -1148,8 +1129,8 @@
    "remote_scope": null,
    "views": null,
    "applicants": null,
-   "description": "【希望你是】\n1、用过twitter、telegram、discord等海外社交平台\n2、利用YouTube、Instagram、Facebook、Twitter等社交渠道，进行网站的推广、引流\n3、通过多种网络方式和渠道宣传推广网站，增加网站的流量，提升公司网站知名度\n【职位要求】\n1、本科以上学历，专业不限，英语四级或以上\n2、熟悉谷歌GA、SEMrush、ahrefs等分析工具\n3、熟悉海外社媒，了解社区运营、增长裂变\n可远程～\n\n（Boss 页面信息：5天/周；办公地址 北京海淀区智优沃科技大厦四层；招聘方 刘女士 HRBP）",
-   "company_intro": "【我们是谁】\n我们是一家专注于 AI 原生内容创新与全球化产品研发的科技企业，围绕互动叙事、虚拟角色与沉浸式体验，探索 AI 时代新的内容形态与交互方式。我们将生成式 AI 与故事、角色及互动机制相结合，打造面向全球用户的 AI 内容平台，让用户能够参与故事、影响剧情、创造属于自己的内容世界。\n团队成员来自清华、北大、伯克利等国内外顶尖院校，核心成员曾任职于字节跳动、腾讯、NVIDIA 等海内外知名科技企业，具备强大的 AI 技术研发、产品创新及商业化落地能力。\n目前，公司已完成天使轮、战略融资及 A 轮融资，获得头部美元基金、上市公司及产业投资的支持。旗下海外产品月活跃用户近千万，业务正处于高速发展阶段。\n公司在北京、深圳、新加坡及硅谷等地设有办公点，持续汇聚全球优秀人才，致力于打造具有国际竞争力的新一代 AI 内容平台。",
+   "description": "海外增长实习生（接受远程） 200-300元/天\n北京 5天/周 5个月 本科\n职位描述\ntwitter\ndiscord\n海外网站账号运营/投放\ntelegram\n互联网/科技\n【希望你是】\n1、用过twitter、telegram、discord等海外社交平台\n2、利用YouTube、Instagram、Facebook、Twitter等社交渠道，进行网站的推⼴、引流\n3、通过多种⽹络⽅式和渠道宣传推广网站，增加⽹站的流量，提升公司网站知名度\n【职位要求】\n1、本科以上学历，专业不限，英语四级或以上\n2、熟悉谷歌GA、SEMrush、ahrefs等分析工具\n3、熟悉海外社媒，了解社区运营\n（招聘者：孙先生 · 创始人）",
+   "company_intro": "【我们是谁】\n我们是一家专注于 AI 原生内容创新与全球化产品研发的科技企业，围绕互动叙事、虚拟角色与沉浸式体验，探索 AI 时代新的内容形态与交互方式。我们将生成式 AI 与故事、角色及互动机制相结合，打造面向全球用户的 AI 内容平台，让用户能够参与故事、影响剧情、创造属于自己的内容世界。\n团队成员来自清华、北大、伯克利等国内外顶尖院校，核心成员曾任职于字节跳动、腾讯、NVIDIA 等海内外知名科技企业，具备强大的 AI 技术研发、产品创新及商业化落地能力。\n目前，公司已完成天使轮、战略融资及 A 轮融资，获得头部美元基金、上市公司及产业投资的支持。旗下海外产品月活跃用户近千万，业务正处于高速发展阶段。\n\n公司在北京、深圳、新加坡及硅谷等地设有办公点，持续汇聚全球优秀人才，致力于打造具有国际竞争力的新一代 AI 内容平台。\n\n【加入我们，您将获得】\n顶尖团队，高效成长：汇聚国内外名校及大厂核心人才，团队年轻化（平均95后），充满创造力与拼搏精神。\n从0到1的实战机会：深度参与产品迭代、用户增长及商业化探索，积累全周期项目经验。\n扁平快轨，成就可见：打破层级限制，能力决定责任，优秀者可直接主导业务方向。\n健康向上的工作文化：结果导向、尊重个体，与靠谱的伙伴共同迎接挑战与成就感。\n\n【我们期待这样的你】\n渴望在AI赛道实现职业突破，拥抱高速成长\n希望亲身参与一款全球化产品的从零打造与规模化\n追求创业级的历练，在实战中积累稀缺经验\n\n加入我们，一起定义下一代AI社交！",
    "contact_email": null,
    "company": {
     "name": "云赛思创",
@@ -1191,11 +1172,11 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2027-01-01",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2026-12-15",
    "pay": {
-    "text": "200-280元/天",
+    "text": "200-300元/天",
     "min": 200.0,
-    "max": 280.0,
+    "max": 300.0,
     "currency": "CNY",
     "unit": "day"
    },
@@ -4600,6 +4581,82 @@
    "status": "zombie",
    "score": 170.0,
    "list": "startup"
+  },
+  {
+   "id": "cfa71226fbb0",
+   "title": "Marketing Intern",
+   "apply_url": "https://simplify.jobs/p/cb02de48-7a90-4c30-8398-9a3a9841a78a",
+   "apply_method": "simplify",
+   "source": "simplify",
+   "location": "远程（新加坡）",
+   "lane": "remote",
+   "china_city": null,
+   "remote": "remote_ok",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "web3",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "0G Labs builds infrastructure for AI applications. You’ll use generative AI and your own editorial judgment to help developers and customers see what they can build with our products.\nWhat you’ll do\nLook for ideas in product updates, demos and customer questions. Plan what to publish and when with the marketing team.\nWrite and edit social posts, newsletters and blog articles. Try using AI to turn the same demo into a beginner’s guide and a technical post for developers.\nProduce short videos, from scripting and storyboarding to editing and captions.\nCompare AI-generated drafts, check product claims against the documentation and test examples. Review the final content with the team before publishing.\nTrack which pieces lead people to ask questions, try a tutorial or explore a product. Save effective prompts and editing tips for the next campaign.\nYour internship project\nLead a small campaign with a mentor. Choose an audience, decide what you want them to do, and create content for different channels. Compare the results and recommend what to try next.\nWhat we’re looking for\nAn AI-native approach. You regularly use generative AI to learn or get work done. You can refine a prompt, verify the result, and explain what you changed and why.\nYou take initiative, communicate clearly and follow through. You learn new tools independently and use feedback to improve your work.\nYou enjoy writing and editing. You can spot a vague claim and replace it with a concrete example that makes sense to your reader.\nWhat to include in your application\nShare a post, article or short video and describe your contribution. Give one example of how you used AI and an edit you made for your audience. Examples from any field of study, student activity or personal project are welcome. You can use any AI tool.\nWhat we offer\nPurpose: The opportunity to contribute to making AI a public good\nGrowth: A self-directed environment where you can take initiative to shape your role and career\nCompensation: Market-competitive compensation including, for most roles, exposure to pre-launch tokens\nIn addition, 0G Labs is committed to the health and well being of all of our team members. To that end, we provide reimbursements towards a holistic set of experiences and courses:\nCore self: Transcendental Meditation\nMind: Landmark Education\nEmotion: Art of Communication\nPresence: Speech Coach\nBody: Fitness, gym and exercise memberships/classes",
+   "company_intro": "0G-Labs\nPrivacy-verifiable AI models, inference, and developer tools\n0G-Labs develops AI models and provides an API for using them, with options that let customers choose privacy and verification settings. Its browser-based app lets people build and deploy applications without coding; AI inference runs inside sealed hardware enclaves designed to keep data private. 0G-Labs also offers tools for creating verifiable identities for autonomous AI agents and storage for AI datasets, model weights, and live application state. Unlike services that treat AI privacy and execution checks as separate concerns, 0G-Labs combines model access with confidential computing and cryptographic attestation, which can help users verify how their AI requests are handled. Its goal is to make it easier to build and run AI applications while keeping data private and AI execution verifiable.\nCompany size 51-200 · Company stage ICO · Total funding $580M · Headquarters San Francisco, CA · Founded 2023（以上为 Simplify 页面上的公司简介）",
+   "contact_email": null,
+   "company": {
+    "name": "0G Labs",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "51-200",
+    "funding_text": "Total funding $580M（Simplify 页面数据）",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "Total funding $580M（Simplify 页面数据）",
+      "51-200",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-31",
+   "deadline": null,
+   "first_seen": "2027-01-01",
+   "last_verified_at": "2027-01-01",
+   "pay": {
+    "text": "Market-competitive compensation（未写金额，多数岗位含代币激励）"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 169.7,
+   "older": false,
+   "list": "web3"
   },
   {
    "id": "da2f4db45e6d",
@@ -8532,7 +8589,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -18646,7 +18703,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "Monthly internship allowance（页面未写具体数字）"
    },
@@ -19260,7 +19317,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -19459,6 +19516,244 @@
    "list": "web3"
   },
   {
+   "id": "2e8501c4ad8d",
+   "title": "AI产品实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/ea24d5870846d9a60n183d-8F1BS.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "北京·海淀区·西二旗",
+   "lane": "china_onsite",
+   "china_city": "北京",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "pm",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "职位描述：\n1、参与公司AI新产品的用户体验工作，涉及产品基础功能、创新方向等；\n2、深入用户使用场景，挖掘新的用户需求痛点，推动产品持续创新及优化；\n3、依据调研、数据、场景等分析结果，完成产品设计，包括界面原型、产品流程等；\n4、与运营、设计、研发等团队沟通协作，推动产品迭代，高质量的完成项目上线。\n任职要求：\n1. 本科及以上学历，掌握需求分析和设计，了解使用产品设计等软件；\n2. 逻辑思维能力和学习能力，对新生事物具有天生的好奇，积极主动，有责任心。\n加分项：\n1. 产品实习相关经历；\n2. 有UI/UX设计或研发基础。\n公司从事国际化的人工智能移动互联网教育服务，核心人员来自于清华、北大、北邮、腾讯、阿里、IBM、Intel等知名院校和企业，或具备较高的围棋水平。公司是国家高新技术企业，拥有多项独创的人工智能围棋技术。公司用户和业务处于快速发展期，对弈产品曾获得6次世界冠军。\n网址: www.19x19.com, App请搜索 星阵围棋 星阵少儿围棋",
+   "company_intro": "北京深客科技有限公司，是一家专注人工智能的高科技企业，探索人工智能前沿技术。公司从事国际化的人工智能移动互联网围棋科技服务，核心人员来自于清华、北大、北邮、北航、哈工大、北理工、北科大、腾讯、阿里、IBM、Intel等知名院校和企业，或具备较高的围棋水平。公司用户和业务处于快速发展期，对弈产品 “星阵围棋” 曾获得6次世界冠军。\n网址: www.19x19.com, App请搜索 星阵围棋 星阵少儿围棋",
+   "contact_email": null,
+   "company": {
+    "name": "深客科技（星阵围棋）",
+    "site": "https://www.19x19.com",
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "20-99人",
+    "funding_text": "不需要融资",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "不需要融资",
+      "20-99人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2027-01-01",
+   "last_verified_at": "2027-01-01",
+   "pay": {
+    "text": "200-250元/天，3天/周，3个月",
+    "min": 200.0,
+    "max": 250.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "750c2b02e803",
+   "title": "ai产品体验实习生",
+   "apply_url": "https://www.zhipin.com/job_detail/c2e3377b5dbf6c0b0nx_29W_E1JQ.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "杭州·余杭区·闲林",
+   "lane": "china_onsite",
+   "china_city": "杭州",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "我们是一家专注 AI 领域的新媒体团队，目前全网粉丝有百万。我们的使命是让AI成为每个普通人的生产力。微信公众号路人甲TM，小红书账号路人甲TM\n你的岗位职责\n1. 深度使用全球最前沿的 AI 工具，包括但不限于Claude/Codex/GLM/QClaw/WorkBuddy/Cursor等\n2. 输出AI测评内容、AI知识分享，并且输出成文章和视频内容\n3. 负责AI的公众号以及视频账号（小红书、视频号）等账号内容的运营\n4. 每日追踪 AI 社区动态，告诉团队：这周哪个新功能最值得我们做成爆款内容\n我们希望你\n1. 已经深度使用Claude/Codex等Coding类产品，或者WorkBuddy/QClaw之类的Agent类产品\n2. 有一定文字功底，能写出逻辑清晰、调性有趣的测评文案或者面向大众的知识科普类文章\n3. 有文字创作经历、视频创作经验、个人账号运营经验者加分\n必须的要求：\n1、学历本科以及以上，27届 28届 ，有转正hc\n2、深度使用Claude/Codex两个模型其一\n3、加分项：视频类新媒体运营经验1年以上（或者小红书运营经验1年以上），并且有成功运营的案例（出过爆款的视频）\n为什么加入我们？\n1. 我们提供所有主流 AI 产品的付费账号（甚至包括那些需要海外信用卡的稀缺工具）。\n2. 你将比 99% 的人更早接触到改变世界的技术，并亲手把它们推广给大众。\n9:30-18:30 周六周日双休，法定节假日",
+   "company_intro": "觅动Romance-Tech成立于2024年，目前处于快速增长期，成立一年时间团队已有近100人，平台用户突破200万。\n创始团队毕业于清华大学等国内知名院校，曾任职快手、探探、字节等管理岗位，有丰富的增长、商业化、国际化团队管理经验。\n觅动Romance-Tech旗下产品牵线计划，在主流媒体平台婚恋板块投放消耗TOP3，致力于帮助年轻人找到真诚的恋爱关系，打造高质量的社交平台。主要面向高学历优质单身人群，覆盖全国的主要一二线城市。",
+   "contact_email": null,
+   "company": {
+    "name": "觅动科技（Romance-Tech，AI 新媒体「路人甲TM」）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "20-99人",
+    "funding_text": "不需要融资",
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "不需要融资",
+      "20-99人",
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2027-01-01",
+   "last_verified_at": "2027-01-01",
+   "pay": {
+    "text": "300-500元/天，5天/周，4个月",
+    "min": 300.0,
+    "max": 500.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
+   "id": "3ba3111eec0d",
+   "title": "AI 新媒体运营（实习，4天/周）",
+   "apply_url": "https://www.zhipin.com/job_detail/84f0901c7ead064d0n163ti_F1VY.html",
+   "apply_method": "boss",
+   "source": "boss",
+   "location": "深圳·南山区·科技园",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "content",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "【职位介绍】\n如果你网感佳、学习能力强、且能驾驭AI工具，\n如果你能让一个人的创意爆发出百倍、千倍的能量——\n那么，欢迎加入我们！\n我们是一家算法驱动、AI Native的智能互联网平台，\n我们正让AIGC、AI Agent技术在新媒体运营中实现真正落地，打通AI智能助手的全链条，\n让内容创作与传播进入「人 × 算法 × AI共创」的新阶段。\n在这里，你不是在执行，而是在操盘——\n通过AI工具与算法的结合，进行多平台、多行业、泛领域的内容策略布局，\n让AI放大人类创意的边界，构建属于AI原生一代的内容影响力。\n【你将做的事】\n使用AIGC工具（如ChatGPT、Claude、Gemini、Midjourney、Nano Banana、Google Veo、Suno等）完成图文、短视频、动态素材创作；\n使用AIGC、AI Coding、Python、API等工具，开发辅助运营的小工具，探索内容生成、数据采集、素材处理与分析的自动化；\n独立负责新媒体账号的内容运营与增长（小红书/抖音/视频号等），策划选题、制作内容、追踪数据；\n基于数据洞察进行内容优化，探索AI在内容分发与传播中的应用，提升内容效果与精准度。\n【我们希望你】\n必须熟练使用主流AI创作工具，有AI内容实践作品更佳；\n有小红书或其他社交平台运营经验，懂流量逻辑、有强网感；\n对内容和表达有审美，具备创意与观点，不做信息的搬运工；\n本科大三以上或硕士在读（计算机类、网络与新媒体、新媒体、广告、设计类背景优先）；\n具备良好的学习能力与自驱力，愿意与AI共进化，提升自己的创作与运营能力。\n【你将要获得】\n自由而深入地探索AIGC工具的机会，真正掌握并灵活运用，让AI创作力成为你自身的核心技能；\n系统学习并实践AI驱动的新媒体运营逻辑，掌握“人×AI共创”的内容方法论；\n绝不“打杂”，而是有成长、有挑战、有脑力的实习；\n高效专注 & 真正Work-Life Balance：我们坚决拒绝无意义加班，八小时深度工作，下班后彻底离线，崇尚“专注>内卷 & 效率>时长”，让你既能高效产出，也能全身心享受生活；\n未来转正及AI内容策略岗位优先通道。\n这不是“发帖剪视频”的岗位，而是一场关于“AI × 创意 × 为结果负责”的实战冒险。\n我们要招募的，是能驾驭AI、用AI创造无限影响力的泛领域运营人才。",
+   "company_intro": "【Who - 我们是谁】\n我们是Linksome，全球首家AI-Native互联网服务平台。我们致力于将最先进的多模态大模型技术应用于真实世界，从而加速AI的落地与发展，同时借助最先进的模型与架构，化不可能为可能，为全球用户提供最佳解决方案，并最终成为后AI时代世界基础建设的重要部分。创始人 Tiger 入选帝国理工（Imperial College London，2025、2026连续两年度QS排名全球TOP 2）优秀校友名人堂，并荣登帝国理工官网封面人物。\n【What - 我们做什么】\n我们目前处于Stealth Mode（隐匿期），暂不公开产品细节。我们选择保持低调，是为了在底层逻辑和工程实践上建立绝对的领先优势。我们正在研发的，是足以改变某领域全球用户交互方式的颠覆性产品。（询问你的AI什么是Stealth Tech Startup以了解更多）\n【Where - 我们在哪里】\n我们位于美丽的深圳（传说中的中国硅谷 —— 粤海街道办）。在深圳市政府的支持下，成为深圳市留学生创业园重点孵化企业，并入驻市留创专门为我们设立的深圳湾科技生态园孵化中心。\n【Why US - 为什么选我们】\n对于技术人员，我们以全球最先进的AI技术为基础，同时在大模型底模（Foundation Model Level）、基建（Infrastructure Level）以及应用（Application Level）三个层面进行研发，你将有机会直接跟随技术创始人学习到包括但不限于Multi-modal AI、Agentic AI、Knowledge Graph、Ontology、RAG Engineering、Pre-training、Post-training等方面的知识及落地的工程技巧。\n对于非技术人员，第五次科技革命已经到来，世界将发生剧变。你不仅在工作，而是在进行一场社会生产力的重构。和我们一起前行，你将看到从未见识过的风景，同时可以参与到一次对自己和世界都非常有意义的创新之旅。\n你的成长将会与AI的进步相辅相成、相得益彰；同时我们计划做股权激励，让你享受资本带来的身价提升，感受一把马云前台童文红式的人生逆袭！\n【What Do We Choose And Believe - 我们的坚持和信念】\n我们坚持 choose the right path and do the right thing，即使这往往意味着困难重重；\n我们坚持 do things right，即使这需要更多的努力与付出；\n我们坚持 provide original, innovative and creative products，即使这路上无人同行；\n我们坚信 Per aspera ad astra，历经艰辛，终达星辰。\n加入我们，一起见证并参与这场AI驱动的技术革命。我们坚信，在这里，你将成长为更优秀的自己；在这里，你将有机会让世界因你而变得更加美好；在这里，you’ll be part of something much bigger than yourself!",
+   "contact_email": null,
+   "company": {
+    "name": "领智寻知（Linksome）",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": "0-20人",
+    "funding_text": "A轮",
+    "trust": {
+     "level": "low",
+     "vetted": false,
+     "why": [
+      "团队 0-20人"
+     ]
+    }
+   },
+   "posted_at": null,
+   "deadline": null,
+   "first_seen": "2027-01-01",
+   "last_verified_at": "2027-01-01",
+   "pay": {
+    "text": "250-350元/天，4天/周，3个月",
+    "min": 250.0,
+    "max": 350.0,
+    "currency": "CNY",
+    "unit": "day"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 105.0,
+   "older": false,
+   "list": "startup"
+  },
+  {
    "id": "e24330155920",
    "title": "海外创作者运营【实习】",
    "apply_url": "https://www.zhipin.com/job_detail/eebed81c4c46c4af0n152N--EVBT.html",
@@ -19508,7 +19803,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-31",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "180-250元/天（5天/周，3个月）",
     "min": 180.0,
@@ -19586,7 +19881,7 @@
    "posted_at": "2026-12-30",
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "实习：面议（全职年薪 15–20 万元）",
     "min": 15.0,
@@ -19823,7 +20118,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "300-400元/天（5天/周，6个月）",
     "min": 300.0,
@@ -19901,7 +20196,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-30",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "180-200元/天（5天/周，2个月）",
     "min": 180.0,
@@ -19981,7 +20276,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -20139,7 +20434,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "220-240元/天",
     "min": 220.0,
@@ -20219,7 +20514,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "120-180元/天",
     "min": 120.0,
@@ -20325,7 +20620,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "100-200元/天（底薪100元/天 + 拉新奖金 + 最高20%首单提成）",
     "min": 100.0,
@@ -35154,7 +35449,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-25",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "180-230元/天",
     "min": 180.0,
@@ -35314,7 +35609,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "400-600元/天",
     "min": 400.0,
@@ -35394,7 +35689,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "100-110元/天",
     "min": 100.0,
@@ -35474,7 +35769,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-25",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -36777,6 +37072,80 @@
    "score": 64.0,
    "older": false,
    "list": "bigtech"
+  },
+  {
+   "id": "c93b1413533e",
+   "title": "AIGC Marketing Intern",
+   "apply_url": "https://jobs.ctgoodjobs.hk/job/10380383/aigc-marketing-intern",
+   "apply_method": "ctgoodjobs",
+   "source": "ctgoodjobs",
+   "location": "香港（香港科学园）或深圳前海，每周至少到岗 3 天",
+   "lane": "china_onsite",
+   "china_city": "深圳",
+   "remote": "onsite",
+   "work_auth": "none_stated",
+   "role_family": "marketing",
+   "semi_technical": false,
+   "sector": "ai",
+   "entry_level": false,
+   "remote_scope": null,
+   "views": null,
+   "applicants": null,
+   "description": "Position Overview\nAI tools are our everyday infrastructure. If you want to create content with AI tools, this could be your dream job. The PR & Marketing team is hiring an AIGC Marketing Intern.\nKey Responsibilities\nCreate content for the company's AI products on social platforms in China and abroad, such as Xiaohongshu, YouTube, and X, including script planning, copywriting, video editing, and basic packaging (focus areas can be shaped around your strengths).\nWork closely with the AIGC workflow and Vibe Coding teams, and learn to produce marketing content the AIGC way.\nPlan topics based on account positioning and stage goals, drawing on platform trends and audience interests, then prepare materials and publish content.\nHelp run day-to-day account operations, including replying to comments and direct messages, and help build a good communication and community atmosphere with followers.\nSupport basic data collection and content reviews, and keep improving content direction and performance.\nRequired Qualifications\nClass of 2027 or 2028, bachelor's degree or above (currently enrolled or a fresh graduate).\nFamiliar with AIGC tools, and able to use mainstream AI tools such as ChatGPT, Jimeng, and Gemini to assist content creation and improve efficiency.\nSelf-driven and good at solving problems; communicates smoothly, executes well, delivers content tasks on schedule, and works well with the team.\nLocation: Hong Kong Science Park or Shenzhen Qianhai; on-site at least 3 days per week.\nInternship of at least 3 months; longer availability preferred.\nPreferred Qualifications\n2-3 fairly complete AI-generated video works (personal projects or account content both count).\nExperience running, or being deeply involved in, AI-related social media accounts.\nA sustained interest in new-media content trends and the creator ecosystem.\nWhat We Offer\nCompetitive internship stipend.\nUse BACH, our AI video engine, and learn in depth how professional AI video generation works.\nAI-native workflow: our team treats AI tools as core infrastructure, and you will learn by doing how to build and run AI-driven marketing workflows.\nPath to full-time: a conversion review after 6 months of internship; interns who pass can move to a full-time role.",
+   "company_intro": "Video Rebirth Limited：AI 视频生成公司，自研 AI 视频引擎 BACH（招聘页的 Company Overview 一栏是空的，这句是根据 JD 内容写的说明，不是原文）。",
+   "contact_email": null,
+   "company": {
+    "name": "Video Rebirth Limited",
+    "site": null,
+    "one_liner": null,
+    "chinese_team": false,
+    "funding": {
+     "status": "unverified"
+    },
+    "tier": "C",
+    "big_tech": false,
+    "apply_email": null,
+    "blocked": null,
+    "batch": null,
+    "team_size": null,
+    "size": null,
+    "funding_text": null,
+    "trust": {
+     "level": "unverified",
+     "vetted": false,
+     "why": [
+      "还没有逐项核实融资、团队和商业化"
+     ]
+    }
+   },
+   "posted_at": "2026-12-28",
+   "deadline": null,
+   "first_seen": "2027-01-01",
+   "last_verified_at": "2027-01-01",
+   "pay": {
+    "text": "Competitive internship stipend（未写金额）"
+   },
+   "days_text": null,
+   "months_text": null,
+   "days_per_week": null,
+   "duration_months": null,
+   "duties_zh": [],
+   "requirements_zh": [],
+   "skills": [],
+   "portfolio_required": false,
+   "grad_year_limit": "",
+   "needs_review": false,
+   "labels": {
+    "fact": [],
+    "inferred": [],
+    "unverified": [
+     "融资未核实"
+    ]
+   },
+   "status": "trust_hidden",
+   "score": 63.7,
+   "older": false,
+   "list": "startup"
   },
   {
    "id": "383d4d4caddb",
@@ -38868,7 +39237,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -39028,7 +39397,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-29",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-300元/天",
     "min": 200.0,
@@ -44836,7 +45205,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "150-180元/天",
     "min": 150.0,
@@ -44996,7 +45365,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-25",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -45154,7 +45523,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-25",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-350元/天",
     "min": 200.0,
@@ -45314,7 +45683,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-24",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "150-200元/天",
     "min": 150.0,
@@ -46104,7 +46473,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-25",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "120-150元/天",
     "min": 120.0,
@@ -46342,7 +46711,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-30",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "100-150元/天",
     "min": 100.0,
@@ -46502,7 +46871,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-21",
-   "last_verified_at": "2026-12-23",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": "200-250元/天",
     "min": 200.0,
@@ -48052,7 +48421,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-20",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -48754,7 +49123,7 @@
    "posted_at": "2026-12-18",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -49267,7 +49636,7 @@
    "posted_at": "2026-12-17",
    "deadline": null,
    "first_seen": "2026-12-23",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -49972,7 +50341,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -51122,7 +51491,7 @@
    "posted_at": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_verified_at": "2026-12-29",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -51639,7 +52008,7 @@
    "posted_at": "2026-12-28",
    "deadline": null,
    "first_seen": "2026-12-28",
-   "last_verified_at": "2026-12-31",
+   "last_verified_at": "2027-01-01",
    "pay": {
     "text": null
    },
@@ -55246,7 +55615,7 @@
    "posted_at": "2026-12-19",
    "deadline": null,
    "first_seen": "2026-12-19",
-   "last_verified_at": "2027-01-01",
+   "last_verified_at": "2026-12-19",
    "pay": {
     "text": "2k-3k",
     "min": 2.0,

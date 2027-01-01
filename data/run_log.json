@@ -1,134 +1,18 @@
 {
- "at": "2027-01-01T01:37:25+00:00",
+ "at": "2027-01-01T13:24:09+00:00",
  "items": [
-  {
-   "key": "ats_error",
-   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-  },
-  {
-   "key": "ats_raw",
-   "value": 188
-  },
-  {
-   "key": "yc_companies",
-   "value": 874
-  },
-  {
-   "key": "yc_raw",
-   "value": 2
-  },
-  {
-   "key": "hn_story",
-   "value": "Ask HN: Who is hiring? (December 2026)"
-  },
-  {
-   "key": "hn_raw",
-   "value": 11
-  },
-  {
-   "key": "shixiseng_candidates",
-   "value": 1248
-  },
-  {
-   "key": "shixiseng_details_opened",
-   "value": 440
-  },
-  {
-   "key": "shixiseng_raw",
-   "value": 1217
-  },
-  {
-   "key": "eleduck_seen",
-   "value": 150
-  },
-  {
-   "key": "eleduck_raw",
-   "value": 4
-  },
-  {
-   "key": "web3career_seen",
-   "value": 0
-  },
-  {
-   "key": "web3career_got",
-   "value": 0
-  },
-  {
-   "key": "dejob_seen",
-   "value": 250
-  },
-  {
-   "key": "dejob_got",
-   "value": 250
-  },
-  {
-   "key": "hashkey_failed",
-   "value": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/"
-  },
-  {
-   "key": "web3_raw",
-   "value": 250
-  },
-  {
-   "key": "himalayas_seen",
-   "value": 761
-  },
-  {
-   "key": "himalayas_got",
-   "value": 49
-  },
-  {
-   "key": "weworkremotely_seen",
-   "value": 100
-  },
-  {
-   "key": "weworkremotely_got",
-   "value": 2
-  },
-  {
-   "key": "remoteok_seen",
-   "value": 100
-  },
-  {
-   "key": "remoteok_got",
-   "value": 0
-  },
-  {
-   "key": "jobicy_seen",
-   "value": 587
-  },
-  {
-   "key": "jobicy_got",
-   "value": 0
-  },
-  {
-   "key": "workingnomads_seen",
-   "value": 36
-  },
-  {
-   "key": "workingnomads_got",
-   "value": 0
-  },
-  {
-   "key": "remote_boards_raw",
-   "value": 51
-  },
-  {
-   "key": "funding_leads",
-   "value": 2
-  },
   {
    "key": "manual_closed",
    "value": "Klaimee GTM Intern (Founding Team)"
   },
   {
    "key": "enrich_skipped",
-   "value": "1502 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1507 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2027-01-01T01:37:25+00:00",
+    "updated_at": "2027-01-01T13:24:09+00:00",
     "total": 18,
     "crawled_at": "2027-01-01T01:37:25+00:00",
     "remote": 7,
@@ -163,7 +47,7 @@
     },
     "older_shown": 0,
     "older_hidden": 380,
-    "trust_hidden": 181,
+    "trust_hidden": 186,
     "bigtech_hidden": 150,
     "posted_7d": 13,
     "by_source": {
@@ -176,31 +60,12 @@
     "added_today": 0,
     "removed_7d": 7,
     "companies": 13,
-    "sources": [
-     "ashby",
-     "dejob",
-     "eleduck",
-     "greenhouse",
-     "hashkey",
-     "himalayas",
-     "hn",
-     "jobicy",
-     "lever",
-     "recruitee",
-     "remoteok",
-     "shixiseng",
-     "smartrecruiters",
-     "web3career",
-     "weworkremotely",
-     "workable",
-     "workingnomads",
-     "yc"
-    ]
+    "sources": []
    }
   },
   {
    "key": "seconds",
-   "value": 2379
+   "value": 10
   }
  ]
 }
