@@ -1,71 +1,204 @@
 {
- "at": "2027-01-01T13:24:09+00:00",
+ "at": "2027-01-02T01:12:07+00:00",
  "items": [
+  {
+   "key": "ats_error",
+   "value": "ashby/cursor: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
+  },
+  {
+   "key": "ats_raw",
+   "value": 188
+  },
+  {
+   "key": "yc_companies",
+   "value": 874
+  },
+  {
+   "key": "yc_raw",
+   "value": 2
+  },
+  {
+   "key": "hn_story",
+   "value": "Ask HN: Who is hiring? (December 2026)"
+  },
+  {
+   "key": "hn_raw",
+   "value": 11
+  },
+  {
+   "key": "shixiseng_candidates",
+   "value": 1232
+  },
+  {
+   "key": "shixiseng_details_opened",
+   "value": 41
+  },
+  {
+   "key": "shixiseng_raw",
+   "value": 1201
+  },
+  {
+   "key": "eleduck_seen",
+   "value": 150
+  },
+  {
+   "key": "eleduck_raw",
+   "value": 4
+  },
+  {
+   "key": "web3career_seen",
+   "value": 0
+  },
+  {
+   "key": "web3career_got",
+   "value": 0
+  },
+  {
+   "key": "dejob_seen",
+   "value": 250
+  },
+  {
+   "key": "dejob_got",
+   "value": 250
+  },
+  {
+   "key": "hashkey_failed",
+   "value": "404 Client Error: Not Found for url: https://group.hashkey.com/en/category/roles/feed/"
+  },
+  {
+   "key": "web3_raw",
+   "value": 250
+  },
+  {
+   "key": "himalayas_seen",
+   "value": 765
+  },
+  {
+   "key": "himalayas_got",
+   "value": 48
+  },
+  {
+   "key": "weworkremotely_seen",
+   "value": 100
+  },
+  {
+   "key": "weworkremotely_got",
+   "value": 2
+  },
+  {
+   "key": "remoteok_seen",
+   "value": 100
+  },
+  {
+   "key": "remoteok_got",
+   "value": 0
+  },
+  {
+   "key": "jobicy_seen",
+   "value": 593
+  },
+  {
+   "key": "jobicy_got",
+   "value": 0
+  },
+  {
+   "key": "workingnomads_seen",
+   "value": 35
+  },
+  {
+   "key": "workingnomads_got",
+   "value": 0
+  },
+  {
+   "key": "remote_boards_raw",
+   "value": 50
+  },
+  {
+   "key": "funding_leads",
+   "value": 2
+  },
   {
    "key": "manual_closed",
    "value": "Klaimee GTM Intern (Founding Team)"
   },
   {
    "key": "enrich_skipped",
-   "value": "1507 条（未设置 ANTHROPIC_API_KEY）"
+   "value": "1490 条（未设置 ANTHROPIC_API_KEY）"
   },
   {
    "key": "stats",
    "value": {
-    "updated_at": "2027-01-01T13:24:09+00:00",
-    "total": 18,
-    "crawled_at": "2027-01-01T01:37:25+00:00",
-    "remote": 7,
-    "china_onsite": 11,
-    "ai_list": 13,
+    "updated_at": "2027-01-02T01:12:07+00:00",
+    "total": 15,
+    "crawled_at": "2027-01-02T01:12:07+00:00",
+    "remote": 6,
+    "china_onsite": 9,
+    "ai_list": 10,
     "web3_list": 5,
     "top_picks": [
      "bc88617cc715",
-     "b181477668a0",
      "f063776da661",
      "45dfefffc264",
      "9d1f5cf02eed",
      "1adb026e9a19",
-     "f3f532abf994",
      "8cddb6a01c3f",
+     "f3f532abf994",
+     "8efa07eae2db",
      "2261be03e565",
      "7f179400f3a3",
-     "6b7da5dc2cde",
-     "8efa07eae2db",
-     "feeb2dcec260"
+     "6b7da5dc2cde"
     ],
-    "startup_list": 7,
+    "startup_list": 5,
     "overseas_list": 0,
     "big_tech_list": 0,
     "other_list": 0,
-    "sme_list": 6,
+    "sme_list": 5,
     "overseas_onsite": 0,
-    "vetted_companies": 6,
+    "vetted_companies": 5,
     "trust_levels": {
-     "mid": 14,
-     "high": 4
+     "mid": 12,
+     "high": 3
     },
     "older_shown": 0,
-    "older_hidden": 380,
-    "trust_hidden": 186,
-    "bigtech_hidden": 150,
+    "older_hidden": 390,
+    "trust_hidden": 157,
+    "bigtech_hidden": 135,
     "posted_7d": 13,
     "by_source": {
-     "shixiseng": 7,
+     "shixiseng": 6,
      "linkedin": 4,
-     "boss": 4,
      "x": 2,
+     "boss": 2,
      "greenhouse": 1
     },
     "added_today": 0,
-    "removed_7d": 7,
-    "companies": 13,
-    "sources": []
+    "removed_7d": 4,
+    "companies": 11,
+    "sources": [
+     "ashby",
+     "dejob",
+     "eleduck",
+     "greenhouse",
+     "hashkey",
+     "himalayas",
+     "hn",
+     "jobicy",
+     "lever",
+     "recruitee",
+     "remoteok",
+     "shixiseng",
+     "smartrecruiters",
+     "web3career",
+     "weworkremotely",
+     "workable",
+     "workingnomads",
+     "yc"
+    ]
    }
   },
   {
    "key": "seconds",
-   "value": 10
+   "value": 938
   }
  ]
 }
