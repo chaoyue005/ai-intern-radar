@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T01:12:07+00:00",
- "patrol_date": "2027-01-01",
+ "updated_at": "2027-01-02T09:37:32+00:00",
+ "patrol_date": "2027-01-02",
  "channels": {
   "shixiseng": {
    "name": "实习僧",
@@ -143,7 +143,7 @@
    "name": "交易所官网（Bitget / Gate / KuCoin / HTX）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "missing",
    "seen": null,
    "collected": null,
@@ -153,7 +153,7 @@
    "name": "Web3 招聘站（cryptojobslist 等）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "missing",
    "seen": null,
    "collected": null,
@@ -163,50 +163,50 @@
    "name": "加密 VC 投资组合招聘板",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 37,
+   "seen": 30,
    "collected": 0,
-   "note": "Polychain：Matrixport User Operations Intern（3 天前，库里已有领英版，已刷新）、Lattica Growth Intern（24 天前，之前核过只有提成）、Crusoe / Coinbase 的财务 / 采购 / 法务实习。Multicoin：StreamingFast Strategy & Operations Intern（洛杉矶）、Fuse Energy 实习（伦敦，6 个月以上）。Dragonfly（jobs.dragonfly.com）：Bybit Social Media Intern（之前核过只面向巴基斯坦）、Bybit 技术 / 法务实习。Solana：只有 SkyTrade Marketing Intern（6 个月以上的旧岗）。Pantera、Sui 没有实习。Paradigm 和 TON 的招聘板网址直接跳回各自官网首页，没有职位列表"
+   "note": "Polychain：Matrixport User Operations Intern（库里已有领英版，已刷新）、Lattica Growth Intern（之前核过只有提成）、Crusoe / Coinbase 的财务 / 采购 / 安全实习。Multicoin：StreamingFast Strategy & Operations Intern（洛杉矶）、Fuse Energy Operations / Finance Intern（伦敦线下）、Alethea AI 安全实习。Dragonfly（jobs.dragonfly.com）：Matrixport、Bybit 技术实习、Crusoe。Solana：SkyTrade Marketing Intern（旧岗）、SOON 韩国市场。Pantera、Sui 没有实习。Paradigm 和 TON 的招聘板网址直接跳回各自官网首页，没有职位列表"
   },
   "x": {
    "name": "X（推特）",
    "kind": "patrol",
    "shown": 2,
    "status": "ok",
-   "note": "已登录。海外 AI 4 组、中英文 AI 2 组、Web3 4 组搜索式都切到「最新」，限定 12-27 / 12-29 之后。没有可以直接收的新帖：第一组 37 条几乎全是印度本地的工程实习和聚合号转发；Hire Edge 的远程 Social Media intern 只留 Gmail 邮箱、查不到公司（昨天已看过）；HealthAI「产品营销管培生」标题不是实习；「TOP30 CEX 交易所」匿名招聘只留 Telegram。点开 2 条：crypto_vazima 今天的 12 条 Web3 实习汇总（币安 VIP 销售实习只面向印度，其余是技术、合规或免费线上课程）；Dotsin「Creator Interns」（远程、有津贴，12-29 发布），申请链接 grow.dotsin.ai 打开就是登录页，看不到 JD 和薪资，更像创作者激励计划，没收。YC 那组只有 2 条无关帖，#web3jobs / #cryptojobs 没有结果。πAI Lab 的招聘帖今天还在，已刷新",
-   "at": "2027-01-01",
-   "seen": 171,
-   "collected": 0
+   "note": "已登录。海外 AI 4 组、中英文 AI 2 组、Web3 4 组搜索式都切到「最新」，限定 12-28 / 12-30 之后。新收 1 条：米伽米 Megami（上海做桌面 AI 助手「小伽米」，创始人 Henry Hao 今天亲自发帖）AI Product Social Media Operations Intern，远程或上海，投递邮箱写在帖子里，没写薪资。点开没收 2 条：Talth 远程 Growth Intern（别人转述的招聘帖，薪酬未公开，靠 30 秒视频比赛选人；12-03 已收过 Talth 的原帖）；KCEX Community Intern (User Support)（聚合号转发，远程、$1k-1.5k/月，要轮夜班和周末班，Moledao 实习页今天已经看不到这条）。其余：第一组 31 条几乎全是印度本地工程实习和聚合号；Hire Edge 仍只留 Gmail；YC 那组 2 条无关帖；中文 Web3 那组 35 条基本是垃圾小说帖和年终总结；#web3jobs / #cryptojobs 没有结果。πAI Lab 的帖子今天还在，已刷新",
+   "at": "2027-01-02",
+   "seen": 153,
+   "collected": 1
   },
   "linkedin": {
    "name": "领英 LinkedIn",
    "kind": "patrol",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
-   "note": "登录状态，新版 AI 搜索页，地点参数不生效，要把地点写进关键词。看了 6 组：香港 11 条、国内 12 条、全球远程 1 条、英国远程 0 条、新加坡 Web3 2 条、香港 Web3 5 条。没有新收：香港是 HKSTP 暑期实习、Ekimetrics、雅诗兰黛、WeLab Bank、币安 Accelerator（BI 分析、Brand Partnerships、BigPay 增长运营都之前看过）、香港智能建造研发中心市场推广实习（现场办公，非 AI 初创）；国内是 DXC、樊登读书、德邦证券、恒天然、吉利、蓝色光标等大公司或非 AI 岗位。BNB Chain 社区实习生、BetterPaymentNetwork 今天都还在，已刷新；Bitget Product Intern、MEXC Brand Marketing Intern 今天的搜索里没出现，没有刷新",
-   "at": "2027-01-01",
-   "seen": 31,
-   "collected": 0
+   "note": "登录状态，仍是新版 AI 搜索页，地点要写进关键词。看了 9 组：国内 2 组 50 条、香港 12 条、英国远程 1 条、全球远程 14 条、香港 Web3 8 条、新加坡 Web3 3 条（GTM 远程那组 0 条）。新收 3 条：Manus AI 用户增长实习生（内容方向，北京，500 元/天）、Manus AI 用户增长实习生（达人合作方向，北京，没写薪资，要求每周 5 天、至少 6 个月）、时代传浮 社交媒体创意运营 Intern（北京，200-400 元/天，Pre-A 的 ACG 社交 App，岗位转自猎聘）。点开没收：WeRide 海外社媒运营实习生——公司名挂的是文远知行，JD 正文却是 Goods4Fans（卡牌出海品牌），公司和内容对不上。全球远程那组全是英国的 Founder's Associate 全职岗（3-10 万英镑年薪），Aptura AI Operations Intern 是伦敦现场办公。BetterPaymentNetwork、BNB Chain 社区实习生、BIT User Operations、Bitget Product Intern、暨创 2 条、币安 Accelerator 2 条今天都还在，已刷新。你在币安 Campaigns Operations 那条上显示「已申请」，我没有动",
+   "at": "2027-01-02",
+   "seen": 103,
+   "collected": 3
   },
   "boss": {
    "name": "Boss 直聘",
    "kind": "patrol",
    "shown": 2,
    "status": "ok",
-   "note": "登录状态。全国范围 12 组关键词（AI 9 组 + Web3 3 组），这次加了「在校生」筛选，每组第一页 15 条。新收 3 条：深客科技（星阵围棋）AI产品实习生（北京，200-250 元/天，3 天/周，20-99 人）；领智寻知 Linksome AI 新媒体运营实习（深圳，250-350 元/天，4 天/周，A 轮，0-20 人，产品还没公开）；觅动科技 ai产品体验实习生（杭州，300-500 元/天，岗位实际是 AI 新媒体「路人甲TM」的内容运营，要求深度使用 Claude 或 Codex；公司主业是婚恋平台「牵线计划」）。点开没收的 6 条：观寻互联网科技 AI 产品实习生（0-20 人、未融资，100-150 元/天）、连尚网络 AI超级个体实习生（创始人孵化计划，要求已有上线的 AI 产品）、无限谷 AI陪伴产品实习生（要求日语，偏数据标注）、模思 日本社媒运营实习生（要求日语 N1）、上海清湛智帆 AI运营实习生（对账、报价类销售支持，查不到公司介绍）、悦享星光 AI运营实习生（未融资，给 AI 图片打分）。没点开：智谱 AI模型评测实习生（远程，评测岗）、阶跃星辰 HR+AI 招聘实习生（HR 方向）、小红书 / 腾讯云 / Shopee（大厂）。Web3 关键词搜出来的仍是普通运营 / 市场实习，没有 Web3 公司。Boss 详情页不显示发布日期，posted_at 留空。库里 25 条 Boss 岗位今天还在列表里，已刷新；曦望芯科、代码一行、九瓴 Pollo.ai、云赛思创、天予时至 Ambi、星脉智动 6 条今天第一页没出现，没有刷新",
-   "at": "2027-01-01",
+   "note": "登录状态。全国范围 12 组关键词（AI 9 组 + Web3 3 组），带「在校生」筛选，每组第一页 15 条。新收 5 条：无垠跃迁 Obeebee AI产品运营实习生（北京，150-300 元/天，A 轮，20-99 人，前商汤团队做 AI 游戏搭子；硬性要求重度游戏玩家）；弦界回音科技 海外AIGC内容运营实习生（上海，200-230 元/天，A 轮，0-20 人，办公地在红杉中国创新加速器；要求会用 AI 生图 / 视频）；智涌无限 增长产品实习生（深圳，180-200 元/天，天使轮，做 AI 产品海外增长，要求有过 AI 产品海外增长经历）；聚力维度 AI产品实习生（北京，200-400 元/天，天使轮，产品是可乐AI）；Zilliz AI产品销售实习生（上海，140-150 元/天，B 轮，100-499 人，实际是找客户线索的销售开发岗）。点开没收 6 条：声诺智创 SEO/GEO 实习生（0-20 人、没写融资，要求计算机背景）、凹酷凹酷「符号社」AI 陪伴产品实习生（天使轮、0-20 人，偏产品经理，要写 PRD）、华智秒思 AIGC 内容运营实习生（100-180 元/天，批量生成小红书内容）、Keep AI内容运营实习生（已上市、1000 人以上，按大厂不收）、美芽创意 AI软件商务拓展（电商公司，微信拉客户）、芯蜂互娱 AI 增长实习生（海外语音房 App）。Web3 关键词搜出来的仍是普通运营实习，没有 Web3 公司。Boss 详情页不显示发布日期，posted_at 留空。库里 23 条 Boss 岗位今天还在列表里，已刷新",
+   "at": "2027-01-02",
    "seen": 180,
-   "collected": 3
+   "collected": 5
   },
   "wellfound": {
    "name": "Wellfound",
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "已登录。还是账号里已有的筛选（Remote only、Europe、Internship），51 条，没有改筛选，读了前 19 条：CV Dating 视频实习（写明无薪）、GenX Leadership「Talent Accelerator Program」、PeakTew 前端 / 设计、APOLO UX 实习（无薪）、Elfloren 的 Social Media Manager、ASPIRE10X 机器学习实习、Jobteq Marketing & Copywriting Intern（2 周前，没写薪资）、Atomity 技术实习，没有可收的",
-   "at": "2027-01-01",
-   "seen": 19,
+   "note": "已登录。还是账号里已有的筛选（Remote only、Europe、Internship），51 条，没有改筛选，读了前 15 条：CV Dating（无薪）、APOLO UX 实习（无薪）、Kampus Konnekt49（无薪 / 志愿者）、GenX Leadership「Talent Accelerator Program」、PeakTew 前端 / 设计、Reemoat 软件工程实习、Elfloren 的 Social Media Manager，没有可收的",
+   "at": "2027-01-02",
+   "seen": 15,
    "collected": 0
   },
   "jobsdb": {
@@ -214,8 +214,8 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "5 组关键词按最新排序，每组 30 条。第一组先出现「请稍候」页面，重新打开后正常，没有验证码。实习类只有渣打、平安资管 Marketing Intern、华兴证券 HR 实习、中国移动香港 Part-time Intern、AIA 管培、华泰金融、ASTRI 暑期项目、Foster Worldwide BD Intern、ECO Technologies Digital Marketing & Multimedia Assistant（STEM 实习计划）等，没有新的 AI 初创非技术实习。库里 Bonbon-X（13 天前）、Fantasktic（14 天前）今天还在，已刷新，但都已超过 10 天",
-   "at": "2027-01-01",
+   "note": "5 组关键词按最新排序，每组 30 条，没有验证码。实习类只有渣打、平安资管、华兴证券、华泰、中国移动香港、AIA、HKPC 暑期项目、Foster Worldwide BD Intern、ECO Technologies（STEM 实习计划）等，没有新的 AI 初创非技术实习。DataLouder AI Marketing & Operations Intern 是 12 天前的，超过 10 天没点开。库里 Bonbon-X（13 天前）、Fantasktic（14 天前）今天还在，已刷新，但都已超过 10 天",
+   "at": "2027-01-02",
    "seen": 150,
    "collected": 0
   },
@@ -224,10 +224,10 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "今天没有弹人机验证。3 组关键词共约 66 条。新收 1 条：Video Rebirth Limited AIGC Marketing Intern（香港科学园或深圳前海，每周至少到岗 3 天，有实习津贴但没写金额；列表显示 4 天前刷新，详情页写 11 天前发布；招聘页的公司介绍一栏是空的）。点开没收：Bonbon-X 的 Business Development & AI Operations Intern（新编号重发，库里已有 JobsDB 版）。Rapport Technologies 的 AI Product & BD Intern 也用新编号在列表里，库里那条已刷新；Fantasktic 在这里也重发了。其余 AI 实习大多是工程岗；市场类是 Who's That Girl、Petaife、Mailaverse（要求粤语母语）、Tadreamk（15 天前）、General Mills 等之前看过的；Web3 类除 BNB Chain 社区实习生（库里已有）外都是 Bybit 技术实习。Palette Space、MEXC Brand Marketing Intern 今天的列表里没出现，没有刷新",
-   "at": "2027-01-01",
-   "seen": 66,
-   "collected": 1
+   "note": "今天没有弹人机验证。3 组关键词共 98 条。新收 2 条：Alpha Vision Technology Marketing Intern（香港现场办公，2027-03-01 至 08-31，向合作公司介绍他们的 AI 方案，4 天前发布，没写薪资，招聘页没有公司介绍）；Movaia Tech Digital Marketing Intern（香港，跑步分析 App，5 天前重新发布，没写薪资；12-14 收过它在 JobsDB 的旧帖）。Video Rebirth、Rapport Technologies、Palette Space 今天都还在，已刷新。其余 AI 实习大多是工程岗；Web3 类除 BNB Chain 社区实习生外都是 Bybit 技术实习",
+   "at": "2027-01-02",
+   "seen": 98,
+   "collected": 2
   },
   "jike": {
    "name": "即刻",
@@ -235,7 +235,7 @@
    "shown": 0,
    "status": "error",
    "note": "搜索页还是只显示「What's New 新版已就绪」的提示层，结果列表没有加载出来，读不到帖子",
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "seen": 0,
    "collected": 0
   },
@@ -244,9 +244,9 @@
    "kind": "patrol",
    "shown": 0,
    "status": "ok",
-   "note": "不用登录。3 组关键词，前两组共 25 条，「市场 实习 AI」这组今天返回 0 条。点开没收：北京小港科技 AI产品经理实习生（杭州，200-500 元/天，未融资，投递时间写的是 2023 年起，优先理科）。库里同花顺、脉脉、雨舟、硅基流动 4 条都还在，已刷新；迅雷、MiniMax 2 条今天没出现，没有刷新。其余是八豆智能 AI 招聘产品运营（100-150 元/天，之前看过）、彩讯科技、方寸灵诺、美团 / 哔哩哔哩 / 搜狐 / 特斯拉等大公司产品实习，没有点开",
-   "at": "2027-01-01",
-   "seen": 25,
+   "note": "不用登录。3 组关键词共 34 条，没有新的可收：北京欣臻服装 AI 业务运营实习生（服装公司）、渊澈太初 数据运营实习生（要求硕士）、八豆智能、彩讯、方寸灵诺、武汉模态跃迁（100-150 元/天）以及牛客、哔哩哔哩、美团、搜狐、九号等，都没点开。库里同花顺、脉脉、雨舟、硅基流动、迅雷、MiniMax 6 条都还在，已刷新",
+   "at": "2027-01-02",
+   "seen": 34,
    "collected": 0
   },
   "maimai": {
@@ -255,7 +255,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "跳转到登录页（maimai.cn/platform/login），需要你自己登录一次",
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "seen": 0,
    "collected": 0
   },
@@ -265,7 +265,7 @@
    "shown": 0,
    "status": "login_required",
    "note": "弹出「登录后查看搜索结果」，按规矩记录并跳过",
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "seen": 0,
    "collected": 0
   },
@@ -273,17 +273,17 @@
    "name": "拉勾",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 18,
+   "seen": 6,
    "collected": 0,
-   "note": "不用登录。实习类 18 条：百融云创、YY、字节 2 条、达亿瓦文体、舒尔电子、松盛兰馨 AI 产品实习生（深圳，2k-4k，之前看过）、蓝色涌现（东莞）、先之教育等。机器之心「ai技术内容运营」（北京，A 轮）和 Chinatime「AI产品运营专员」标题不是实习，没点开。页面不显示发布日期"
+   "note": "不用登录。实习类 6 条：百融云创、YY、大参林、KLOOK 用户增长运营实习生（D 轮以上、500-2000 人）、上海极北 AI 无人直播运营实习（未融资、少于 15 人）、上海大脉智能 自媒体内容运营实习生（AI方向，4k-5k，不需要融资、15-50 人），没有点开。页面不显示发布日期"
   },
   "liepin": {
    "name": "猎聘",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "captcha",
    "seen": 0,
    "collected": 0,
@@ -293,47 +293,47 @@
    "name": "智联招聘",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 20,
+   "seen": 0,
    "collected": 0,
-   "note": "今天是登录状态，读到约 20 条普通运营实习（南威软件游戏运营助理、恒逸用户运营、震坤行数据运营、北京余弦科技 AI运营助理实习生 120-150 元/天 等），没有 AI 初创的对口岗位，没有打开"
+   "note": "搜索网址被转到「热门职位」通用页，列出的是打包员、日结兼职之类，和关键词无关，没有读到对口职位"
   },
   "job51": {
    "name": "前程无忧 51job",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 8,
+   "seen": 2,
    "collected": 0,
-   "note": "列表正常，读到约 8 条：TikTok AI 模型数据运营实习（大厂）、丹纳赫 AI数字化应用实习生、昌进生物内容运营实习等，没有 AI 初创的对口岗位，没有打开"
+   "note": "列表正常，读到最前面 2 条：TikTok AI 模型数据运营实习（大厂）、某公司业务部实习生（AI方向，150 元/天，要求 1 年以上经验），没有 AI 初创的对口岗位，没有打开"
   },
   "yingjiesheng": {
    "name": "应届生求职网",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 0,
+   "seen": 12,
    "collected": 0,
-   "note": "搜索页打开了，但今天只显示导航和热门链接，没有列出职位"
+   "note": "今天列表能读到 12 条：美团 2 条、字节跳动、东莞旺橙科技、深圳声遥文化、中通服慧展（国企）、武汉 / 肇庆的本地公司，没有 AI 初创的对口岗位，没有打开"
   },
   "haitou": {
    "name": "海投网",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "error",
    "seen": 0,
    "collected": 0,
-   "note": "xyzp.haitou.cc 域名解析失败；www.haitou.cc 还是跳转到另一个站 yupao.com（不是清单里的渠道），没有继续"
+   "note": "xyzp.haitou.cc 域名解析失败（ERR_NAME_NOT_RESOLVED），没有继续"
   },
   "ciwei": {
    "name": "刺猬实习",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "error",
    "seen": 0,
    "collected": 0,
@@ -343,107 +343,107 @@
    "name": "V2EX 酷工作",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
    "seen": 20,
    "collected": 0,
-   "note": "酷工作版块第一页 20 帖，没有实习、兼职的运营 / 市场 / 增长类帖子"
+   "note": "酷工作版块第一页 20 帖，全是工程师和总监级岗位，没有实习、兼职的运营 / 市场 / 增长类帖子"
   },
   "indeed": {
    "name": "Indeed（香港 / 英国 / 美国 / 新加坡）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
    "seen": 0,
    "collected": 0,
-   "note": "香港、7 天内搜 AI intern：结果页今天没有列出职位，只有一条公司问卷卡片"
+   "note": "香港、7 天内搜 AI intern：页面显示「找不到相关的空缺」"
   },
   "glassdoor": {
    "name": "Glassdoor（香港）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 9,
+   "seen": 5,
    "collected": 0,
-   "note": "香港 marketing intern 7 天内只有 4 条精确结果，加上相近结果共 9 条：WeLab Bank Intern, Bancassurance、红十字会、JD.com 管培、DKSH Marketing Assistant (Part-time) 等，没有 AI 初创"
+   "note": "香港 marketing intern 7 天内 6 条，读到 5 条：Johnson Electric Intern – Marketing Communication (Part-Time)、WeLab Bank Intern, Bancassurance、红十字会、JD.com 管培，没有 AI 初创"
   },
   "hkstp": {
    "name": "香港科技园招聘页",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
    "seen": 0,
    "collected": 0,
-   "note": "careers.hkstp.org 能打开，首页没有列出实习职位（这是科学园公司自己的招聘页，不是园区企业招聘板）。科学园自己的 Summer Internship Programme 2027 在领英上看到了，是机构暑期项目，没收"
+   "note": "careers.hkstp.org 能打开，首页没有列出实习职位（这是科学园公司自己的招聘页，不是园区企业招聘板）"
   },
   "cyberport": {
    "name": "香港数码港招聘页",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 1,
+   "seen": 0,
    "collected": 0,
-   "note": "career 页面上只有一条「HYAB Youth Start-up Internship Programme 2026」的项目链接，没有具体实习岗位"
+   "note": "career 页面能打开，今天没有读到具体的实习岗位"
   },
   "wttj": {
    "name": "Welcome to the Jungle（Otta）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "login_required",
    "seen": 0,
    "collected": 0,
-   "note": "页面先弹 cookie 同意窗（我没有点），下面的内容显示搜索已改成「上传简历后匹配」的模式，不登录看不到职位列表"
+   "note": "页面先弹 cookie 同意窗（我没有点），下面显示搜索已改成「上传简历后匹配」的模式，不登录看不到职位列表"
   },
   "simplify": {
    "name": "Simplify",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "ok",
-   "seen": 25,
-   "collected": 1,
-   "note": "远程 marketing intern 读了前 25 条。新收 1 条：0G Labs Marketing Intern（新加坡 / 远程，12-31 发布，薪资写的是 market-competitive、没有金额；页面没写是否要求人在新加坡）。其余是 Transcard、OpenSesame、TTM、Constellation、Cologix、Harbor Freight、3M、Marketbridge 等只限美国远程，另有 Power Digital（哥伦比亚）、Virtuagym（阿姆斯特丹）、Cleeng（波兰）"
+   "seen": 24,
+   "collected": 0,
+   "note": "远程 marketing intern 读了 24 条，没有新的：Transcard、OpenSesame、TTM、Cologix、Harbor Freight、3M、Marketbridge 等只限美国远程，另有 Power Digital（哥伦比亚）、Virtuagym（阿姆斯特丹）、Cleeng（波兰）、Galileo（巴黎）。0G Labs Marketing Intern（2 天前更新）还在，已刷新"
   },
   "builtin": {
    "name": "Built In",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 10,
+   "seen": 8,
    "collected": 0,
-   "note": "远程市场类实习 10 条：NBCUniversal Creative Production Intern（11 小时前，伦敦，大公司）、Odin（21 天前）、Reedsy（1 个月前）、Melotech（2 个月前）、Loopring（4 个月前重发）、Elloe AI（5 个月前重发）等，没有 10 天内的 AI 初创岗位"
+   "note": "远程市场类实习 8 条：NBCUniversal Creative Production Intern（昨天，伦敦，大公司）、Odin（22 天前）、APL Media、GreenTomatoMedia（26 天前）、Reedsy（1 个月前）、Melotech（2 个月前）等，没有 10 天内的 AI 初创岗位"
   },
   "hiringcafe": {
    "name": "Hiring Cafe",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 5,
+   "seen": 4,
    "collected": 0,
-   "note": "远程 marketing intern 前 5 条：Meshy Marketing Intern, Europe（1 个月前，程序已从 Meshy 官网抓到）、Reedsy Growth Marketing Intern（1 个月前）、Odin Growth and Marketing Intern（3 周前）、Chapters（3 周前），都超过 10 天"
+   "note": "远程 marketing intern 前几条：Meshy Marketing Intern, Europe（1 个月前）、Reedsy（1 个月前）、Odin（3 周前）、Wavelength（2 个月前），都超过 10 天"
   },
   "workinstartups": {
    "name": "Work in Startups（英国）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 5,
+   "seen": 6,
    "collected": 0,
-   "note": "英国实习板第一页 5 条：Software Engineering Summer Internship、Marketing Intern、Sales Intern、Commercial Intern、Business Interns，都是英国线下岗位，没有远程的 AI 初创实习"
+   "note": "英国实习板第一页：Deliveroo 软件工程暑期实习、Oracle Marketing Intern、Cisco Sales Intern、Cornerstone Commercial Intern、Grocemania Business Interns，都是英国线下或大公司，没有远程的 AI 初创实习"
   },
   "aijobs": {
    "name": "aijobs.net",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "error",
    "seen": 0,
    "collected": 0,
@@ -453,31 +453,31 @@
    "name": "国内 AI 初创官网（飞书招聘 / Moka）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "error",
    "seen": 0,
    "collected": 0,
-   "note": "国内官网直查这次还是没有做：名单里没有登记飞书招聘 / Moka / 北森的招聘页地址，需要先补上各家网址才能逐家打开"
+   "note": "国内官网直查这次还是没有做：data/companies.yaml 里没有登记飞书招聘 / Moka / 北森的招聘页地址，需要先补上各家网址才能逐家打开"
   },
   "incubator_boards": {
    "name": "孵化器 / VC 招聘板（YC、a16z、红杉、Lightspeed）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 85,
+   "seen": 60,
    "collected": 0,
-   "note": "6 个板都打开了，没有新的可收。YC 市场类：Lance、Nessie 的实习在旧金山线下，Uplane 在旧金山 / 柏林（要德语），Flick GTM Intern 写的是 Remote (US)。a16z 搜 intern 23 条：Atoms、Skydio、Cowboy Space、Hadrian、Base Power 等都在美国线下，Carta Marketing Intern 新加坡（2 个月前）。红杉、Lightspeed：搜索词没有生效，页面是全部职位，第一页没有实习。General Catalyst：Evolv Business Development Intern（美国麻省线下）、Kavak（只限阿联酋公民）、Verkada 台北供应链、Oscar 实习。Antler：Doorstep AI（纽约）、MyRobin（印尼）、Peec AI Sales Internship（柏林）、Brymco、Cove、Done，都是当地岗位"
+   "note": "6 个板都打开了，没有新的可收。YC 市场类：Lance、Nessie、Uplane 的实习都在旧金山线下；Flick Reddit Growth（远程合同工，库里已有）还在，已刷新。a16z 搜 intern：Atoms、Skydio、Cowboy Space、Base Power 等都在美国线下，Carta Marketing Intern 新加坡（2 个月前）。红杉、Lightspeed：搜索词没有生效，页面是全部职位，第一页没有实习。General Catalyst：Evolv Business Development Intern（美国麻省线下）、Kavak（只限阿联酋公民）。Antler：Doorstep AI（纽约）、MyRobin Marketing Partnership Intern（雅加达）、Houseeazy（印度）"
   },
   "linkedin_na": {
    "name": "领英北美远程（只收对英国 / 欧洲开放的）",
    "kind": "patrol",
    "shown": 0,
-   "at": "2027-01-01",
+   "at": "2027-01-02",
    "status": "empty",
-   "seen": 5,
+   "seen": 15,
    "collected": 0,
-   "note": "美国远程 1 组 5 条。点开 Pulsewave 的 Go-To-Market (GTM) Intern（远程，15 小时前，20 人申请）：JD 写明 unpaid，没收。其余是 LockedIn / Bagel 的 GTM intern（昨天看过，没写薪资、只面向美国）、Melotech Founders Associate（之前看过）、Acadium（学徒撮合平台）"
+   "note": "美国远程 1 组 15 条，没有新的可收：Veeam、Dropbox、英伟达、WD 是大公司暑期实习且只面向美国；Pulsewave（无薪）、LockedIn / Bagel GTM intern、RoryPlans（无薪）、Melotech、Acadium 都是之前看过的；Onyxia Cyber Marketing Intern、LvlUp Ventures Marketing/Content Intern 标的是美国远程，没有写对英国开放，没点开"
   }
  }
 }
